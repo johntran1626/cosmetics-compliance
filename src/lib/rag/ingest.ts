@@ -25,6 +25,7 @@ import koreaAnnex1 from "../../../data/rules/korea/annex-1.json";
 import koreaAnnex2 from "../../../data/rules/korea/annex-2.json";
 import koreaColorants from "../../../data/rules/korea/colorants.json";
 import koreaClaims from "../../../data/rules/korea/claims.json";
+import taiwanProhibited from "../../../data/rules/taiwan/prohibited.json";
 import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
@@ -241,6 +242,7 @@ const PARSED_RULE_FILES: unknown[][] = [
   koreaAnnex2,
   koreaColorants,
   koreaClaims,
+  taiwanProhibited,
 ];
 
 /**

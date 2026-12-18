@@ -1759,6 +1759,155 @@ export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
   },
 ];
 
+/**
+ * Taiwan (TW_TFDA). Prohibited list: TFDA notice 衛授食字第1131601051號 (2024-03-21, amended
+ * entries in force 2025-01-01), entries 1–659. Citation "Taiwan TFDA Prohibited List/N".
+ */
+const TW_PRO = "Taiwan TFDA Prohibited List";
+
+export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "tw-banned-boric-acid",
+    description: "Boric acid is prohibited (#6)",
+    input: { productName: "Cream", market: "TW_TFDA", ingredients: ["Boric Acid"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/6`,
+  },
+  {
+    id: "tw-banned-chloroform",
+    description: "Chloroform is prohibited (#25)",
+    input: { productName: "Cream", market: "TW_TFDA", ingredients: ["Chloroform"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/25`,
+  },
+  {
+    id: "tw-banned-tretinoin",
+    description: "Tretinoin (retinoic acid and its salts) is prohibited (#18)",
+    input: { productName: "Serum", market: "TW_TFDA", ingredients: ["Retinoic Acid"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/18`,
+  },
+  {
+    id: "tw-banned-lead-acetate",
+    description: "Lead acetate has its own entry (#245)",
+    input: { productName: "Hair Tonic", market: "TW_TFDA", ingredients: ["Lead Acetate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/245`,
+  },
+  {
+    id: "tw-banned-lead-compound",
+    description: "A lead compound with no entry of its own falls under lead and its compounds (#38)",
+    input: { productName: "Powder", market: "TW_TFDA", ingredients: ["Lead Carbonate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/38`,
+  },
+  {
+    id: "tw-banned-dioxane",
+    description: "Dioxane is prohibited; the 100 ppm figure is a residue limit, not a use limit (#30)",
+    input: { productName: "Shampoo", market: "TW_TFDA", ingredients: ["Dioxane"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/30`,
+  },
+  {
+    id: "tw-banned-methyl-alcohol",
+    description: "Methyl alcohol is prohibited; 2000 ppm is a residue limit (#302)",
+    input: { productName: "Toner", market: "TW_TFDA", ingredients: ["Methyl Alcohol"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/302`,
+  },
+  {
+    id: "tw-banned-pfoa",
+    description: "Perfluorooctanoic acid was added in 2024 and is prohibited from 2025-01-01 (#657)",
+    input: { productName: "Foundation", market: "TW_TFDA", ingredients: ["Perfluorooctanoic Acid"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/657`,
+  },
+  {
+    id: "tw-banned-pfos-potassium",
+    description: "Potassium perfluorooctanesulfonate is sub-entry [2] of #655",
+    input: { productName: "Mascara", market: "TW_TFDA", ingredients: ["Potassium perfluorooctanesulfonate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/655`,
+  },
+  {
+    id: "tw-banned-estradiol",
+    description: "Estradiol is prohibited (#305)",
+    input: { productName: "Cream", market: "TW_TFDA", ingredients: ["Estradiol"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/305`,
+  },
+  {
+    id: "tw-banned-aconitum-extract",
+    description: "Aconitum napellus L. and its preparations are prohibited; an extract matches by species (#61)",
+    input: { productName: "Serum", market: "TW_TFDA", ingredients: ["Aconitum Napellus Root Extract"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/61`,
+  },
+  {
+    id: "tw-banned-areca-chinese",
+    description: "檳榔 (Areca catechu L.) is prohibited; the Chinese name matches (#228)",
+    input: { productName: "Cream", market: "TW_TFDA", ingredients: ["檳榔"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/228`,
+  },
+  {
+    id: "tw-banned-sodium-pyrithione",
+    description: "Pyrithione sodium is prohibited (#562); zinc pyrithione is on the restricted list instead",
+    input: { productName: "Shampoo", market: "TW_TFDA", ingredients: ["Pyrithione Sodium"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRO}/562`,
+  },
+  {
+    id: "tw-conditional-mercury",
+    description: "Mercury compounds are prohibited except as the preservative table allows (#1): WARN",
+    input: { productName: "Eye Makeup Remover", market: "TW_TFDA", ingredients: ["Mercury"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRO}/1`,
+  },
+  {
+    id: "tw-conditional-sodium-borate",
+    description: "Sodium borate is allowed up to 0.76% only to emulsify beeswax (#8): WARN",
+    input: { productName: "Cold Cream", market: "TW_TFDA", ingredients: ["Sodium Borate"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRO}/8`,
+  },
+  {
+    id: "tw-conditional-hydrogen-peroxide",
+    description: "Hydrogen peroxide is prohibited except as an oxidizer in hair dye, perm and tooth whitening (#36): WARN",
+    input: { productName: "Developer", market: "TW_TFDA", ingredients: ["Hydrogen Peroxide"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRO}/36`,
+  },
+  {
+    id: "tw-conditional-ppd",
+    description: "p-Phenylenediamine is prohibited except in hair dye (#48): WARN",
+    input: { productName: "Hair Colour", market: "TW_TFDA", ingredients: ["p-Phenylenediamine"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRO}/48`,
+  },
+  {
+    id: "tw-hair-dye-only-naphthalenediol",
+    description: "2,3-Naphthalenediol must not be used in hair dye cosmetics (#276): WARN, scope to confirm",
+    input: { productName: "Hair Colour", market: "TW_TFDA", ingredients: ["2,3-Naphthalenediol"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRO}/276`,
+  },
+  {
+    id: "tw-conditional-konjac",
+    description: "Amorphophallus rivieri (konjac) is prohibited except refined, detoxified edible konjac (#314): WARN",
+    input: { productName: "Cleansing Sponge", market: "TW_TFDA", ingredients: ["Amorphophallus Konjac Root Powder"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRO}/314`,
+  },
+  {
+    id: "tw-conditional-barium-salt",
+    description: "Barium salts are prohibited except barium sulfate and insoluble colour salts, lakes and pigments (#324): WARN",
+    input: { productName: "Powder", market: "TW_TFDA", ingredients: ["Barium Chloride"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRO}/324`,
+  },
+];
+
 /** Run all golden eval cases and report overall accuracy. */
 export async function runEvals(
   cases: GoldenEvalCase[] = GOLDEN_CASES,

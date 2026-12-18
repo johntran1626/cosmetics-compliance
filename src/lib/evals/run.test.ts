@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASES, KOREA_GOLDEN_CASES, runEvals } from "@/lib/evals/run";
+import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASES, KOREA_GOLDEN_CASES, TAIWAN_GOLDEN_CASES, runEvals } from "@/lib/evals/run";
 import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
 import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
 import { evaluateCompliance } from "@/lib/ai/evaluate";
@@ -320,9 +320,64 @@ describe("Japan claims: provenance and the 56 efficacies", () => {
   });
 });
 
+describe("Taiwan golden cases (Phase 4)", () => {
+  it("passes every non-pending Taiwan case with the exact citation", async () => {
+    const summary = await runEvals(TAIWAN_GOLDEN_CASES.filter((c) => !c.pending));
+    expect(summary.results.filter((r) => !r.passed)).toEqual([]);
+  });
+});
+
+describe("Taiwan: provenance and lookalikes", () => {
+  it("every Taiwan card quotes the saved TFDA prohibited list (PDF text)", async () => {
+    const { execFileSync } = await import("node:child_process");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
+    const source = flat(execFileSync("pdftotext", ["-raw", "data/sources/taiwan/prohibited-2024.pdf", "-"]).toString("utf8"));
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const taiwan = loadAllRuleCards().filter((c) => c.markets.includes("TW_TFDA"));
+    // Entries 1–659 less #646 (a sourcing rule with no ingredient name).
+    expect(taiwan).toHaveLength(658);
+    expect(taiwan.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = taiwan.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(missing).toEqual([]);
+  });
+
+  const check = (name: string) =>
+    evaluateCompliance(
+      {
+        productName: "Lookalike",
+        market: "TW_TFDA",
+        productCategory: "SKIN_CARE",
+        productType: "LEAVE_ON",
+        ingredients: [{ name, concentrationPct: 1 }],
+      } as never,
+      { allowPlannedMarkets: true },
+    );
+
+  // Common ingredients, and names next to a prohibited entry that the entry does not cover:
+  // other parts of a part-limited plant, the stated exceptions, synthetic "human" peptides.
+  it.each([
+    "Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Retinol", "Talc", "Limonene",
+    "Phenoxyethanol", "Titanium Dioxide", "Zinc Oxide", "Sodium Hyaluronate", "Barium Sulfate",
+    "Laurus Nobilis Leaf Oil", "Ficus Carica Fruit Extract", "Croton Tiglium Leaf Extract", "Human Oligopeptide-1",
+    "Cannabis Sativa Seed Oil", "Lead-free", "Mercurialis Annua Extract",
+  ])("%s raises no warning or failure", async (name) => {
+    expect((await check(name)).findings.filter((f) => f.severity !== "INFO")).toEqual([]);
+  });
+
+  it("part-limited plant entries match only the listed part", async () => {
+    expect((await check("Laurus Nobilis Seed Oil")).status).toBe("FAIL");
+    expect((await check("Ficus Carica Leaf Absolute")).status).toBe("FAIL");
+    expect((await check("Croton Tiglium Seed Oil")).status).toBe("FAIL");
+  });
+
+  it("chromium oxide colorants are flagged for the colorant-table exception, not failed", async () => {
+    expect((await check("Chromium Oxide Greens")).status).toBe("WARN");
+  });
+});
+
 describe("Launch gate", () => {
   it("no ACTIVE market has pending golden cases", () => {
-    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES, ...KOREA_GOLDEN_CASES].filter(
+    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES, ...KOREA_GOLDEN_CASES, ...TAIWAN_GOLDEN_CASES].filter(
       (c) => c.pending && marketLineage(c.input.market as MarketId).some((m) => MARKETS[m].status === "ACTIVE")
     );
     expect(blocked.map((c) => c.id)).toEqual([]);
