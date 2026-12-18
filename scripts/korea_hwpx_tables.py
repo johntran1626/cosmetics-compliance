@@ -49,7 +49,14 @@ def read_table(tbl):
 
 
 def blocks(path: str):
-    root = ET.parse(path).getroot()
+    """path: an .hwpx file (read from the zip) or an extracted section0.xml."""
+    if path.endswith(".hwpx"):
+        import zipfile
+
+        with zipfile.ZipFile(path) as z:
+            root = ET.fromstring(z.read("Contents/section0.xml"))
+    else:
+        root = ET.parse(path).getroot()
     out = []
 
     def walk(node):

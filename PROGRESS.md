@@ -94,6 +94,10 @@
 - [ ] 3.1b Korea (MFDS): golden cases, then banned/restricted/preservative/UV/colorant lists 🔒 batch review
   - Sources saved 2026-12-18: Regulation on Safety Standards for Cosmetics, MFDS Notice 2026-19 (in force 2026-03-18), law.go.kr Annex 1 (banned, 1,320 rows) and Annex 2 (restricted: 153 preservative, 33 UV, 88 hair dye, 192 other rows) as HWPX + PDF in `data/sources/korea/`; `scripts/korea_hwpx_tables.py` reads the HWPX tables with merged cells
   - Names are Korean with CAS numbers only; plan: English/INCI aliases via CAS from the ASEAN Annex II–VII cards (1,614 ASEAN cards carry CAS)
+  - Built 2026-12-18 (`scripts/ingest_korea_standards.py` → `data/rules/korea/annex-1.json`, `annex-2.json`, `review.md`): 1,077 Annex 1 cards (62 dye-exception RESTRICTED, 63 conditional WARN) and 248 Annex 2 cards (38 kept as text). 21 golden cases pass; provenance test checks every quote against the HWPX text; lookalike tests cover common ingredients
+  - CAS bridge tightened: a source card's names are used only when all its CAS numbers are in the Korean entry, or the Korean entry is itself a group inside the source card (stops TEA-salicylate taking the salicylic acid names). 1,007 entries bridged; 86 curated names, each checked against EU CosIng (INCI name with matching CAS, or exact INCI where no CAS) by `scripts/verify_korea_curated.py`; unverifiable synonyms dropped
+  - Fixes found by the common-ingredient sweep: plain Talc and Limonene now WARN (quality-conditional bans), not FAIL; three names ending in "1)" (Disperse Blue 1, toluidine sulfate (1:1), phytonadione (vitamin K1)) were misread as dye exceptions and are BANNED again
+  - Review batch 3.1b approved 2026-12-18; KR_MFDS stays PLANNED until colorants are loaded
   - Still to fetch: colorant notice (화장품의 색소 종류와 기준 및 시험방법), functional-cosmetic claims
 - [ ] 3.2 Japan's permitted efficacy-claim list; Korea functional-cosmetic claims
 
