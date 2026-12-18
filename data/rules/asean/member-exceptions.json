@@ -1,0 +1,30 @@
+[
+ {
+  "id": "la-asean-formaldehyde-exception",
+  "markets": ["LA_FDD"],
+  "kind": "INGREDIENT",
+  "target": "Formaldehyde",
+  "ruleStatus": "RESTRICTED",
+  "fields": ["NAIL_PRODUCT"],
+  "limits": [{ "maxPct": 2.2 }],
+  "overrides": ["asean-ii-1577", "asean-iii-13"],
+  "citation": "ASEAN Cosmetic Directive Annex III/13 (Allowed only in Lao PDR)",
+  "text": "In Lao PDR formaldehyde is not banned (ASEAN Annex II/1577 is marked 'Except Lao PDR'). It is allowed only in nail hardening products, at most 2.2% calculated as formaldehyde (ASEAN Annex III/13, 'Allowed only in Lao PDR'). Label: 'Protects cuticles with grease or oil. Contains formaldehyde'.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "my-asean-phenacetin-exception",
+  "markets": ["MY_NPRA"],
+  "kind": "INGREDIENT",
+  "target": "Phenacetin",
+  "ruleStatus": "ALLOWED",
+  "overrides": ["asean-ii-1722"],
+  "citation": "ASEAN Cosmetic Directive Annex II/1722 (Except Malaysia)",
+  "text": "The ASEAN ban on phenacetin (Annex II/1722) is marked 'Except Malaysia', so it does not apply in Malaysia.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ }
+]

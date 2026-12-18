@@ -1,0 +1,366 @@
+[
+ {
+  "id": "asean-claim-1",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Eliminates dandruff permanently",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\beliminat)(?=.*\\bdandruff\\b)(?=.*\\bpermanent)",
+   "^(?=.*\\b(eliminat|remov|cur|end|get rid of))(?=.*\\bdandruff\\b)(?=.*\\b(permanent|forever|for good))"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Hair care products): Eliminates dandruff permanently",
+  "text": "\"Eliminates dandruff permanently\" is listed as an unacceptable claim for cosmetic products (Hair care products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-2",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Restores hair cells",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\brestor)(?=.*\\bhair cells?\\b)",
+   "^(?=.*\\b(restor|regenerat|repair|reviv))(?=.*\\bhair (cells?|follicles?)\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Hair care products): Restores hair cells",
+  "text": "\"Restores hair cells\" is listed as an unacceptable claim for cosmetic products (Hair care products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-3",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Hair loss can be arrested or reversed",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\bhair loss\\b)(?=.*\\b(arrest|revers))",
+   "^(?=.*\\b(stop|halt|end|cur|prevent|revers|arrest))(?=.*\\b(hair loss|hair fall|balding|baldness)\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Hair care products): Hair loss can be arrested or reversed",
+  "text": "\"Hair loss can be arrested or reversed\" is listed as an unacceptable claim for cosmetic products (Hair care products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-4",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Stimulates hair growth",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\bstimulat)(?=.*\\bhair growth\\b)",
+   "^(?=.*\\b(promot|boost|accelerat|increas|induc|activat|speed))(?=.*\\bhair (re)?growth\\b)",
+   "\\bregrow(s|ing|th)?\\b(?!.*\\bslow)",
+   "\\bgrows? (new |more |thicker )?hair\\b"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Hair care products): Stimulates hair growth",
+  "text": "\"Stimulates hair growth\" is listed as an unacceptable claim for cosmetic products (Hair care products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-5",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Stops/retards/prevents hair growth",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(stop|retard|prevent))(?=.*\\bhair growth\\b)",
+   "^(?=.*\\b(slow|inhibit|reduc|block|halt))(?=.*\\bhair (re)?growth\\b)",
+   "^(?=.*\\b(stop|slow|inhibit|prevent|retard|reduc))(?=.*\\bregrowth\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Depilatories): Stops/retards/prevents hair growth",
+  "text": "\"Stops/retards/prevents hair growth\" is listed as an unacceptable claim for cosmetic products (Depilatories). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-6",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Reference to growth resulting from nourishment",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\bnail)(?=.*\\bgrow)(?=.*\\bnourish)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Nail products): Reference to growth resulting from nourishment",
+  "text": "\"Reference to growth resulting from nourishment\" is listed as an unacceptable claim for cosmetic products (Nail products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-7",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Prevents, reduces or reverses the physiological changes and degeneration conditions brought about by aging",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(prevent|reduc|revers))(?=.*\\b(aging|ageing)\\b)",
+   "^(?=.*\\b(stop|halt|turn back|undo))(?=.*\\b(aging|ageing|the clock)\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Prevents, reduces or reverses the physiological changes and degeneration conditions brought about by aging",
+  "text": "\"Prevents, reduces or reverses the physiological changes and degeneration conditions brought about by aging\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-8",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Removes scars",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\bremov)(?=.*\\bscars?\\b)",
+   "^(?=.*\\b(eras|eliminat|heal|get rid of|cur))(?=.*\\bscars?\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Removes scars",
+  "text": "\"Removes scars\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-9",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Numbing effect",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "\\bnumb(s|ing|ness)?\\b",
+   "\\ban(a)?esthetic\\b"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Numbing effect",
+  "text": "\"Numbing effect\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-10",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Prevents, heals, treats or stops acne",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(prevent|heal|treat|stop))(?=.*\\bacne\\b)(?!.*\\bacne-prone\\b)",
+   "^(?=.*\\b(cur|clear|eliminat|get rid of|kill))(?=.*\\b(acne|pimples?)\\b)(?!.*\\bacne-prone\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Prevents, heals, treats or stops acne",
+  "text": "\"Prevents, heals, treats or stops acne\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-11",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Treatment of cellulite",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\btreat)(?=.*\\bcellulite\\b)",
+   "^(?=.*\\b(cur|eliminat|remov|get rid of|dissolv|destroy))(?=.*\\bcellulite\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Treatment of cellulite",
+  "text": "\"Treatment of cellulite\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-12",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Lose centimetres",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "\\blos(e|es|ing)\\b.*\\b(centimet(re|er)s?|cm)\\b",
+   "\\blos(e|es|ing)\\b.*\\binch(es)?\\b"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Lose centimetres",
+  "text": "\"Lose centimetres\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-13",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Reduces/controls swelling/oedema",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(reduc|control))(?=.*\\b(swelling|oedema|edema)\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Reduces/controls swelling/oedema",
+  "text": "\"Reduces/controls swelling/oedema\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-14",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Removes/burns fat",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(remov|burn))(?=.*\\bfat\\b)",
+   "^(?=.*\\b(melt|dissolv|reduc|destroy|eliminat))(?=.*\\bfat( cells?)?\\b)(?!.*\\bfat-free\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Removes/burns fat",
+  "text": "\"Removes/burns fat\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-15",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Fungicidal action",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "\\bfungicid",
+   "\\banti-?fungal\\b",
+   "^(?=.*\\bkill)(?=.*\\b(fungi|fungus)\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Fungicidal action",
+  "text": "\"Fungicidal action\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-16",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Virucidal action",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "\\bvirucid",
+   "\\banti-?viral\\b",
+   "^(?=.*\\bkill)(?=.*\\bvirus(es)?\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Skin products): Virucidal action",
+  "text": "\"Virucidal action\" is listed as an unacceptable claim for cosmetic products (Skin products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-17",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Treatment or prevention of dental abscess, gumboils, inflammation, mouth ulcers, periodontitis, pyorrhoea, periodontal disease, stomatitis, thrush or any oral diseases or infections",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(treat|prevent))(?=.*\\b(abscess\\w*|gumboils?|inflammation|ulcers?|periodontitis|pyorrh?oea|periodontal disease|stomatitis|thrush|oral diseases?|infections?)\\b)",
+   "^(?=.*\\b(treat|prevent|cur|heal))(?=.*\\b(gingivitis|gum disease|bleeding gums)\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Oral or dental hygiene products): Treatment or prevention of dental abscess, gumboils, inflammation, mouth ulcers, periodontitis, pyorrhoea, periodontal disease, stomatitis, thrush or any oral diseases or infections",
+  "text": "\"Treatment or prevention of dental abscess, gumboils, inflammation, mouth ulcers, periodontitis, pyorrhoea, periodontal disease, stomatitis, thrush or any oral diseases or infections\" is listed as an unacceptable claim for cosmetic products (Oral or dental hygiene products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-18",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Whitens tetracycline-induced stains",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\bwhiten)(?=.*\\btetracycline)",
+   "^(?=.*\\b(remov|eliminat|eras))(?=.*\\btetracycline)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Oral or dental hygiene products): Whitens tetracycline-induced stains",
+  "text": "\"Whitens tetracycline-induced stains\" is listed as an unacceptable claim for cosmetic products (Oral or dental hygiene products). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-19",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Completely prevents sweating/perspiration",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\bcomplete)(?=.*\\bprevent)(?=.*\\b(sweat\\w*|perspiration)\\b)",
+   "^(?=.*\\b(totally|100%|permanent\\w*|no more|all))(?=.*\\b(prevent|stop|eliminat|block))(?=.*\\b(sweat\\w*|perspir\\w*)\\b)"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Deodorants & Anti-perspirants): Completely prevents sweating/perspiration",
+  "text": "\"Completely prevents sweating/perspiration\" is listed as an unacceptable claim for cosmetic products (Deodorants & Anti-perspirants). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-claim-20",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "CLAIM",
+  "target": "Aphrodisiac or hormonal attraction",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "\\baphrodisiac",
+   "^(?=.*\\bhormon)(?=.*\\battract)",
+   "\\bpheromon"
+  ],
+  "citation": "ASEAN Cosmetic Claim Guideline §3 (Perfumes/fragrances/colognes): Aphrodisiac or hormonal attraction",
+  "text": "\"Aphrodisiac or hormonal attraction\" is listed as an unacceptable claim for cosmetic products (Perfumes/fragrances/colognes). A product presented this way is not considered a cosmetic (ASEAN Cosmetic Claim Guideline, Appendix III, section 3).",
+  "sourceUrl": "https://go.gov.sg/appendix-iii-asean-cosmetic-claims-guidelines",
+  "effectiveDate": "2007-09-04",
+  "lastVerified": "2026-12-18"
+ }
+]

@@ -1,0 +1,232 @@
+/**
+ * Market registry: every jurisdiction the checker knows about, how it inherits
+ * rules from a regional base, and how it treats ingredients the rule set doesn't list.
+ *
+ * Only ACTIVE markets are accepted as input. A PLANNED market has no verified rule
+ * data yet, so checking against it would return a false PASS.
+ */
+
+export const MARKET_IDS = [
+  "US_FDA",
+  "EU_1223",
+  "ASEAN_ACD",
+  "SG_HSA",
+  "MY_NPRA",
+  "TH_FDA",
+  "ID_BPOM",
+  "PH_FDA",
+  "VN_DAV",
+  "BN_MOH",
+  "KH_MOH",
+  "LA_FDD",
+  "MM_FDA",
+  "CN_NMPA",
+  "JP_MHLW",
+  "KR_MFDS",
+  "TW_TFDA",
+  "IN_CDSCO",
+] as const;
+
+export type MarketId = (typeof MARKET_IDS)[number];
+
+export type Region =
+  | "NORTH_AMERICA"
+  | "EUROPE"
+  | "SOUTHEAST_ASIA"
+  | "EAST_ASIA"
+  | "SOUTH_ASIA";
+
+/**
+ * What happens to an ingredient that matches no rule card in the market:
+ * - PASS: negative-list market (anything not banned/restricted is allowed)
+ * - WARN: rule set known to be partial; flag for manual review
+ * - FAIL: positive-list market (anything not listed needs separate approval)
+ */
+export type UnlistedIngredientPolicy = "PASS" | "WARN" | "FAIL";
+
+export interface MarketDefinition {
+  id: MarketId;
+  name: string;
+  region: Region;
+  /** Regional base whose rule cards this market inherits (e.g. ASEAN for member states). */
+  parent?: MarketId;
+  status: "ACTIVE" | "PLANNED";
+  unlistedIngredient: UnlistedIngredientPolicy;
+  /** Citation used on findings for unlisted ingredients (WARN/FAIL policies). */
+  unlistedCitation?: string;
+  /** Requirements this checker does not evaluate, shown on every verdict. */
+  notCovered: string[];
+  /**
+   * Positive lists for one kind of ingredient inside a negative-list market: an ingredient
+   * whose name has this form but matches no rule card FAILs. Inherited by member markets.
+   */
+  positiveLists?: PositiveList[];
+}
+
+export interface PositiveList {
+  /** Which ingredient names belong to the list's kind (e.g. colour index numbers). */
+  namePattern: RegExp;
+  /** What the list covers, used in the finding message. */
+  description: string;
+  citation: string;
+}
+
+const ASEAN_NOT_COVERED = [
+  "Product notification to the national regulator before sale",
+  "Product Information File (PIF) held by the local responsible person",
+  "Labeling content and language requirements",
+  "Petroleum, coal-tar and natural-gas derived ingredients: benzene (0.1%) and benzo[a]pyrene (0.005%) contaminant limits, ASEAN Annex II 1539–1542 (check supplier certificates)",
+];
+
+function aseanMember(
+  id: MarketId,
+  name: string,
+  extraNotCovered: string[] = []
+): MarketDefinition {
+  return {
+    id,
+    name,
+    region: "SOUTHEAST_ASIA",
+    parent: "ASEAN_ACD",
+    status: "ACTIVE",
+    unlistedIngredient: "PASS",
+    notCovered: [...ASEAN_NOT_COVERED, ...extraNotCovered],
+  };
+}
+
+export const MARKETS: Record<MarketId, MarketDefinition> = {
+  US_FDA: {
+    id: "US_FDA",
+    name: "United States (FDA / MoCRA)",
+    region: "NORTH_AMERICA",
+    status: "ACTIVE",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      "MoCRA facility registration and product listing",
+      "Safety substantiation records and adverse event reporting",
+      "Labeling requirements (21 CFR 701)",
+    ],
+  },
+  EU_1223: {
+    id: "EU_1223",
+    name: "European Union (Regulation 1223/2009)",
+    region: "EUROPE",
+    status: "ACTIVE",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      "CPNP notification and EU Responsible Person",
+      "Cosmetic Product Safety Report and Product Information File",
+      "Labeling requirements (Article 19)",
+    ],
+  },
+  ASEAN_ACD: {
+    id: "ASEAN_ACD",
+    name: "ASEAN Cosmetic Directive (regional base)",
+    region: "SOUTHEAST_ASIA",
+    status: "ACTIVE",
+    unlistedIngredient: "PASS",
+    notCovered: ASEAN_NOT_COVERED,
+    positiveLists: [
+      {
+        // Plain colour index numbers only; "CI 77266 (nano)" and lake suffixes are left to manual review.
+        namePattern: /^ci ?\d{5}$/i,
+        description: "Annex IV, the list of colouring agents allowed in cosmetic products",
+        citation: "ASEAN Cosmetic Directive Annex IV (not listed)",
+      },
+    ],
+  },
+  SG_HSA: aseanMember("SG_HSA", "Singapore (HSA)"),
+  MY_NPRA: aseanMember("MY_NPRA", "Malaysia (NPRA)"),
+  TH_FDA: aseanMember("TH_FDA", "Thailand (Thai FDA)"),
+  ID_BPOM: aseanMember("ID_BPOM", "Indonesia (BPOM)", [
+    "Halal certification and labeling (BPJPH)",
+  ]),
+  PH_FDA: aseanMember("PH_FDA", "Philippines (FDA)"),
+  VN_DAV: aseanMember("VN_DAV", "Vietnam (DAV)"),
+  BN_MOH: aseanMember("BN_MOH", "Brunei (MOH)"),
+  KH_MOH: aseanMember("KH_MOH", "Cambodia (MOH)"),
+  LA_FDD: aseanMember("LA_FDD", "Laos (FDD)"),
+  MM_FDA: aseanMember("MM_FDA", "Myanmar (FDA)"),
+  CN_NMPA: {
+    id: "CN_NMPA",
+    name: "China (NMPA / CSAR)",
+    region: "EAST_ASIA",
+    status: "PLANNED",
+    unlistedIngredient: "FAIL",
+    unlistedCitation:
+      "Inventory of Existing Cosmetic Ingredients in China (IECIC): not listed",
+    notCovered: [
+      "Product registration (special cosmetics) or filing (general cosmetics)",
+      "Efficacy claim substantiation summary",
+      "Domestic responsible person and Chinese-language labeling",
+    ],
+  },
+  JP_MHLW: {
+    id: "JP_MHLW",
+    name: "Japan (MHLW Standards for Cosmetics)",
+    region: "EAST_ASIA",
+    status: "PLANNED",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      "Marketing authorization holder license and product notification",
+      "Japanese-language labeling",
+    ],
+  },
+  KR_MFDS: {
+    id: "KR_MFDS",
+    name: "South Korea (MFDS Cosmetics Act)",
+    region: "EAST_ASIA",
+    status: "PLANNED",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      "Responsible seller registration",
+      "Functional cosmetics review or report",
+      "Korean-language labeling",
+    ],
+  },
+  TW_TFDA: {
+    id: "TW_TFDA",
+    name: "Taiwan (TFDA Cosmetic Hygiene and Safety Act)",
+    region: "EAST_ASIA",
+    status: "PLANNED",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      "Product registration and Product Information File",
+      "Traditional Chinese labeling",
+    ],
+  },
+  IN_CDSCO: {
+    id: "IN_CDSCO",
+    name: "India (CDSCO Cosmetics Rules 2020)",
+    region: "SOUTH_ASIA",
+    status: "PLANNED",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      "Import registration or manufacturing license",
+      "BIS standard conformity and labeling",
+    ],
+  },
+};
+
+/** Return the market's definition. */
+export function getMarket(id: MarketId): MarketDefinition {
+  return MARKETS[id];
+}
+
+/** Return the market followed by its ancestors, e.g. ID_BPOM → [ID_BPOM, ASEAN_ACD]. */
+export function marketLineage(id: MarketId): MarketId[] {
+  const lineage: MarketId[] = [];
+  let current: MarketId | undefined = id;
+  while (current && !lineage.includes(current)) {
+    lineage.push(current);
+    current = MARKETS[current].parent;
+  }
+  return lineage;
+}
+
+/** Markets that have verified rule data and can be checked against. */
+export function activeMarkets(): MarketDefinition[] {
+  return MARKET_IDS.map((id) => MARKETS[id]).filter(
+    (m) => m.status === "ACTIVE"
+  );
+}

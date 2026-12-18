@@ -1,0 +1,281 @@
+# ASEAN Annex IV / VI / VII parse report
+
+Sources: Annex IV and VI version 2026-1 (22 June 2026); Annex VII version 2025-2 (12 December 2025).
+
+## Annex IV (colouring agents): 158 cards
+
+- By field-of-application column: {'1': 97, '2': 6, '3': 19, '4': 36}
+- ALLOWED (column 1, no other limitation): 82
+- With a structured % limit: 3
+- Column 2 cards FAIL in eye products; column 3 FAIL in lip, eye and oral products; column 4 FAIL in leave-on products (approved 2026-12-18). Unlisted CI numbers FAIL (market positive list).
+
+## Annex VI (preservatives): 53 cards
+
+- With a structured cap: 33
+- Purpose-dependent (marked (+) or footnoted to Annex III), so no FAIL from the VI limit: 3, 8, 9, 18, 23, 34, 35, 42, 43, 44, 47, 54, 58
+- VI/5 skipped (deleted or no name): 'Entry deleted'
+- VI/6 skipped (deleted or no name): 'Entry moved or deleted'
+- VI/10 skipped (deleted or no name): 'Entry moved or deleted'
+- VI/16 skipped (deleted or no name): 'Entry deleted'
+- VI/17 skipped (deleted or no name): 'Entry deleted'
+- VI/31 skipped (deleted or no name): 'Entry deleted'
+- VI/36 skipped (deleted or no name): 'Entry deleted'
+- VI/40 skipped (deleted or no name): 'Entry deleted'
+- VI/41 skipped (deleted or no name): 'Entry deleted'
+
+## Annex VII (UV filters): 34 cards
+
+- With a structured cap: 34
+- Also colouring agents (UV limit applies in sunscreens only): 27, 27A, A29, A29A
+- VII/1 skipped (deleted or no name): 'Entry deleted'
+- VII/5 skipped (deleted or no name): 'Entry deleted'
+- VII/18 skipped (deleted or no name): 'Entry Deleted'
+- VII/19 skipped (deleted or no name): 'Entry Deleted'
+
+## Every card (target | aliases | limits)
+
+- ASEAN Cosmetic Directive Annex IV/CI 10006: CI 10006 | CI10006 | 
+- ASEAN Cosmetic Directive Annex IV/CI 10020: CI 10020 | CI10020 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 10316: CI 10316 | CI10316 |  | excluded: EYE_PRODUCT
+- ASEAN Cosmetic Directive Annex IV/CI 11680: CI 11680 | CI11680 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 11710: CI 11710 | CI11710 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 11725: CI 11725 | CI11725 | 
+- ASEAN Cosmetic Directive Annex IV/CI 11920: CI 11920 | CI11920 | 
+- ASEAN Cosmetic Directive Annex IV/CI 12010: CI 12010 | CI12010 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 12085: CI 12085 | CI12085 | [{'maxPct': 3.0}]
+- ASEAN Cosmetic Directive Annex IV/CI 12120: CI 12120 | CI12120 | 
+- ASEAN Cosmetic Directive Annex IV/CI 12370: CI 12370 | CI12370 | 
+- ASEAN Cosmetic Directive Annex IV/CI 12420: CI 12420 | CI12420 | 
+- ASEAN Cosmetic Directive Annex IV/CI 12480: CI 12480 | CI12480 | 
+- ASEAN Cosmetic Directive Annex IV/CI 12490: CI 12490 | CI12490 | 
+- ASEAN Cosmetic Directive Annex IV/CI 12700: CI 12700 | CI12700 | 
+- ASEAN Cosmetic Directive Annex IV/CI 13015: CI 13015 | CI13015 | 
+- ASEAN Cosmetic Directive Annex IV/CI 14270: CI 14270 | CI14270 | 
+- ASEAN Cosmetic Directive Annex IV/CI 14700: CI 14700 | CI14700 | 
+- ASEAN Cosmetic Directive Annex IV/CI 14720: CI 14720 | CI14720 | 
+- ASEAN Cosmetic Directive Annex IV/CI 14815: CI 14815 | CI14815 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15510: CI 15510 | CI15510 |  | excluded: EYE_PRODUCT
+- ASEAN Cosmetic Directive Annex IV/CI 15525: CI 15525 | CI15525 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15580: CI 15580 | CI15580 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15620: CI 15620 | CI15620 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15630: CI 15630 | CI15630 | [{'maxPct': 3.0}]
+- ASEAN Cosmetic Directive Annex IV/CI 15800: CI 15800 | CI15800 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 15850: CI 15850 | CI15850 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15865: CI 15865 | CI15865 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15880: CI 15880 | CI15880 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15980: CI 15980 | CI15980 | 
+- ASEAN Cosmetic Directive Annex IV/CI 15985: CI 15985 | CI15985 | 
+- ASEAN Cosmetic Directive Annex IV/CI 16035: CI 16035 | CI16035 | 
+- ASEAN Cosmetic Directive Annex IV/CI 16185: CI 16185 | CI16185 | 
+- ASEAN Cosmetic Directive Annex IV/CI 16230: CI 16230 | CI16230 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 16255: CI 16255 | CI16255 | 
+- ASEAN Cosmetic Directive Annex IV/CI 16290: CI 16290 | CI16290 | 
+- ASEAN Cosmetic Directive Annex IV/CI 17200: CI 17200 | CI17200 | 
+- ASEAN Cosmetic Directive Annex IV/CI 18050: CI 18050 | CI18050 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 18130: CI 18130 | CI18130 | 
+- ASEAN Cosmetic Directive Annex IV/CI 18690: CI 18690 | CI18690 | 
+- ASEAN Cosmetic Directive Annex IV/CI 18736: CI 18736 | CI18736 | 
+- ASEAN Cosmetic Directive Annex IV/CI 18820: CI 18820 | CI18820 | 
+- ASEAN Cosmetic Directive Annex IV/CI 18965: CI 18965 | CI18965 | 
+- ASEAN Cosmetic Directive Annex IV/CI 19140: CI 19140 | CI19140 | 
+- ASEAN Cosmetic Directive Annex IV/CI 20040: CI 20040 | CI20040 | 
+- ASEAN Cosmetic Directive Annex IV/CI 20470: CI 20470 | CI20470 | 
+- ASEAN Cosmetic Directive Annex IV/CI 21100: CI 21100 | CI21100 | 
+- ASEAN Cosmetic Directive Annex IV/CI 21108: CI 21108 | CI21108 | 
+- ASEAN Cosmetic Directive Annex IV/CI 21230: CI 21230 | CI21230 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 24790: CI 24790 | CI24790 | 
+- ASEAN Cosmetic Directive Annex IV/CI 26100: CI 26100 | CI26100 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 27755: CI 27755 | CI27755 | 
+- ASEAN Cosmetic Directive Annex IV/CI 28440: CI 28440 | CI28440 | 
+- ASEAN Cosmetic Directive Annex IV/CI 40215: CI 40215 | CI40215 | 
+- ASEAN Cosmetic Directive Annex IV/CI 40800: CI 40800 | CI40800 | 
+- ASEAN Cosmetic Directive Annex IV/CI 40820: CI 40820 | CI40820 | 
+- ASEAN Cosmetic Directive Annex IV/CI 40825: CI 40825 | CI40825 | 
+- ASEAN Cosmetic Directive Annex IV/CI 40850: CI 40850 | CI40850 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42045: CI 42045 | CI42045 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 42051: CI 42051 | CI42051 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42053: CI 42053 | CI42053 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42080: CI 42080 | CI42080 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42090: CI 42090 | CI42090 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42100: CI 42100 | CI42100 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42170: CI 42170 | CI42170 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42510: CI 42510 | CI42510 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 42520: CI 42520 | CI42520 | 
+- ASEAN Cosmetic Directive Annex IV/CI 42735: CI 42735 | CI42735 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 44045: CI 44045 | CI44045 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 44090: CI 44090 | CI44090 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45100: CI 45100 | CI45100 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45190: CI 45190 | CI45190 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45220: CI 45220 | CI45220 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45350: CI 45350 | CI45350 | [{'maxPct': 6.0}]
+- ASEAN Cosmetic Directive Annex IV/CI 45370: CI 45370 | CI45370 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45380: CI 45380 | CI45380 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45396: CI 45396 | CI45396 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45405: CI 45405 | CI45405 |  | excluded: EYE_PRODUCT
+- ASEAN Cosmetic Directive Annex IV/CI 45410: CI 45410 | CI45410 | 
+- ASEAN Cosmetic Directive Annex IV/CI 45430: CI 45430 | CI45430 | 
+- ASEAN Cosmetic Directive Annex IV/CI 47000: CI 47000 | CI47000 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 47005: CI 47005 | CI47005 | 
+- ASEAN Cosmetic Directive Annex IV/CI 50325: CI 50325 | CI50325 | 
+- ASEAN Cosmetic Directive Annex IV/CI 50420: CI 50420 | CI50420 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 51319: CI 51319 | CI51319 | 
+- ASEAN Cosmetic Directive Annex IV/CI 58000: CI 58000 | CI58000 | 
+- ASEAN Cosmetic Directive Annex IV/CI 59040: CI 59040 | CI59040 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 60724: CI 60724 | CI60724 | 
+- ASEAN Cosmetic Directive Annex IV/CI 60725: CI 60725 | CI60725 | 
+- ASEAN Cosmetic Directive Annex IV/CI 60730: CI 60730 | CI60730 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 61565: CI 61565 | CI61565 | 
+- ASEAN Cosmetic Directive Annex IV/CI 61570: CI 61570 | CI61570 | 
+- ASEAN Cosmetic Directive Annex IV/CI 61585: CI 61585 | CI61585 | 
+- ASEAN Cosmetic Directive Annex IV/CI 62045: CI 62045 | CI62045 | 
+- ASEAN Cosmetic Directive Annex IV/CI 69800: CI 69800 | CI69800 | 
+- ASEAN Cosmetic Directive Annex IV/CI 69825: CI 69825 | CI69825 | 
+- ASEAN Cosmetic Directive Annex IV/CI 71105: CI 71105 | CI71105 |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/CI 73000: CI 73000 | CI73000 | 
+- ASEAN Cosmetic Directive Annex IV/CI 73015: CI 73015 | CI73015 | 
+- ASEAN Cosmetic Directive Annex IV/CI 73360: CI 73360 | CI73360 | 
+- ASEAN Cosmetic Directive Annex IV/CI 73385: CI 73385 | CI73385 | 
+- ASEAN Cosmetic Directive Annex IV/CI 73900: CI 73900 | CI73900 | 
+- ASEAN Cosmetic Directive Annex IV/CI 73915: CI 73915 | CI73915 | 
+- ASEAN Cosmetic Directive Annex IV/CI 74100: CI 74100 | CI74100 | 
+- ASEAN Cosmetic Directive Annex IV/CI 74160: CI 74160 | CI74160 | 
+- ASEAN Cosmetic Directive Annex IV/CI 74180: CI 74180 | CI74180 | 
+- ASEAN Cosmetic Directive Annex IV/CI 74260: CI 74260 | CI74260 |  | excluded: EYE_PRODUCT
+- ASEAN Cosmetic Directive Annex IV/CI 75100: CI 75100 | CI75100 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75120: CI 75120 | CI75120 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75125: CI 75125 | CI75125 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75130: CI 75130 | CI75130 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75135: CI 75135 | CI75135 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75170: CI 75170 | CI75170 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75300: CI 75300 | CI75300 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75470: CI 75470 | CI75470 | 
+- ASEAN Cosmetic Directive Annex IV/CI 75480: CI 75480 | CI75480 |  | excluded: EYE_PRODUCT
+- ASEAN Cosmetic Directive Annex IV/CI 75810: CI 75810 | CI75810 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77000: CI 77000 | CI77000 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77002: CI 77002 | CI77002 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77004: CI 77004 | CI77004 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77007: CI 77007 | CI77007 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77013: CI 77013 | CI77013 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77015: CI 77015 | CI77015 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77019: CI 77019 | CI77019; Mica | 
+- ASEAN Cosmetic Directive Annex IV/CI 77120: CI 77120 | CI77120 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77163: CI 77163 | CI77163 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77220: CI 77220 | CI77220 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77231: CI 77231 | CI77231 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77266: CI 77266 | CI77266 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77266 (nano): CI 77266 (nano) | CI77266 (nano) | 
+- ASEAN Cosmetic Directive Annex IV/CI 77267: CI 77267 | CI77267 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77268:1: CI 77268:1 | CI77268:1 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77288: CI 77288 | CI77288 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77289: CI 77289 | CI77289 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77346: CI 77346 | CI77346 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77400: CI 77400 | CI77400 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77480: CI 77480 | CI77480 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77489: CI 77489 | CI77489 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77491: CI 77491 | CI77491 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77492: CI 77492 | CI77492 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77499: CI 77499 | CI77499 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77510: CI 77510 | CI77510 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77713: CI 77713 | CI77713 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77742: CI 77742 | CI77742 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77745: CI 77745 | CI77745 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77820: CI 77820 | CI77820 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77891: CI 77891 | CI77891 | 
+- ASEAN Cosmetic Directive Annex IV/CI 77947: CI 77947 | CI77947 | 
+- ASEAN Cosmetic Directive Annex IV/Lactoflavin: Lactoflavin |  | 
+- ASEAN Cosmetic Directive Annex IV/Caramel: Caramel |  | 
+- ASEAN Cosmetic Directive Annex IV/Capsanthin: Capsanthin | Capsorubin; Capsanthin/Capsorubin | 
+- ASEAN Cosmetic Directive Annex IV/Beetroot red: Beetroot red |  | 
+- ASEAN Cosmetic Directive Annex IV/Anthocyanins: Anthocyanins |  | 
+- ASEAN Cosmetic Directive Annex IV/Aluminium, zinc, magnesium and calcium stearates: Aluminium, zinc, magnesium and calcium stearates | Aluminium stearate; Aluminum stearate; Zinc stearate; Magnesium stearate; Calcium stearate | 
+- ASEAN Cosmetic Directive Annex IV/Bromothymol blue: Bromothymol blue |  | 
+- ASEAN Cosmetic Directive Annex IV/Bromocresol green: Bromocresol green |  | 
+- ASEAN Cosmetic Directive Annex IV/Acid Red 195: Acid Red 195 |  |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
+- ASEAN Cosmetic Directive Annex IV/Guaiazulene: Guaiazulene |  |  | excluded: EYE_PRODUCT
+- ASEAN Cosmetic Directive Annex VI/1: Benzoic acid |  | [{'maxPct': 2.5}]
+- ASEAN Cosmetic Directive Annex VI/1a: Salts of benzoic acid other than that listed under reference number and esters of benzoic acid | Ammonium benzoate; Calcium benzoate; Potassium benzoate; Magnesium benzoate; MEA- benzoate; Methyl benzoate; Ethyl benzoate; Propyl benzoate; Butyl benzoate; Isobutyl benzoate; Isopropyl benzoate; Phenyl benzoate; Salts of benzoic acid other than that listed under reference number and esters of benzoic acid Ammonium benzoate | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/2: Propionic acid | Ammonium propionate; Calcium propionate; Magnesium propionate; Potassium propionate; Sodium propionate | [{'maxPct': 2.0}]
+- ASEAN Cosmetic Directive Annex VI/3: Salicylic acid | Calcium salicylate; Magnesium salicylate; MEA-salicylate; Sodium salicylate; Potassium salicylate; TEA-salicylate | 
+- ASEAN Cosmetic Directive Annex VI/4: Sorbic acid (hexa-2,4-dienoic acid) and its salts | Sorbic acid (hexa-2,4-dienoic acid); Sorbic acid; hexa-2,4-dienoic acid; Calcium sorbate; Sodium sorbate; Potassium sorbate (CAS; No. 24634-61-5; Sorbic acid (hexa-2,4-dienoic acid) and its salts Sorbic acid; Potassium sorbate | [{'maxPct': 0.6}]
+- ASEAN Cosmetic Directive Annex VI/7: Biphenyl-2-ol |  | 
+- ASEAN Cosmetic Directive Annex VI/8: Zinc pyrithione |  | 
+- ASEAN Cosmetic Directive Annex VI/9: Inorganic sulphites and hydrogensulphites | Sodium Sulfite; Ammonium bisulfite; Ammonium sulfite; Potassium sulfite; Potassium hydrogen sulfite; Sodium sulfite; Metabisulfite; Inorganic sulphites and hydrogensulphites Sodium Sulfite; sodium Metabisulfite; potassium Metabisulfite | 
+- ASEAN Cosmetic Directive Annex VI/11: Chlorobutanol |  | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/12: 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts | 4-Hydroxybenzoic acid; Methylparaben; potassium ethylparaben; potassium paraben; sodium methylparaben; sodium ethylparaben; ethylparaben; sodium paraben; potassium methylparaben; calcium paraben | 
+- ASEAN Cosmetic Directive Annex VI/12a: Butyl 4-hydroxybenzoate and its salts | Butyl 4-hydroxybenzoate; Propyl 4- hydroxybenzoate and its salts; Propyl 4- hydroxybenzoate; Butylparaben; Propylparaben; sodium propylparaben; sodium butylparaben; potassium butylparaben; potassium propylparaben; Butyl 4-hydroxybenzoate and its salts Propyl 4- hydroxybenzoate and its salts Butylparaben | 
+- ASEAN Cosmetic Directive Annex VI/13: 3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts | 3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid); 3-Acetyl-6-methylpyran-2,4 (3H)-dione; Dehydroacetic acid; Sodium dehydroacetate; 3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts Dehydroacetic acid | [{'maxPct': 0.6}]
+- ASEAN Cosmetic Directive Annex VI/14: Formic acid |  | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/15: 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts ( including isethionate) | 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine); 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts; including isethionate; 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine; Dibromohexamidine | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/18: Undec-10-enoic acid and its salts | Undec-10-enoic acid; Undecylenic acid; Potassium undecylenate; Sodium undecylenate; Calcium undecylenate; TEA- undecylenate; MEA- undecylenate; Undec-10-enoic acid and its salts Undecylenic acid | 
+- ASEAN Cosmetic Directive Annex VI/19: Hexetidine |  | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/20: 5-Bromo-5-nitro-1,3 dioxane |  | [{'appliesTo': 'RINSE_OFF', 'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/21: Bronopol |  | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/22: 2,4-Dichlorobenzyl alcohol |  | [{'maxPct': 0.15}]
+- ASEAN Cosmetic Directive Annex VI/23: Triclocarban |  | 
+- ASEAN Cosmetic Directive Annex VI/24: 4-Chloro-m-cresol |  | [{'maxPct': 0.2}]
+- ASEAN Cosmetic Directive Annex VI/25: 5-Chloro-2- (2,4- dichlorophenoxy) phenol | Triclosan | [{'maxPct': 0.3}]
+- ASEAN Cosmetic Directive Annex VI/26: 4-Chloro-3,5-xylenol |  | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/27: 3,3’-Bis(1-hydroxymethyl-2,5-dioxoimidazolidin-4-yl)-1,1’-methylenediurea (“Imidazolidinyl urea”) | 3,3’-Bis(1-hydroxymethyl-2,5-dioxoimidazolidin-4-yl)-1,1’-methylenediurea; Imidazolidinyl urea | [{'maxPct': 0.6}]
+- ASEAN Cosmetic Directive Annex VI/28: Poly(1-hexamethylenebiguanide hydrochloride) | Polyaminopropyl biguanide; Poly(1-hexamethylenebiguanide hydrochloride) Polyaminopropyl biguanide | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/29: 2-Phenoxyethanol |  | [{'maxPct': 1.0}]
+- ASEAN Cosmetic Directive Annex VI/30: Hexamethylenetetramine (methenamine) | Hexamethylenetetramine; methenamine | [{'maxPct': 0.15}]
+- ASEAN Cosmetic Directive Annex VI/32: 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one | Climbazole | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/33: 1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione |  | [{'maxPct': 0.6}]
+- ASEAN Cosmetic Directive Annex VI/34: Benzyl alcohol |  | 
+- ASEAN Cosmetic Directive Annex VI/35: 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon | 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon; piroctone Olamine | 
+- ASEAN Cosmetic Directive Annex VI/37: 6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol (Bromochlorophen) | 6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol; Bromochlorophen | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/38: 4-Isopropyl-m-cresol |  | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/39: Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one | Methylchloroisothiazolinone; Methylisothiazolinone; Methylchloroisothiazolinone (and) Methylisothiazolinone | 
+- ASEAN Cosmetic Directive Annex VI/42: Chlorhexidine | Chlorhexidine diacetate; Chlorhexidine digluconate, Chlorhexidine dihydrochloride | 
+- ASEAN Cosmetic Directive Annex VI/43: 1-Phenoxypropan-2-ol |  | 
+- ASEAN Cosmetic Directive Annex VI/44: Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride | Behentrimonium chloride; cetrimonium bromide; cetrimonium chloride; laurtrimonium bromide; laurtrimonium chloride; steartrimonium bromide; steartrimonium chloride; Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride) Behentrimonium chloride | 
+- ASEAN Cosmetic Directive Annex VI/45: 4,4-Dimethyl-1,3-oxazolidine |  | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/46: N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolinidyl-4)-N'-(hydroxymethyl) urea |  | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/47: 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate | 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine); 1,6-Di(4-amidinophenoxy)-n-hexane; Hexamidine; Hexamidine diisethionate; Hexamidine paraben(CAS; No. 93841-83-9; 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate Hexamidine; Hexamidine paraben | 
+- ASEAN Cosmetic Directive Annex VI/48: Glutaraldehyde (Pentane-1,5-dial) | Glutaraldehyde; Pentane-1,5-dial | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/49: 5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane |  | [{'maxPct': 0.3}]
+- ASEAN Cosmetic Directive Annex VI/50: 3-(p-Chlorophenoxy)-propane-1,2-diol (chlorphenesin) | 3-(p-Chlorophenoxy)-propane-1,2-diol; chlorphenesin | [{'maxPct': 0.3}]
+- ASEAN Cosmetic Directive Annex VI/51: Sodium N-(hydroxymethyl) glycinate (Sodium Hydroxymethylglycinate) | Sodium N-(hydroxymethyl) glycinate; Sodium Hydroxymethylglycinate | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/52: Silver chloride deposited on titanium dioxide |  | 
+- ASEAN Cosmetic Directive Annex VI/53: Benzethonium Chloride |  | [{'maxPct': 0.1}]
+- ASEAN Cosmetic Directive Annex VI/54: Benzalkonium chloride, bromide and saccharinate | Benzalkonium chloride; Benzalkonium bromide; Benzalkonium saccharinate; Benzalkonium chloride, bromide and saccharinate Benzalkonium chloride | 
+- ASEAN Cosmetic Directive Annex VI/55: Benzylhemiformal |  | [{'maxPct': 0.15}]
+- ASEAN Cosmetic Directive Annex VI/56: Iodopropynyl butylcarbamate (IPBC) | Iodopropynyl butylcarbamate; 3-Iodo-2-propynylbutylcarbamate | 
+- ASEAN Cosmetic Directive Annex VI/57: 2-Methyl-2H-isothiazol- 3-one | Methylisothiazolinone | [{'appliesTo': 'RINSE_OFF', 'maxPct': 0.0015}]
+- ASEAN Cosmetic Directive Annex VI/58: Ethyl Lauroyl Arginate HCl | Ethyl-Ν α -dodecanoyl- L-arginate hydrochloride; Ethyl-Ν α - dodecanoyl- L-arginate hydrochloride | 
+- ASEAN Cosmetic Directive Annex VI/59: 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate | Citric acid (and) Silver citrate | 
+- ASEAN Cosmetic Directive Annex VI/60: 4-(3-ethoxy-4-hydroxyphenyl)butan-2-one | Hydroxyethoxyphenyl Butanone; 4-(3-ethoxy-4-hydroxyphenyl)butan-2-one Hydroxyethoxyphenyl Butanone | [{'maxPct': 0.7}]
+- ASEAN Cosmetic Directive Annex VII/A28: Menthyl anthranilate |  | [{'maxPct': 5.0}]
+- ASEAN Cosmetic Directive Annex VII/A29: Zinc oxide |  | [{'maxPct': 25.0, 'whenCategory': 'SUNSCREEN'}]
+- ASEAN Cosmetic Directive Annex VII/A29a: Zinc Oxide (nano) |  | [{'maxPct': 25.0, 'whenCategory': 'SUNSCREEN'}]
+- ASEAN Cosmetic Directive Annex VII/2: N,N,N-Trimethyl-4-(2-oxoborn-3-ylidene methyl) anilinium methyl sulphate |  | [{'maxPct': 6.0}]
+- ASEAN Cosmetic Directive Annex VII/3: Homosalate |  | [{'maxPct': 7.34}]
+- ASEAN Cosmetic Directive Annex VII/4: 2-Hydroxy-4-methoxy-benzophenone | Oxybenzone; Benzophenone-3; Oxybenzone Benzophenone-3 | [{'maxPct': 6.0}]
+- ASEAN Cosmetic Directive Annex VII/6: 2-Phenylbenzimidazole-5-sulphonic acid and its potassium, sodium and triethanolamine salts | 2-Phenylbenzimidazole-5-sulphonic acid | [{'maxPct': 8.0}]
+- ASEAN Cosmetic Directive Annex VII/7: 3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethyl-2-oxo-bicyclo-[2,2,1]hept-1-yl methanesulfonic acid) and its salts | 3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethyl-2-oxo-bicyclo-[2,2,1]hept-1-yl methanesulfonic acid); Terephthalylidene; Dicamphor Sulfonic Acid; 3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethyl-2-oxo-bicyclo-[2,2,1]hept-1-yl methanesulfonic acid) and its salts Terephthalylidene | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/8: 1-(4-Tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione | Avobenzone | [{'maxPct': 5.0}]
+- ASEAN Cosmetic Directive Annex VII/9: alpha-(2-Oxoborn-3-ylidene) toluene-4-sulphonic acid and its salts | alpha-(2-Oxoborn-3-ylidene) toluene-4-sulphonic acid | [{'maxPct': 6.0}]
+- ASEAN Cosmetic Directive Annex VII/10: 2-Cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester (Octocrylene) | 2-Cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester; Octocrylene | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/11: Polymer of N-{(2 and 4)-[2-oxoborn-3-ylidene) methyl] benzyl} acrylamide |  | [{'maxPct': 6.0}]
+- ASEAN Cosmetic Directive Annex VII/12: Octyl methoxycinnamate |  | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/13: Ethoxylated Ethyl-4-aminobenzoate (PEG-25 PABA) | Ethoxylated Ethyl-4-aminobenzoate; PEG-25 PABA | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/14: Isopentyl-4-methoxycinnamate (Isoamyl p-methoxycinnamate) | Isopentyl-4-methoxycinnamate; Isoamyl p-methoxycinnamate | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/15: 2,4,6-Trianilino-(p-carbo-2’-ethylhexyl-1’-oxy)-1,3,5-triazine (Octyl triazone) | 2,4,6-Trianilino-(p-carbo-2’-ethylhexyl-1’-oxy)-1,3,5-triazine; Octyl triazone | [{'maxPct': 5.0}]
+- ASEAN Cosmetic Directive Annex VII/16: Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl (Drometrizole Trisiloxane) | Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl; Drometrizole Trisiloxane | [{'maxPct': 15.0}]
+- ASEAN Cosmetic Directive Annex VII/17: Benzoic acid, 4,4-((6-(((1,1-dimethylethyl)amino) carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-,bis-(2-ethylhexyl)ester |  | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/20: 2-Ethylhexyl salicylate (Octyl Salicylate) | 2-Ethylhexyl salicylate; Octyl Salicylate | [{'maxPct': 5.0}]
+- ASEAN Cosmetic Directive Annex VII/21: 4-Dimethylaminobenzoate of ethyl-2-hexyl (octyl dimethyl PABA) | 4-Dimethylaminobenzoate of ethyl-2-hexyl; octyl dimethyl PABA | [{'maxPct': 8.0}]
+- ASEAN Cosmetic Directive Annex VII/22: 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid (Benzophenone-4) and its sodium salt (Benzophenone-5) | 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid (Benzophenone-4); 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid (Benzophenone-4) and its sodium salt; Benzophenone-5; 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid; Benzophenone-4; 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid (Benzophenone-4) and its sodium salt (Benzophenone-5) Benzophenone-4 | [{'maxPct': 5.0}]
+- ASEAN Cosmetic Directive Annex VII/23: 2,2’-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-(tetramethyl-butyl)-1,1,3,3-phenol) | 2,2’-Methylenebis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol) (Methylene Bis-Benzotriazolyl Tetramethylbutylphenol | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/23a: 2,2’-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-(tetramethyl-butyl)-1,1,3,3-phenol) | 2,2’-Methylenebis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol) (Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano); MBBT (nano) | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/24: Monosodium salt of 2,2'-(1,4-phenylene)bis)-1H-benzimidazole-4,6-disulphonic acid |  | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/25: (1,3,5)-Triazine-2,4-bis-{[4-(2-ethyl-hexyloxy)-2-hydroxy]-phenyl}-6-(4-methoxyphenyl) |  | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/26: Dimethicodiethylbenzalmalonate |  | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/27: Titanium dioxide |  | [{'maxPct': 25.0, 'whenCategory': 'SUNSCREEN'}]
+- ASEAN Cosmetic Directive Annex VII/27a: Titanium dioxide (nano) |  | [{'maxPct': 25.0, 'whenCategory': 'SUNSCREEN'}]
+- ASEAN Cosmetic Directive Annex VII/28: Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-, hexylester | Diethylamino hydroxybenzoyl hexyl Benzoate | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/29: 1,3,5-Triazine, 2,4,6-tris [1,1′-biphenyl]-4-yl-, including as nanomaterial | Tris-biphenyl triazine Tris-biphenyl triazine (nano) | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/30: 3,3-(1,4-Phenylene) bis (5,6-diphenyl- 1,2,4-triazine) | 3,3-(1,4-Phenylene) bis; 5,6-diphenyl- 1,2,4-triazine | [{'maxPct': 5.0}]
+- ASEAN Cosmetic Directive Annex VII/31: 2-ethoxyethyl (2Z)-2-cyano- 2-[3-(3-methoxypropylamino) cyclohex-2-en-1-ylidene]acetate | Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate; 2-ethoxyethyl (2Z)-2-cyano- 2-[3-(3-methoxypropylamino) cyclohex-2-en-1-ylidene]acetate Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate | [{'maxPct': 3.0}]
+- ASEAN Cosmetic Directive Annex VII/32: 1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone | Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine; 1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine | [{'maxPct': 10.0}]
+- ASEAN Cosmetic Directive Annex VII/33: 1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone | Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano); 1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano) | [{'maxPct': 10.0}]
