@@ -1764,6 +1764,9 @@ export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
  * entries in force 2025-01-01), entries 1–659. Citation "Taiwan TFDA Prohibited List/N".
  */
 const TW_PRO = "Taiwan TFDA Prohibited List";
+/** Restricted list in force since 2024-07-01, and the 2025 amendment (in force 2027-10-01). */
+const TW_RES = "Taiwan TFDA Restricted List";
+const TW_RES_2027 = "Taiwan TFDA Restricted List (2027)";
 
 export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
   {
@@ -1905,6 +1908,118 @@ export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
     input: { productName: "Powder", market: "TW_TFDA", ingredients: ["Barium Chloride"] },
     expectedStatus: "WARN",
     expectedCitation: `${TW_PRO}/324`,
+  },
+  {
+    id: "tw-res-urea-over-other",
+    description: "Urea: 5% in products other than hair dye (Restricted List #5); 8% in a cream fails",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Urea", concentrationPct: 8 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/5`,
+  },
+  {
+    id: "tw-res-urea-hair-dye",
+    description: "Urea: 10% in hair dye (#5); 8% is within it",
+    input: { productName: "Hair Colour", market: "TW_TFDA", productCategory: "HAIR_DYE_OXIDATIVE", productType: "RINSE_OFF", ingredients: [{ name: "Urea", concentrationPct: 8 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES}/5`,
+  },
+  {
+    id: "tw-res-kojic-over",
+    description: "Kojic acid: 2% today (#9); 3% fails",
+    input: { productName: "Brightening Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Kojic Acid", concentrationPct: 3 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/9`,
+  },
+  {
+    id: "tw-res-kojic-within",
+    description: "Kojic acid 1.5% is within today's 2% (#9); the 2027 amendment lowers it to 1%",
+    input: { productName: "Brightening Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Kojic Acid", concentrationPct: 1.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES}/9`,
+  },
+  {
+    id: "tw-res-arbutin-over",
+    description: "Arbutin: 7% (#11); 8% fails",
+    input: { productName: "Serum", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Arbutin", concentrationPct: 8 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/11`,
+  },
+  {
+    id: "tw-res-allantoin-over",
+    description: "Allantoin: 0.5% (#1); 1% fails",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Allantoin", concentrationPct: 1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/1`,
+  },
+  {
+    id: "tw-res-tranexamic-within",
+    description: "Tranexamic acid: 3% (#21); 2% is within it",
+    input: { productName: "Serum", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Tranexamic Acid", concentrationPct: 2 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES}/21`,
+  },
+  {
+    id: "tw-res-toluene-skin",
+    description: "Toluene is allowed only in nail products (#19)",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Toluene", concentrationPct: 1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/19`,
+  },
+  {
+    id: "tw-res-toluene-nail",
+    description: "Toluene: 25% in nail products (#19); 20% is within it",
+    input: { productName: "Nail Polish", market: "TW_TFDA", productCategory: "NAIL_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Toluene", concentrationPct: 20 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES}/19`,
+  },
+  {
+    id: "tw-res-fluoride-skin",
+    description: "Sodium fluoride is allowed only in oral products (#45)",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Sodium Fluoride", concentrationPct: 0.3 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/45`,
+  },
+  {
+    id: "tw-res-fluoride-toothpaste",
+    description: "Sodium fluoride in toothpaste: 0.15% counted as F (#45), not comparable with the salt's own %: WARN",
+    input: { productName: "Toothpaste", market: "TW_TFDA", productCategory: "ORAL_HYGIENE", productType: "RINSE_OFF", ingredients: [{ name: "Sodium Fluoride", concentrationPct: 0.3 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES}/45`,
+  },
+  {
+    id: "tw-res-resorcinol-over",
+    description: "Resorcinol: 1.25% in oxidative hair dye (#37); 2% fails",
+    input: { productName: "Hair Colour", market: "TW_TFDA", productCategory: "HAIR_DYE_OXIDATIVE", productType: "RINSE_OFF", ingredients: [{ name: "Resorcinol", concentrationPct: 2 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/37`,
+  },
+  {
+    id: "tw-res-persulfate-skin",
+    description: "Ammonium persulfate is allowed only in bleaching and colour-removal products (#163)",
+    input: { productName: "Mask", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "RINSE_OFF", ingredients: [{ name: "Ammonium Persulfate", concentrationPct: 5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/163`,
+  },
+  {
+    id: "tw-res-zpt-footnote",
+    description: "Zinc pyrithione (#29) carries the preservative footnote: kept as text, WARN",
+    input: { productName: "Shampoo", market: "TW_TFDA", productCategory: "HAIR_CARE", productType: "RINSE_OFF", ingredients: [{ name: "Zinc Pyrithione", concentrationPct: 0.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES}/29`,
+  },
+  {
+    id: "tw-res-2027-talc",
+    description: "Talc is restricted from 2027-10-01 (2025 amendment #216): WARN until then",
+    input: { productName: "Powder", market: "TW_TFDA", productCategory: "MAKEUP", productType: "LEAVE_ON", ingredients: ["Talc"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES_2027}/216`,
+  },
+  {
+    id: "tw-res-2027-ethoxydiglycol",
+    description: "Ethoxydiglycol is restricted from 2027-10-01 (2025 amendment #199): WARN until then",
+    input: { productName: "Powder", market: "TW_TFDA", productCategory: "MAKEUP", productType: "LEAVE_ON", ingredients: ["Ethoxydiglycol"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_RES_2027}/199`,
   },
 ];
 

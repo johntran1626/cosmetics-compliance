@@ -240,8 +240,8 @@
     "kind": "INGREDIENT",
     "target": "Dichloromethane",
     "aliases": [
-      "methylene chloride",
       "Methylene chloride",
+      "methylene chloride",
       "Methylene chloride (Dichloromethane)"
     ],
     "ruleStatus": "BANNED",
@@ -319,8 +319,8 @@
     "aliases": [
       "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane",
       "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane (hexachlorophene)",
-      "hexachlorophene",
-      "Hexachlorophene"
+      "Hexachlorophene",
+      "hexachlorophene"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/17",
@@ -501,8 +501,8 @@
     "kind": "INGREDIENT",
     "target": "Chromium; Chromic acid and its salts",
     "aliases": [
-      "chromic acid",
       "Chromic acid",
+      "chromic acid",
       "Chromic acid and its salts",
       "chromic acid and its salts(Cr6+)",
       "Chromium"
@@ -928,8 +928,8 @@
     "kind": "INGREDIENT",
     "target": "o-Phenylenediamine and its salts",
     "aliases": [
-      "o-phenylenediamine",
-      "o-Phenylenediamine"
+      "o-Phenylenediamine",
+      "o-phenylenediamine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/47",
@@ -1159,8 +1159,8 @@
     "target": "3-Imidazol-4-ylacrylic acid (Urocanic acid) and its ethyl ester",
     "aliases": [
       "3-Imidazol-4-ylacrylic acid and its ethyl ester",
-      "3-Imidazol-4-ylacrylic acid and its ethyl ester (urocanic acid)",
       "3-Imidazol-4-ylacrylic acid and its ethyl ester (Urocanic acid)",
+      "3-Imidazol-4-ylacrylic acid and its ethyl ester (urocanic acid)",
       "Urocanic acid",
       "urocanic acid"
     ],
@@ -2398,8 +2398,8 @@
     "aliases": [
       "captan",
       "captan-ISO",
-      "N-(trichloromethylthio)-4-cyclohexene-1,2-dicarboximide",
       "N-(Trichloromethylthio)-4-cyclohexene-1,2-dicarboximide",
+      "N-(trichloromethylthio)-4-cyclohexene-1,2-dicarboximide",
       "N-(Trichloromethylthio)-4-cyclohexene-1,2-dicarboximide (captan)",
       "N-(trichloromethylthio)-4-cyclohexene-1,2-dicarboximide (captan-ISO)"
     ],
@@ -2921,8 +2921,8 @@
     "aliases": [
       "Folpet",
       "Folpet(ISO)",
-      "N-(trichloromethylthio)phthalimide",
       "N-(Trichloromethylthio)phthalimide",
+      "N-(trichloromethylthio)phthalimide",
       "N-(trichloromethylthio)phthalimide (Folpet)"
     ],
     "ruleStatus": "BANNED",
@@ -5451,8 +5451,8 @@
       "4,4'-Oxydianiline (p-aminophenyl ether) and its salts",
       "4,4′-Oxydianiline",
       "4,4′-Oxydianiline and its salts",
-      "p-aminophenyl ether",
-      "p-Aminophenyl ether"
+      "p-Aminophenyl ether",
+      "p-aminophenyl ether"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/279",
@@ -10567,8 +10567,8 @@
     "aliases": [
       "2-Phenylindan-1,3-dione",
       "2-Phenylindan-1,3-dione (Phenindione)",
-      "phenindione",
-      "Phenindione"
+      "Phenindione",
+      "phenindione"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/536",
@@ -10688,8 +10688,8 @@
     "aliases": [
       "alpha-Piperidin-2-ylbenzyl acetate laevorotatory threoform",
       "alpha-Piperidin-2-ylbenzyl acetate laevorotatory threoform (Levophacetoperane)",
-      "levofacetoperane",
       "Levofacetoperane",
+      "levofacetoperane",
       "Levophacetoperane",
       "α-Piperidin-2-ylbenzyl acetate, laevorotatory threoform",
       "α-Piperidin-2-ylbenzyl acetate, laevorotatory threoform and its salts"
@@ -11162,8 +11162,8 @@
       "Amyl 4-dimethylaminobenzoate, mixed isomers",
       "Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A)",
       "Amyl 4-dimethylaminobenzoate, mixed isomers (padimate A)",
-      "padimate A",
-      "Padimate A"
+      "Padimate A",
+      "padimate A"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/565",
@@ -12261,8 +12261,8 @@
     "kind": "INGREDIENT",
     "target": "N,N'-Dimethyl-N-hydroxyethyl-3-nitro-p-phenylenediamine and its salts",
     "aliases": [
-      "N,N'-Dimethyl-N-hydroxyethyl-3-nitro-p-phenylenediamine",
-      "N,N'-Dimethyl-N-Hydroxyethyl-3-nitro-p-phenylenediamine"
+      "N,N'-Dimethyl-N-Hydroxyethyl-3-nitro-p-phenylenediamine",
+      "N,N'-Dimethyl-N-hydroxyethyl-3-nitro-p-phenylenediamine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/617",
@@ -12809,8 +12809,8 @@
     "target": "3-[[4-[(2-Hydroxyethyl)methylamino]-2-nitrophenyl]amino]-1,2-propanediol and its salts",
     "aliases": [
       "3-((4-((2-Hydroxyethyl)Methylamino)-2-Nitrophenyl)Amino)-1,2-Propanediol",
-      "3-[[4-[(2-Hydroxyethyl)methylamino]-2-nitrophenyl]amino]-1,2-propanediol",
-      "3-[[4-[(2-Hydroxyethyl)Methylamino]-2-Nitrophenyl]amino]-1,2-propanediol"
+      "3-[[4-[(2-Hydroxyethyl)Methylamino]-2-Nitrophenyl]amino]-1,2-propanediol",
+      "3-[[4-[(2-Hydroxyethyl)methylamino]-2-nitrophenyl]amino]-1,2-propanediol"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/643",

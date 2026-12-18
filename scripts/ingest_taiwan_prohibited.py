@@ -261,7 +261,7 @@ def build():
             "markets": ["TW_TFDA"],
             "kind": "INGREDIENT",
             "target": name,
-            "aliases": sorted({x for x in names | extra | set(zh) if x.lower() != name.lower()}, key=str.lower),
+            "aliases": sorted({x for x in names | extra | set(zh) if x.lower() != name.lower()}, key=lambda x: (x.lower(), x)),
             "ruleStatus": "BANNED",
             "citation": f"{CITE}/{n}",
             "sourceUrl": URL,

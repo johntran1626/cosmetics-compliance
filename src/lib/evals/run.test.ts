@@ -328,17 +328,39 @@ describe("Taiwan golden cases (Phase 4)", () => {
 });
 
 describe("Taiwan: provenance and lookalikes", () => {
-  it("every Taiwan card quotes the saved TFDA prohibited list (PDF text)", async () => {
+  const pdfText = async (files: string[]) => {
     const { execFileSync } = await import("node:child_process");
-    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
-    const source = flat(execFileSync("pdftotext", ["-raw", "data/sources/taiwan/prohibited-2024.pdf", "-"]).toString("utf8"));
+    return files
+      .map((f) => flat(execFileSync("pdftotext", ["-raw", f, "-"]).toString("utf8").replace(/\uf061/g, "α").replace(/\uf062/g, "β")))
+      .join(" ");
+  };
+  const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
+  const taiwanCards = async (prefix: string) => {
     const { loadAllRuleCards } = await import("@/lib/rag/ingest");
-    const taiwan = loadAllRuleCards().filter((c) => c.markets.includes("TW_TFDA"));
+    return loadAllRuleCards().filter((c) => c.markets.includes("TW_TFDA") && c.id.startsWith(prefix));
+  };
+
+  it("every prohibited-list card quotes the saved TFDA prohibited list (PDF text)", async () => {
+    const source = await pdfText(["data/sources/taiwan/prohibited-2024.pdf"]);
+    const cards = await taiwanCards("tw-prohibited-");
     // Entries 1–659 less #646 (a sourcing rule with no ingredient name).
-    expect(taiwan).toHaveLength(658);
-    expect(taiwan.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
-    const missing = taiwan.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(cards).toHaveLength(658);
+    expect(cards.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
     expect(missing).toEqual([]);
+  });
+
+  it("every restricted-list card quotes the 2024 list or the 2025 amendment (PDF text)", async () => {
+    const source = await pdfText(["data/sources/taiwan/restricted-2024.pdf", "data/sources/taiwan/restricted-2025.pdf"]);
+    const cards = await taiwanCards("tw-restricted-");
+    expect(cards.length).toBeGreaterThan(186);
+    expect(cards.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(missing).toEqual([]);
+    // 2025 cards start on 2027-10-01; the 2024 cards they replace end that day.
+    const future = cards.filter((c) => c.citation.startsWith("Taiwan TFDA Restricted List (2027)"));
+    expect(future.every((c) => c.effectiveDate === "2027-10-01")).toBe(true);
+    expect(cards.filter((c) => c.supersededOn).every((c) => c.supersededOn === "2027-10-01")).toBe(true);
   });
 
   const check = (name: string) =>
@@ -356,12 +378,20 @@ describe("Taiwan: provenance and lookalikes", () => {
   // Common ingredients, and names next to a prohibited entry that the entry does not cover:
   // other parts of a part-limited plant, the stated exceptions, synthetic "human" peptides.
   it.each([
-    "Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Retinol", "Talc", "Limonene",
-    "Phenoxyethanol", "Titanium Dioxide", "Zinc Oxide", "Sodium Hyaluronate", "Barium Sulfate",
+    "Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Limonene",
+    "Phenoxyethanol", "Zinc Oxide", "Sodium Hyaluronate", "Barium Sulfate",
     "Laurus Nobilis Leaf Oil", "Ficus Carica Fruit Extract", "Croton Tiglium Leaf Extract", "Human Oligopeptide-1",
     "Cannabis Sativa Seed Oil", "Lead-free", "Mercurialis Annua Extract",
   ])("%s raises no warning or failure", async (name) => {
     expect((await check(name)).findings.filter((f) => f.severity !== "INFO")).toEqual([]);
+  });
+
+  it("talc, titanium dioxide and retinol warn only for the 2027 restrictions, not today's lists", async () => {
+    for (const name of ["Talc", "Titanium Dioxide", "Retinol"]) {
+      const findings = (await check(name)).findings.filter((f) => f.severity !== "INFO");
+      expect(findings.length).toBeGreaterThan(0);
+      expect(findings.every((f) => f.citation.startsWith("Taiwan TFDA Restricted List (2027)/") && f.message.startsWith("From 2027-10-01"))).toBe(true);
+    }
   });
 
   it("part-limited plant entries match only the listed part", async () => {
