@@ -1,0 +1,125 @@
+import { z } from "zod";
+import { MARKET_IDS, MARKETS, type MarketId } from "@/lib/markets/registry";
+
+/** Every known market id, active or planned (used by rule cards). */
+export const MarketSchema = z.enum(MARKET_IDS);
+
+/** Markets a product can be checked against: only those with verified rule data. */
+export const ActiveMarketSchema = MarketSchema.refine(
+  (id: MarketId) => MARKETS[id].status === "ACTIVE",
+  { message: "This market has no verified rule data yet" }
+);
+
+/** Whether a product stays on the skin or is washed off; many limits depend on it. */
+export const ProductTypeSchema = z.enum(["LEAVE_ON", "RINSE_OFF"]);
+
+/**
+ * What kind of product this is. Many restrictions only authorise an ingredient in
+ * certain fields of use (e.g. hair dyes, oral hygiene, artificial nail systems).
+ */
+export const ProductCategorySchema = z.enum([
+  "SKIN_CARE",
+  "MAKEUP",
+  "EYE_PRODUCT",
+  "LIP_PRODUCT",
+  "HAIR_CARE",
+  "HAIR_DYE_OXIDATIVE",
+  "HAIR_DYE_NON_OXIDATIVE",
+  "HAIR_WAVING_STRAIGHTENING",
+  "DEPILATORY",
+  "NAIL_PRODUCT",
+  "ARTIFICIAL_NAIL_SYSTEM",
+  "ORAL_HYGIENE",
+  "DEODORANT_ANTIPERSPIRANT",
+  "BATH",
+  "SUNSCREEN",
+  "FRAGRANCE",
+  "OTHER",
+]);
+
+/** Human-readable names for product categories (UI and finding messages). */
+export const PRODUCT_CATEGORY_LABELS: Record<z.infer<typeof ProductCategorySchema>, string> = {
+  SKIN_CARE: "Skin care",
+  MAKEUP: "Makeup (face)",
+  EYE_PRODUCT: "Eye products",
+  LIP_PRODUCT: "Lip products",
+  HAIR_CARE: "Hair care (shampoo, conditioner, styling)",
+  HAIR_DYE_OXIDATIVE: "Oxidative hair dye",
+  HAIR_DYE_NON_OXIDATIVE: "Non-oxidative hair dye",
+  HAIR_WAVING_STRAIGHTENING: "Hair waving / straightening",
+  DEPILATORY: "Depilatories",
+  NAIL_PRODUCT: "Nail products",
+  ARTIFICIAL_NAIL_SYSTEM: "Artificial nail systems",
+  ORAL_HYGIENE: "Oral hygiene (toothpaste, mouthwash)",
+  DEODORANT_ANTIPERSPIRANT: "Deodorants / antiperspirants",
+  BATH: "Bath products",
+  SUNSCREEN: "Sunscreen",
+  FRAGRANCE: "Fragrance",
+  OTHER: "Other",
+};
+
+/** Overall compliance verdict for a cosmetic product submission. */
+export const VerdictStatusSchema = z.enum(["PASS", "WARN", "FAIL"]);
+
+/** Severity level for an individual compliance finding. */
+export const FindingSeveritySchema = z.enum(["INFO", "WARNING", "CRITICAL"]);
+
+/** One ingredient with an optional concentration (percent w/w). */
+export const IngredientSchema = z.object({
+  name: z.string().trim().min(1),
+  concentrationPct: z.number().min(0).max(100).optional(),
+});
+
+/** Accepts "Glycerin" or { name: "Glycerin", concentrationPct: 5 }. */
+const IngredientInputSchema = z.union([
+  z
+    .string()
+    .trim()
+    .min(1)
+    .transform((name) => ({ name })),
+  IngredientSchema,
+]);
+
+/** Input contract: what a user or API caller submits for a compliance check. */
+export const ComplianceCheckInputSchema = z.object({
+  productName: z.string().trim().min(1),
+  market: ActiveMarketSchema,
+  productType: ProductTypeSchema.optional(),
+  productCategory: ProductCategorySchema.optional(),
+  ingredients: z.array(IngredientInputSchema).min(1),
+  claims: z.array(z.string().trim().min(1)).default([]),
+});
+
+/** Same input with any known market; for evals of markets that aren't live yet. */
+export const ComplianceCheckAnyMarketSchema = ComplianceCheckInputSchema.extend({
+  market: MarketSchema,
+});
+
+/** Single compliance issue or note tied to a specific ingredient or claim. */
+export const ComplianceFindingSchema = z.object({
+  severity: FindingSeveritySchema,
+  target: z.string().trim().min(1),
+  message: z.string().trim().min(1),
+  citation: z.string().trim().min(1),
+});
+
+/** Output contract: the structured JSON verdict the evaluator must return. */
+export const ComplianceVerdictSchema = z.object({
+  status: VerdictStatusSchema,
+  summary: z.string().trim().min(1),
+  findings: z.array(ComplianceFindingSchema),
+  /** Market requirements this checker does not evaluate. */
+  notCovered: z.array(z.string()).default([]),
+});
+
+export type Market = MarketId;
+export type ProductType = z.infer<typeof ProductTypeSchema>;
+export type ProductCategory = z.infer<typeof ProductCategorySchema>;
+export type Ingredient = z.infer<typeof IngredientSchema>;
+export type VerdictStatus = z.infer<typeof VerdictStatusSchema>;
+export type FindingSeverity = z.infer<typeof FindingSeveritySchema>;
+export type ComplianceCheckInput = z.infer<typeof ComplianceCheckInputSchema>;
+/** What callers may send: ingredients as strings or objects, claims optional. */
+export type ComplianceCheckRequest = z.input<typeof ComplianceCheckInputSchema>;
+export type ComplianceFinding = z.infer<typeof ComplianceFindingSchema>;
+export type ComplianceVerdict = z.infer<typeof ComplianceVerdictSchema>;

@@ -1,0 +1,727 @@
+import { evaluateCompliance, type EvaluateOptions } from "@/lib/ai/evaluate";
+import type {
+  ComplianceCheckRequest,
+  VerdictStatus,
+} from "@/lib/schemas/compliance";
+
+export interface GoldenEvalCase {
+  id: string;
+  description: string;
+  input: ComplianceCheckRequest;
+  expectedStatus: VerdictStatus;
+  expectedCitation: string;
+  /** Known gap: the data can't pass this yet. A market can't go ACTIVE with pending cases. */
+  pending?: string;
+}
+
+export interface EvalCaseResult {
+  id: string;
+  passed: boolean;
+  actualStatus: VerdictStatus;
+  expectedStatus: VerdictStatus;
+  hasExpectedCitation: boolean;
+  pending?: string;
+}
+
+export interface EvalSummary {
+  total: number;
+  passed: number;
+  failed: number;
+  accuracy: number;
+  results: EvalCaseResult[];
+}
+
+/** Golden test cases covering PASS, WARN, and FAIL across US_FDA and EU_1223. */
+export const GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "eu-banned-hydroquinone",
+    description: "EU leave-on cream with Hydroquinone must FAIL with Annex II citation",
+    input: {
+      productName: "Brightening Night Cream",
+      market: "EU_1223",
+      ingredients: ["Aqua", "Glycerin", "Hydroquinone"],
+      claims: [],
+    },
+    expectedStatus: "FAIL",
+    expectedCitation: "EU 1223/2009 Annex II/1339",
+  },
+  {
+    id: "eu-restricted-salicylic-acid",
+    description: "EU cleanser with Salicylic Acid must WARN with Annex III citation",
+    input: {
+      productName: "BHA Pore Cleanser",
+      market: "EU_1223",
+      ingredients: ["Aqua", "Salicylic Acid"],
+      claims: [],
+    },
+    expectedStatus: "WARN",
+    expectedCitation: "EU 1223/2009 Annex III/98",
+  },
+  {
+    id: "us-restricted-titanium-dioxide",
+    description: "US mineral lotion with Titanium Dioxide must WARN with 21 CFR citation",
+    input: {
+      productName: "Mineral Daily Tint",
+      market: "US_FDA",
+      ingredients: ["Aqua", "Titanium Dioxide", "Glycerin"],
+      claims: [],
+    },
+    expectedStatus: "WARN",
+    expectedCitation: "21 CFR 73.2575",
+  },
+  {
+    id: "us-illegal-drug-claim",
+    description: "US balm claiming 'cures eczema' must FAIL with FD&C Act citation",
+    input: {
+      productName: "Soothing Skin Balm",
+      market: "US_FDA",
+      ingredients: ["Glycerin"],
+      claims: ["cures eczema"],
+    },
+    expectedStatus: "FAIL",
+    expectedCitation: "FD&C Act § 201(g)(1)",
+  },
+  {
+    id: "global-safe-glycerin",
+    description: "Product with only Glycerin must PASS with CIR/CosIng citation",
+    input: {
+      productName: "Pure Hydration Gel",
+      market: "US_FDA",
+      ingredients: ["Glycerin"],
+      claims: [],
+    },
+    expectedStatus: "PASS",
+    expectedCitation: "CIR Safety Assessment / CosIng",
+  },
+];
+
+const ASEAN_II = "ASEAN Cosmetic Directive Annex II";
+const ASEAN_III = "ASEAN Cosmetic Directive Annex III";
+const ASEAN_IV = "ASEAN Cosmetic Directive Annex IV";
+const ASEAN_VI = "ASEAN Cosmetic Directive Annex VI";
+const ASEAN_VII = "ASEAN Cosmetic Directive Annex VII";
+const ASEAN_CLAIMS = "ASEAN Cosmetic Claim Guideline §3";
+const BPOM_25 = "BPOM Reg. 25/2025";
+
+/**
+ * ASEAN golden cases, written before the data was loaded. Expected answers come
+ * straight from the official annexes (version 2026-1, 22 June 2026).
+ */
+export const ASEAN_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "asean-banned-methylene-chloride",
+    description: "Methylene chloride is Annex II A1138",
+    input: { productName: "Nail Polish Remover", market: "ASEAN_ACD", ingredients: ["Aqua", "Methylene chloride"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/A1138`,
+  },
+  {
+    id: "asean-banned-synonym-dichloromethane",
+    description: "The synonym Dichloromethane matches the same Annex II entry",
+    input: { productName: "Nail Polish Remover", market: "ASEAN_ACD", ingredients: ["Dichloromethane"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/A1138`,
+  },
+  {
+    id: "asean-banned-theophylline",
+    description: "Theophylline is Annex II A1137",
+    input: { productName: "Slimming Gel", market: "ASEAN_ACD", ingredients: ["Glycerin", "Theophylline"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/A1137`,
+  },
+  {
+    id: "asean-member-inherits-silver-nitrate",
+    description: "Singapore inherits the ASEAN ban on Silver Nitrate (A1143)",
+    input: { productName: "Brow Tint", market: "SG_HSA", ingredients: ["silver nitrate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/A1143`,
+  },
+  {
+    id: "asean-banned-isobutylparaben-inci",
+    description: "The INCI name Isobutylparaben matches Annex II/1375 (its name line sits above the Ref)",
+    input: { productName: "Body Lotion", market: "ASEAN_ACD", ingredients: ["Aqua", "Isobutylparaben"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1375`,
+  },
+  {
+    id: "asean-banned-isopropylparaben-inci",
+    description: "The INCI name Isopropylparaben matches Annex II/1374",
+    input: { productName: "Body Lotion", market: "SG_HSA", ingredients: ["Isopropylparaben"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1374`,
+  },
+  {
+    id: "asean-banned-phenylparaben-inci",
+    description: "The INCI name Phenylparaben matches Annex II/1376",
+    input: { productName: "Face Cream", market: "ASEAN_ACD", ingredients: ["Phenylparaben"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1376`,
+  },
+  {
+    id: "asean-banned-nickel-silicate-list-entry",
+    description: "Annex II/1442 lists nickel silicates by name; it is not a contaminant group entry",
+    input: { productName: "Eye Shadow", market: "ASEAN_ACD", ingredients: ["Dinickel orthosilicate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1442`,
+  },
+  {
+    id: "asean-banned-nickel-list-continues-next-page",
+    description: "Annex II/1462's list continues onto the next page (Nickel disilicide, item 6)",
+    input: { productName: "Eye Shadow", market: "ASEAN_ACD", ingredients: ["Nickel disilicide"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1462`,
+  },
+  {
+    id: "asean-banned-azelaic-acid",
+    description: "Azelaic acid is Annex II A1141 (an ASEAN-specific A-numbered entry)",
+    input: { productName: "Clarifying Serum", market: "ASEAN_ACD", ingredients: ["Azelaic acid"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/A1141`,
+  },
+  {
+    id: "asean-conditional-ban-hydroquinone",
+    description: "Conditional Annex II entry (Hydroquinone, except Annex III/14) gives WARN with its citation (approved policy 2026-12-18)",
+    input: { productName: "Brightening Cream", market: "ASEAN_ACD", ingredients: ["Hydroquinone"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_II}/1339`,
+  },
+  {
+    id: "asean-split-combined-cholecalciferol",
+    description: "Combined entry 'Ergocalciferol and Cholecalciferol' matches each substance alone",
+    input: { productName: "Vitamin Cream", market: "ASEAN_ACD", ingredients: ["Cholecalciferol"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/335`,
+  },
+  // Annex III (restricted), written before the Annex III parser.
+  {
+    id: "asean-iii-triclocarban-within-limit",
+    description: "Triclocarban 1% in a rinse-off product is within the 1.5% limit: WARN (conditions apply)",
+    input: { productName: "Body Wash", market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: [{ name: "Triclocarban", concentrationPct: 1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/100`,
+  },
+  {
+    id: "asean-iii-triclocarban-over-limit",
+    description: "Triclocarban 2% in a rinse-off product exceeds 1.5%: FAIL",
+    input: { productName: "Body Wash", market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: [{ name: "Triclocarban", concentrationPct: 2 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/100`,
+  },
+  {
+    id: "asean-iii-triclocarban-leave-on-not-permitted",
+    description: "Triclocarban is only authorised in rinse-off products: a leave-on product FAILs",
+    input: { productName: "Body Lotion", market: "ASEAN_ACD", productType: "LEAVE_ON", ingredients: [{ name: "Triclocarban", concentrationPct: 0.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/100`,
+  },
+  {
+    id: "asean-iii-zinc-pyrithione-leave-on-over",
+    description: "Zinc pyrithione 0.5% in leave-on hair product exceeds 0.1%: FAIL",
+    input: { productName: "Scalp Tonic", market: "ASEAN_ACD", productType: "LEAVE_ON", ingredients: [{ name: "Zinc pyrithione", concentrationPct: 0.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/101`,
+  },
+  {
+    id: "asean-iii-zinc-pyrithione-rinse-off-ok",
+    description: "Zinc pyrithione 0.5% in rinse-off hair product is within 1.0%: WARN",
+    input: { productName: "Anti-dandruff Shampoo", market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: [{ name: "Pyrithione Zinc", concentrationPct: 0.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/101`,
+  },
+  {
+    id: "asean-iii-glyoxal-restricted",
+    description: "Glyoxal is restricted (100 mg/kg): WARN with Annex III citation",
+    input: { productName: "Hair Smoothing Cream", market: "ASEAN_ACD", ingredients: ["Glyoxal"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/102`,
+  },
+  // Product categories: field-of-application rules (written before the category feature).
+  {
+    id: "asean-hydroquinone-skin-care",
+    description: "Hydroquinone in a skin cream must FAIL: Annex III/14 authorises it only in artificial nail systems",
+    input: { productName: "Brightening Cream", market: "ASEAN_ACD", productType: "LEAVE_ON", productCategory: "SKIN_CARE", ingredients: ["Hydroquinone"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/14`,
+  },
+  {
+    id: "asean-hydroquinone-artificial-nails",
+    description: "Hydroquinone in an artificial nail system is within its field: WARN (0.02%, professional use only)",
+    input: { productName: "Nail Gel System", market: "ASEAN_ACD", productCategory: "ARTIFICIAL_NAIL_SYSTEM", ingredients: ["Hydroquinone"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/14`,
+  },
+  {
+    id: "asean-hair-dye-in-shampoo",
+    description: "HC Yellow No 2 is authorised only as a hair dye substance: a shampoo FAILs (Annex III/268)",
+    input: { productName: "Colour Shampoo", market: "ASEAN_ACD", productCategory: "HAIR_CARE", ingredients: ["HC Yellow No 2"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/268`,
+  },
+  {
+    id: "asean-hair-dye-in-hair-dye",
+    description: "HC Yellow No 2 in a non-oxidative hair dye: WARN with conditions (Annex III/268)",
+    input: { productName: "Semi-permanent Colour", market: "ASEAN_ACD", productCategory: "HAIR_DYE_NON_OXIDATIVE", ingredients: ["HC Yellow No 2"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/268`,
+  },
+  {
+    id: "asean-oral-fluoride-in-skin-care",
+    description: "Calcium fluorophosphate is authorised for oral hygiene only: a face cream FAILs (Annex III/29)",
+    input: { productName: "Face Cream", market: "ASEAN_ACD", productCategory: "SKIN_CARE", ingredients: ["Calcium fluorophosphate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/29`,
+  },
+  // Annex IV (colouring agents), VI (preservatives), VII (UV filters): written before their parser.
+  {
+    id: "asean-iv-colorant-all-products",
+    description: "CI 15985 is in Annex IV column 1 (all cosmetic products) with no other limitation: PASS",
+    input: { productName: "Lip Gloss", market: "ASEAN_ACD", productCategory: "LIP_PRODUCT", ingredients: ["CI 15985"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${ASEAN_IV}/CI 15985`,
+  },
+  {
+    id: "asean-iv-colorant-over-limit",
+    description: "CI 12085 has '3% max. concentration in the finished products': 4% FAILs",
+    input: { productName: "Blush", market: "ASEAN_ACD", ingredients: [{ name: "CI 12085", concentrationPct: 4 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_IV}/CI 12085`,
+  },
+  {
+    id: "asean-iv-colorant-within-limit",
+    description: "CI 12085 at 2% is within its 3% limit: WARN",
+    input: { productName: "Blush", market: "ASEAN_ACD", ingredients: [{ name: "CI 12085", concentrationPct: 2 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_IV}/CI 12085`,
+  },
+  {
+    id: "asean-iv-colorant-not-near-eyes",
+    description: "CI 10316 is column 2 (not in eye make-up): an eye product FAILs",
+    input: { productName: "Eyeshadow", market: "ASEAN_ACD", productCategory: "EYE_PRODUCT", ingredients: ["CI 10316"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_IV}/CI 10316`,
+  },
+  {
+    id: "asean-iv-colorant-column-2-other-product",
+    description: "CI 10316 outside the eye area: WARN with the official field of application",
+    input: { productName: "Body Lotion", market: "ASEAN_ACD", productCategory: "SKIN_CARE", ingredients: ["CI 10316"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_IV}/CI 10316`,
+  },
+  // Approved 2026-12-18 (review batch 1.3c): positive colourant list, columns 3/4, sunscreen UV limits.
+  {
+    id: "asean-iv-unlisted-colourant",
+    description: "CI 12055 is not in Annex IV, the list of colouring agents allowed: FAIL",
+    input: { productName: "Lipstick", market: "ASEAN_ACD", ingredients: ["CI 12055"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_IV} (not listed)`,
+  },
+  {
+    id: "asean-iv-column-3-mucous-membranes",
+    description: "CI 10020 is column 3 (no contact with mucous membranes): a lip product FAILs",
+    input: { productName: "Lip Balm", market: "ASEAN_ACD", productCategory: "LIP_PRODUCT", ingredients: ["CI 10020"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_IV}/CI 10020`,
+  },
+  {
+    id: "asean-iv-column-3-skin",
+    description: "CI 10020 in a body lotion: WARN with the official field of application",
+    input: { productName: "Body Lotion", market: "ASEAN_ACD", productCategory: "SKIN_CARE", ingredients: ["CI 10020"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_IV}/CI 10020`,
+  },
+  {
+    id: "asean-iv-column-4-leave-on",
+    description: "CI 10006 is column 4 (only brief contact with the skin): a leave-on product FAILs",
+    input: { productName: "Face Cream", market: "ASEAN_ACD", productType: "LEAVE_ON", ingredients: ["CI 10006"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_IV}/CI 10006`,
+  },
+  {
+    id: "asean-iv-column-4-rinse-off",
+    description: "CI 10006 in a rinse-off product: WARN",
+    input: { productName: "Bubble Bath", market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: ["CI 10006"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_IV}/CI 10006`,
+  },
+  {
+    id: "asean-vii-zinc-oxide-sunscreen-over",
+    description: "Zinc oxide 30% in a sunscreen is UV-filter use: over 25% FAILs (VII/A29)",
+    input: { productName: "Mineral Sunscreen", market: "ASEAN_ACD", productCategory: "SUNSCREEN", ingredients: [{ name: "Zinc oxide", concentrationPct: 30 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_VII}/A29`,
+  },
+  {
+    id: "asean-vii-zinc-oxide-sunscreen-within",
+    description: "Zinc oxide 20% in a sunscreen is within 25%: WARN",
+    input: { productName: "Mineral Sunscreen", market: "ASEAN_ACD", productCategory: "SUNSCREEN", ingredients: [{ name: "Zinc oxide", concentrationPct: 20 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_VII}/A29`,
+  },
+  {
+    id: "asean-vi-phenoxyethanol-over",
+    description: "Phenoxyethanol 1.5% exceeds the 1.0% preservative limit (Annex VI/29): FAIL",
+    input: { productName: "Face Serum", market: "ASEAN_ACD", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 1.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_VI}/29`,
+  },
+  {
+    id: "asean-vi-phenoxyethanol-within",
+    description: "Phenoxyethanol 0.8% is within 1.0%: WARN",
+    input: { productName: "Face Serum", market: "ASEAN_ACD", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 0.8 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_VI}/29`,
+  },
+  {
+    id: "asean-vi-mi-leave-on",
+    description: "Methylisothiazolinone is 'Rinse-off products only' (Annex VI/57): a leave-on product FAILs",
+    input: { productName: "Body Lotion", market: "ASEAN_ACD", productType: "LEAVE_ON", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.001 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_VI}/57`,
+  },
+  {
+    id: "asean-vi-mi-rinse-off-within",
+    description: "Methylisothiazolinone 0.001% in a rinse-off product is within 0.0015%: WARN",
+    input: { productName: "Shampoo", market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.001 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_VI}/57`,
+  },
+  {
+    id: "asean-vi-mi-rinse-off-over",
+    description: "Methylisothiazolinone 0.01% in a rinse-off product exceeds 0.0015%: FAIL",
+    input: { productName: "Shampoo", market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.01 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_VI}/57`,
+  },
+  {
+    id: "asean-vi-purpose-dependent-uses-annex-iii",
+    description: "Phenoxyisopropanol in a leave-on product: VI/43 depends on purpose (footnote 10), but Annex III/54 allows rinse-off only: FAIL",
+    input: { productName: "Body Lotion", market: "ASEAN_ACD", productType: "LEAVE_ON", ingredients: [{ name: "Phenoxyisopropanol", concentrationPct: 0.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/54`,
+  },
+  {
+    id: "asean-vi-triclocarban-not-failed-by-preservative-limit",
+    description: "Triclocarban 1% rinse-off exceeds the VI/23 preservative limit (0.2%) but non-preservative use is Annex III/100 (1.5%): WARN, both cited",
+    input: { productName: "Body Wash", market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: [{ name: "Triclocarban", concentrationPct: 1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_VI}/23`,
+  },
+  {
+    id: "asean-vi-methylparaben",
+    description: "Methylparaben is listed under Annex VI/12 (0.4% single ester, 0.8% mixtures): WARN",
+    input: { productName: "Cream", market: "ASEAN_ACD", ingredients: [{ name: "Methylparaben", concentrationPct: 0.3 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_VI}/12`,
+  },
+  {
+    id: "asean-vii-zinc-oxide-purpose",
+    description: "Zinc oxide 30% with no product category: could be colourant CI 77947, so WARN (VII/A29)",
+    input: { productName: "Tinted Powder", market: "ASEAN_ACD", ingredients: [{ name: "Zinc oxide", concentrationPct: 30 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_VII}/A29`,
+  },
+  {
+    id: "asean-vii-avobenzone-inci-over",
+    description: "Butyl Methoxydibenzoylmethane (INCI for Avobenzone) 6% exceeds 5% (Annex VII/8): FAIL",
+    input: { productName: "Sunscreen", market: "ASEAN_ACD", ingredients: [{ name: "Butyl Methoxydibenzoylmethane", concentrationPct: 6 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_VII}/8`,
+  },
+  {
+    id: "asean-vii-octocrylene-over-every-limit",
+    description: "Octocrylene 12% exceeds both its limits (9% sprays, 10% other): FAIL",
+    input: { productName: "Sunscreen", market: "ASEAN_ACD", ingredients: [{ name: "Octocrylene", concentrationPct: 12 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_VII}/10`,
+  },
+  {
+    id: "asean-vii-octocrylene-between-limits",
+    description: "Octocrylene 9.5% depends on spray vs other products: WARN",
+    input: { productName: "Sunscreen", market: "ASEAN_ACD", ingredients: [{ name: "Octocrylene", concentrationPct: 9.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_VII}/10`,
+  },
+  {
+    id: "asean-vii-homosalate-over",
+    description: "Homosalate 10% exceeds its 7.34% maximum (Annex VII/3): FAIL",
+    input: { productName: "Sunscreen", market: "ASEAN_ACD", ingredients: [{ name: "Homosalate", concentrationPct: 10 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_VII}/3`,
+  },
+  // ASEAN Cosmetic Claim Guideline (Appendix III), written before the claim cards.
+  {
+    id: "asean-claim-hair-growth",
+    description: "Claim 'Stimulates hair growth': FAIL under the ASEAN claim guideline",
+    input: { productName: "Shampoo", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Stimulates hair growth"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Hair care products): Stimulates hair growth`,
+  },
+  {
+    id: "asean-claim-dandruff-permanent",
+    description: "Claim 'Eliminates dandruff permanently': FAIL under the ASEAN claim guideline",
+    input: { productName: "Shampoo", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Eliminates dandruff permanently"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Hair care products): Eliminates dandruff permanently`,
+  },
+  {
+    id: "asean-claim-treats-acne",
+    description: "Claim 'Treats acne': FAIL under the ASEAN claim guideline",
+    input: { productName: "Spot Gel", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Treats acne"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Skin products): Prevents, heals, treats or stops acne`,
+  },
+  {
+    id: "asean-claim-reverses-aging",
+    description: "Claim 'Reverses aging': FAIL under the ASEAN claim guideline",
+    input: { productName: "Night Cream", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Reverses aging"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Skin products): Prevents, reduces or reverses the physiological changes and degeneration conditions brought about by aging`,
+  },
+  {
+    id: "asean-claim-softened-aging",
+    description: "Claim 'Reduces the visible signs of aging': WARN under the ASEAN claim guideline",
+    input: { productName: "Night Cream", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Reduces the visible signs of aging"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_CLAIMS} (Skin products): Prevents, reduces or reverses the physiological changes and degeneration conditions brought about by aging`,
+  },
+  {
+    id: "asean-claim-burns-fat",
+    description: "Claim 'Burns fat': FAIL under the ASEAN claim guideline",
+    input: { productName: "Body Gel", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Burns fat"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Skin products): Removes/burns fat`,
+  },
+  {
+    id: "asean-claim-gum-inflammation",
+    description: "Claim 'Treats gum inflammation': FAIL under the ASEAN claim guideline",
+    input: { productName: "Mouthwash", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Treats gum inflammation"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Oral or dental hygiene products): Treatment or prevention of dental abscess, gumboils, inflammation, mouth ulcers, periodontitis, pyorrhoea, periodontal disease, stomatitis, thrush or any oral diseases or infections`,
+  },
+  {
+    id: "asean-claim-sweat",
+    description: "Claim 'Completely prevents sweating': FAIL under the ASEAN claim guideline",
+    input: { productName: "Antiperspirant", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Completely prevents sweating"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Deodorants & Anti-perspirants): Completely prevents sweating/perspiration`,
+  },
+  {
+    id: "asean-claim-aphrodisiac",
+    description: "Claim 'Aphrodisiac fragrance': FAIL under the ASEAN claim guideline",
+    input: { productName: "Eau de Parfum", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Aphrodisiac fragrance"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Perfumes/fragrances/colognes): Aphrodisiac or hormonal attraction`,
+  },
+  {
+    id: "asean-claim-depilatory",
+    description: "Claim 'Retards hair growth': FAIL under the ASEAN claim guideline",
+    input: { productName: "Hair Removal Cream", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Retards hair growth"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Depilatories): Stops/retards/prevents hair growth`,
+  },
+  // Approved 2026-12-18: synonyms of the guideline's wording also match.
+  {
+    id: "asean-claim-syn-promotes-hair-growth",
+    description: "Synonym claim 'Promotes hair growth': FAIL under the ASEAN claim guideline",
+    input: { productName: "Hair Tonic", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Promotes hair growth"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Hair care products): Stimulates hair growth`,
+  },
+  {
+    id: "asean-claim-syn-regrows-hair",
+    description: "Synonym claim 'Regrows hair in 8 weeks': FAIL under the ASEAN claim guideline",
+    input: { productName: "Hair Tonic", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Regrows hair in 8 weeks"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Hair care products): Stimulates hair growth`,
+  },
+  {
+    id: "asean-claim-syn-cures-acne",
+    description: "Synonym claim 'Cures acne': FAIL under the ASEAN claim guideline",
+    input: { productName: "Spot Gel", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Cures acne"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Skin products): Prevents, heals, treats or stops acne`,
+  },
+  {
+    id: "asean-claim-syn-antifungal",
+    description: "Synonym claim 'Antifungal formula': FAIL under the ASEAN claim guideline",
+    input: { productName: "Foot Cream", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Antifungal formula"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Skin products): Fungicidal action`,
+  },
+  {
+    id: "asean-claim-syn-stops-hair-loss",
+    description: "Synonym claim 'Stops hair loss': FAIL under the ASEAN claim guideline",
+    input: { productName: "Shampoo", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Stops hair loss"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Hair care products): Hair loss can be arrested or reversed`,
+  },
+  {
+    id: "asean-claim-syn-gingivitis",
+    description: "Synonym claim 'Prevents gingivitis': FAIL under the ASEAN claim guideline",
+    input: { productName: "Toothpaste", market: "ASEAN_ACD", ingredients: ["Aqua"], claims: ["Prevents gingivitis"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_CLAIMS} (Oral or dental hygiene products): Treatment or prevention of dental abscess, gumboils, inflammation, mouth ulcers, periodontitis, pyorrhoea, periodontal disease, stomatitis, thrush or any oral diseases or infections`,
+  },
+  // Indonesia overlay (BPOM Reg. 25/2025). Each Indonesian rule is paired with a case for
+  // another ASEAN member, which must still get the plain ASEAN verdict.
+  {
+    id: "id-isobutylparaben-within-cap",
+    description: "Indonesia allows Isobutylparaben as a preservative up to 0.14%: WARN (restricted), not the ASEAN ban",
+    input: { productName: "Body Lotion", market: "ID_BPOM", ingredients: [{ name: "Isobutylparaben", concentrationPct: 0.1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${BPOM_25} Lampiran III/14`,
+  },
+  {
+    id: "id-isobutylparaben-over-cap",
+    description: "Above 0.14% Isobutylparaben fails in Indonesia",
+    input: { productName: "Body Lotion", market: "ID_BPOM", ingredients: [{ name: "Isobutylparaben", concentrationPct: 0.2 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${BPOM_25} Lampiran III/14`,
+  },
+  {
+    id: "id-benzylparaben-inci",
+    description: "Benzylparaben is covered by the same Indonesian entry",
+    input: { productName: "Face Cream", market: "ID_BPOM", ingredients: ["Benzylparaben"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${BPOM_25} Lampiran III/14`,
+  },
+  {
+    id: "my-isobutylparaben-still-banned",
+    description: "Malaysia keeps the ASEAN ban on Isobutylparaben (Annex II/1375)",
+    input: { productName: "Body Lotion", market: "MY_NPRA", ingredients: [{ name: "Isobutylparaben", concentrationPct: 0.1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1375`,
+  },
+  {
+    id: "id-hc-red-7-banned",
+    description: "HC Red No 7 is banned in Indonesia (Lampiran V/46), though ASEAN allows it in non-oxidative hair dye",
+    input: { productName: "Hair Colour", market: "ID_BPOM", productCategory: "HAIR_DYE_NON_OXIDATIVE", ingredients: ["HC Red No 7"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${BPOM_25} Lampiran V/46`,
+  },
+  {
+    id: "th-hc-red-7-restricted",
+    description: "Thailand keeps the ASEAN restriction on HC Red No 7 (Annex III/266)",
+    input: { productName: "Hair Colour", market: "TH_FDA", productCategory: "HAIR_DYE_NON_OXIDATIVE", ingredients: ["HC Red No 7"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/266`,
+  },
+  {
+    id: "id-wheat-protein-exception",
+    description: "Hydrolyzed wheat protein: the ASEAN limit is marked 'Except Indonesia', so it passes in Indonesia",
+    input: { productName: "Shampoo", market: "ID_BPOM", ingredients: ["Aqua", "Hydrolyzed wheat protein"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${ASEAN_III}/323 (Except Indonesia)`,
+  },
+  {
+    id: "sg-wheat-protein-restricted",
+    description: "Singapore keeps the ASEAN limit on hydrolyzed wheat protein",
+    input: { productName: "Shampoo", market: "SG_HSA", ingredients: ["Aqua", "Hydrolyzed wheat protein"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/323`,
+  },
+  {
+    id: "id-peanut-oil-exception",
+    description: "Arachis Hypogaea Oil: the ASEAN peanut-protein limit does not apply in Indonesia",
+    input: { productName: "Body Oil", market: "ID_BPOM", ingredients: ["Arachis Hypogaea Oil"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${ASEAN_III}/322 (Except Indonesia)`,
+  },
+  {
+    id: "id-deoxyarbutin-inherits-ban",
+    description: "Indonesia inherits the ASEAN ban on Deoxyarbutin (Annex II/1657)",
+    input: { productName: "Brightening Serum", market: "ID_BPOM", ingredients: ["Deoxyarbutin"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1657`,
+  },
+  {
+    id: "id-camphor-restricted",
+    description: "Camphor is restricted in Indonesian body powder (Lampiran I/36): WARN to check the product type",
+    input: { productName: "Cooling Powder", market: "ID_BPOM", ingredients: ["Talc", "Camphor"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${BPOM_25} Lampiran I/36`,
+  },
+  {
+    id: "id-microbeads-conditional-ban",
+    description: "Plastic microbeads are banned in Indonesian rinse-off products: WARN with the condition",
+    input: { productName: "Scrub", market: "ID_BPOM", ingredients: ["Microbeads"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${BPOM_25} Lampiran V/1374`,
+  },
+  // Member-state notes printed in the ASEAN annexes ("Except Lao PDR", "Except Malaysia").
+  {
+    id: "la-formaldehyde-nail-hardener",
+    description: "Lao PDR: formaldehyde allowed only in nail hardeners up to 2.2% (Annex III/13)",
+    input: { productName: "Nail Hardener", market: "LA_FDD", productCategory: "NAIL_PRODUCT", ingredients: [{ name: "Formaldehyde", concentrationPct: 2 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${ASEAN_III}/13 (Allowed only in Lao PDR)`,
+  },
+  {
+    id: "la-formaldehyde-skin-care",
+    description: "Lao PDR: formaldehyde outside nail products fails",
+    input: { productName: "Face Cream", market: "LA_FDD", productCategory: "SKIN_CARE", ingredients: ["Formaldehyde"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_III}/13 (Allowed only in Lao PDR)`,
+  },
+  {
+    id: "th-formaldehyde-banned",
+    description: "Thailand keeps the ASEAN ban on formaldehyde, even in nail hardeners (Annex II/1577)",
+    input: { productName: "Nail Hardener", market: "TH_FDA", productCategory: "NAIL_PRODUCT", ingredients: ["Formaldehyde"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1577`,
+  },
+  {
+    id: "my-phenacetin-exception",
+    description: "Malaysia: the ASEAN phenacetin ban is marked 'Except Malaysia'",
+    input: { productName: "Cream", market: "MY_NPRA", ingredients: ["Aqua", "Phenacetin"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${ASEAN_II}/1722 (Except Malaysia)`,
+  },
+  {
+    id: "sg-phenacetin-banned",
+    description: "Singapore keeps the ASEAN ban on phenacetin",
+    input: { productName: "Cream", market: "SG_HSA", ingredients: ["Phenacetin"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${ASEAN_II}/1722`,
+  },
+];
+
+/** Run all golden eval cases and report overall accuracy. */
+export async function runEvals(
+  cases: GoldenEvalCase[] = GOLDEN_CASES,
+  options: EvaluateOptions = {}
+): Promise<EvalSummary> {
+  const results: EvalCaseResult[] = [];
+
+  for (const testCase of cases) {
+    const verdict = await evaluateCompliance(testCase.input, {
+      ...options,
+      allowPlannedMarkets: true,
+    });
+    const hasExpectedCitation = verdict.findings.some(
+      (f) => f.citation === testCase.expectedCitation
+    );
+    const passed =
+      verdict.status === testCase.expectedStatus && hasExpectedCitation;
+
+    results.push({
+      id: testCase.id,
+      passed,
+      actualStatus: verdict.status,
+      expectedStatus: testCase.expectedStatus,
+      hasExpectedCitation,
+      pending: testCase.pending,
+    });
+  }
+
+  const passedCount = results.filter((r) => r.passed).length;
+  const total = results.length;
+
+  return {
+    total,
+    passed: passedCount,
+    failed: total - passedCount,
+    accuracy: total === 0 ? 0 : passedCount / total,
+    results,
+  };
+}

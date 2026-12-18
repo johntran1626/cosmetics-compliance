@@ -1,0 +1,2914 @@
+[
+ {
+  "id": "asean-iv-ci-10006",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 10006",
+  "aliases": [
+   "CI10006"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 10006",
+  "text": "CI 10006 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-10020",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 10020",
+  "aliases": [
+   "CI10020"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 10020",
+  "text": "CI 10020 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-10316",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 10316",
+  "aliases": [
+   "CI10316"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 10316",
+  "text": "CI 10316 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 2: Colouring agents allowed in all cosmetic products except those intended to be applied in the vicinity of eyes, in particular eye make-up and eye make-up remover).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-11680",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11680",
+  "aliases": [
+   "CI11680"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 11680",
+  "text": "CI 11680 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-11710",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11710",
+  "aliases": [
+   "CI11710"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 11710",
+  "text": "CI 11710 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-11725",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11725",
+  "aliases": [
+   "CI11725"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 11725",
+  "text": "CI 11725 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-11920",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11920",
+  "aliases": [
+   "CI11920"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 11920",
+  "text": "CI 11920 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-12010",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12010",
+  "aliases": [
+   "CI12010"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12010",
+  "text": "CI 12010 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-12085",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12085",
+  "aliases": [
+   "CI12085"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12085",
+  "text": "CI 12085 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: 3% max. concentration in the finished products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 3.0
+   }
+  ]
+ },
+ {
+  "id": "asean-iv-ci-12120",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12120",
+  "aliases": [
+   "CI12120"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12120",
+  "text": "CI 12120 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-12370",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12370",
+  "aliases": [
+   "CI12370"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12370",
+  "text": "CI 12370 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-12420",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12420",
+  "aliases": [
+   "CI12420"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12420",
+  "text": "CI 12420 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-12480",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12480",
+  "aliases": [
+   "CI12480"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12480",
+  "text": "CI 12480 (Brown) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-12490",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12490",
+  "aliases": [
+   "CI12490"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12490",
+  "text": "CI 12490 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-12700",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12700",
+  "aliases": [
+   "CI12700"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 12700",
+  "text": "CI 12700 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-13015",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 13015",
+  "aliases": [
+   "CI13015"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 13015",
+  "text": "CI 13015 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-14270",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14270",
+  "aliases": [
+   "CI14270"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 14270",
+  "text": "CI 14270 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-14700",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14700",
+  "aliases": [
+   "CI14700"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 14700",
+  "text": "CI 14700 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-14720",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14720",
+  "aliases": [
+   "CI14720"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 14720",
+  "text": "CI 14720 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-14815",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14815",
+  "aliases": [
+   "CI14815"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 14815",
+  "text": "CI 14815 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-15510",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15510",
+  "aliases": [
+   "CI15510"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15510",
+  "text": "CI 15510 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 2: Colouring agents allowed in all cosmetic products except those intended to be applied in the vicinity of eyes, in particular eye make-up and eye make-up remover).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-15525",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15525",
+  "aliases": [
+   "CI15525"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15525",
+  "text": "CI 15525 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-15580",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15580",
+  "aliases": [
+   "CI15580"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15580",
+  "text": "CI 15580 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-15620",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15620",
+  "aliases": [
+   "CI15620"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15620",
+  "text": "CI 15620 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-15630",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15630",
+  "aliases": [
+   "CI15630"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15630",
+  "text": "CI 15630 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: 3% max. concentration in the finished products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 3.0
+   }
+  ]
+ },
+ {
+  "id": "asean-iv-ci-15800",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15800",
+  "aliases": [
+   "CI15800"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15800",
+  "text": "CI 15800 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-15850",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15850",
+  "aliases": [
+   "CI15850"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15850",
+  "text": "CI 15850 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-15865",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15865",
+  "aliases": [
+   "CI15865"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15865",
+  "text": "CI 15865 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-15880",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15880",
+  "aliases": [
+   "CI15880"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15880",
+  "text": "CI 15880 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-15980",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15980",
+  "aliases": [
+   "CI15980"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15980",
+  "text": "CI 15980 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-15985",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15985",
+  "aliases": [
+   "CI15985"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 15985",
+  "text": "CI 15985 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-16035",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16035",
+  "aliases": [
+   "CI16035"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 16035",
+  "text": "CI 16035 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-16185",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16185",
+  "aliases": [
+   "CI16185"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 16185",
+  "text": "CI 16185 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-16230",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16230",
+  "aliases": [
+   "CI16230"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 16230",
+  "text": "CI 16230 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-16255",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16255",
+  "aliases": [
+   "CI16255"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 16255",
+  "text": "CI 16255 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-16290",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16290",
+  "aliases": [
+   "CI16290"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 16290",
+  "text": "CI 16290 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-17200",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 17200",
+  "aliases": [
+   "CI17200"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 17200",
+  "text": "CI 17200 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-18050",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18050",
+  "aliases": [
+   "CI18050"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 18050",
+  "text": "CI 18050 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-18130",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18130",
+  "aliases": [
+   "CI18130"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 18130",
+  "text": "CI 18130 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-18690",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18690",
+  "aliases": [
+   "CI18690"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 18690",
+  "text": "CI 18690 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-18736",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18736",
+  "aliases": [
+   "CI18736"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 18736",
+  "text": "CI 18736 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-18820",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18820",
+  "aliases": [
+   "CI18820"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 18820",
+  "text": "CI 18820 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-18965",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18965",
+  "aliases": [
+   "CI18965"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 18965",
+  "text": "CI 18965 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-19140",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 19140",
+  "aliases": [
+   "CI19140"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 19140",
+  "text": "CI 19140 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-20040",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 20040",
+  "aliases": [
+   "CI20040"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 20040",
+  "text": "CI 20040 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin). Other limitations and requirements: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-20470",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 20470",
+  "aliases": [
+   "CI20470"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 20470",
+  "text": "CI 20470 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-21100",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 21100",
+  "aliases": [
+   "CI21100"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 21100",
+  "text": "CI 21100 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin). Other limitations and requirements: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-21108",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 21108",
+  "aliases": [
+   "CI21108"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 21108",
+  "text": "CI 21108 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin). Other limitations and requirements: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-21230",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 21230",
+  "aliases": [
+   "CI21230"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 21230",
+  "text": "CI 21230 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-24790",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 24790",
+  "aliases": [
+   "CI24790"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 24790",
+  "text": "CI 24790 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-26100",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 26100",
+  "aliases": [
+   "CI26100"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 26100",
+  "text": "CI 26100 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes). Other limitations and requirements: Purity criteria: aniline  0.2% 2-naphtol  0.2% 4-aminoazobenzene  0.1% 1-(phenylazo)-2-naphtol  3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol  2%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-27755",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 27755",
+  "aliases": [
+   "CI27755"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 27755",
+  "text": "CI 27755 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-28440",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 28440",
+  "aliases": [
+   "CI28440"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 28440",
+  "text": "CI 28440 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-40215",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40215",
+  "aliases": [
+   "CI40215"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 40215",
+  "text": "CI 40215 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-40800",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40800",
+  "aliases": [
+   "CI40800"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 40800",
+  "text": "CI 40800 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-40820",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40820",
+  "aliases": [
+   "CI40820"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 40820",
+  "text": "CI 40820 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-40825",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40825",
+  "aliases": [
+   "CI40825"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 40825",
+  "text": "CI 40825 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-40850",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40850",
+  "aliases": [
+   "CI40850"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 40850",
+  "text": "CI 40850 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-42045",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42045",
+  "aliases": [
+   "CI42045"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42045",
+  "text": "CI 42045 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-42051",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42051",
+  "aliases": [
+   "CI42051"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42051",
+  "text": "CI 42051 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-42053",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42053",
+  "aliases": [
+   "CI42053"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42053",
+  "text": "CI 42053 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-42080",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42080",
+  "aliases": [
+   "CI42080"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42080",
+  "text": "CI 42080 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-42090",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42090",
+  "aliases": [
+   "CI42090"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42090",
+  "text": "CI 42090 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-42100",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42100",
+  "aliases": [
+   "CI42100"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42100",
+  "text": "CI 42100 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-42170",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42170",
+  "aliases": [
+   "CI42170"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42170",
+  "text": "CI 42170 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-42510",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42510",
+  "aliases": [
+   "CI42510"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42510",
+  "text": "CI 42510 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-42520",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42520",
+  "aliases": [
+   "CI42520"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42520",
+  "text": "CI 42520 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin). Other limitations and requirements: 5 ppm max. concentration in the finished product.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-42735",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42735",
+  "aliases": [
+   "CI42735"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 42735",
+  "text": "CI 42735 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-44045",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 44045",
+  "aliases": [
+   "CI44045"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 44045",
+  "text": "CI 44045 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-44090",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 44090",
+  "aliases": [
+   "CI44090"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 44090",
+  "text": "CI 44090 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-45100",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45100",
+  "aliases": [
+   "CI45100"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45100",
+  "text": "CI 45100 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-45190",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45190",
+  "aliases": [
+   "CI45190"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45190",
+  "text": "CI 45190 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-45220",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45220",
+  "aliases": [
+   "CI45220"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45220",
+  "text": "CI 45220 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-45350",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45350",
+  "aliases": [
+   "CI45350"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45350",
+  "text": "CI 45350 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: 6% max. concentration in the finished product.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 6.0
+   }
+  ]
+ },
+ {
+  "id": "asean-iv-ci-45370",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45370",
+  "aliases": [
+   "CI45370"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45370",
+  "text": "CI 45370 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-45380",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45380",
+  "aliases": [
+   "CI45380"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45380",
+  "text": "CI 45380 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9yl) benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-45396",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45396",
+  "aliases": [
+   "CI45396"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45396",
+  "text": "CI 45396 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: When used in lipstick, the colouring agent is allowed only in free acid form and in a maximum concentration of 1%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-45405",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45405",
+  "aliases": [
+   "CI45405"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45405",
+  "text": "CI 45405 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 2: Colouring agents allowed in all cosmetic products except those intended to be applied in the vicinity of eyes, in particular eye make-up and eye make-up remover). Other limitations and requirements: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-45410",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45410",
+  "aliases": [
+   "CI45410"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45410",
+  "text": "CI 45410 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-45430",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45430",
+  "aliases": [
+   "CI45430"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 45430",
+  "text": "CI 45430 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: 10% max. concentration in Lip products. 0.0025% max. concertation in the Toothpaste and products to be used in contact with mucous membranes of the oral cavity.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-47000",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 47000",
+  "aliases": [
+   "CI47000"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 47000",
+  "text": "CI 47000 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-47005",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 47005",
+  "aliases": [
+   "CI47005"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 47005",
+  "text": "CI 47005 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-50325",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 50325",
+  "aliases": [
+   "CI50325"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 50325",
+  "text": "CI 50325 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-50420",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 50420",
+  "aliases": [
+   "CI50420"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 50420",
+  "text": "CI 50420 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-51319",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 51319",
+  "aliases": [
+   "CI51319"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 51319",
+  "text": "CI 51319 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-58000",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 58000",
+  "aliases": [
+   "CI58000"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 58000",
+  "text": "CI 58000 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-59040",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 59040",
+  "aliases": [
+   "CI59040"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 59040",
+  "text": "CI 59040 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-60724",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 60724",
+  "aliases": [
+   "CI60724"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 60724",
+  "text": "CI 60724 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-60725",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 60725",
+  "aliases": [
+   "CI60725"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 60725",
+  "text": "CI 60725 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-60730",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 60730",
+  "aliases": [
+   "CI60730"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 60730",
+  "text": "CI 60730 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-61565",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 61565",
+  "aliases": [
+   "CI61565"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 61565",
+  "text": "CI 61565 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-61570",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 61570",
+  "aliases": [
+   "CI61570"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 61570",
+  "text": "CI 61570 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-61585",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 61585",
+  "aliases": [
+   "CI61585"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 61585",
+  "text": "CI 61585 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-62045",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 62045",
+  "aliases": [
+   "CI62045"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 62045",
+  "text": "CI 62045 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-69800",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 69800",
+  "aliases": [
+   "CI69800"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 69800",
+  "text": "CI 69800 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-69825",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 69825",
+  "aliases": [
+   "CI69825"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 69825",
+  "text": "CI 69825 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-71105",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 71105",
+  "aliases": [
+   "CI71105"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 71105",
+  "text": "CI 71105 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-73000",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73000",
+  "aliases": [
+   "CI73000"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 73000",
+  "text": "CI 73000 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-73015",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73015",
+  "aliases": [
+   "CI73015"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 73015",
+  "text": "CI 73015 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-73360",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73360",
+  "aliases": [
+   "CI73360"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 73360",
+  "text": "CI 73360 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-73385",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73385",
+  "aliases": [
+   "CI73385"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 73385",
+  "text": "CI 73385 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-73900",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73900",
+  "aliases": [
+   "CI73900"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 73900",
+  "text": "CI 73900 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-73915",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73915",
+  "aliases": [
+   "CI73915"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 73915",
+  "text": "CI 73915 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-74100",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74100",
+  "aliases": [
+   "CI74100"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 74100",
+  "text": "CI 74100 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-74160",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74160",
+  "aliases": [
+   "CI74160"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 74160",
+  "text": "CI 74160 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-74180",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74180",
+  "aliases": [
+   "CI74180"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 74180",
+  "text": "CI 74180 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-74260",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74260",
+  "aliases": [
+   "CI74260"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 74260",
+  "text": "CI 74260 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 2: Colouring agents allowed in all cosmetic products except those intended to be applied in the vicinity of eyes, in particular eye make-up and eye make-up remover).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-75100",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75100",
+  "aliases": [
+   "CI75100"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75100",
+  "text": "CI 75100 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75120",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75120",
+  "aliases": [
+   "CI75120"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75120",
+  "text": "CI 75120 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75125",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75125",
+  "aliases": [
+   "CI75125"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75125",
+  "text": "CI 75125 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75130",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75130",
+  "aliases": [
+   "CI75130"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75130",
+  "text": "CI 75130 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75135",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75135",
+  "aliases": [
+   "CI75135"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75135",
+  "text": "CI 75135 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75170",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75170",
+  "aliases": [
+   "CI75170"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75170",
+  "text": "CI 75170 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75300",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75300",
+  "aliases": [
+   "CI75300"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75300",
+  "text": "CI 75300 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75470",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75470",
+  "aliases": [
+   "CI75470"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75470",
+  "text": "CI 75470 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-75480",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75480",
+  "aliases": [
+   "CI75480"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75480",
+  "text": "CI 75480 (Brown) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 2: Colouring agents allowed in all cosmetic products except those intended to be applied in the vicinity of eyes, in particular eye make-up and eye make-up remover).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "asean-iv-ci-75810",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75810",
+  "aliases": [
+   "CI75810"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 75810",
+  "text": "CI 75810 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77000",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77000",
+  "aliases": [
+   "CI77000"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77000",
+  "text": "CI 77000 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77002",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77002",
+  "aliases": [
+   "CI77002"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77002",
+  "text": "CI 77002 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77004",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77004",
+  "aliases": [
+   "CI77004"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77004",
+  "text": "CI 77004 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77007",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77007",
+  "aliases": [
+   "CI77007"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77007",
+  "text": "CI 77007 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77013",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77013",
+  "aliases": [
+   "CI77013"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77013",
+  "text": "CI 77013 (Ultramarine Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77015",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77015",
+  "aliases": [
+   "CI77015"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77015",
+  "text": "CI 77015 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77019",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77019",
+  "aliases": [
+   "CI77019",
+   "Mica"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77019",
+  "text": "CI 77019 (Lustre) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77120",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77120",
+  "aliases": [
+   "CI77120"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77120",
+  "text": "CI 77120 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77163",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77163",
+  "aliases": [
+   "CI77163"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77163",
+  "text": "CI 77163 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77220",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77220",
+  "aliases": [
+   "CI77220"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77220",
+  "text": "CI 77220 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77231",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77231",
+  "aliases": [
+   "CI77231"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77231",
+  "text": "CI 77231 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77266",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77266",
+  "aliases": [
+   "CI77266"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77266",
+  "text": "CI 77266 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Purity >97% with the following impurity profile: Ash content ≤ 0.15%, total Sulphur ≤ 0.65%, total PAH ≤ 500 ppb, and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77266-nano",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77266 (nano)",
+  "aliases": [
+   "CI77266 (nano)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77266 (nano)",
+  "text": "CI 77266 (nano) (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: 10% max. concentration in the finished product Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Only nanomaterials having the following characteristics are allowed: • Purity >97% with the following impurity profile: Ash content ≤ 0.15%, total Sulphur ≤ 0.65%, total PAH ≤ 500 ppb, and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm • Primary particle size ≥ 20 nm.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77267",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77267",
+  "aliases": [
+   "CI77267"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77267",
+  "text": "CI 77267 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77268-1",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77268:1",
+  "aliases": [
+   "CI77268:1"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77268:1",
+  "text": "CI 77268:1 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77288",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77288",
+  "aliases": [
+   "CI77288"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77288",
+  "text": "CI 77288 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Free from chromate ion.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77289",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77289",
+  "aliases": [
+   "CI77289"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77289",
+  "text": "CI 77289 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Free from chromate ion.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77346",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77346",
+  "aliases": [
+   "CI77346"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77346",
+  "text": "CI 77346 (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77400",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77400",
+  "aliases": [
+   "CI77400"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77400",
+  "text": "CI 77400 (Brown) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77480",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77480",
+  "aliases": [
+   "CI77480"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77480",
+  "text": "CI 77480 (Brown) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77489",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77489",
+  "aliases": [
+   "CI77489"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77489",
+  "text": "CI 77489 (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77491",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77491",
+  "aliases": [
+   "CI77491"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77491",
+  "text": "CI 77491 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77492",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77492",
+  "aliases": [
+   "CI77492"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77492",
+  "text": "CI 77492 (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77499",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77499",
+  "aliases": [
+   "CI77499"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77499",
+  "text": "CI 77499 (Black) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77510",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77510",
+  "aliases": [
+   "CI77510"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77510",
+  "text": "CI 77510 (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Free from cyanide ion.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77713",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77713",
+  "aliases": [
+   "CI77713"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77713",
+  "text": "CI 77713 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77742",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77742",
+  "aliases": [
+   "CI77742"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77742",
+  "text": "CI 77742 (Violet) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77745",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77745",
+  "aliases": [
+   "CI77745"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77745",
+  "text": "CI 77745 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77820",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77820",
+  "aliases": [
+   "CI77820"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77820",
+  "text": "CI 77820 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77891",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77891",
+  "aliases": [
+   "CI77891"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77891",
+  "text": "CI 77891 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 µm, to be used in compliance with Annex III, No [338].",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-ci-77947",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77947",
+  "aliases": [
+   "CI77947"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/CI 77947",
+  "text": "CI 77947 (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products). Other limitations and requirements: Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation..",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-lactoflavin",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Lactoflavin",
+  "aliases": [],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Lactoflavin",
+  "text": "Lactoflavin (Yellow) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-caramel",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Caramel",
+  "aliases": [],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Caramel",
+  "text": "Caramel (Brown) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-capsanthin-capsorubin",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Capsanthin",
+  "aliases": [
+   "Capsorubin",
+   "Capsanthin/Capsorubin"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Capsanthin",
+  "text": "Capsanthin (Orange) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-beetroot-red",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Beetroot red",
+  "aliases": [],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Beetroot red",
+  "text": "Beetroot red (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-anthocyanins",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Anthocyanins",
+  "aliases": [],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Anthocyanins",
+  "text": "Anthocyanins (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-aluminium-zinc-magnesium-and-calcium-stearates",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Aluminium, zinc, magnesium and calcium stearates",
+  "aliases": [
+   "Aluminium stearate",
+   "Aluminum stearate",
+   "Zinc stearate",
+   "Magnesium stearate",
+   "Calcium stearate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Aluminium, zinc, magnesium and calcium stearates",
+  "text": "Aluminium, zinc, magnesium and calcium stearates (White) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 1: Colouring agents allowed in all cosmetic products).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-iv-bromothymol-blue",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bromothymol blue",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Bromothymol blue",
+  "text": "Bromothymol blue (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-bromocresol-green",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bromocresol green",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Bromocresol green",
+  "text": "Bromocresol green (Green) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 4: Colouring agents allowed exclusively in cosmetic products intended to come into contact only briefly with the skin).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "asean-iv-acid-red-195",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Acid Red 195",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Acid Red 195",
+  "text": "Acid Red 195 (Red) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 3: Colouring agents allowed exclusively in cosmetic products intended not to come into contact with the mucous membranes).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "asean-iv-guaiazulene",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Guaiazulene",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex IV/Guaiazulene",
+  "text": "Guaiazulene (Blue) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column 2: Colouring agents allowed in all cosmetic products except those intended to be applied in the vicinity of eyes, in particular eye make-up and eye make-up remover).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ }
+]

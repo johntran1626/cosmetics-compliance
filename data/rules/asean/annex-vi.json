@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "asean-vi-1",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzoic acid",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/1",
+  "text": "Benzoic acid is a preservative allowed in ASEAN (Annex VI) (CAS 532-32-1, 65-85-0). Maximum authorized concentration: Rinse off products, except oral care products; 2.5 % (acid) Oral care products; 1.7 % (acid) Leave-on products; 0.5 % (acid).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 2.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-1a",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Salts of benzoic acid other than that listed under reference number and esters of benzoic acid",
+  "aliases": [
+   "Ammonium benzoate",
+   "Calcium benzoate",
+   "Potassium benzoate",
+   "Magnesium benzoate",
+   "MEA- benzoate",
+   "Methyl benzoate",
+   "Ethyl benzoate",
+   "Propyl benzoate",
+   "Butyl benzoate",
+   "Isobutyl benzoate",
+   "Isopropyl benzoate",
+   "Phenyl benzoate",
+   "Salts of benzoic acid other than that listed under reference number and esters of benzoic acid Ammonium benzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/1a",
+  "text": "Salts of benzoic acid other than that listed under reference number and esters of benzoic acid is a preservative allowed in ASEAN (Annex VI) (CAS 120-50-3, 136-60-7, 1863-63-4, 2090-05-3, 4337-66-0, 553-70-8, 582-25-2, 92315-68-6, 93-58-3, 93-89-0, 93-99-2, 939-48-0). Maximum authorized concentration: 0.5 % (acid).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-2",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Propionic acid",
+  "aliases": [
+   "Ammonium propionate",
+   "Calcium propionate",
+   "Magnesium propionate",
+   "Potassium propionate",
+   "Sodium propionate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/2",
+  "text": "Propionic acid is a preservative allowed in ASEAN (Annex VI) (CAS 137-40-6, 17496-08-1, 327-62-8, 4075-81-4, 557-27-7, 79-09-4). Maximum authorized concentration: 2% (acid).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 2.0
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-3",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Salicylic acid",
+  "aliases": [
+   "Calcium salicylate",
+   "Magnesium salicylate",
+   "MEA-salicylate",
+   "Sodium salicylate",
+   "Potassium salicylate",
+   "TEA-salicylate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/3",
+  "text": "Salicylic acid is a preservative allowed in ASEAN (Annex VI) (CAS 18917-89-0, 2174-16-5, 54-21-7, 578-36-9, 59866-70-5, 69-72-7, 824-35-1). Maximum authorized concentration: 0.5% (acid) 0.5% (acid). Limitations and requirements: Salicylic acid: Not to be used in products for children under three years of age. Not to be used in oral products. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Salicylic acid salts: Not to be used in preparations for children under three years of age, except for shampoos. Label warnings: Salicylic acid: Not to be used for children under three years of age (2.1) Salicylic acid salts: Not to be used for children under three years of age (2.2). Note: For non-preservative usage see Annex III. Part 1, entry 98.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-4",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Sorbic acid (hexa-2,4-dienoic acid) and its salts",
+  "aliases": [
+   "Sorbic acid (hexa-2,4-dienoic acid)",
+   "Sorbic acid",
+   "hexa-2,4-dienoic acid",
+   "Calcium sorbate",
+   "Sodium sorbate",
+   "Potassium sorbate (CAS",
+   "No. 24634-61-5",
+   "Sorbic acid (hexa-2,4-dienoic acid) and its salts Sorbic acid",
+   "Potassium sorbate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/4",
+  "text": "Sorbic acid (hexa-2,4-dienoic acid) and its salts is a preservative allowed in ASEAN (Annex VI) (CAS 110-44-1, 24634-61-5, 7492-55-9, 7757-81-5). Maximum authorized concentration: 0.6% (acid).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-7",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Biphenyl-2-ol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/7",
+  "text": "Biphenyl-2-ol is a preservative allowed in ASEAN (Annex VI) (CAS 90-43-7). Maximum authorized concentration: Rinse-off products; 0.2% (as phenol) Leave-on products; 0.15% (as phenol). Label warnings: Avoid contact with eyes..",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-8",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Zinc pyrithione",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/8",
+  "text": "Zinc pyrithione is a preservative allowed in ASEAN (Annex VI) (CAS 13463-41-7). Maximum authorized concentration: Hair products; 1.0 % Other products; 0.5%. Limitations and requirements: Rinse off products only. Not for use in products for oral hygiene. Note: For non-preservative usage see Annex III. Part 1, entry 101.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-9",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Inorganic sulphites and hydrogensulphites",
+  "aliases": [
+   "Sodium Sulfite",
+   "Ammonium bisulfite",
+   "Ammonium sulfite",
+   "Potassium sulfite",
+   "Potassium hydrogen sulfite",
+   "Sodium sulfite",
+   "Metabisulfite",
+   "Inorganic sulphites and hydrogensulphites Sodium Sulfite",
+   "sodium Metabisulfite",
+   "potassium Metabisulfite"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/9",
+  "text": "Inorganic sulphites and hydrogensulphites is a preservative allowed in ASEAN (Annex VI) (CAS 10117-38-1, 10192-30-0, 10196-04-0, 16731-55-8, 7631-90-5, 7681-57-4, 7757-83-7, 7773-03-0). Maximum authorized concentration: 0.2% expressed as free SO 2. Note: For non-preservative usage see Annex III. Part 1, entry 99.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-11",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Chlorobutanol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/11",
+  "text": "Chlorobutanol is a preservative allowed in ASEAN (Annex VI) (CAS 57-15-8). Maximum authorized concentration: 0.5%. Limitations and requirements: Prohibited in aerosol dispensers (sprays). Label warnings: - Contains chlorobutanol.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-12",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts",
+  "aliases": [
+   "4-Hydroxybenzoic acid",
+   "Methylparaben",
+   "potassium ethylparaben",
+   "potassium paraben",
+   "sodium methylparaben",
+   "sodium ethylparaben",
+   "ethylparaben",
+   "sodium paraben",
+   "potassium methylparaben",
+   "calcium paraben"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/12",
+  "text": "4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts is a preservative allowed in ASEAN (Annex VI) (CAS 114-63-6, 120-47-8, 16782-08-4, 26112-07-2, 35285-68-8, 36457-19-9, 5026-62-0, 69959-44-0, 99-76-3, 99-96-7). Maximum authorized concentration: 0.4% (as acid) for single ester 0.8% (as acid) for mixtures of esters.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-12a",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Butyl 4-hydroxybenzoate and its salts",
+  "aliases": [
+   "Butyl 4-hydroxybenzoate",
+   "Propyl 4- hydroxybenzoate and its salts",
+   "Propyl 4- hydroxybenzoate",
+   "Butylparaben",
+   "Propylparaben",
+   "sodium propylparaben",
+   "sodium butylparaben",
+   "potassium butylparaben",
+   "potassium propylparaben",
+   "Butyl 4-hydroxybenzoate and its salts Propyl 4- hydroxybenzoate and its salts Butylparaben"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/12a",
+  "text": "Butyl 4-hydroxybenzoate and its salts is a preservative allowed in ASEAN (Annex VI) (CAS 35285-69-9, 36457-20-2, 38566-94-8, 84930-16-5, 94-13-3, 94-26-8). Maximum authorized concentration: 0.14 % (as acid) for the sum of the individual concentrations 0.8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0.14 %. Limitations and requirements: Not to be used in leave-on products designed for application on the nappy area of children under three years of age.. Label warnings: For leave-on products designed for children under three years of age: “Do not use on the nappy area”’.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-13",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts",
+  "aliases": [
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid)",
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione",
+   "Dehydroacetic acid",
+   "Sodium dehydroacetate",
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts Dehydroacetic acid"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/13",
+  "text": "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts is a preservative allowed in ASEAN (Annex VI) (CAS 16807-48-0, 4418-26-2, 520-45-6). Maximum authorized concentration: 0.6% (acid). Limitations and requirements: Prohibited in aerosol dispensers (sprays).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-14",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Formic acid",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/14",
+  "text": "Formic acid is a preservative allowed in ASEAN (Annex VI) (CAS 141-53-7, 64-18-6). Maximum authorized concentration: 0.5% (expressed as acid).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-15",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts ( including isethionate)",
+  "aliases": [
+   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine)",
+   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts",
+   "including isethionate",
+   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine",
+   "Dibromohexamidine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/15",
+  "text": "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts ( including isethionate) is a preservative allowed in ASEAN (Annex VI) (CAS 93856-83-8). Maximum authorized concentration: 0.1%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-18",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Undec-10-enoic acid and its salts",
+  "aliases": [
+   "Undec-10-enoic acid",
+   "Undecylenic acid",
+   "Potassium undecylenate",
+   "Sodium undecylenate",
+   "Calcium undecylenate",
+   "TEA- undecylenate",
+   "MEA- undecylenate",
+   "Undec-10-enoic acid and its salts Undecylenic acid"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/18",
+  "text": "Undec-10-enoic acid and its salts is a preservative allowed in ASEAN (Annex VI) (CAS 112-38-9, 1322-14-1, 3398-33-2, 56532-40-2, 6159-61-4, 84471-25-0). Maximum authorized concentration: 0.2% (acid). Note: The substances marked with the symbol (+) may also be added to cosmetic products in concentration other than those laid down in this ANNEX for other purposes apparent from the presentation of the products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-19",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Hexetidine",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/19",
+  "text": "Hexetidine is a preservative allowed in ASEAN (Annex VI) (CAS 141-94-6). Maximum authorized concentration: 0.1%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-20",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "5-Bromo-5-nitro-1,3 dioxane",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/20",
+  "text": "5-Bromo-5-nitro-1,3 dioxane is a preservative allowed in ASEAN (Annex VI) (CAS 30007-47-7). Maximum authorized concentration: 0.1%. Limitations and requirements: Rinse-off products only Avoid formation of nitrosamines.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "appliesTo": "RINSE_OFF",
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-21",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bronopol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/21",
+  "text": "Bronopol is a preservative allowed in ASEAN (Annex VI) (CAS 52-51-7). Maximum authorized concentration: 0.1%. Limitations and requirements: Avoid formation of nitrosamines.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-22",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "2,4-Dichlorobenzyl alcohol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/22",
+  "text": "2,4-Dichlorobenzyl alcohol is a preservative allowed in ASEAN (Annex VI) (CAS 1777-82-8). Maximum authorized concentration: 0.15%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.15
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-23",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Triclocarban",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/23",
+  "text": "Triclocarban is a preservative allowed in ASEAN (Annex VI) (CAS 101-20-2). Maximum authorized concentration: 0.2%. Limitations and requirements: Purity criteria: 3,3’,4,4’-Tetrachloroazobenzene < 1 ppm; 3,3’,4,4’-Tetra-chloroazoxybenzene < 1 ppm. Note: For non-preservative usage see Annex III. Part 1, entry 100.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-24",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-Chloro-m-cresol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/24",
+  "text": "4-Chloro-m-cresol is a preservative allowed in ASEAN (Annex VI) (CAS 59-50-7). Maximum authorized concentration: 0.2%. Limitations and requirements: Prohibited in products intended to come into contact with mucous membranes.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.2
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-25",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "5-Chloro-2- (2,4- dichlorophenoxy) phenol",
+  "aliases": [
+   "Triclosan"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/25",
+  "text": "5-Chloro-2- (2,4- dichlorophenoxy) phenol is a preservative allowed in ASEAN (Annex VI) (CAS 3380-34-5). Maximum authorized concentration: (a) 0.3% (b) 0.2%. Limitations and requirements: (a) Toothpastes Hand soaps Body soaps/Shower gels Deodorants (non-spray) Face powders and blemish concealers Nail products for cleaning the fingernails and toenails before the application of artificial nail systems Shampoo Hair conditioner Facial cleanser (b) Mouthwashes.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.3
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-26",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-Chloro-3,5-xylenol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/26",
+  "text": "4-Chloro-3,5-xylenol is a preservative allowed in ASEAN (Annex VI) (CAS 88-04-0). Maximum authorized concentration: 0.5%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-27",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "3,3’-Bis(1-hydroxymethyl-2,5-dioxoimidazolidin-4-yl)-1,1’-methylenediurea (“Imidazolidinyl urea”)",
+  "aliases": [
+   "3,3’-Bis(1-hydroxymethyl-2,5-dioxoimidazolidin-4-yl)-1,1’-methylenediurea",
+   "Imidazolidinyl urea"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/27",
+  "text": "3,3’-Bis(1-hydroxymethyl-2,5-dioxoimidazolidin-4-yl)-1,1’-methylenediurea (“Imidazolidinyl urea”) is a preservative allowed in ASEAN (Annex VI) (CAS 39236-46-9). Maximum authorized concentration: 0.6%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-28",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Poly(1-hexamethylenebiguanide hydrochloride)",
+  "aliases": [
+   "Polyaminopropyl biguanide",
+   "Poly(1-hexamethylenebiguanide hydrochloride) Polyaminopropyl biguanide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/28",
+  "text": "Poly(1-hexamethylenebiguanide hydrochloride) is a preservative allowed in ASEAN (Annex VI) (CAS 133029-32-0, 27083-27-8, 28757-47-3, 32289-58-0). Maximum authorized concentration: 0.1 %. Limitations and requirements: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation’.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-29",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "2-Phenoxyethanol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/29",
+  "text": "2-Phenoxyethanol is a preservative allowed in ASEAN (Annex VI) (CAS 122-99-6). Maximum authorized concentration: 1.0%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 1.0
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-30",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Hexamethylenetetramine (methenamine)",
+  "aliases": [
+   "Hexamethylenetetramine",
+   "methenamine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/30",
+  "text": "Hexamethylenetetramine (methenamine) is a preservative allowed in ASEAN (Annex VI) (CAS 100-97-0). Maximum authorized concentration: 0.15%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.15
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-32",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one",
+  "aliases": [
+   "Climbazole"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/32",
+  "text": "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one is a preservative allowed in ASEAN (Annex VI) (CAS 38083-17-9). Maximum authorized concentration: Hair lotions; 0.2% Face creams; 0.2% Rinse-off shampoo; 0.5% Rinse-off hair conditioner : 0.5%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-33",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/33",
+  "text": "1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione is a preservative allowed in ASEAN (Annex VI) (CAS 6440-58-0). Maximum authorized concentration: 0.6%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-34",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzyl alcohol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/34",
+  "text": "Benzyl alcohol is a preservative allowed in ASEAN (Annex VI) (CAS 100-51-6). Maximum authorized concentration: 1%. Note: For non-preservative usage see Annex III. Part 1, entry 45.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-35",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon",
+  "aliases": [
+   "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon",
+   "piroctone Olamine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/35",
+  "text": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon is a preservative allowed in ASEAN (Annex VI) (CAS 50650-76-5, 68890-66-4). Maximum authorized concentration: 1% 0.5%. Limitations and requirements: Rinse-off products For other products. Note: The substances marked with the symbol (+) may also be added to cosmetic products in concentration other than those laid down in this ANNEX for other purposes apparent from the presentation of the products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-37",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol (Bromochlorophen)",
+  "aliases": [
+   "6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol",
+   "Bromochlorophen"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/37",
+  "text": "6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol (Bromochlorophen) is a preservative allowed in ASEAN (Annex VI) (CAS 15435-29-7). Maximum authorized concentration: 0.1%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-38",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-Isopropyl-m-cresol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/38",
+  "text": "4-Isopropyl-m-cresol is a preservative allowed in ASEAN (Annex VI) (CAS 3228-02-2). Maximum authorized concentration: 0.1%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-39",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one",
+  "aliases": [
+   "Methylchloroisothiazolinone",
+   "Methylisothiazolinone",
+   "Methylchloroisothiazolinone (and) Methylisothiazolinone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/39",
+  "text": "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one is a preservative allowed in ASEAN (Annex VI) (CAS 26172-55-4, 2682-20-4, 55965-84-9). Maximum authorized concentration: 0,0015 % (of a mixture in the ratio 3:1 of 5-chloro- 2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one). Limitations and requirements: Rinse-off products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-42",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Chlorhexidine",
+  "aliases": [
+   "Chlorhexidine diacetate",
+   "Chlorhexidine digluconate, Chlorhexidine dihydrochloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/42",
+  "text": "Chlorhexidine is a preservative allowed in ASEAN (Annex VI) (CAS 3697-42-5, 55-56-1, 56-95-1). Maximum authorized concentration: 0.3% expressed as chlorhexidine. Note: The substances marked with the symbol (+) may also be added to cosmetic products in concentration other than those laid down in this ANNEX for other purposes apparent from the presentation of the products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-43",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "1-Phenoxypropan-2-ol",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/43",
+  "text": "1-Phenoxypropan-2-ol is a preservative allowed in ASEAN (Annex VI) (CAS 770-35-4). Maximum authorized concentration: 1.0%. Limitations and requirements: Only for rinse-off products. Note: For non-preservative usage see Annex III. Part 1, entry 54.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-44",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride",
+  "aliases": [
+   "Behentrimonium chloride",
+   "cetrimonium bromide",
+   "cetrimonium chloride",
+   "laurtrimonium bromide",
+   "laurtrimonium chloride",
+   "steartrimonium bromide",
+   "steartrimonium chloride",
+   "Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride) Behentrimonium chloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/44",
+  "text": "Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride is a preservative allowed in ASEAN (Annex VI) (CAS 1119-94-4, 112-00-5, 112-02-7, 112-03-8, 1120-02-1, 17301-53-0, 57-09-0). Maximum authorized concentration: 0.1%. Note: The substances marked with the symbol (+) may also be added to cosmetic products in concentration other than those laid down in this ANNEX for other purposes apparent from the presentation of the products. Note: For use other than as a preservative, see Annex III, No 287. Note: For use other than as a preservative, see Annex III, No 286.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-45",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4,4-Dimethyl-1,3-oxazolidine",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/45",
+  "text": "4,4-Dimethyl-1,3-oxazolidine is a preservative allowed in ASEAN (Annex VI) (CAS 51200-87-4). Maximum authorized concentration: 0.1%. Limitations and requirements: The pH of the finished product must not be lower than 6.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-46",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolinidyl-4)-N'-(hydroxymethyl) urea",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/46",
+  "text": "N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolinidyl-4)-N'-(hydroxymethyl) urea is a preservative allowed in ASEAN (Annex VI) (CAS 78491-02-8). Maximum authorized concentration: 0.5%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-47",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate",
+  "aliases": [
+   "1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine)",
+   "1,6-Di(4-amidinophenoxy)-n-hexane",
+   "Hexamidine",
+   "Hexamidine diisethionate",
+   "Hexamidine paraben(CAS",
+   "No. 93841-83-9",
+   "1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate Hexamidine",
+   "Hexamidine paraben"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/47",
+  "text": "1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate is a preservative allowed in ASEAN (Annex VI) (CAS 3811-75-4, 659-40-5, 93841-83-9). Maximum authorized concentration: 0.1%. Note: The substances marked with the symbol (+) may also be added to cosmetic products in concentration other than those laid down in this ANNEX for other purposes apparent from the presentation of the products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-48",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Glutaraldehyde (Pentane-1,5-dial)",
+  "aliases": [
+   "Glutaraldehyde",
+   "Pentane-1,5-dial"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/48",
+  "text": "Glutaraldehyde (Pentane-1,5-dial) is a preservative allowed in ASEAN (Annex VI) (CAS 111-30-8). Maximum authorized concentration: 0.1%. Limitations and requirements: Prohibited in aerosols (sprays). Label warnings: - Contains glutaraldehyde (where glutaraldehyde concentration in the finished product exceeds 0.05%).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-49",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/49",
+  "text": "5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane is a preservative allowed in ASEAN (Annex VI) (CAS 7747-35-5). Maximum authorized concentration: 0.3%. Limitations and requirements: Prohibited in oral hygiene products and in products intended to come into contact with mucous membranes.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.3
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-50",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "3-(p-Chlorophenoxy)-propane-1,2-diol (chlorphenesin)",
+  "aliases": [
+   "3-(p-Chlorophenoxy)-propane-1,2-diol",
+   "chlorphenesin"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/50",
+  "text": "3-(p-Chlorophenoxy)-propane-1,2-diol (chlorphenesin) is a preservative allowed in ASEAN (Annex VI) (CAS 104-29-0). Maximum authorized concentration: 0.3%.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.3
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-51",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Sodium N-(hydroxymethyl) glycinate (Sodium Hydroxymethylglycinate)",
+  "aliases": [
+   "Sodium N-(hydroxymethyl) glycinate",
+   "Sodium Hydroxymethylglycinate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/51",
+  "text": "Sodium N-(hydroxymethyl) glycinate (Sodium Hydroxymethylglycinate) is a preservative allowed in ASEAN (Annex VI) (CAS 70161-44-3). Maximum authorized concentration: 0.5%. Limitations and requirements: Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0.1 % w/w..",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-52",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Silver chloride deposited on titanium dioxide",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/52",
+  "text": "Silver chloride deposited on titanium dioxide is a preservative allowed in ASEAN (Annex VI) (CAS 7783-90-6). Maximum authorized concentration: 0.004% calculated as AgCl. Limitations and requirements: 20% AgCl (w/w) on TiO 2 Prohibited in products for children under three years of age, in oral hygiene.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-53",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzethonium Chloride",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/53",
+  "text": "Benzethonium Chloride is a preservative allowed in ASEAN (Annex VI) (CAS 121-54-0). Maximum authorized concentration: 0.1%. Limitations and requirements: (a) products Rinse-off and products in products (b) intended Leave for on application products other than around for the oral eyes care and use. on the.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-54",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzalkonium chloride, bromide and saccharinate",
+  "aliases": [
+   "Benzalkonium chloride",
+   "Benzalkonium bromide",
+   "Benzalkonium saccharinate",
+   "Benzalkonium chloride, bromide and saccharinate Benzalkonium chloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/54",
+  "text": "Benzalkonium chloride, bromide and saccharinate is a preservative allowed in ASEAN (Annex VI) (CAS 61789-71-7, 63449-41-2, 68391-01-5, 68424-85-1, 68989-01-5, 8001-54-5, 85409-22-9, 91080-29-4). Maximum authorized concentration: 0.1% calculated as Benzalkonium chloride. Limitations and requirements: lips. Label warnings: - Avoid contact with the eyes. Note: For non-preservative usage see Annex III. Part 1, entry 65.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-55",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzylhemiformal",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/55",
+  "text": "Benzylhemiformal is a preservative allowed in ASEAN (Annex VI) (CAS 14548-60-8). Maximum authorized concentration: 0.15%. Limitations and requirements: Only for products to be removed by rinsing.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.15
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-56",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Iodopropynyl butylcarbamate (IPBC)",
+  "aliases": [
+   "Iodopropynyl butylcarbamate",
+   "3-Iodo-2-propynylbutylcarbamate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/56",
+  "text": "Iodopropynyl butylcarbamate (IPBC) is a preservative allowed in ASEAN (Annex VI) (CAS 55406-53-6). Maximum authorized concentration: (a) rinse-off products: 0.02 % (b) leave-on products: 0.01 % except in deodorants & antiperspirants: 0.0075 %. Limitations and requirements: Not to be used in oral hygiene and lip care products (a) Not to be used in preparations for children under three years of age, except in bath products/shower gels and shampoos. (b) Not to be used in body lotion and body cream (*) Not to be used in preparations for children under three years of age.. Label warnings: (a) Not to be used for children under three years of age (**) (b) Not to be used for children under three years of age (***).",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-57",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "2-Methyl-2H-isothiazol- 3-one",
+  "aliases": [
+   "Methylisothiazolinone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/57",
+  "text": "2-Methyl-2H-isothiazol- 3-one is a preservative allowed in ASEAN (Annex VI) (CAS 2682-20-4). Maximum authorized concentration: 0.0015%. Limitations and requirements: Rinse-off products only.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "appliesTo": "RINSE_OFF",
+    "maxPct": 0.0015
+   }
+  ]
+ },
+ {
+  "id": "asean-vi-58",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Ethyl Lauroyl Arginate HCl",
+  "aliases": [
+   "Ethyl-Ν α -dodecanoyl- L-arginate hydrochloride",
+   "Ethyl-Ν α - dodecanoyl- L-arginate hydrochloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/58",
+  "text": "Ethyl Lauroyl Arginate HCl is a preservative allowed in ASEAN (Annex VI) (CAS 60372-77-2). Maximum authorized concentration: (a) mouthwashes: 0.15% (b) other products: 0.4 %. Limitations and requirements: (a) Not to be used in preparations for children under 10 years of age. (b) Not to be used in lip products, oral products and spray products.. Label warnings: (a) Not to be used for children under 10 years of age.. Note: For non-preservative usage see Annex III. Part 1, entry 207.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-59",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate",
+  "aliases": [
+   "Citric acid (and) Silver citrate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/59",
+  "text": "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate is a preservative allowed in ASEAN (Annex VI). Maximum authorized concentration: 0.2 %, corresponding to 0.0024 % of silver. Limitations and requirements: Not to be used in oral products and eye products.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "asean-vi-60",
+  "markets": [
+   "ASEAN_ACD"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one",
+  "aliases": [
+   "Hydroxyethoxyphenyl Butanone",
+   "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one Hydroxyethoxyphenyl Butanone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "ASEAN Cosmetic Directive Annex VI/60",
+  "text": "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one is a preservative allowed in ASEAN (Annex VI) (CAS 569646-79-3). Maximum authorized concentration: 0.7 %.",
+  "sourceUrl": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive",
+  "effectiveDate": "2026-06-22",
+  "lastVerified": "2026-12-18",
+  "limits": [
+   {
+    "maxPct": 0.7
+   }
+  ]
+ }
+]

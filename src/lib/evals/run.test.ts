@@ -1,0 +1,171 @@
+import { describe, expect, it } from "vitest";
+import { ASEAN_GOLDEN_CASES, GOLDEN_CASES, runEvals } from "@/lib/evals/run";
+import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
+import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
+import {
+  ComplianceCheckAnyMarketSchema,
+  ComplianceCheckInputSchema,
+} from "@/lib/schemas/compliance";
+
+describe("Compliance Contract (Step C)", () => {
+  it("rejects blank product names and empty ingredient lists", () => {
+    const blankName = ComplianceCheckInputSchema.safeParse({
+      productName: "   ",
+      market: "EU_1223",
+      ingredients: ["Glycerin"],
+    });
+    expect(blankName.success).toBe(false);
+
+    const noIngredients = ComplianceCheckInputSchema.safeParse({
+      productName: "Empty Cream",
+      market: "US_FDA",
+      ingredients: [],
+    });
+    expect(noIngredients.success).toBe(false);
+  });
+});
+
+describe("Retrieval Market Isolation (Step P)", () => {
+  it("only retrieves rule cards matching the target market", () => {
+    const usResults = retrieveRelevantRuleCards({
+      productName: "Test Cream",
+      market: "US_FDA",
+      ingredients: [{ name: "Hydroquinone" }],
+      claims: [],
+    });
+    expect(usResults).toHaveLength(0);
+  });
+});
+
+describe("Automated Compliance Evals (Step E)", () => {
+  it("achieves 100% accuracy on the 5-case golden dataset", async () => {
+    const summary = await runEvals();
+    expect(summary.failed).toBe(0);
+    expect(summary.passed).toBe(summary.total);
+    expect(summary.accuracy).toBe(1);
+  });
+});
+
+describe("ASEAN golden cases (Phase 1)", () => {
+  it("passes every non-pending ASEAN case with the exact Annex citation", async () => {
+    const ready = ASEAN_GOLDEN_CASES.filter((c) => !c.pending);
+    const summary = await runEvals(ready);
+    expect(summary.results.filter((r) => !r.passed)).toEqual([]);
+  });
+
+  it("pending cases document real gaps (they must still fail today)", async () => {
+    const pending = ASEAN_GOLDEN_CASES.filter((c) => c.pending);
+    const summary = await runEvals(pending);
+    // If one starts passing, remove its `pending` flag.
+    expect(summary.results.every((r) => !r.passed)).toBe(true);
+  });
+});
+
+describe("Launch gate", () => {
+  it("no ACTIVE market has pending golden cases", () => {
+    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES].filter(
+      (c) => c.pending && marketLineage(c.input.market as MarketId).some((m) => MARKETS[m].status === "ACTIVE")
+    );
+    expect(blocked.map((c) => c.id)).toEqual([]);
+  });
+});
+
+describe("ASEAN claims: acceptable lookalikes", () => {
+  // Cosmetic claims that share words with unacceptable ones, or are acceptable secondary
+  // claim areas in the guideline (dandruff, acne, cellulite). None may match a claim card.
+  const ACCEPTABLE = [
+    "Removes makeup",
+    "Helps reduce dandruff",
+    "Suitable for acne-prone skin",
+    "Reduces the appearance of cellulite",
+    "Whitens teeth",
+    "Reduces sweating",
+    "Long-lasting fragrance",
+    "Nourishes nails",
+    "Hydrates skin for 24 hours",
+    "Promotes healthy-looking hair",
+    "Anti-aging night cream",
+    "Prevents cavities",
+    "Reduces puffiness",
+    "Stops sweat for 48 hours",
+    "Reduces hair breakage",
+    "Fat-free formula",
+    "Fades the look of dark spots",
+  ];
+
+  it.each(ACCEPTABLE)("'%s' matches no ASEAN claim rule", (claim) => {
+    const retrieved = retrieveRelevantRuleCards(
+      ComplianceCheckAnyMarketSchema.parse({
+        productName: "Lookalike",
+        market: "ASEAN_ACD",
+        ingredients: ["Aqua"],
+        claims: [claim],
+      }),
+    ).filter((r) => r.card.kind === "CLAIM");
+    expect(retrieved.map((r) => r.card.citation)).toEqual([]);
+  });
+});
+
+describe("ASEAN claims: provenance", () => {
+  it("every claim card's wording appears verbatim in the official guideline text", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.replace(/[●•]/g, " ").replace(/\s+/g, " ").trim();
+    // Page footers/headers interrupt entries that run over a page break.
+    const source = flat(readFileSync("data/sources/asean/claims-guideline.txt", "utf8")).replace(
+      /Version Date 04 September 2007 Page \d+ ASEAN Cosmetic Documents Appendix III – ASEAN Cosmetic Claims Guidelines /g,
+      ""
+    );
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const claims = loadAllRuleCards().filter((c) => c.id.startsWith("asean-claim-"));
+    expect(claims).toHaveLength(20);
+    const missing = claims.filter((c) => !source.toLowerCase().includes(flat(c.target)));
+    expect(missing.map((c) => c.target)).toEqual([]);
+  });
+});
+
+describe("Indonesia overlay: provenance", () => {
+  it("every BPOM quote appears verbatim in BPOM Reg. 25/2025", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.replace(/\s+/g, " ").trim();
+    // Plain (non-layout) pdftotext output keeps each table cell's lines together.
+    const source = flat(readFileSync("data/sources/indonesia/perbpom-25-2025.raw.txt", "utf8"));
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const bpom = loadAllRuleCards().filter((c) => c.citation.startsWith("BPOM Reg. 25/2025"));
+    expect(bpom.length).toBeGreaterThan(0);
+    expect(bpom.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = bpom.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))));
+    expect(missing).toEqual([]);
+  });
+
+  it("every member-state exception points at an ASEAN entry that says so", async () => {
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const all = loadAllRuleCards();
+    const byId = new Map(all.map((c) => [c.id, c]));
+    const exceptions = all.filter((c) => /\((Except|Allowed only in) [^)]+\)$/.test(c.citation));
+    expect(exceptions).toHaveLength(5);
+    for (const card of exceptions) {
+      const country = /\((?:Except|Allowed only in) ([^)]+)\)$/.exec(card.citation)?.[1] ?? "";
+      expect(card.overrides.length).toBeGreaterThan(0);
+      for (const id of card.overrides) expect(byId.get(id)?.text).toContain(country);
+    }
+  });
+});
+
+describe("ASEAN launch (1.6)", () => {
+  it("ASEAN and all 10 members are ACTIVE and accepted by the public API schema", () => {
+    const asean = (Object.keys(MARKETS) as MarketId[]).filter((m) => marketLineage(m).includes("ASEAN_ACD"));
+    expect(asean).toHaveLength(11);
+    for (const market of asean) {
+      expect(MARKETS[market].status).toBe("ACTIVE");
+      expect(
+        ComplianceCheckInputSchema.safeParse({ productName: "Cream", market, ingredients: ["Aqua"] }).success
+      ).toBe(true);
+    }
+  });
+
+  it("a live ASEAN check runs without the planned-market override", async () => {
+    const { evaluateCompliance } = await import("@/lib/ai/evaluate");
+    const v = await evaluateCompliance({ productName: "Body Lotion", market: "ID_BPOM", ingredients: [{ name: "Isobutylparaben", concentrationPct: 0.2 }] });
+    expect(v.status).toBe("FAIL");
+  });
+});
