@@ -162,6 +162,9 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "Finished-product limits checked by testing, not by the ingredient list: microbes, and harmful substances such as mercury (1 mg/kg), lead, arsenic, dioxane, and unavoidable impurities (benzene 2 mg/kg, D4 below 0.1%)",
       "Banned materials with no label name to match: bovine/ovine tissues (STSC Table 1 #883) and vaccines, toxins and serums (#1247); check sourcing by hand",
       "Function-dependent limits: an ingredient listed both as a preservative (Table 4) and for other uses (Table 3), or as UV filter (Table 5) and colorant (Table 6), is checked against its highest cap only; confirm the limit for its actual function",
+      "Claim combinations by user group and body site: infant and child products may claim only the efficacies listed in Classification Catalogue Table 3; whitening and depilatory claims not for lips, sunscreen not for hair (Table 2)",
+      "Products that are not cosmetics by type rather than claim: false eyelashes, artificial nails (Table 1/12 note), shaving tools (Table 1/26 note)",
+      "Claim wording rules that need human judgment: Labeling Measures Art.19(3)-(8), (11), (12), e.g. invented concepts, unverifiable data, ingredient functions implying unclaimed efficacy",
     ],
   },
   JP_MHLW: {

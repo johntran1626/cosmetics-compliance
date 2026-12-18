@@ -1,7 +1,7 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) live 2026-12-18; Phase 2 (China) live 2026-12-18; next 2.3 (special-cosmetic claims)
+- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) live 2026-12-18; Phase 2 (China) live 2026-12-18; 2.3 China claims built, awaiting review batch 2.3
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 
 ## Completed
@@ -74,7 +74,13 @@
   - Registry `notCovered` for China: finished-product test limits, #883/#1247 sourcing bans, function-dependent limits
 - [x] Review batch 2.2 approved 2026-12-18: China ACTIVE; conditional bans WARN (incl. petrolatum, butane, isobutane); plant bans cover the whole plant unless a part is named; group bans match named examples only; dual-listed preservatives use the highest cap across uses; curated and note-1c generated names. English INNs added for Table 1 #1285–1288, #1290 (none for #1289 他氟乙酰胺). AHA (Table 3 #37) gets no glycolic/lactic/mandelic aliases: decided not to
 - [x] 2.5 2026-12-18: CN_NMPA switched to ACTIVE (API + UI). Launch gate: no pending China cases; 31 China golden cases pass; 64 tests
-- [ ] 2.3 Special-cosmetic claim cards (whitening, sunscreen, hair dye, anti-hair-loss, etc.)
+- [x] 2.3 2026-12-18: 15 China claim cards (`scripts/build_china_claims.py` → `data/rules/china/claims.json`, review list `claims-review.md`), 19 golden cases written first:
+  - Special cosmetics (WARN, register with NMPA): Regulation Art.16 + Classification Catalogue (NMPA 2021 No.49) Table 1/01 hair dye, /02 perm, /03 whitening, /04 sunscreen, /05 anti-hair-loss; Table 3/C pregnant/breastfeeding (new efficacy)
+  - Not cosmetics (FAIL): Table 1 notes 05 (hair growth, hormones), 06 (antibacterial/anti-inflammatory acne), 08 (scars, burns, broken skin), 14 (antimicrobial deodorant), 20 (hyperhidrosis)
+  - Prohibited label claims (FAIL): Labeling Measures (NMPA 2021 No.77) Art.19(1) medical, (2) absolute words, (9) medical/state endorsements, (10) efficacy/safety guarantees
+  - New card field `noSoftening`: "helps"/"may" wording does not lower these to WARN (China rules cover the effect however phrased)
+  - Sources saved: `data/sources/china/regulation/reg-727.txt` (State Council Gazette), `claims/classification-2021-49.txt`, `claims/labeling-2021-77.txt`; provenance test checks every quote; 22 lookalike claims match nothing
+- [ ] Review batch 2.3: claim patterns in `data/rules/china/claims-review.md` (interpretive)
 - [ ] 2.4 Storage check: if rule count makes in-memory retrieval slow, move to Postgres + pgvector 🔒 new infrastructure
 
 ### Phase 3: Japan (MHLW) + South Korea (MFDS)
