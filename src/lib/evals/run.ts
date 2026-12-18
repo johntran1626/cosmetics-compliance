@@ -1054,6 +1054,8 @@ export const CHINA_GOLDEN_CASES: GoldenEvalCase[] = [
 
 const JP_STD = "Japan Standards for Cosmetics";
 const JP_TAR = "Japan Tar Color Ordinance";
+const JP_QD = "Japan MHLW Ad Standards Notes quasi-drug range";
+const JP_AD = "Japan MHLW Ad Standards";
 
 /** Japan (MHLW), Phase 3. Written before the data (step 3.1). */
 export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
@@ -1224,6 +1226,140 @@ export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
     input: { productName: "Blush", market: "JP_MHLW", ingredients: ["Red 299"] },
     expectedStatus: "FAIL",
     expectedCitation: `${JP_TAR}: not listed`,
+  },
+  // Claims: 2011 efficacy range (56 claims) and MHLW Proper Advertising Standards 2017 with notes
+  {
+    id: "jp-claim-moisture-ok",
+    description: "皮膚にうるおいを与える is efficacy (24) of the 56: PASS",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["皮膚にうるおいを与える"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 1/12`,
+  },
+  {
+    id: "jp-claim-sunburn-spots-ok",
+    description: "日やけによるシミ、ソバカスを防ぐ is efficacy (37): PASS",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["日やけによるシミ、ソバカスを防ぐ"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 1/12`,
+  },
+  {
+    id: "jp-claim-fine-lines-ok",
+    description: "乾燥による小ジワを目立たなくする is efficacy (56): PASS",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["乾燥による小ジワを目立たなくする"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 1/12`,
+  },
+  {
+    id: "jp-claim-makeup-ok",
+    description: "Makeup effects such as 小じわを目立たなく見せる are allowed (notes 4-3(2)(3)): PASS",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["小じわを目立たなく見せる"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 1/12`,
+  },
+  {
+    id: "jp-claim-acne-wash-ok",
+    description: "（洗浄により）ニキビ、アセモを防ぐ is efficacy (18) for face wash: PASS",
+    input: { productName: "Face Wash", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["洗浄によりニキビを防ぐ"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 1/12`,
+  },
+  {
+    id: "jp-claim-melanin",
+    description: "メラニンの生成を抑え、しみ、そばかすを防ぐ is a quasi-drug efficacy (notes, 薬用化粧品 range, note 1): WARN",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["メラニンの生成を抑え、しみ、そばかすを防ぐ"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_QD}: しみ・そばかす`,
+  },
+  {
+    id: "jp-claim-whitening-en",
+    description: "Whitening suggests the quasi-drug spot efficacy: WARN",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["Whitening"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_QD}: しみ・そばかす`,
+  },
+  {
+    id: "jp-claim-acne",
+    description: "にきびを防ぐ (not by washing) is a quasi-drug efficacy: WARN",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["にきびを防ぐ"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_QD}: にきび`,
+  },
+  {
+    id: "jp-claim-dandruff-prevent",
+    description: "ふけ、かゆみを防ぐ is a quasi-drug efficacy (cosmetics may say とれる / 抑える): WARN",
+    input: { productName: "Shampoo", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["ふけ、かゆみを防ぐ"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_QD}: ふけ・かゆみを防ぐ`,
+  },
+  {
+    id: "jp-claim-hair-growth",
+    description: "育毛 is a quasi-drug (育毛剤) efficacy: WARN",
+    input: { productName: "Tonic", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["育毛"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_QD}: 育毛剤`,
+  },
+  {
+    id: "jp-claim-antiperspirant",
+    description: "制汗 is a quasi-drug (腋臭防止剤) efficacy: WARN",
+    input: { productName: "Deodorant", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["制汗"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_QD}: 腋臭防止剤`,
+  },
+  {
+    id: "jp-claim-sterilize",
+    description: "殺菌 is a medicated soap (quasi-drug) efficacy: WARN",
+    input: { productName: "Soap", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["殺菌"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_QD}: 殺菌・消毒`,
+  },
+  {
+    id: "jp-claim-wrinkle-improve",
+    description: "シワを改善 is outside the cosmetic efficacy range (Standards 4-3(2)): FAIL",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["シワを改善する"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_AD} 4-3(2): outside the 56 efficacies`,
+  },
+  {
+    id: "jp-claim-cure",
+    description: "治る is a drug claim (Standards 4-3(2), 4-3(5)): FAIL",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["肌荒れが治る"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_AD} 4-3(2): outside the 56 efficacies`,
+  },
+  {
+    id: "jp-claim-no-side-effects",
+    description: "副作用の心配はない guarantees safety (Standards 4-3(5)): FAIL",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["副作用の心配はない"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_AD} 4-3(5): guarantee of efficacy or safety`,
+  },
+  {
+    id: "jp-claim-superlative",
+    description: "最高のききめ is a superlative (Standards 4-3(6)): FAIL",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["最高のききめ"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_AD} 4-3(6): superlative`,
+  },
+  {
+    id: "jp-claim-sales-no1-ok",
+    description: "Sales No.1 is allowed for cosmetics (notes 4-3(6)(1) note): PASS",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["売上げNo.1"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 1/12`,
+  },
+  {
+    id: "jp-claim-doctor",
+    description: "Recommendation by a doctor is barred (Standards 4-10): FAIL",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["皮膚科医推薦"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_AD} 4-10: endorsement`,
+  },
+  {
+    id: "jp-claim-patent",
+    description: "Patent claims fall under 4-10 even when true (notes 4-10(3)): FAIL",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["Yellow 4 Aluminum Lake"], claims: ["特許取得成分配合"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_AD} 4-10: endorsement`,
   },
 ];
 

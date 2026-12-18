@@ -102,7 +102,7 @@
   - Colorant batch approved 2026-12-18 (commit b213056)
 - [ ] 3.2 Japan's permitted efficacy-claim list; Korea functional-cosmetic claims
   - Korea built 2026-12-18 (`scripts/build_korea_claims.py` → `data/rules/korea/claims.json`, `claims-review.md`): 10 functional-claim cards (Enforcement Rule Art.2, in force 2026-11-27; WARN, needs MFDS review or report) and 45 prohibited-expression cards (MFDS advertising guideline 안내서-0086-08, 2026-11-30, Annex 1; FAIL, 3 kept as conditions). Sources saved in `data/sources/korea/` (enforcement-rule.html, enforcement-rule-annex5.pdf/.txt/.hwp, ad-guideline-2026.pdf/.txt). 21 golden cases, 30 lookalikes and a provenance test pass. review batch approved 2026-12-18; KR_MFDS stays PLANNED (switching to ACTIVE needs approval)
-  - Japan still to do (efficacy-range-2011.pdf saved)
+  - Japan built 2026-12-18 (`scripts/build_japan_claims.py` → `data/rules/japan/claims.json`, `claims-review.md`): 9 quasi-drug efficacy cards (WARN, needs quasi-drug approval) and 4 Advertising Standards cards (FAIL: beyond the cosmetic range, guarantees, superlatives, endorsements and patents). Sources: efficacy range notice 2011 (56 efficacies), MHLW Proper Advertising Standards 2017 and notes, saved in `data/sources/japan/`. 19 golden cases; all 56 efficacies and the notes' makeup/feel examples match no card; provenance test passes. Review batch approved 2026-12-18
 
 ### Phase 4: Taiwan (TFDA) + India (CDSCO)
 - [ ] 4.1 Same pattern: golden cases → thin slice → full load 🔒 batch review
