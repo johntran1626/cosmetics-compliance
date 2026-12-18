@@ -1769,8 +1769,79 @@ const TW_RES = "Taiwan TFDA Restricted List";
 const TW_RES_2027 = "Taiwan TFDA Restricted List (2027)";
 /** Preservative list, 衛授食字第1081609206號 (2019-12-05, in force 2020-07-01). */
 const TW_PRES = "Taiwan TFDA Preservative List";
+const TW_SUN = "Taiwan TFDA Sunscreen List";
 
 export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "tw-sun-octocrylene-over",
+    description: "Octocrylene 12% is over 10% (#10)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Octocrylene", concentrationPct: 12 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_SUN}/10`,
+  },
+  {
+    id: "tw-sun-octocrylene-within",
+    description: "Octocrylene 8% is within 10% (#10)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Octocrylene", concentrationPct: 8 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_SUN}/10`,
+  },
+  {
+    id: "tw-sun-homosalate-over",
+    description: "Homosalate 12% is over 10% (#4)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Homosalate", concentrationPct: 12 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_SUN}/4`,
+  },
+  {
+    id: "tw-sun-avobenzone-alias",
+    description: "Avobenzone 6% is over the 5% cap for butyl methoxydibenzoylmethane (#8)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Avobenzone", concentrationPct: 6 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_SUN}/8`,
+  },
+  {
+    id: "tw-sun-4mbc-over",
+    description: "4-Methylbenzylidene camphor 5% is over 4% (#23)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "4-Methylbenzylidene Camphor", concentrationPct: 5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_SUN}/23`,
+  },
+  {
+    id: "tw-sun-bp3-within",
+    description: "Benzophenone-3 5% is within 6%; the 0.5% protective-use cap is text (#2)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Benzophenone-3", concentrationPct: 5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_SUN}/2`,
+  },
+  {
+    id: "tw-sun-ensulizole-over",
+    description: "Phenylbenzimidazole sulfonic acid 9% is over 8% as the acid (#7)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Phenylbenzimidazole Sulfonic Acid", concentrationPct: 9 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_SUN}/7`,
+  },
+  {
+    id: "tw-sun-bp5-salt",
+    description: "Benzophenone-5 (the sodium salt) gets the entry without a % check (#3)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Benzophenone-5", concentrationPct: 6 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_SUN}/3`,
+  },
+  {
+    id: "tw-sun-zinc-oxide-text",
+    description: "Zinc oxide is also a colorant: the 25% cap is text (#11)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Zinc Oxide", concentrationPct: 30 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_SUN}/11`,
+  },
+  {
+    id: "tw-sun-tbpt-within",
+    description: "Tris-biphenyl triazine 5%: no-spray condition is text (#26)",
+    input: { productName: "Sun cream", market: "TW_TFDA", productCategory: "SUNSCREEN", productType: "LEAVE_ON", ingredients: [{ name: "Tris-Biphenyl Triazine", concentrationPct: 5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_SUN}/26`,
+  },
   {
     id: "tw-banned-boric-acid",
     description: "Boric acid is prohibited (#6)",
