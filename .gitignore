@@ -6,3 +6,11 @@ out/
 .DS_Store
 *.tsbuildinfo
 .claude/settings.local.json
+
+# Local agent instruction files (kept on disk, never committed)
+CLAUDE.md
+CLAUDE.local.md
+GEMINI.md
+AGENTS.md
+.agents/
+.claude/
