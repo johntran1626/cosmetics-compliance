@@ -161,17 +161,17 @@ describe("Japan: provenance and lookalikes", () => {
 });
 
 describe("Korea: provenance and lookalikes", () => {
-  it("every Korea card quotes the saved MFDS annexes (HWPX text)", async () => {
+  it("every Korea card quotes the saved MFDS annexes and colorant notice (HWPX text)", async () => {
     const { execFileSync } = await import("node:child_process");
     // Cell text is split across runs and lines: compare with all whitespace removed.
     const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
-    const source = ["data/sources/korea/annex1.hwpx", "data/sources/korea/annex2.hwpx"]
+    const source = ["data/sources/korea/annex1.hwpx", "data/sources/korea/annex2.hwpx", "data/sources/korea/colorants-annex1.hwpx"]
       .map((f) => execFileSync("unzip", ["-p", f, "Contents/section0.xml"], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8"))
       .map((x) => flat(x.replace(/<[^>]+>/g, "")))
       .join(" ");
     const { loadAllRuleCards } = await import("@/lib/rag/ingest");
     const korea = loadAllRuleCards().filter((c) => c.markets.includes("KR_MFDS"));
-    expect(korea).toHaveLength(1077 + 248);
+    expect(korea).toHaveLength(1077 + 248 + 129);
     expect(korea.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
     const missing = korea.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
     expect(missing).toEqual([]);
@@ -191,9 +191,9 @@ describe("Korea: provenance and lookalikes", () => {
     );
 
   it.each(["Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Retinol", "Adenosine", "Linalool", "Mineral Oil"])(
-    "%s in a leave-on cream raises nothing",
+    "%s in a leave-on cream raises no warning or failure",
     async (name) => {
-      expect((await check(name)).findings).toEqual([]);
+      expect((await check(name)).findings.filter((f) => f.severity !== "INFO")).toEqual([]);
     },
   );
 
@@ -221,6 +221,14 @@ describe("Korea: provenance and lookalikes", () => {
     expect((await check("Sodium Lauroyl Sarcosinate")).status).toBe("FAIL");
     expect((await check("Sodium Lauroyl Sarcosinate", { productType: "RINSE_OFF" })).status).not.toBe("FAIL");
     expect((await check("Triethanolamine")).status).toBe("WARN");
+  });
+
+  it("colorants: English tar-color numbers are not matched; a listed CI number passes; a starred aluminum lake passes", async () => {
+    expect((await check("Red 202")).status).toBe("PASS");
+    expect((await check("CI 77891")).findings.map((f) => f.citation)).toContain("Korea MFDS Colorant Notice Annex 1/89");
+    expect((await check("적색 205호 알루미늄레이크", { productCategory: "MAKEUP" })).findings.map((f) => f.citation)).toContain(
+      "Korea MFDS Colorant Notice Annex 1/6",
+    );
   });
 
   it("potassium sorbate over the 0.6% preservative cap fails", async () => {

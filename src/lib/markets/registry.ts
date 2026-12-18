@@ -205,11 +205,21 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     region: "EAST_ASIA",
     status: "PLANNED",
     unlistedIngredient: "PASS",
+    positiveLists: [
+      {
+        // Korean colorant names ("적색 202 호", "황색 202 호의 (2)", optionally a lake) and CI numbers.
+        namePattern:
+          /^((녹|등|자|적|청|황|흑|갈)\s*색\s*\d{1,3}\s*호(\s*의?\s*\(\d\))?(\s*\S+\s*레이크)?|c\.?\s?i\.?\s?\d{5}(:\d)?)$/i,
+        description: "Annex 1 of the MFDS Colorant Notice (MFDS Notice 2023-61), the list of colorants allowed in cosmetics",
+        citation: "Korea MFDS Colorant Notice: not listed",
+      },
+    ],
     notCovered: [
       "Responsible seller registration",
       "Functional cosmetics review or report",
       "Korean-language labeling",
-      "Colorant positive list (화장품의 색소 종류와 기준 및 시험방법): not loaded yet; colorants are only checked where Annex 1/2 name them",
+      "Colorants named by English tar-color numbers ('Red 202') or US names ('D&C Red 7') are not matched to the Korean list; use the Korean name or the CI number",
+      "Colorant purity specifications (Colorant Notice Annex 2) and the soap-only and children's-product limits on colorants (kept as text)",
       "Titanium dioxide and zinc oxide: the Annex 2 caps apply to UV-filter use only, so they WARN instead of applying the cap",
       "Annex 2 conditions kept as text (WARN): aerosol and spray bans, children under 3, amine/nitrosamine and pH conditions, salt limits stated as the parent acid, and 38 entries with multi-part limits",
       "Annex 1 quality bans (asbestos in talc, peroxide value of terpenes, secondary-amine and petroleum impurity limits) WARN: the checker cannot test raw-material quality",

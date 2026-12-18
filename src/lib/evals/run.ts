@@ -1228,6 +1228,7 @@ export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
 ];
 
 const KR_STD = "Korea MFDS Safety Standards";
+const KR_COLOR = "Korea MFDS Colorant Notice Annex 1";
 
 /** South Korea (MFDS), Phase 3. Written before the data (step 3.1b). */
 export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
@@ -1377,6 +1378,98 @@ export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
     input: { productName: "Foot Cream", market: "KR_MFDS", ingredients: [{ name: "Urea", concentrationPct: 12 }] },
     expectedStatus: "FAIL",
     expectedCitation: `${KR_STD} Annex 2 (Other): 우레아`,
+  },
+  // Colorants: MFDS Notice 2023-61 Annex 1 (positive list), Art.4 lakes
+  {
+    id: "kr-color-tartrazine-ci-lip",
+    description: "CI 19140 (Yellow 4, Tartrazine) is a permitted colorant with no use limit",
+    input: { productName: "Lipstick", market: "KR_MFDS", productCategory: "LIP_PRODUCT", ingredients: ["CI 19140"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${KR_COLOR}/46`,
+  },
+  {
+    id: "kr-color-yellow4-al-lake",
+    description: "Aluminum lake of 황색 4 호 is permitted (Art.4)",
+    input: { productName: "Lipstick", market: "KR_MFDS", productCategory: "LIP_PRODUCT", ingredients: ["황색4호 알루미늄레이크"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${KR_COLOR}/46`,
+  },
+  {
+    id: "kr-color-green204-lip",
+    description: "녹색 204 호 may not be used on the lips or around the eyes",
+    input: { productName: "Lip Tint", market: "KR_MFDS", productCategory: "LIP_PRODUCT", ingredients: [{ name: "녹색 204호", concentrationPct: 0.005 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_COLOR}/1`,
+  },
+  {
+    id: "kr-color-red205-over-limit",
+    description: "적색 205 호 (Lithol Red) is limited to 3%",
+    input: { productName: "Blush", market: "KR_MFDS", productCategory: "MAKEUP", ingredients: [{ name: "적색 205호", concentrationPct: 4 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_COLOR}/6`,
+  },
+  {
+    id: "kr-color-red205-barium-lake",
+    description: "적색 205 호 is marked *: its barium lake is not permitted (Annex 1 note)",
+    input: { productName: "Blush", market: "KR_MFDS", productCategory: "MAKEUP", ingredients: ["적색 205호 바륨레이크"] },
+    expectedStatus: "FAIL",
+    expectedCitation: "Korea MFDS Colorant Notice: not listed",
+  },
+  {
+    id: "kr-color-unlisted-ci",
+    description: "A CI number not in Annex 1 may not be used",
+    input: { productName: "Eyeshadow", market: "KR_MFDS", productCategory: "EYE_PRODUCT", ingredients: ["CI 12345"] },
+    expectedStatus: "FAIL",
+    expectedCitation: "Korea MFDS Colorant Notice: not listed",
+  },
+  {
+    id: "kr-color-red106-leave-on",
+    description: "적색 106 호 is for rinse-off products and hair dyes only",
+    input: { productName: "Lotion", market: "KR_MFDS", productType: "LEAVE_ON", ingredients: ["적색 106호"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_COLOR}/51`,
+  },
+  {
+    id: "kr-color-red106-rinse-off",
+    description: "적색 106 호 in a rinse-off product is permitted",
+    input: { productName: "Body Wash", market: "KR_MFDS", productType: "RINSE_OFF", ingredients: ["적색 106호"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${KR_COLOR}/51`,
+  },
+  {
+    id: "kr-color-basic-red-76-skin",
+    description: "Basic Red 76 is for hair dyes only",
+    input: { productName: "Cream", market: "KR_MFDS", productCategory: "SKIN_CARE", ingredients: ["Basic Red 76"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_COLOR}/105`,
+  },
+  {
+    id: "kr-color-basic-red-76-dye",
+    description: "Basic Red 76 at 1.5% in a hair dye is within its 2% limit",
+    input: { productName: "Hair Color", market: "KR_MFDS", productCategory: "HAIR_DYE_NON_OXIDATIVE", ingredients: [{ name: "Basic Red 76", concentrationPct: 1.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_COLOR}/105`,
+  },
+  {
+    id: "kr-color-orange401-lip",
+    description: "등색 401 호 may not be used on mucous membranes (lip products)",
+    input: { productName: "Lip Gloss", market: "KR_MFDS", productCategory: "LIP_PRODUCT", ingredients: ["등색 401호"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_COLOR}/57`,
+  },
+  {
+    id: "kr-color-red2-children",
+    description: "적색 2 호 is barred from products for infants and children 13 or under: kept as text",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["적색 2호"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_COLOR}/26`,
+  },
+  {
+    id: "kr-color-iron-oxide-eye",
+    description: "CI 77491 (iron oxide red) is permitted in eye products",
+    input: { productName: "Eyeshadow", market: "KR_MFDS", productCategory: "EYE_PRODUCT", ingredients: ["CI 77491"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${KR_COLOR}/81`,
   },
 ];
 
