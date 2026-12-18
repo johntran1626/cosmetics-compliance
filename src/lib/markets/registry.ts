@@ -216,7 +216,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     ],
     notCovered: [
       "Responsible seller registration",
-      "Functional cosmetics review or report",
+      "Functional cosmetics review or report: functional claims (Enforcement Rule Art.2) WARN, but whether the product was reviewed or reported is not checked",
+      "Claims needing substantiation (MFDS advertising guideline Annex 2) are not checked for evidence; comparative and superlative claims, natural/organic and ISO 16128 claims, and AI-generated expert endorsements need manual review",
       "Korean-language labeling",
       "Colorants named by English tar-color numbers ('Red 202') or US names ('D&C Red 7') are not matched to the Korean list; use the Korean name or the CI number",
       "Colorant purity specifications (Colorant Notice Annex 2) and the soap-only and children's-product limits on colorants (kept as text)",

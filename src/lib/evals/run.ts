@@ -1229,6 +1229,8 @@ export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
 
 const KR_STD = "Korea MFDS Safety Standards";
 const KR_COLOR = "Korea MFDS Colorant Notice Annex 1";
+const KR_FUNC = "Korea Cosmetics Act Enforcement Rule";
+const KR_AD = "Korea MFDS Ad Guideline";
 
 /** South Korea (MFDS), Phase 3. Written before the data (step 3.1b). */
 export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
@@ -1468,6 +1470,154 @@ export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "kr-color-iron-oxide-eye",
     description: "CI 77491 (iron oxide red) is permitted in eye products",
     input: { productName: "Eyeshadow", market: "KR_MFDS", productCategory: "EYE_PRODUCT", ingredients: ["CI 77491"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${KR_COLOR}/81`,
+  },
+  // Claims: Enforcement Rule Art.2 (functional cosmetics), MFDS advertising guideline 2026 Annex 1
+  {
+    id: "kr-claim-whitening",
+    description: "미백 is a functional cosmetic claim (Enforcement Rule Art.2(1)-(2)): WARN, needs MFDS review or report",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["미백 크림"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(1)-(2)`,
+  },
+  {
+    id: "kr-claim-whitening-en",
+    description: "'Whitening' is printed in the guideline as a functional term",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["Whitening"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(1)-(2)`,
+  },
+  {
+    id: "kr-claim-spots-help",
+    description: "기미·주근깨 완화에 도움 is the whitening functional wording (guideline Annex 2, 1.)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["기미, 주근깨 완화에 도움"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(1)-(2)`,
+  },
+  {
+    id: "kr-claim-spots-remove",
+    description: "Removing 기미 (hyperpigmentation) is a drug claim (guideline Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["기미 제거"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 기미, 주근깨`,
+  },
+  {
+    id: "kr-claim-wrinkle",
+    description: "주름 개선 is a functional claim (Art.2(3))",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["주름 개선"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(3)`,
+  },
+  {
+    id: "kr-claim-wrinkle-en",
+    description: "Anti-wrinkle is a functional claim (Art.2(3))",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["Anti-wrinkle"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(3)`,
+  },
+  {
+    id: "kr-claim-spf",
+    description: "SPF/PA is a UV-protection functional claim (Art.2(5))",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["SPF50+ PA++++"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(5)`,
+  },
+  {
+    id: "kr-claim-hair-loss",
+    description: "탈모 증상 완화에 도움 is a functional claim (Art.2(8))",
+    input: { productName: "Shampoo", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["탈모 증상 완화에 도움"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(8)`,
+  },
+  {
+    id: "kr-claim-hair-loss-prevent",
+    description: "탈모방지 is a drug claim (guideline Annex 1, hair)",
+    input: { productName: "Shampoo", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["탈모방지 샴푸"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 탈모방지, 탈모치료`,
+  },
+  {
+    id: "kr-claim-acne-functional",
+    description: "여드름성 피부 완화 is a functional claim (Art.2(9))",
+    input: { productName: "Cleanser", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["여드름성 피부 완화에 도움"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_FUNC} Art.2(9)`,
+  },
+  {
+    id: "kr-claim-acne-treat",
+    description: "여드름 치료 is a drug claim (guideline Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["여드름 치료"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 여드름`,
+  },
+  {
+    id: "kr-claim-atopy",
+    description: "아토피 is a disease claim (guideline Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["아토피 피부 개선"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 아토피`,
+  },
+  {
+    id: "kr-claim-regeneration",
+    description: "피부재생 is a physiological-activity claim (guideline Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["피부 재생"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 피부재생, 세포 재생`,
+  },
+  {
+    id: "kr-claim-hair-growth",
+    description: "발모 is a hair drug claim (guideline Annex 1)",
+    input: { productName: "Tonic", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["발모 촉진"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 발모·육모·양모`,
+  },
+  {
+    id: "kr-claim-dermatology-only",
+    description: "피부과전용 is a misleading endorsement (guideline Annex 1, Art.13(1)4)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["피부과전용 화장품"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 병원용, 병원전용, 피부과전용, 피부과시술용, 약국용, 약국전용 화장품`,
+  },
+  {
+    id: "kr-claim-stem-cell",
+    description: "줄기세포 화장품 suggests human stem cells (guideline Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["줄기세포 화장품"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 인체 유래 줄기세포`,
+  },
+  {
+    id: "kr-claim-cosmeceutical",
+    description: "코스메슈티컬 may be mistaken for a drug (guideline Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["코스메슈티컬"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 메디슨(medicine), 드럭(drug), 코스메슈티컬, 치유`,
+  },
+  {
+    id: "kr-claim-diet",
+    description: "다이어트 is a body-improvement claim (guideline Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["다이어트 효과"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_AD} Annex 1: 다이어트, 체중감량`,
+  },
+  {
+    id: "kr-claim-acne-suitable-ok",
+    description: "여드름성 피부에 사용에 적합 is a substantiation claim (guideline Annex 2), not a banned one: PASS",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["여드름성 피부에 사용에 적합"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${KR_COLOR}/81`,
+  },
+  {
+    id: "kr-claim-moisture-itch-ok",
+    description: "Temporary relief of dryness itch through moisturizing is excepted (guideline Annex 1 note): PASS",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["보습으로 건조로 인한 가려움의 일시적 완화에 도움"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${KR_COLOR}/81`,
+  },
+  {
+    id: "kr-claim-moisturizing-ok",
+    description: "보습 is an ordinary cosmetic claim: PASS",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["CI 77491"], claims: ["보습", "Moisturizing"] },
     expectedStatus: "PASS",
     expectedCitation: `${KR_COLOR}/81`,
   },
