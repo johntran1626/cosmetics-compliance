@@ -117,8 +117,10 @@ function applicableLimit(
       (!l.appliesTo || !productType || l.appliesTo === productType) &&
       (!l.whenCategory || l.whenCategory === productCategory)
   );
-  if (candidates.length === 0) return undefined;
-  return Math.min(...candidates.map((l) => l.maxPct));
+  const specific = candidates.filter((l) => l.whenCategory);
+  const applicable = specific.length > 0 ? candidates.filter((l) => !l.otherwise) : candidates;
+  if (applicable.length === 0) return undefined;
+  return Math.min(...applicable.map((l) => l.maxPct));
 }
 
 /** Today's date as YYYY-MM-DD (UTC), compared with a card's effectiveDate. */

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASES, runEvals } from "@/lib/evals/run";
+import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASES, KOREA_GOLDEN_CASES, runEvals } from "@/lib/evals/run";
 import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
 import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
 import { evaluateCompliance } from "@/lib/ai/evaluate";
@@ -88,6 +88,19 @@ describe("Japan golden cases (Phase 3)", () => {
   });
 });
 
+describe("Korea golden cases (Phase 3)", () => {
+  it("passes every non-pending Korea case with the exact citation", async () => {
+    const summary = await runEvals(KOREA_GOLDEN_CASES.filter((c) => !c.pending));
+    expect(summary.results.filter((r) => !r.passed)).toEqual([]);
+  });
+
+  it("pending cases document real gaps (they must still fail today)", async () => {
+    const summary = await runEvals(KOREA_GOLDEN_CASES.filter((c) => c.pending));
+    // If one starts passing, remove its `pending` flag.
+    expect(summary.results.filter((r) => r.passed).map((r) => r.id)).toEqual([]);
+  });
+});
+
 describe("Japan: provenance and lookalikes", () => {
   it("every Japan card quotes the saved MHLW Standards or the e-Gov tar color ordinance", async () => {
     const { readFileSync } = await import("node:fs");
@@ -147,9 +160,77 @@ describe("Japan: provenance and lookalikes", () => {
   });
 });
 
+describe("Korea: provenance and lookalikes", () => {
+  it("every Korea card quotes the saved MFDS annexes (HWPX text)", async () => {
+    const { execFileSync } = await import("node:child_process");
+    // Cell text is split across runs and lines: compare with all whitespace removed.
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
+    const source = ["data/sources/korea/annex1.hwpx", "data/sources/korea/annex2.hwpx"]
+      .map((f) => execFileSync("unzip", ["-p", f, "Contents/section0.xml"], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8"))
+      .map((x) => flat(x.replace(/<[^>]+>/g, "")))
+      .join(" ");
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const korea = loadAllRuleCards().filter((c) => c.markets.includes("KR_MFDS"));
+    expect(korea).toHaveLength(1077 + 248);
+    expect(korea.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = korea.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(missing).toEqual([]);
+  });
+
+  const check = (name: string, extra: Record<string, string> = {}) =>
+    evaluateCompliance(
+      {
+        productName: "Lookalike",
+        market: "KR_MFDS",
+        productCategory: "SKIN_CARE",
+        productType: "LEAVE_ON",
+        ingredients: [{ name, concentrationPct: 1 }],
+        ...extra,
+      } as never,
+      { allowPlannedMarkets: true },
+    );
+
+  it.each(["Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Retinol", "Adenosine", "Linalool", "Mineral Oil"])(
+    "%s in a leave-on cream raises nothing",
+    async (name) => {
+      expect((await check(name)).findings).toEqual([]);
+    },
+  );
+
+  it("plain talc and limonene are quality-conditional bans (WARN), not outright bans", async () => {
+    for (const name of ["Talc", "Limonene", "d-Limonene"]) {
+      const v = await check(name);
+      expect(v.status).toBe("WARN");
+    }
+  });
+
+  it("TEA-salicylate (UV filter) does not take the salicylic acid names", async () => {
+    const citations = (await check("Salicylic Acid", { productType: "RINSE_OFF" })).findings.map((f) => f.citation);
+    expect(citations).not.toContain("Korea MFDS Safety Standards Annex 2 (UV filters): 티이에이-살리실레이트");
+  });
+
+  it("a name ending in '-1)' keeps it: α-damascone is not a footnoted dye exception", async () => {
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const cards = loadAllRuleCards().filter((c) => c.markets.includes("KR_MFDS"));
+    expect(cards.some((c) => c.target === "α-다마스콘(시스-로즈 케톤-1)")).toBe(true);
+    const blue = cards.find((c) => c.target === "1,4,5,8-테트라아미노안트라퀴논(디스퍼스블루1)");
+    expect(blue?.ruleStatus).toBe("BANNED");
+  });
+
+  it("sodium lauroyl sarcosinate is rinse-off only; triethanolamine 1% in leave-on is within 2.5%", async () => {
+    expect((await check("Sodium Lauroyl Sarcosinate")).status).toBe("FAIL");
+    expect((await check("Sodium Lauroyl Sarcosinate", { productType: "RINSE_OFF" })).status).not.toBe("FAIL");
+    expect((await check("Triethanolamine")).status).toBe("WARN");
+  });
+
+  it("potassium sorbate over the 0.6% preservative cap fails", async () => {
+    expect((await check("Potassium Sorbate")).status).toBe("FAIL");
+  });
+});
+
 describe("Launch gate", () => {
   it("no ACTIVE market has pending golden cases", () => {
-    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES].filter(
+    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES, ...KOREA_GOLDEN_CASES].filter(
       (c) => c.pending && marketLineage(c.input.market as MarketId).some((m) => MARKETS[m].status === "ACTIVE")
     );
     expect(blocked.map((c) => c.id)).toEqual([]);

@@ -20,6 +20,8 @@ import chinaStscTables3to7 from "../../../data/rules/china/stsc-tables-3-7.json"
 import chinaClaims from "../../../data/rules/china/claims.json";
 import japanStandards from "../../../data/rules/japan/standards.json";
 import japanTarColors from "../../../data/rules/japan/tar-colors.json";
+import koreaAnnex1 from "../../../data/rules/korea/annex-1.json";
+import koreaAnnex2 from "../../../data/rules/korea/annex-2.json";
 import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
@@ -43,6 +45,11 @@ export const ConcentrationLimitSchema = z.object({
   /** The limit only applies in this product category (e.g. a UV-filter limit in sunscreens). */
   whenCategory: ProductCategorySchema.optional(),
   maxPct: z.number().min(0).max(100),
+  /**
+   * "Other products" limit: applies only when no category-specific limit of the same card
+   * matches (e.g. Korea: resorcinol 2.0% in oxidative hair dyes, 0.1% in other products).
+   */
+  otherwise: z.boolean().optional(),
 });
 
 /** A single self-contained regulatory Rule Card with sticky-note metadata. */
@@ -226,6 +233,8 @@ const PARSED_RULE_FILES: unknown[][] = [
   chinaClaims,
   japanStandards,
   japanTarColors,
+  koreaAnnex1,
+  koreaAnnex2,
 ];
 
 /**

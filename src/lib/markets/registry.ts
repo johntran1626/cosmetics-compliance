@@ -209,6 +209,11 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "Responsible seller registration",
       "Functional cosmetics review or report",
       "Korean-language labeling",
+      "Colorant positive list (화장품의 색소 종류와 기준 및 시험방법): not loaded yet; colorants are only checked where Annex 1/2 name them",
+      "Titanium dioxide and zinc oxide: the Annex 2 caps apply to UV-filter use only, so they WARN instead of applying the cap",
+      "Annex 2 conditions kept as text (WARN): aerosol and spray bans, children under 3, amine/nitrosamine and pH conditions, salt limits stated as the parent acid, and 38 entries with multi-part limits",
+      "Annex 1 quality bans (asbestos in talc, peroxide value of terpenes, secondary-amine and petroleum impurity limits) WARN: the checker cannot test raw-material quality",
+      "Ingredients named only in Korean or by INCI names not linked by CAS number or the curated list may not match",
     ],
   },
   TW_TFDA: {

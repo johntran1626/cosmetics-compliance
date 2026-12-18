@@ -14,3 +14,7 @@ GEMINI.md
 AGENTS.md
 .agents/
 .claude/
+
+# Python bytecode
+__pycache__/
+*.pyc

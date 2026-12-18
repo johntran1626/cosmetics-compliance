@@ -1227,6 +1227,159 @@ export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
   },
 ];
 
+const KR_STD = "Korea MFDS Safety Standards";
+
+/** South Korea (MFDS), Phase 3. Written before the data (step 3.1b). */
+export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "kr-banned-lead-acetate",
+    description: "Lead acetate is listed under lead and its compounds (Annex 1), Korean chemical name 아세트산납",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["아세트산납"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 1: 납 및 그 화합물`,
+  },
+  {
+    id: "kr-banned-mercury-korean",
+    description: "수은 matches mercury and its compounds (Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["수은"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 1: 수은 및 그 화합물`,
+  },
+  {
+    id: "kr-banned-chloroform",
+    description: "Chloroform (CAS 67-66-3) is banned (Annex 1)",
+    input: { productName: "Cream", market: "KR_MFDS", ingredients: ["Chloroform"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 1: 클로로포름`,
+  },
+  {
+    id: "kr-banned-tretinoin",
+    description: "Tretinoin is banned (Annex 1)",
+    input: { productName: "Serum", market: "KR_MFDS", ingredients: ["Tretinoin"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 1: 트레티노인(레티노익애씨드 및 그 염류)`,
+  },
+  {
+    id: "kr-banned-formaldehyde",
+    description: "Formaldehyde is banned (Annex 1)",
+    input: { productName: "Shampoo", market: "KR_MFDS", ingredients: ["Formaldehyde"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 1: 포름알데하이드 및 p-포름알데하이드`,
+  },
+  {
+    id: "kr-conditional-methanol",
+    description: "Methanol is banned except as a denaturant of ethanol/isopropanol up to 5% of the alcohol (Annex 1): WARN",
+    input: { productName: "Toner", market: "KR_MFDS", ingredients: ["Methanol"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_STD} Annex 1: 메탄올(에탄올 및 이소프로필알콜의 변성제로서만 알콜 중 5%까지 사용)`,
+  },
+  {
+    id: "kr-ppd-skin",
+    description: "p-Phenylenediamine is allowed only in oxidative hair dyes (Annex 2): FAIL in a skin cream",
+    input: { productName: "Cream", market: "KR_MFDS", productCategory: "SKIN_CARE", ingredients: ["p-Phenylenediamine"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Hair dyes): p-페닐렌디아민`,
+  },
+  {
+    id: "kr-ppd-dye-within",
+    description: "p-Phenylenediamine 1.5% in an oxidative hair dye is within 2.0% (Annex 2): WARN",
+    input: { productName: "Hair Color", market: "KR_MFDS", productCategory: "HAIR_DYE_OXIDATIVE", ingredients: [{ name: "p-Phenylenediamine", concentrationPct: 1.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_STD} Annex 2 (Hair dyes): p-페닐렌디아민`,
+  },
+  {
+    id: "kr-ppd-dye-over",
+    description: "p-Phenylenediamine 2.5% in an oxidative hair dye exceeds 2.0% (Annex 2)",
+    input: { productName: "Hair Color", market: "KR_MFDS", productCategory: "HAIR_DYE_OXIDATIVE", ingredients: [{ name: "p-Phenylenediamine", concentrationPct: 2.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Hair dyes): p-페닐렌디아민`,
+  },
+  {
+    id: "kr-phenoxyethanol-over",
+    description: "Phenoxyethanol 1.2% exceeds 1.0% (Annex 2 preservatives)",
+    input: { productName: "Lotion", market: "KR_MFDS", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 1.2 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Preservatives): 페녹시에탄올`,
+  },
+  {
+    id: "kr-phenoxyethanol-korean",
+    description: "The Korean name 페녹시에탄올 at 0.5%: within limit, WARN",
+    input: { productName: "Lotion", market: "KR_MFDS", ingredients: [{ name: "페녹시에탄올", concentrationPct: 0.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_STD} Annex 2 (Preservatives): 페녹시에탄올`,
+  },
+  {
+    id: "kr-mit-leave-on",
+    description: "Methylisothiazolinone is allowed only in rinse-off products (Annex 2): FAIL in leave-on",
+    input: { productName: "Lotion", market: "KR_MFDS", productType: "LEAVE_ON", ingredients: ["Methylisothiazolinone"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Preservatives): 메칠이소치아졸리논`,
+  },
+  {
+    id: "kr-mit-rinse-off",
+    description: "Methylisothiazolinone 0.001% in a rinse-off product is within 0.0015%: WARN",
+    input: { productName: "Shampoo", market: "KR_MFDS", productType: "RINSE_OFF", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.001 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_STD} Annex 2 (Preservatives): 메칠이소치아졸리논`,
+  },
+  {
+    id: "kr-benzethonium-lip",
+    description: "Benzethonium chloride is banned in products used on mucosa (Annex 2): FAIL in a lip product",
+    input: { productName: "Lip Balm", market: "KR_MFDS", productCategory: "LIP_PRODUCT", ingredients: ["Benzethonium Chloride"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Preservatives): 벤제토늄클로라이드`,
+  },
+  {
+    id: "kr-climbazole-skin",
+    description: "Climbazole is allowed only in hair products (Annex 2): FAIL in a skin cream",
+    input: { productName: "Cream", market: "KR_MFDS", productCategory: "SKIN_CARE", ingredients: ["Climbazole"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Preservatives): 클림바졸[1-(4-클로로페녹시)-1-(1H-이미다졸릴)-3, 3-디메칠-2-부타논]`,
+  },
+  {
+    id: "kr-ehmc-over",
+    description: "Ethylhexyl methoxycinnamate 10% exceeds 7.5% (Annex 2 UV filters)",
+    input: { productName: "Sunscreen", market: "KR_MFDS", ingredients: [{ name: "Ethylhexyl Methoxycinnamate", concentrationPct: 10 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (UV filters): 에칠헥실메톡시신나메이트`,
+  },
+  {
+    id: "kr-homosalate-within",
+    description: "Homosalate 8% is within 10% (Annex 2 UV filters): WARN",
+    input: { productName: "Sunscreen", market: "KR_MFDS", ingredients: [{ name: "Homosalate", concentrationPct: 8 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_STD} Annex 2 (UV filters): 호모살레이트`,
+  },
+  {
+    id: "kr-resorcinol-cream",
+    description: "Resorcinol 0.2% in a skin cream exceeds the 0.1% limit for non-hair-dye products (Annex 2 other)",
+    input: { productName: "Cream", market: "KR_MFDS", productCategory: "SKIN_CARE", ingredients: [{ name: "Resorcinol", concentrationPct: 0.2 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Other): 레조시놀`,
+  },
+  {
+    id: "kr-resorcinol-dye",
+    description: "Resorcinol 1.5% in an oxidative hair dye is within 2.0% (Annex 2): WARN",
+    input: { productName: "Hair Color", market: "KR_MFDS", productCategory: "HAIR_DYE_OXIDATIVE", ingredients: [{ name: "Resorcinol", concentrationPct: 1.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${KR_STD} Annex 2 (Other): 레조시놀`,
+  },
+  {
+    id: "kr-toluene-skin",
+    description: "Toluene is allowed only in nail products (Annex 2 other): FAIL in a skin cream",
+    input: { productName: "Cream", market: "KR_MFDS", productCategory: "SKIN_CARE", ingredients: ["Toluene"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Other): 톨루엔`,
+  },
+  {
+    id: "kr-urea-over",
+    description: "Urea 12% exceeds 10% (Annex 2 other)",
+    input: { productName: "Foot Cream", market: "KR_MFDS", ingredients: [{ name: "Urea", concentrationPct: 12 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${KR_STD} Annex 2 (Other): 우레아`,
+  },
+];
+
 /** Run all golden eval cases and report overall accuracy. */
 export async function runEvals(
   cases: GoldenEvalCase[] = GOLDEN_CASES,
