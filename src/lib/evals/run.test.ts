@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, runEvals } from "@/lib/evals/run";
 import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
 import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
+import { evaluateCompliance } from "@/lib/ai/evaluate";
 import {
   ComplianceCheckAnyMarketSchema,
   ComplianceCheckInputSchema,
@@ -183,6 +184,74 @@ describe("China STSC amendments: provenance", () => {
       return c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`);
     });
     expect(missing).toEqual([]);
+  });
+});
+
+describe("China claims: provenance and lookalikes", () => {
+  it("every China claim card quotes the saved Regulation, catalogue or Labeling Measures", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, " ").trim();
+    const source = [
+      "data/sources/china/regulation/reg-727.txt",
+      "data/sources/china/claims/classification-2021-49.txt",
+      "data/sources/china/claims/labeling-2021-77.txt",
+    ]
+      .map((f) => flat(readFileSync(f, "utf8")))
+      .join(" ");
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const claims = loadAllRuleCards().filter((c) => c.id.startsWith("cn-claim-"));
+    expect(claims).toHaveLength(15);
+    expect(claims.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = claims.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))));
+    expect(missing).toEqual([]);
+  });
+
+  // Ordinary efficacy claims from the catalogue (Table 1/06-26) and wording that shares
+  // words with special or non-cosmetic claims. None may match a China claim card.
+  const ACCEPTABLE = [
+    "Moisturizing",
+    "保湿",
+    "清洁",
+    "舒缓",
+    "控油",
+    "Removes makeup",
+    "Helps reduce comedones",
+    "有助于减少粉刺",
+    "Suitable for acne-prone skin",
+    "Protects hair color",
+    "Safe for color-treated hair",
+    "Reduces hair breakage",
+    "Reduces unwanted hair growth",
+    "Intensive hair treatment mask",
+    "Aromatherapy body oil",
+    "Cuts through oil",
+    "Whitens teeth",
+    "Anti-wrinkle",
+    "Firming",
+    "Dermatologist tested",
+    "Long-lasting fragrance",
+    "Cooling after-sun gel",
+  ];
+
+  it.each(ACCEPTABLE)("'%s' matches no China claim rule", (claim) => {
+    const retrieved = retrieveRelevantRuleCards(
+      ComplianceCheckAnyMarketSchema.parse({
+        productName: "Lookalike",
+        market: "CN_NMPA",
+        ingredients: ["Glycerin"],
+        claims: [claim],
+      }),
+    ).filter((r) => r.card.kind === "CLAIM");
+    expect(retrieved.map((r) => r.card.citation)).toEqual([]);
+  });
+
+  it("softened wording does not lower a China non-cosmetic claim to WARN", async () => {
+    const verdict = await evaluateCompliance(
+      { productName: "Balm", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Helps fade scars"] },
+      { allowPlannedMarkets: true },
+    );
+    expect(verdict.status).toBe("FAIL");
+    expect(verdict.findings.map((f) => f.citation)).toContain("NMPA 2021 No.49 Classification Table 1/08 note");
   });
 });
 

@@ -17,6 +17,7 @@ import chinaIecic from "../../../data/rules/china/iecic.json";
 import chinaStscTable1 from "../../../data/rules/china/stsc-table-1.json";
 import chinaStscTable2 from "../../../data/rules/china/stsc-table-2.json";
 import chinaStscTables3to7 from "../../../data/rules/china/stsc-tables-3-7.json";
+import chinaClaims from "../../../data/rules/china/claims.json";
 import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
@@ -100,6 +101,11 @@ export const RegulatoryRuleCardSchema = z
     /** Verbatim fragments of the official source text, checked by a provenance test. */
     sourceQuotes: z.array(z.string().trim().min(1)).default([]),
     reclassifiesAs: z.string().trim().min(1).optional(),
+    /**
+     * Claim cards only: softened wording ("helps", "may") does not lower FAIL to WARN. For
+     * markets whose rule covers the effect however it is phrased (China: "not a cosmetic").
+     */
+    noSoftening: z.boolean().default(false),
     /**
      * The full official entry when a ban depends on a condition (e.g. "X, when used as
      * a fragrance ingredient"). Matching such a card gives WARN, not FAIL, until the
@@ -215,6 +221,7 @@ const PARSED_RULE_FILES: unknown[][] = [
   chinaStscTable1,
   chinaStscTable2,
   chinaStscTables3to7,
+  chinaClaims,
 ];
 
 /**

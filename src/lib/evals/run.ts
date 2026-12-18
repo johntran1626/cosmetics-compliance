@@ -688,6 +688,8 @@ export const ASEAN_GOLDEN_CASES: GoldenEvalCase[] = [
 
 const STSC = "China STSC 2015";
 const IECIC = "IECIC 2021";
+const CN_CLASS = "NMPA 2021 No.49 Classification";
+const CN_LABEL = "NMPA 2021 No.77 Labeling Measures";
 
 /**
  * China golden cases, written before the data was loaded. Expected answers come from
@@ -914,6 +916,139 @@ export const CHINA_GOLDEN_CASES: GoldenEvalCase[] = [
     input: { productName: "Insect Repellent Lotion", market: "CN_NMPA", ingredients: ["Ethyl Butylacetylaminopropionate"] },
     expectedStatus: "WARN",
     expectedCitation: `${STSC} Table 1/1298`,
+  },  // China claims (step 2.3): Regulation Art.16, NMPA 2021 No.49 catalogue, 2021 No.77 Art.19.
+  {
+    id: "cn-claim-whitening",
+    description: "Whitening (祛斑美白) makes a product a special cosmetic (Regulation Art.16; Table 1/03): WARN, needs registration",
+    input: { productName: "Brightening Serum", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Whitening"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${CN_CLASS} Table 1/03`,
+  },
+  {
+    id: "cn-claim-whitening-chinese",
+    description: "美白 in Chinese matches the same entry",
+    input: { productName: "Serum", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["美白淡斑"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${CN_CLASS} Table 1/03`,
+  },
+  {
+    id: "cn-claim-sunscreen",
+    description: "An SPF claim makes a product a special cosmetic (Table 1/04): WARN",
+    input: { productName: "Day Cream", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["SPF 30 sun protection"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${CN_CLASS} Table 1/04`,
+  },
+  {
+    id: "cn-claim-hair-dye",
+    description: "Hair dye (染发) is a special cosmetic (Table 1/01): WARN",
+    input: { productName: "Hair Color", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Permanent hair color"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${CN_CLASS} Table 1/01`,
+  },
+  {
+    id: "cn-claim-perm",
+    description: "Perm/straightening (烫发) is a special cosmetic (Table 1/02): WARN",
+    input: { productName: "Hair Cream", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["烫发"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${CN_CLASS} Table 1/02`,
+  },
+  {
+    id: "cn-claim-anti-hair-loss",
+    description: "Anti-hair-loss (防脱发) is a special cosmetic (Table 1/05): WARN",
+    input: { productName: "Shampoo", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Reduces hair loss"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${CN_CLASS} Table 1/05`,
+  },
+  {
+    id: "cn-claim-pregnancy",
+    description: "Claiming suitability for pregnant women is a new-efficacy (special) cosmetic (Table 3/C): WARN",
+    input: { productName: "Body Oil", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Safe for pregnant women"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${CN_CLASS} Table 3/C`,
+  },
+  {
+    id: "cn-claim-hair-growth",
+    description: "Hair growth (促进生发) products are not cosmetics (Table 1/05 note): FAIL",
+    input: { productName: "Hair Tonic", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["促进生发"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_CLASS} Table 1/05 note`,
+  },
+  {
+    id: "cn-claim-hair-growth-english",
+    description: "Promotes hair growth: same note, FAIL",
+    input: { productName: "Hair Tonic", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Promotes hair regrowth"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_CLASS} Table 1/05 note`,
+  },
+  {
+    id: "cn-claim-acne-antibacterial",
+    description: "Antibacterial acne products are not cosmetics (Table 1/06 note): FAIL",
+    input: { productName: "Spot Gel", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Antibacterial acne gel"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_CLASS} Table 1/06 note`,
+  },
+  {
+    id: "cn-claim-scars",
+    description: "Products for scars or burns are not cosmetics (Table 1/08 note): FAIL",
+    input: { productName: "Repair Balm", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Fades scars"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_CLASS} Table 1/08 note`,
+  },
+  {
+    id: "cn-claim-deodorant-antimicrobial",
+    description: "Deodorant purely by killing bacteria is not a cosmetic (Table 1/14 note): FAIL",
+    input: { productName: "Deodorant", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Kills odor-causing bacteria"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_CLASS} Table 1/14 note`,
+  },
+  {
+    id: "cn-claim-hyperhidrosis",
+    description: "Products for pathological hyperhidrosis are not cosmetics (Table 1/20 note): FAIL",
+    input: { productName: "Antiperspirant", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["For hyperhidrosis"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_CLASS} Table 1/20 note`,
+  },
+  {
+    id: "cn-claim-medical",
+    description: "Medical claims are prohibited on labels (Labeling Measures Art.19(1)): FAIL",
+    input: { productName: "Calming Cream", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Treats eczema"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_LABEL} Art.19(1)`,
+  },
+  {
+    id: "cn-claim-medical-chinese",
+    description: "治疗 / 消炎 are medical terms (Art.19(1)): FAIL",
+    input: { productName: "Calming Cream", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["消炎止痒"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_LABEL} Art.19(1)`,
+  },
+  {
+    id: "cn-claim-absolute",
+    description: "Absolute words such as 最 / 第一 are prohibited (Art.19(2)): FAIL",
+    input: { productName: "Cream", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["全网最有效的面霜"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_LABEL} Art.19(2)`,
+  },
+  {
+    id: "cn-claim-guarantee",
+    description: "Guarantees of efficacy or safety are prohibited (Art.19(10)): FAIL",
+    input: { productName: "Cream", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["No side effects, guaranteed results"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_LABEL} Art.19(10)`,
+  },
+  {
+    id: "cn-claim-doctor-endorsement",
+    description: "Endorsement by medical institutions or their staff is prohibited (Art.19(9)): FAIL",
+    input: { productName: "Cream", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Dermatologist recommended"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${CN_LABEL} Art.19(9)`,
+  },
+  {
+    id: "cn-claim-moisturizing-ok",
+    description: "Moisturizing (保湿, Table 1/11) is an ordinary cosmetic claim: no claim finding, PASS",
+    input: { productName: "Hydrating Toner", market: "CN_NMPA", ingredients: ["Glycerin"], claims: ["Moisturizing", "保湿"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${IECIC}/2421`,
   },
 ];
 

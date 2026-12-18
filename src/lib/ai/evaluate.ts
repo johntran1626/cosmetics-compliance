@@ -150,7 +150,7 @@ function findingFor(
 
   switch (card.ruleStatus) {
     case "BANNED":
-      if (card.kind === "CLAIM" && SOFTENER_RE.test(matchedQuery)) {
+      if (card.kind === "CLAIM" && !card.noSoftening && SOFTENER_RE.test(matchedQuery)) {
         return make(
           "WARN",
           "WARNING",
