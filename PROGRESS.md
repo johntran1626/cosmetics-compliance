@@ -1,7 +1,7 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) live 2026-12-18; Phase 2 (China) live 2026-12-18; 2.3 China claims built, awaiting review batch 2.3
+- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) live 2026-12-18; Phase 2 (China) live 2026-12-18; 2.3 China claims approved; Phase 3: Japan data loaded (PLANNED, awaiting review 3.1); Korea next
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 
 ## Completed
@@ -80,11 +80,21 @@
   - Prohibited label claims (FAIL): Labeling Measures (NMPA 2021 No.77) Art.19(1) medical, (2) absolute words, (9) medical/state endorsements, (10) efficacy/safety guarantees
   - New card field `noSoftening`: "helps"/"may" wording does not lower these to WARN (China rules cover the effect however phrased)
   - Sources saved: `data/sources/china/regulation/reg-727.txt` (State Council Gazette), `claims/classification-2021-49.txt`, `claims/labeling-2021-77.txt`; provenance test checks every quote; 22 lookalike claims match nothing
-- [ ] Review batch 2.3: claim patterns in `data/rules/china/claims-review.md` (interpretive)
+- [x] Review batch 2.3 approved 2026-12-18: brightening = whitening (WARN); acne scars FAIL (08 note), pigment marks WARN (03); absolute words FAIL ("100% natural" not flagged); anti-allergy/anti-itch/药妆/cosmeceutical = medical FAIL; dermatologist recommended/approved/developed FAIL, "tested" passes; 无刺激/no irritation FAIL; no softening for China
 - [ ] 2.4 Storage check: if rule count makes in-memory retrieval slow, move to Postgres + pgvector 🔒 new infrastructure
 
 ### Phase 3: Japan (MHLW) + South Korea (MFDS)
-- [ ] 3.1 Golden cases, then positive lists (preservatives, UV filters, tar colors) + negative lists 🔒 batch review
+- [x] 3.1a Japan 2026-12-18: 24 golden cases written first, all pass; 219 cards (`scripts/ingest_japan_standards.py`)
+  - Sources: MHLW law database text of the Standards for Cosmetics (MHW Notification 331/2000, latest amendment R6 Notification 243) `data/sources/japan/standards-ja-db-p1/p2.html`; MHLW provisional English PDF (2024); e-Gov XML of the Tar Color Ordinance (MHW Ordinance 30/1966)
+  - Appendix 1 (30 banned), 2 (18 restricted incl. conditions by product type), 3 (48 preservatives), 4 (34 UV filters); three-column tables mapped to rinse-off / leave-on / mucosa (lip, eye, oral)
+  - Tar colors: 83 colors + 6 lake items; Part 3 not in mucosa products; Red 219 / Yellow 204 hair and nail only; unlisted numbered tar colors FAIL (positive list, hair dyes exempt per Art.3 proviso)
+  - Engine: ALLOWED cards can now carry `fields` / `excludedFields`; positive lists can exempt categories
+  - Provenance test: every Japanese quote found in the saved MHLW/e-Gov text; lookalike tests (bismuth oxychloride, phenyl salicylate, zirconium lakes, MIT vs MCI/MIT)
+- [x] Review batch 3.1 (Japan) approved 2026-12-18: citation formats; mucosa = lip/eye/oral; curated INCI names (61/156 confirmed in ASEAN annexes; photosensitizer Quaternium names also confirmed by Korea Annex 2); US-style color names read with Japanese numbering; zirconium aerosol WARN; ○ = 100% cap. Korea citation format approved: "Korea MFDS Safety Standards Annex 1: <Korean name>" / "Annex 2 (<section>): <Korean name>"
+- [ ] 3.1b Korea (MFDS): golden cases, then banned/restricted/preservative/UV/colorant lists 🔒 batch review
+  - Sources saved 2026-12-18: Regulation on Safety Standards for Cosmetics, MFDS Notice 2026-19 (in force 2026-03-18), law.go.kr Annex 1 (banned, 1,320 rows) and Annex 2 (restricted: 153 preservative, 33 UV, 88 hair dye, 192 other rows) as HWPX + PDF in `data/sources/korea/`; `scripts/korea_hwpx_tables.py` reads the HWPX tables with merged cells
+  - Names are Korean with CAS numbers only; plan: English/INCI aliases via CAS from the ASEAN Annex II–VII cards (1,614 ASEAN cards carry CAS)
+  - Still to fetch: colorant notice (화장품의 색소 종류와 기준 및 시험방법), functional-cosmetic claims
 - [ ] 3.2 Japan's permitted efficacy-claim list; Korea functional-cosmetic claims
 
 ### Phase 4: Taiwan (TFDA) + India (CDSCO)

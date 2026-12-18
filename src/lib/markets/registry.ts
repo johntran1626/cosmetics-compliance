@@ -6,6 +6,8 @@
  * data yet, so checking against it would return a false PASS.
  */
 
+import type { ProductCategory } from "@/lib/schemas/compliance";
+
 export const MARKET_IDS = [
   "US_FDA",
   "EU_1223",
@@ -69,6 +71,8 @@ export interface PositiveList {
   /** What the list covers, used in the finding message. */
   description: string;
   citation: string;
+  /** Product categories the list does not apply to (e.g. Japan: hair dyes may use any tar color). */
+  exemptCategories?: ProductCategory[];
 }
 
 const ASEAN_NOT_COVERED = [
@@ -176,6 +180,23 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Marketing authorization holder license and product notification",
       "Japanese-language labeling",
+      "Function-based positive lists: preservatives must be in Standards Appendix 3 and UV filters in Appendix 4; an unlisted ingredient used for either purpose is not detected, because the label does not state function",
+      "Quasi-drugs (医薬部外品: e.g. whitening, anti-acne, hair dyes, medicated products) are approved separately and are not checked",
+      "Drug ingredients (Standards §2), ingredients failing the Standards for Biological Materials, and Class I/II Specified Chemical Substances: no full list loaded",
+      "Units not checked automatically: estradiol/estrone/ethinylestradiol limits in international units; borax only as beeswax emulsifier at no more than half the beeswax; zirconium and IPBC in aerosols",
+      "Glycerin purity (diethylene glycol below 0.1 g per 100 g glycerin) and tar color specifications: check supplier certificates",
+      "Japanese label names (表示名称) are matched only where they equal the Standards' names or curated INCI names",
+    ],
+    positiveLists: [
+      {
+        // Japanese tar color names: "Red 202", "Red No.104 (1)", "赤色202号", "赤202", optionally a lake.
+        namePattern:
+          /^((red|yellow|orange|green|blue|brown|purple|violet|black)( no\.?)? ?\d{1,3}( ?\(\d\)|-\d)?|(赤|黄|橙|だいだい|緑|青|褐|紫|黒)(色)?\d{1,3}(号)?(の?\(\d\))?)( ?(aluminum|barium|zirconium) lake|(アルミニウム|バリウム|ジルコニウム)レーキ)?$/i,
+        description: "the Ministerial Ordinance on tar colors (MHW Ordinance No.30 of 1966, Art.3)",
+        citation: "Japan Tar Color Ordinance: not listed",
+        // Ordinance Art.3 proviso: cosmetics for washing or coloring hair may use any tar color.
+        exemptCategories: ["HAIR_DYE_OXIDATIVE", "HAIR_DYE_NON_OXIDATIVE"],
+      },
     ],
   },
   KR_MFDS: {

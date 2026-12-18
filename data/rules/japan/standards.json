@@ -1,0 +1,3994 @@
+[
+  {
+    "id": "jp-std-1-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dimethoxane",
+    "aliases": [
+      "6-Acetoxy-2,4-dimethyl-m-dioxane",
+      "6-アセトキシ-2,4-ジメチル-m-ジオキサン",
+      "6―アセトキシ―2,4―ジメチル―m―ジオキサン"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/1",
+    "text": "6-Acetoxy-2,4-dimethyl-m-dioxane must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #1; Japanese: 6―アセトキシ―2,4―ジメチル―m―ジオキサン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "6―アセトキシ―2,4―ジメチル―m―ジオキサン"
+    ]
+  },
+  {
+    "id": "jp-std-1-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Antihistamines except those of aminoether type (such as diphenhydramine)",
+    "aliases": [
+      "アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/2",
+    "text": "Antihistamines except those of aminoether type (such as diphenhydramine) must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #2; Japanese: アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン). This is a class with no single label name; check ingredients by hand.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン"
+    ]
+  },
+  {
+    "id": "jp-std-1-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol",
+    "aliases": [
+      "Cortisone",
+      "Dexamethasone",
+      "Hydrocortisone",
+      "Prednisolone",
+      "Progesterone",
+      "Testosterone",
+      "防腐剤、紫外線吸収剤及びタール色素以外の成分の配合の制限 化粧品は、別表第2の成分名の欄に掲げる物を配合する場合は、同表の100g中の最大配合量の欄に掲げる範囲内でなければならない。"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/3",
+    "text": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #3; Japanese: 防腐剤、紫外線吸収剤及びタール色素以外の成分の配合の制限 化粧品は、別表第2の成分名の欄に掲げる物を配合する場合は、同表の100g中の最大配合量の欄に掲げる範囲内でなければならない。).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "防腐剤、紫外線吸収剤及びタール色素以外の成分の配合の制限 化粧品は、別表第2の成分名の欄に掲げる物を配合する場合は、同表の100g中の最大配合量の欄に掲げる範囲内でなければならない。"
+    ]
+  },
+  {
+    "id": "jp-std-1-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Vinyl chloride monomer",
+    "aliases": [
+      "Vinyl Chloride",
+      "防腐剤、紫外線吸収剤及びタール色素の配合の制限 化粧品に配合される防腐剤(化粧品中の微生物の発育を抑制することを目的として化粧品に配合される物をいう。)は、別表第3に掲げる物でなければならない。 化粧品に配合される紫外線吸収剤(紫外線を特異的に吸収する物であって、紫外線による有害な影響から皮膚又は毛髪を保護することを目的として化粧品に配合されるものをいう。)は、別表第4に掲げる物でなければならない。 化粧品に配合されるタール色素については、医薬品等に使用することができるタール色素を定める省令(昭和41年厚生省令第30号)第3条の規定を準用する。ただし、赤色219号及び黄色204号については、毛髪及び爪のみに使用される化粧品に限り、配合することができる。"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/4",
+    "text": "Vinyl chloride monomer must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #4; Japanese: 防腐剤、紫外線吸収剤及びタール色素の配合の制限 化粧品に配合される防腐剤(化粧品中の微生物の発育を抑制することを目的として化粧品に配合される物をいう。)は、別表第3に掲げる物でなければならない。 化粧品に配合される紫外線吸収剤(紫外線を特異的に吸収する物であって、紫外線による有害な影響から皮膚又は毛髪を保護することを目的として化粧品に配合されるものをいう。)は、別表第4に掲げる物でなければならない。 化粧品に配合されるタール色素については、医薬品等に使用することができるタール色素を定める省令(昭和41年厚生省令第30号)第3条の規定を準用する。ただし、赤色219号及び黄色204号については、毛髪及び爪のみに使用される化粧品に限り、配合することができる。).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "防腐剤、紫外線吸収剤及びタール色素の配合の制限 化粧品に配合される防腐剤(化粧品中の微生物の発育を抑制することを目的として化粧品に配合される物をいう。)は、別表第3に掲げる物でなければならない。 化粧品に配合される紫外線吸収剤(紫外線を特異的に吸収する物であって、紫外線による有害な影響から皮膚又は毛髪を保護することを目的として化粧品に配合されるものをいう。)は、別表第4に掲げる物でなければならない。 化粧品に配合されるタール色素については、医薬品等に使用することができるタール色素を定める省令(昭和41年厚生省令第30号)第3条の規定を準用する。ただし、赤色219号及び黄色204号については、毛髪及び爪のみに使用される化粧品に限り、配合することができる。"
+    ]
+  },
+  {
+    "id": "jp-std-1-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dichloromethane",
+    "aliases": [
+      "Methylene chloride",
+      "化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6-アセトキシ-2,4-ジメチル-m-ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン",
+      "化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6―アセトキシ―2,4―ジメチル―m―ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/5",
+    "text": "Methylene chloride must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #5; Japanese: 化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6―アセトキシ―2,4―ジメチル―m―ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6―アセトキシ―2,4―ジメチル―m―ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン"
+    ]
+  },
+  {
+    "id": "jp-std-1-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bismuth compounds other than bismuth oxychloride",
+    "aliases": [
+      "オキシ塩化ビスマス以外のビスマス化合物"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/6",
+    "text": "Bismuth compounds other than bismuth oxychloride must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #6; Japanese: オキシ塩化ビスマス以外のビスマス化合物).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "オキシ塩化ビスマス以外のビスマス化合物"
+    ],
+    "namePatterns": [
+      "^bismuth\\b(?!.*oxychloride)"
+    ]
+  },
+  {
+    "id": "jp-std-1-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hydrogen peroxide",
+    "aliases": [
+      "過酸化水素"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/7",
+    "text": "Hydrogen peroxide must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #7; Japanese: 過酸化水素).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "過酸化水素"
+    ]
+  },
+  {
+    "id": "jp-std-1-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cadmium compounds",
+    "aliases": [
+      "カドミウム化合物"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/8",
+    "text": "Cadmium compounds must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #8; Japanese: カドミウム化合物).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "カドミウム化合物"
+    ],
+    "namePatterns": [
+      "^cadmium\\b"
+    ]
+  },
+  {
+    "id": "jp-std-1-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium perborate",
+    "aliases": [
+      "過ホウ酸ナトリウム"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/9",
+    "text": "Sodium perborate must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #9; Japanese: 過ホウ酸ナトリウム).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "過ホウ酸ナトリウム"
+    ]
+  },
+  {
+    "id": "jp-std-1-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chloroform",
+    "aliases": [
+      "クロロホルム"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/10",
+    "text": "Chloroform must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #10; Japanese: クロロホルム).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クロロホルム"
+    ]
+  },
+  {
+    "id": "jp-std-1-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Pregnenolone Acetate",
+    "aliases": [
+      "Progrenolone acetate",
+      "酢酸プログレノロン"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/11",
+    "text": "Progrenolone acetate must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #11; Japanese: 酢酸プログレノロン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "酢酸プログレノロン"
+    ]
+  },
+  {
+    "id": "jp-std-1-12",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dichlorophen",
+    "aliases": [
+      "Dichlorophene",
+      "ジクロロフェン"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/12",
+    "text": "Dichlorophene must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #12; Japanese: ジクロロフェン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジクロロフェン"
+    ]
+  },
+  {
+    "id": "jp-std-1-13",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Mercury and its compounds",
+    "aliases": [
+      "Mercury",
+      "Phenylmercuric Acetate",
+      "Phenylmercuric Borate",
+      "Phenylmercuric Nitrate",
+      "Thimerosal",
+      "水銀及びその化合物"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/13",
+    "text": "Mercury and its compounds must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #13; Japanese: 水銀及びその化合物).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "水銀及びその化合物"
+    ],
+    "namePatterns": [
+      "^mercur(y|ic|ous)\\b",
+      "^水銀"
+    ]
+  },
+  {
+    "id": "jp-std-1-14",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Strontium compounds",
+    "aliases": [
+      "ストロンチウム化合物"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/14",
+    "text": "Strontium compounds must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #14; Japanese: ストロンチウム化合物).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ストロンチウム化合物"
+    ],
+    "namePatterns": [
+      "^strontium\\b"
+    ]
+  },
+  {
+    "id": "jp-std-1-15",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sulfamide and its derivatives",
+    "aliases": [
+      "スルファミド及びその誘導体"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/15",
+    "text": "Sulfamide and its derivatives must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #15; Japanese: スルファミド及びその誘導体).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "スルファミド及びその誘導体"
+    ]
+  },
+  {
+    "id": "jp-std-1-16",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Selenium compounds",
+    "aliases": [
+      "Selenium Sulfide",
+      "セレン化合物"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/16",
+    "text": "Selenium compounds must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #16; Japanese: セレン化合物).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "セレン化合物"
+    ],
+    "namePatterns": [
+      "^selenium\\b"
+    ]
+  },
+  {
+    "id": "jp-std-1-17",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Nitrofuran type compounds",
+    "aliases": [
+      "Furazolidone",
+      "Nitrofurantoin",
+      "Nitrofurazone",
+      "ニトロフラン系化合物"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/17",
+    "text": "Nitrofuran type compounds must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #17; Japanese: ニトロフラン系化合物).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ニトロフラン系化合物"
+    ]
+  },
+  {
+    "id": "jp-std-1-18",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Monobenzone",
+    "aliases": [
+      "Hydroquinone Monobenzyl Ether",
+      "Hydroquinone monobenzylether",
+      "ハイドロキノンモノベンジルエーテル"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/18",
+    "text": "Hydroquinone monobenzylether must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #18; Japanese: ハイドロキノンモノベンジルエーテル).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ハイドロキノンモノベンジルエーテル"
+    ]
+  },
+  {
+    "id": "jp-std-1-19",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Halogenated salicylanilide",
+    "aliases": [
+      "3,3',4',5-Tetrachlorosalicylanilide",
+      "Dibromsalan",
+      "Metabromsalan",
+      "Tribromsalan",
+      "ハロゲン化サリチルアニリド"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/19",
+    "text": "Halogenated salicylanilide must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #19; Japanese: ハロゲン化サリチルアニリド).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ハロゲン化サリチルアニリド"
+    ]
+  },
+  {
+    "id": "jp-std-1-20",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Vitamin L1 and Vitamin L2",
+    "aliases": [
+      "Vitamin L1",
+      "Vitamin L2",
+      "ビタミンL1及びL2"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/20",
+    "text": "Vitamin L1 and Vitamin L2 must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #20; Japanese: ビタミンL1及びL2).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ビタミンL1及びL2"
+    ]
+  },
+  {
+    "id": "jp-std-1-21",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bithionol",
+    "aliases": [
+      "ビチオノール"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/21",
+    "text": "Bithionol must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #21; Japanese: ビチオノール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ビチオノール"
+    ]
+  },
+  {
+    "id": "jp-std-1-22",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Pilocarpine",
+    "aliases": [
+      "Pilocalpine",
+      "ピロカルピン"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/22",
+    "text": "Pilocalpine must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #22; Japanese: ピロカルピン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ピロカルピン"
+    ],
+    "namePatterns": [
+      "^pilocarpine\\b"
+    ]
+  },
+  {
+    "id": "jp-std-1-23",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Pyrogallol",
+    "aliases": [
+      "ピロガロール"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/23",
+    "text": "Pyrogallol must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #23; Japanese: ピロガロール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ピロガロール"
+    ]
+  },
+  {
+    "id": "jp-std-1-24",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Inorganic fluorine compounds",
+    "aliases": [
+      "Ammonium Fluoride",
+      "Potassium Fluoride",
+      "Sodium Fluoride",
+      "Sodium Monofluorophosphate",
+      "Stannous Fluoride",
+      "フッ素化合物のうち無機化合物"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/24",
+    "text": "Inorganic fluorine compounds must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #24; Japanese: フッ素化合物のうち無機化合物).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "フッ素化合物のうち無機化合物"
+    ]
+  },
+  {
+    "id": "jp-std-1-25",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Pregnanediol",
+    "aliases": [
+      "プレグナンジオール"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/25",
+    "text": "Pregnanediol must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #25; Japanese: プレグナンジオール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "プレグナンジオール"
+    ]
+  },
+  {
+    "id": "jp-std-1-26",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Local anesthetics such as procaine",
+    "aliases": [
+      "Benzocaine",
+      "Dibucaine",
+      "Lidocaine",
+      "Lidocaine HCl",
+      "Procaine",
+      "Procaine HCl",
+      "Tetracaine",
+      "プロカイン等の局所麻酔剤"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/26",
+    "text": "Local anesthetics such as procaine must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #26; Japanese: プロカイン等の局所麻酔剤).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "プロカイン等の局所麻酔剤"
+    ]
+  },
+  {
+    "id": "jp-std-1-27",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hexachlorophene",
+    "aliases": [
+      "Hexachlorophen",
+      "ヘキサクロロフェン"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/27",
+    "text": "Hexachlorophen must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #27; Japanese: ヘキサクロロフェン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ヘキサクロロフェン"
+    ]
+  },
+  {
+    "id": "jp-std-1-28",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Boric acid",
+    "aliases": [
+      "ホウ酸"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/28",
+    "text": "Boric acid must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #28; Japanese: ホウ酸).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ホウ酸"
+    ]
+  },
+  {
+    "id": "jp-std-1-29",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Formaldehyde",
+    "aliases": [
+      "Formalin",
+      "ホルマリン",
+      "ホルムアルデヒド"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/29",
+    "text": "Formalin must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #29; Japanese: ホルマリン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ホルマリン"
+    ]
+  },
+  {
+    "id": "jp-std-1-30",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methanol",
+    "aliases": [
+      "Methyl alcohol",
+      "メタノール",
+      "メチルアルコール"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 1/30",
+    "text": "Methyl alcohol must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #30; Japanese: メチルアルコール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "メチルアルコール"
+    ]
+  },
+  {
+    "id": "jp-std-2-1-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Aluminum chlorhydroxy allantoinate",
+    "aliases": [
+      "Alcloxa",
+      "アラントインクロルヒドロキシアルミニウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-1: Aluminum chlorhydroxy allantoinate",
+    "text": "Aluminum chlorhydroxy allantoinate is limited to 1 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 2-1; Japanese: アラントインクロルヒドロキシアルミニウム).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "アラントインクロルヒドロキシアルミニウム"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-1-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cantharides tincture, ginger tincture or capsicum tincture",
+    "aliases": [
+      "Cantharides Tincture",
+      "Capsicum Tincture",
+      "Ginger Tincture",
+      "カンタリスチンキ、ショウキョウチンキ又はトウガラシチンキ"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-1: Cantharides tincture, ginger tincture or capsicum tincture",
+    "text": "Cantharides tincture, ginger tincture or capsicum tincture is limited to 1 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 2-1; Japanese: カンタリスチンキ、ショウキョウチンキ又はトウガラシチンキ).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "カンタリスチンキ、ショウキョウチンキ又はトウガラシチンキ"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-1-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenyl salicylate",
+    "aliases": [
+      "サリチル酸フェニル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-1: Phenyl salicylate",
+    "text": "Phenyl salicylate is limited to 1 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 2-1; Japanese: サリチル酸フェニル).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "サリチル酸フェニル"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-1-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Polyoxyethylene laurylether (8-10E.O.)",
+    "aliases": [
+      "Laureth-10",
+      "Laureth-8",
+      "Laureth-9",
+      "ポリオキシエチレンラウリルエーテル(8~10E.O.)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-1: Polyoxyethylene laurylether (8-10E.O.)",
+    "text": "Polyoxyethylene laurylether (8-10E.O.) is limited to 2 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 2-1; Japanese: ポリオキシエチレンラウリルエーテル(8~10E.O.)).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ポリオキシエチレンラウリルエーテル(8~10E.O.)"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzoic acid",
+    "aliases": [
+      "安息香酸"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Benzoic acid",
+    "text": "Benzoic acid is limited to 0.2 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: 安息香酸).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "安息香酸"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzoate",
+    "aliases": [
+      "Ammonium Benzoate",
+      "Calcium Benzoate",
+      "Magnesium Benzoate",
+      "Potassium Benzoate",
+      "Sodium Benzoate",
+      "安息香酸塩類"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Benzoate",
+    "text": "Benzoate is limited to 1 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: 安息香酸塩類).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "安息香酸塩類"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Alkyldiaminoethylglycine hydrochloride",
+    "aliases": [
+      "塩酸アルキルジアミノエチルグリシン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Alkyldiaminoethylglycine hydrochloride",
+    "text": "Alkyldiaminoethylglycine hydrochloride is limited to 0.2 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: 塩酸アルキルジアミノエチルグリシン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "塩酸アルキルジアミノエチルグリシン"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Photosensitizing dyes",
+    "aliases": [
+      "Quaternium-45",
+      "Quaternium-51",
+      "Quaternium-73",
+      "感光素"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Photosensitizing dyes",
+    "text": "Photosensitizing dyes is limited to 0.002 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: 感光素).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "感光素"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.002
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorcresol",
+    "aliases": [
+      "Chlorocresol",
+      "p-Chloro-m-Cresol",
+      "クロルクレゾール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Chlorcresol",
+    "text": "Chlorcresol is limited to 0.5 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: クロルクレゾール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クロルクレゾール"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorobutanol",
+    "aliases": [
+      "クロロブタノール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Chlorobutanol",
+    "text": "Chlorobutanol is limited to 0.1 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: クロロブタノール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クロロブタノール"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Salicylic acid",
+    "aliases": [
+      "サリチル酸"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Salicylic acid",
+    "text": "Salicylic acid is limited to 0.2 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: サリチル酸).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "サリチル酸"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Salicylate",
+    "aliases": [
+      "Calcium Salicylate",
+      "Magnesium Salicylate",
+      "MEA-Salicylate",
+      "Potassium Salicylate",
+      "Sodium Salicylate",
+      "TEA-Salicylate",
+      "サリチル酸塩類"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Salicylate",
+    "text": "Salicylate is limited to 1 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: サリチル酸塩類).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "サリチル酸塩類"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sorbic acid and sorbate",
+    "aliases": [
+      "Calcium Sorbate",
+      "Potassium Sorbate",
+      "Sodium Sorbate",
+      "Sorbic Acid",
+      "ソルビン酸及びその塩類"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Sorbic acid and sorbate",
+    "text": "Sorbic acid and sorbate is limited to 0.5 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: ソルビン酸及びその塩類).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ソルビン酸及びその塩類"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dehydroacetic acid and dehydroacetate",
+    "aliases": [
+      "Dehydroacetic Acid",
+      "Sodium Dehydroacetate",
+      "デヒドロ酢酸及びその塩類"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Dehydroacetic acid and dehydroacetate",
+    "text": "Dehydroacetic acid and dehydroacetate is limited to 0.5 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: デヒドロ酢酸及びその塩類).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "デヒドロ酢酸及びその塩類"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Trichlorohydroxydiphenylether (Triclosan)",
+    "aliases": [
+      "Triclosan",
+      "トリクロロヒドロキシジフェニルエーテル(別名トリクロサン)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Trichlorohydroxydiphenylether (Triclosan)",
+    "text": "Trichlorohydroxydiphenylether (Triclosan) is limited to 0.1 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: トリクロロヒドロキシジフェニルエーテル(別名トリクロサン)).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "トリクロロヒドロキシジフェニルエーテル(別名トリクロサン)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-12",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "p-Oxybenzoic acid esters and their sodium salts",
+    "aliases": [
+      "Benzylparaben",
+      "Butylparaben",
+      "Ethylparaben",
+      "Isobutylparaben",
+      "Isopropylparaben",
+      "Methylparaben",
+      "Propylparaben",
+      "Sodium Butylparaben",
+      "Sodium Ethylparaben",
+      "Sodium Isobutylparaben",
+      "Sodium Methylparaben",
+      "Sodium Propylparaben",
+      "パラオキシ安息香酸エステル及びそのナトリウム塩"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: p-Oxybenzoic acid esters and their sodium salts",
+    "text": "p-Oxybenzoic acid esters and their sodium salts is limited to 1 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: パラオキシ安息香酸エステル及びそのナトリウム塩).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラオキシ安息香酸エステル及びそのナトリウム塩"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-13",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenoxyethanol",
+    "aliases": [
+      "フェノキシエタノール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Phenoxyethanol",
+    "text": "Phenoxyethanol is limited to 1 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: フェノキシエタノール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "フェノキシエタノール"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-14",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenol",
+    "aliases": [
+      "フェノール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Phenol",
+    "text": "Phenol is limited to 0.1 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: フェノール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "フェノール"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-15",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium lauryldiaminoethylglycine",
+    "aliases": [
+      "Sodium Lauryldiaminoethylglycinate",
+      "ラウリルジアミノエチルグリシンナトリウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Sodium lauryldiaminoethylglycine",
+    "text": "Sodium lauryldiaminoethylglycine is limited to 0.03 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: ラウリルジアミノエチルグリシンナトリウム).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ラウリルジアミノエチルグリシンナトリウム"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.03
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-1-16",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Resorcin",
+    "aliases": [
+      "Resorcinol",
+      "レゾルシン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-1: Resorcin",
+    "text": "Resorcin is limited to 0.1 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 3-1; Japanese: レゾルシン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "レゾルシン"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-1-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Homomenthyl salicylate",
+    "aliases": [
+      "Homosalate",
+      "サリチル酸ホモメンチル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-1: Homomenthyl salicylate",
+    "text": "Homomenthyl salicylate is limited to 10 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 4-1; Japanese: サリチル酸ホモメンチル).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "サリチル酸ホモメンチル"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-1-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-Cyano-3,3-diphenyl prop-2-enoic acid 2-ethylhexyl ester (octocrylene)",
+    "aliases": [
+      "2-シアノ-3,3-ジフェニルプロパ-2-エン酸2-エチルヘキシルエステル(別名オクトクリレン)",
+      "2―シアノ―3,3―ジフェニルプロパ―2―エン酸2―エチルヘキシルエステル(別名オクトクリレン)",
+      "Octocrylene"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-1: 2-Cyano-3,3-diphenyl prop-2-enoic acid 2-ethylhexyl ester (octocrylene)",
+    "text": "2-Cyano-3,3-diphenyl prop-2-enoic acid 2-ethylhexyl ester (octocrylene) is limited to 10 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 4-1; Japanese: 2―シアノ―3,3―ジフェニルプロパ―2―エン酸2―エチルヘキシルエステル(別名オクトクリレン)).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2―シアノ―3,3―ジフェニルプロパ―2―エン酸2―エチルヘキシルエステル(別名オクトクリレン)"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-1-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Glyceryl mono-2-ethylhexanoate di-p-methoxycinnamate",
+    "aliases": [
+      "Glyceryl Ethylhexanoate Dimethoxycinnamate",
+      "ジパラメトキシケイ皮酸モノ-2-エチルヘキサン酸グリセリル",
+      "ジパラメトキシケイ皮酸モノ―2―エチルヘキサン酸グリセリル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-1: Glyceryl mono-2-ethylhexanoate di-p-methoxycinnamate",
+    "text": "Glyceryl mono-2-ethylhexanoate di-p-methoxycinnamate is limited to 10 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 4-1; Japanese: ジパラメトキシケイ皮酸モノ―2―エチルヘキサン酸グリセリル).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジパラメトキシケイ皮酸モノ―2―エチルヘキサン酸グリセリル"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-1-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Tris-Biphenyl Triazine",
+    "aliases": [
+      "トリスビフェニルトリアジン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-1: Tris-Biphenyl Triazine",
+    "text": "Tris-Biphenyl Triazine is limited to 10 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 4-1; Japanese: トリスビフェニルトリアジン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "トリスビフェニルトリアジン"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-1-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "p-Aminobenzoic acid and its esters",
+    "aliases": [
+      "Ethyl PABA",
+      "Glyceryl PABA",
+      "PABA",
+      "パラアミノ安息香酸及びそのエステル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-1: p-Aminobenzoic acid and its esters",
+    "text": "p-Aminobenzoic acid and its esters is limited to 4 g per 100 g as total in all cosmetics in Japan (Standards for Cosmetics, Appendix 4-1; Japanese: パラアミノ安息香酸及びそのエステル).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラアミノ安息香酸及びそのエステル"
+    ],
+    "limits": [
+      {
+        "maxPct": 4.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-1-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "4-tert-Butyl-4’-methoxy dibenzoylmethane",
+    "aliases": [
+      "4-tert-ブチル-4’-メトキシジベンゾイルメタン",
+      "4―tert―ブチル―4’―メトキシジベンゾイルメタン",
+      "Avobenzone",
+      "Butyl Methoxydibenzoylmethane"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-1: 4-tert-Butyl-4’-methoxy dibenzoylmethane",
+    "text": "4-tert-Butyl-4’-methoxy dibenzoylmethane is limited to 10 g per 100 g in all cosmetics in Japan (Standards for Cosmetics, Appendix 4-1; Japanese: 4―tert―ブチル―4’―メトキシジベンゾイルメタン).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4―tert―ブチル―4’―メトキシジベンゾイルメタン"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-3-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Jujube Extract",
+    "aliases": [
+      "Zizyphus Jujuba Fruit Extract",
+      "タイソウエキス"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-3: Jujube Extract",
+    "text": "Jujube Extract (Japanese: タイソウエキス) is limited by product type in Japan (Standards for Cosmetics, Appendix 2-3): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): no limit; products that may touch mucosa: 5 g/100 g. Means extract of Japanese Pharmacopoeia jujube with 30% ethanol.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "タイソウエキス"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 100.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-3-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Thioctic acid",
+    "aliases": [
+      "チオクト酸"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-3: Thioctic acid",
+    "text": "Thioctic acid (Japanese: チオクト酸) is limited by product type in Japan (Standards for Cosmetics, Appendix 2-3): rinse-off (not on mucosa): 0.01 g/100 g; leave-on (not on mucosa): 0.01 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "チオクト酸"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.01
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.01
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-2-3-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ubidecarenone",
+    "aliases": [
+      "Coenzyme Q10",
+      "Ubiquinone",
+      "ユビデカレノン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-3: Ubidecarenone",
+    "text": "Ubidecarenone (Japanese: ユビデカレノン) is limited by product type in Japan (Standards for Cosmetics, Appendix 2-3): rinse-off (not on mucosa): 0.03 g/100 g; leave-on (not on mucosa): 0.03 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ユビデカレノン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.03
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.03
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zinc, ammonia and silver substituted zeolite",
+    "aliases": [
+      "亜鉛・アンモニア・銀複合置換型ゼオライト"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Zinc, ammonia and silver substituted zeolite",
+    "text": "Zinc, ammonia and silver substituted zeolite (Japanese: 亜鉛・アンモニア・銀複合置換型ゼオライト) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 1 g/100 g; leave-on (not on mucosa): 1 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "亜鉛・アンモニア・銀複合置換型ゼオライト"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 1.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 1.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Pantothenyl ethylether benzoate",
+    "aliases": [
+      "安息香酸パントテニルエチルエーテル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Pantothenyl ethylether benzoate",
+    "text": "Pantothenyl ethylether benzoate (Japanese: 安息香酸パントテニルエチルエーテル) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.3 g/100 g; products that may touch mucosa: 0.3 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "安息香酸パントテニルエチルエーテル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Isopropylmethylphenol",
+    "aliases": [
+      "o-Cymen-5-ol",
+      "イソプロピルメチルフェノール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Isopropylmethylphenol",
+    "text": "Isopropylmethylphenol (Japanese: イソプロピルメチルフェノール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.1 g/100 g; products that may touch mucosa: 0.1 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "イソプロピルメチルフェノール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cetylpyridinium chloride",
+    "aliases": [
+      "塩化セチルピリジニウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Cetylpyridinium chloride",
+    "text": "Cetylpyridinium chloride (Japanese: 塩化セチルピリジニウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 5 g/100 g; leave-on (not on mucosa): 1 g/100 g; products that may touch mucosa: 0.01 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "塩化セチルピリジニウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 5.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 1.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.01
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.01
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.01
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzalkonium chloride",
+    "aliases": [
+      "塩化ベンザルコニウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Benzalkonium chloride",
+    "text": "Benzalkonium chloride (Japanese: 塩化ベンザルコニウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.05 g/100 g; products that may touch mucosa: 0.05 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "塩化ベンザルコニウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.05
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzethonium chloride",
+    "aliases": [
+      "塩化ベンゼトニウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Benzethonium chloride",
+    "text": "Benzethonium chloride (Japanese: 塩化ベンゼトニウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.5 g/100 g; leave-on (not on mucosa): 0.2 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "塩化ベンゼトニウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.5
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.2
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorhexidine hydrochloride",
+    "aliases": [
+      "Chlorhexidine Dihydrochloride",
+      "塩酸クロルヘキシジン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Chlorhexidine hydrochloride",
+    "text": "Chlorhexidine hydrochloride (Japanese: 塩酸クロルヘキシジン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.1 g/100 g; leave-on (not on mucosa): 0.1 g/100 g; products that may touch mucosa: 0.001 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "塩酸クロルヘキシジン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.1
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.001
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.001
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.001
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "o-Phenyl phenol",
+    "aliases": [
+      "o-Phenylphenol",
+      "オルトフェニルフェノール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: o-Phenyl phenol",
+    "text": "o-Phenyl phenol (Japanese: オルトフェニルフェノール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.3 g/100 g; products that may touch mucosa: 0.3 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "オルトフェニルフェノール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium o-phenylphenate",
+    "aliases": [
+      "オルトフェニルフェノールナトリウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Sodium o-phenylphenate",
+    "text": "Sodium o-phenylphenate (Japanese: オルトフェニルフェノールナトリウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.15 g/100 g; leave-on (not on mucosa): 0.15 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "オルトフェニルフェノールナトリウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.15
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.15
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Silver-Copper Zeolite",
+    "aliases": [
+      "銀-銅ゼオライト",
+      "銀―銅ゼオライト"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Silver-Copper Zeolite",
+    "text": "Silver-Copper Zeolite (Japanese: 銀―銅ゼオライト) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.5 g/100 g; leave-on (not on mucosa): 0.5 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "銀―銅ゼオライト"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.5
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.5
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorhexidine gluconate",
+    "aliases": [
+      "Chlorhexidine Digluconate",
+      "グルコン酸クロルヘキシジン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Chlorhexidine gluconate",
+    "text": "Chlorhexidine gluconate (Japanese: グルコン酸クロルヘキシジン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.05 g/100 g; products that may touch mucosa: 0.05 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "グルコン酸クロルヘキシジン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.05
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-12",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cresol",
+    "aliases": [
+      "クレゾール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Cresol",
+    "text": "Cresol (Japanese: クレゾール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.01 g/100 g; leave-on (not on mucosa): 0.01 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クレゾール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.01
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.01
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-13",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chloramine T",
+    "aliases": [
+      "クロラミンT"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Chloramine T",
+    "text": "Chloramine T (Japanese: クロラミンT) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.3 g/100 g; leave-on (not on mucosa): 0.1 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クロラミンT"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.3
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.1
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-14",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorxylenol",
+    "aliases": [
+      "Chloroxylenol",
+      "クロルキシレノール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Chlorxylenol",
+    "text": "Chlorxylenol (Japanese: クロルキシレノール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.3 g/100 g; leave-on (not on mucosa): 0.2 g/100 g; products that may touch mucosa: 0.2 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クロルキシレノール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.3
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.2
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.2
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.2
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-15",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorphenesin",
+    "aliases": [
+      "クロルフェネシン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Chlorphenesin",
+    "text": "Chlorphenesin (Japanese: クロルフェネシン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.3 g/100 g; leave-on (not on mucosa): 0.3 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クロルフェネシン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.3
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.3
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-16",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorhexidine",
+    "aliases": [
+      "クロルヘキシジン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Chlorhexidine",
+    "text": "Chlorhexidine (Japanese: クロルヘキシジン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.1 g/100 g; leave-on (not on mucosa): 0.05 g/100 g; products that may touch mucosa: 0.05 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "クロルヘキシジン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.1
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.05
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-17",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "1,3-Dimethylol-5, 5-dimethylhydantoin",
+    "aliases": [
+      "1,3-ジメチロール-5,5-ジメチルヒダントイン",
+      "1,3―ジメチロール―5,5―ジメチルヒダントイン",
+      "DMDM Hydantoin"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: 1,3-Dimethylol-5, 5-dimethylhydantoin",
+    "text": "1,3-Dimethylol-5, 5-dimethylhydantoin (Japanese: 1,3―ジメチロール―5,5―ジメチルヒダントイン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.3 g/100 g; leave-on (not on mucosa): prohibited; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1,3―ジメチロール―5,5―ジメチルヒダントイン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.3
+      }
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-18",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Alkylisoquinolinium bromide",
+    "aliases": [
+      "Laurylisoquinolinium Bromide",
+      "臭化アルキルイソキノリニウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Alkylisoquinolinium bromide",
+    "text": "Alkylisoquinolinium bromide (Japanese: 臭化アルキルイソキノリニウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.05 g/100 g; products that may touch mucosa: 0.05 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "臭化アルキルイソキノリニウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.05
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-19",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Thianthol",
+    "aliases": [
+      "チアントール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Thianthol",
+    "text": "Thianthol (Japanese: チアントール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.8 g/100 g; leave-on (not on mucosa): 0.8 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "チアントール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.8
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.8
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-20",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Thymol",
+    "aliases": [
+      "チモール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Thymol",
+    "text": "Thymol (Japanese: チモール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.05 g/100 g; leave-on (not on mucosa): 0.05 g/100 g; products that may touch mucosa: no limit. On mucosa: oral-cavity products only.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "チモール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.05
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.05
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-21",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Trichlorocarbanilide",
+    "aliases": [
+      "Triclocarban",
+      "トリクロロカルバニリド"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Trichlorocarbanilide",
+    "text": "Trichlorocarbanilide (Japanese: トリクロロカルバニリド) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.3 g/100 g; products that may touch mucosa: 0.3 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "トリクロロカルバニリド"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-22",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "p-Chlorphenol",
+    "aliases": [
+      "p-Chlorophenol",
+      "パラクロルフェノール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: p-Chlorphenol",
+    "text": "p-Chlorphenol (Japanese: パラクロルフェノール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.25 g/100 g; leave-on (not on mucosa): 0.25 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラクロルフェノール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.25
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.25
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-23",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Halocarban",
+    "aliases": [
+      "Cloflucarban",
+      "ハロカルバン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Halocarban",
+    "text": "Halocarban (Japanese: ハロカルバン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.3 g/100 g; products that may touch mucosa: 0.3 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ハロカルバン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.3
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-24",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hinokitiol",
+    "aliases": [
+      "ヒノキチオール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Hinokitiol",
+    "text": "Hinokitiol (Japanese: ヒノキチオール) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 0.1 g/100 g; products that may touch mucosa: 0.05 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ヒノキチオール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.05
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-25",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zinc pyrithione",
+    "aliases": [
+      "ピリチオン亜鉛"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Zinc pyrithione",
+    "text": "Zinc pyrithione (Japanese: ピリチオン亜鉛) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.1 g/100 g; leave-on (not on mucosa): 0.01 g/100 g; products that may touch mucosa: 0.01 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ピリチオン亜鉛"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.1
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.01
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.01
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.01
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.01
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-26",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Piroctone olamine",
+    "aliases": [
+      "ピロクトンオラミン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Piroctone olamine",
+    "text": "Piroctone olamine (Japanese: ピロクトンオラミン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.05 g/100 g; leave-on (not on mucosa): 0.05 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ピロクトンオラミン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.05
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.05
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-27",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Iodopropynyl butylcarbamate",
+    "aliases": [
+      "ブチルカルバミン酸ヨウ化プロピニル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Iodopropynyl butylcarbamate",
+    "text": "Iodopropynyl butylcarbamate (Japanese: ブチルカルバミン酸ヨウ化プロピニル) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.02 g/100 g; leave-on (not on mucosa): 0.02 g/100 g; products that may touch mucosa: 0.02 g/100 g. Must not be used in aerosols.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ブチルカルバミン酸ヨウ化プロピニル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.02
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.02
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.02
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.02
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.02
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-28",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Polyaminopropyl biguanide",
+    "aliases": [
+      "ポリアミノプロピルビグアナイド"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Polyaminopropyl biguanide",
+    "text": "Polyaminopropyl biguanide (Japanese: ポリアミノプロピルビグアナイド) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.1 g/100 g; leave-on (not on mucosa): 0.1 g/100 g; products that may touch mucosa: 0.1 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ポリアミノプロピルビグアナイド"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.1
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "jp-std-3-2-29",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methyl isothiazolinone",
+    "aliases": [
+      "Methylisothiazolinone",
+      "メチルイソチアゾリノン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Methyl isothiazolinone",
+    "text": "Methyl isothiazolinone (Japanese: メチルイソチアゾリノン) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.01 g/100 g; leave-on (not on mucosa): 0.01 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "メチルイソチアゾリノン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.01
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.01
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-30",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methylchloro isothiazolinone and methyl isothiazolinone solution",
+    "aliases": [
+      "Methylchloroisothiazolinone",
+      "Methylchloroisothiazolinone/Methylisothiazolinone",
+      "メチルクロロイソチアゾリノン・メチルイソチアゾリノン液"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: Methylchloro isothiazolinone and methyl isothiazolinone solution",
+    "text": "Methylchloro isothiazolinone and methyl isothiazolinone solution (Japanese: メチルクロロイソチアゾリノン・メチルイソチアゾリノン液) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.1 g/100 g; leave-on (not on mucosa): prohibited; products that may touch mucosa: prohibited. Means the aqueous solution with 1.0-1.3% MCI and 0.30-0.42% MIT.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "メチルクロロイソチアゾリノン・メチルイソチアゾリノン液"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.1
+      }
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-31",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "N,N”-Methylenebis[N’-(3-hydroxymethyl-2,5-dioxo-4-imidazolidinyl)urea]",
+    "aliases": [
+      "Imidazolidinyl Urea",
+      "N,N”-メチレンビス[N’-(3-ヒドロキシメチル-2,5-ジオキソ-4-イミダゾリジニル)ウレア]",
+      "N,N”―メチレンビス[N’―(3―ヒドロキシメチル―2,5―ジオキソ―4―イミダゾリジニル)ウレア]"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: N,N”-Methylenebis[N’-(3-hydroxymethyl-2,5-dioxo-4-imidazolidinyl)urea]",
+    "text": "N,N”-Methylenebis[N’-(3-hydroxymethyl-2,5-dioxo-4-imidazolidinyl)urea] (Japanese: N,N”―メチレンビス[N’―(3―ヒドロキシメチル―2,5―ジオキソ―4―イミダゾリジニル)ウレア]) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.3 g/100 g; leave-on (not on mucosa): prohibited; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "N,N”―メチレンビス[N’―(3―ヒドロキシメチル―2,5―ジオキソ―4―イミダゾリジニル)ウレア]"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.3
+      }
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-3-2-32",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "p-Dimethylaminostyryl heptyl methyl thiazolium iodide",
+    "aliases": [
+      "ヨウ化パラジメチルアミノスチリルヘプチルメチルチアゾリウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 3-2: p-Dimethylaminostyryl heptyl methyl thiazolium iodide",
+    "text": "p-Dimethylaminostyryl heptyl methyl thiazolium iodide (Japanese: ヨウ化パラジメチルアミノスチリルヘプチルメチルチアゾリウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 3-2): rinse-off (not on mucosa): 0.0015 g/100 g; leave-on (not on mucosa): 0.0015 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ヨウ化パラジメチルアミノスチリルヘプチルメチルチアゾリウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.0015
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.0015
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "4- (2-β-glucopyranosiloxy) propoxy-2-hydroxybenzophenone",
+    "aliases": [
+      "4-(2-β-グルコピラノシロキシ)プロポキシ-2-ヒドロキシベンゾフェノン",
+      "4―(2―β―グルコピラノシロキシ)プロポキシ―2―ヒドロキシベンゾフェノン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 4- (2-β-glucopyranosiloxy) propoxy-2-hydroxybenzophenone",
+    "text": "4- (2-β-glucopyranosiloxy) propoxy-2-hydroxybenzophenone (Japanese: 4―(2―β―グルコピラノシロキシ)プロポキシ―2―ヒドロキシベンゾフェノン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 5 g/100 g; leave-on (not on mucosa): 5 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4―(2―β―グルコピラノシロキシ)プロポキシ―2―ヒドロキシベンゾフェノン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 5.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 5.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Octyl salicylate",
+    "aliases": [
+      "Ethylhexyl Salicylate",
+      "Octisalate",
+      "サリチル酸オクチル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Octyl salicylate",
+    "text": "Octyl salicylate (Japanese: サリチル酸オクチル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: 5 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "サリチル酸オクチル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methyl-2, 5-diisopropylcinnamate",
+    "aliases": [
+      "2,5-ジイソプロピルケイ皮酸メチル",
+      "2,5―ジイソプロピルケイ皮酸メチル",
+      "Methyl Diisopropyl Cinnamate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Methyl-2, 5-diisopropylcinnamate",
+    "text": "Methyl-2, 5-diisopropylcinnamate (Japanese: 2,5―ジイソプロピルケイ皮酸メチル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,5―ジイソプロピルケイ皮酸メチル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester",
+    "aliases": [
+      "2-[4-(ジエチルアミノ)-2-ヒドロキシベンゾイル]安息香酸ヘキシルエステル",
+      "2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル",
+      "Diethylamino Hydroxybenzoyl Hexyl Benzoate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester",
+    "text": "2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester (Japanese: 2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cinoxate",
+    "aliases": [
+      "シノキサート"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Cinoxate",
+    "text": "Cinoxate (Japanese: シノキサート) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 5 g/100 g; products that may touch mucosa: 5 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "シノキサート"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dihydroxydimethoxybenzophenone",
+    "aliases": [
+      "Benzophenone-6",
+      "ジヒドロキシジメトキシベンゾフェノン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Dihydroxydimethoxybenzophenone",
+    "text": "Dihydroxydimethoxybenzophenone (Japanese: ジヒドロキシジメトキシベンゾフェノン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジヒドロキシジメトキシベンゾフェノン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium dihydroxydimethoxybenzophenone disulfonate",
+    "aliases": [
+      "Benzophenone-9",
+      "ジヒドロキシジメトキシベンゾフェノンジスルホン酸ナトリウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Sodium dihydroxydimethoxybenzophenone disulfonate",
+    "text": "Sodium dihydroxydimethoxybenzophenone disulfonate (Japanese: ジヒドロキシジメトキシベンゾフェノンジスルホン酸ナトリウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジヒドロキシジメトキシベンゾフェノンジスルホン酸ナトリウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dihydroxybenzophenone",
+    "aliases": [
+      "Benzophenone-1",
+      "ジヒドロキシベンゾフェノン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Dihydroxybenzophenone",
+    "text": "Dihydroxybenzophenone (Japanese: ジヒドロキシベンゾフェノン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジヒドロキシベンゾフェノン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dimethicodiethyl-benzal malonate",
+    "aliases": [
+      "Polysilicone-15",
+      "ジメチコジエチルベンザルマロネート"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Dimethicodiethyl-benzal malonate",
+    "text": "Dimethicodiethyl-benzal malonate (Japanese: ジメチコジエチルベンザルマロネート) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: 10 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジメチコジエチルベンザルマロネート"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "1- (3, 4-dimethoxyphenyl)-4, 4-dimethyl-1, 3-pentanedione",
+    "aliases": [
+      "1-(3,4-ジメトキシフェニル)-4,4-ジメチル-1,3-ペンタンジオン",
+      "1―(3,4―ジメトキシフェニル)―4,4―ジメチル―1,3―ペンタンジオン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 1- (3, 4-dimethoxyphenyl)-4, 4-dimethyl-1, 3-pentanedione",
+    "text": "1- (3, 4-dimethoxyphenyl)-4, 4-dimethyl-1, 3-pentanedione (Japanese: 1―(3,4―ジメトキシフェニル)―4,4―ジメチル―1,3―ペンタンジオン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 7 g/100 g; leave-on (not on mucosa): 7 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1―(3,4―ジメトキシフェニル)―4,4―ジメチル―1,3―ペンタンジオン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 7.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 7.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dimethoxybenzylidenedioxo-imidazolidine 2-ethylhexyl propionate",
+    "aliases": [
+      "Ethylhexyl Dimethoxybenzylidene Dioxoimidazolidine Propionate",
+      "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2-エチルヘキシル",
+      "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2―エチルヘキシル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Dimethoxybenzylidenedioxo-imidazolidine 2-ethylhexyl propionate",
+    "text": "Dimethoxybenzylidenedioxo-imidazolidine 2-ethylhexyl propionate (Japanese: ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2―エチルヘキシル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 3 g/100 g; leave-on (not on mucosa): 3 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2―エチルヘキシル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 3.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 3.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-12",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Tetrahydroxybenzophenone",
+    "aliases": [
+      "Benzophenone-2",
+      "テトラヒドロキシベンゾフェノン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Tetrahydroxybenzophenone",
+    "text": "Tetrahydroxybenzophenone (Japanese: テトラヒドロキシベンゾフェノン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: 0.05 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "テトラヒドロキシベンゾフェノン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.05
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.05
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-13",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Terephthalylidene dicamphor sulfonic acid",
+    "aliases": [
+      "テレフタリリデンジカンフルスルホン酸"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Terephthalylidene dicamphor sulfonic acid",
+    "text": "Terephthalylidene dicamphor sulfonic acid (Japanese: テレフタリリデンジカンフルスルホン酸) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "テレフタリリデンジカンフルスルホン酸"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-14",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine",
+    "aliases": [
+      "2,4,6-トリス[4-(2-エチルヘキシルオキシカルボニル)アニリノ]-1,3,5-トリアジン",
+      "2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン",
+      "Ethylhexyl Triazone"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine",
+    "text": "2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine (Japanese: 2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 5 g/100 g; leave-on (not on mucosa): 5 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 5.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 5.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-15",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methylbis(trimethylsiloxy)silyl isopentyl trimethoxycinnamonate",
+    "aliases": [
+      "トリメトキシケイ皮酸メチルビス(トリメチルシロキシ)シリルイソペンチル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Methylbis(trimethylsiloxy)silyl isopentyl trimethoxycinnamonate",
+    "text": "Methylbis(trimethylsiloxy)silyl isopentyl trimethoxycinnamonate (Japanese: トリメトキシケイ皮酸メチルビス(トリメチルシロキシ)シリルイソペンチル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 7.5 g/100 g; leave-on (not on mucosa): 7.5 g/100 g; products that may touch mucosa: 2.5 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "トリメトキシケイ皮酸メチルビス(トリメチルシロキシ)シリルイソペンチル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 7.5
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 7.5
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 2.5
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 2.5
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 2.5
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-16",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Drometrizole trisiloxane",
+    "aliases": [
+      "ドロメトリゾールトリシロキサン"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Drometrizole trisiloxane",
+    "text": "Drometrizole trisiloxane (Japanese: ドロメトリゾールトリシロキサン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 15 g/100 g; leave-on (not on mucosa): 15 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ドロメトリゾールトリシロキサン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 15.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 15.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-17",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Amyl p-dimethylaminobenzoate",
+    "aliases": [
+      "Amyl Dimethyl PABA",
+      "パラジメチルアミノ安息香酸アミル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Amyl p-dimethylaminobenzoate",
+    "text": "Amyl p-dimethylaminobenzoate (Japanese: パラジメチルアミノ安息香酸アミル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラジメチルアミノ安息香酸アミル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-18",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-Ethylhexyl p-dimethylaminobenzoate",
+    "aliases": [
+      "Ethylhexyl Dimethyl PABA",
+      "Padimate O",
+      "パラジメチルアミノ安息香酸2-エチルヘキシル",
+      "パラジメチルアミノ安息香酸2―エチルヘキシル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2-Ethylhexyl p-dimethylaminobenzoate",
+    "text": "2-Ethylhexyl p-dimethylaminobenzoate (Japanese: パラジメチルアミノ安息香酸2―エチルヘキシル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: 7 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラジメチルアミノ安息香酸2―エチルヘキシル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 7.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 7.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 7.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-19",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Isopropyl p-methoxycinnamate and diisopropyl cinnamate ester mixture",
+    "aliases": [
+      "パラメトキシケイ皮酸イソプロピル・ジイソプロピルケイ皮酸エステル混合物"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Isopropyl p-methoxycinnamate and diisopropyl cinnamate ester mixture",
+    "text": "Isopropyl p-methoxycinnamate and diisopropyl cinnamate ester mixture (Japanese: パラメトキシケイ皮酸イソプロピル・ジイソプロピルケイ皮酸エステル混合物) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラメトキシケイ皮酸イソプロピル・ジイソプロピルケイ皮酸エステル混合物"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-20",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-Ethylhexyl p-methoxycinnamate",
+    "aliases": [
+      "Ethylhexyl Methoxycinnamate",
+      "Octinoxate",
+      "Octyl Methoxycinnamate",
+      "パラメトキシケイ皮酸2-エチルヘキシル",
+      "パラメトキシケイ皮酸2―エチルヘキシル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2-Ethylhexyl p-methoxycinnamate",
+    "text": "2-Ethylhexyl p-methoxycinnamate (Japanese: パラメトキシケイ皮酸2―エチルヘキシル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 20 g/100 g; leave-on (not on mucosa): 20 g/100 g; products that may touch mucosa: 8 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラメトキシケイ皮酸2―エチルヘキシル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 20.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 20.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 8.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 8.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 8.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-21",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2,4-Bis-[{4-(2-ethylhexyloxy)-2-hydroxy}-phenyl]-6-(4-methoxyphenyl)-1,3,5-triazine",
+    "aliases": [
+      "2,4-ビス-[{4-(2-エチルヘキシルオキシ)-2-ヒドロキシ}-フェニル]-6-(4-メトキシフェニル)-1,3,5-トリアジン",
+      "2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン",
+      "Bemotrizinol",
+      "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2,4-Bis-[{4-(2-ethylhexyloxy)-2-hydroxy}-phenyl]-6-(4-methoxyphenyl)-1,3,5-triazine",
+    "text": "2,4-Bis-[{4-(2-ethylhexyloxy)-2-hydroxy}-phenyl]-6-(4-methoxyphenyl)-1,3,5-triazine (Japanese: 2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 3 g/100 g; leave-on (not on mucosa): 3 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 3.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 3.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-22",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-Hydroxy-4-methoxybenzophenone",
+    "aliases": [
+      "2-ヒドロキシ-4-メトキシベンゾフェノン",
+      "2―ヒドロキシ―4―メトキシベンゾフェノン",
+      "Benzophenone-3",
+      "Oxybenzone"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2-Hydroxy-4-methoxybenzophenone",
+    "text": "2-Hydroxy-4-methoxybenzophenone (Japanese: 2―ヒドロキシ―4―メトキシベンゾフェノン) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): no limit; leave-on (not on mucosa): 5 g/100 g; products that may touch mucosa: 5 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2―ヒドロキシ―4―メトキシベンゾフェノン"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 5.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-23",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hydroxymethoxybenzophenone sulfonate and its trihydrate",
+    "aliases": [
+      "Benzophenone-4",
+      "Sulisobenzone",
+      "ヒドロキシメトキシベンゾフェノンスルホン酸及びその三水塩"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Hydroxymethoxybenzophenone sulfonate and its trihydrate",
+    "text": "Hydroxymethoxybenzophenone sulfonate and its trihydrate (Japanese: ヒドロキシメトキシベンゾフェノンスルホン酸及びその三水塩) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: 0.1 g/100 g. Calculated as total hydroxymethoxybenzophenone sulfonate.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ヒドロキシメトキシベンゾフェノンスルホン酸及びその三水塩"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 0.1
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-24",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium hydroxymethoxybenzophenone sulfonate",
+    "aliases": [
+      "Benzophenone-5",
+      "ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Sodium hydroxymethoxybenzophenone sulfonate",
+    "text": "Sodium hydroxymethoxybenzophenone sulfonate (Japanese: ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: 1 g/100 g.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      },
+      {
+        "whenCategory": "LIP_PRODUCT",
+        "maxPct": 1.0
+      },
+      {
+        "whenCategory": "EYE_PRODUCT",
+        "maxPct": 1.0
+      },
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "jp-std-4-2-25",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenylbenzimidazole sulfonic acid",
+    "aliases": [
+      "Ensulizole",
+      "フェニルベンズイミダゾールスルホン酸"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Phenylbenzimidazole sulfonic acid",
+    "text": "Phenylbenzimidazole sulfonic acid (Japanese: フェニルベンズイミダゾールスルホン酸) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 3 g/100 g; leave-on (not on mucosa): 3 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "フェニルベンズイミダゾールスルホン酸"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 3.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 3.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-26",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ferulic acid",
+    "aliases": [
+      "フェルラ酸"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: Ferulic acid",
+    "text": "Ferulic acid (Japanese: フェルラ酸) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "フェルラ酸"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-27",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol",
+    "aliases": [
+      "2,2’-メチレンビス(6-(2H-ベンゾトリアゾール-2-イル)-4-(1,1,3,3-テトラメチルブチル)フェノール)",
+      "2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール)",
+      "Bisoctrizole",
+      "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol",
+    "text": "2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol (Japanese: 2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール)) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール)"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-4-2-28",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-Methylphenyl 4-methoxycinnamate",
+    "aliases": [
+      "4-メトキシケイ皮酸 2-メチルフェニル",
+      "4―メトキシケイ皮酸 2―メチルフェニル"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 4-2: 2-Methylphenyl 4-methoxycinnamate",
+    "text": "2-Methylphenyl 4-methoxycinnamate (Japanese: 4―メトキシケイ皮酸 2―メチルフェニル) is limited by product type in Japan (Standards for Cosmetics, Appendix 4-2): rinse-off (not on mucosa): 10 g/100 g; leave-on (not on mucosa): 10 g/100 g; products that may touch mucosa: prohibited.",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4―メトキシケイ皮酸 2―メチルフェニル"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 10.0
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 10.0
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-2-2-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zirconium",
+    "aliases": [
+      "ジルコニウム"
+    ],
+    "ruleStatus": "BANNED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Zirconium",
+    "text": "Zirconium must not be used in aerosol products in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: ジルコニウム).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジルコニウム"
+    ],
+    "condition": "Aerosols (エアゾール剤): zirconium - prohibited (配合不可)",
+    "namePatterns": [
+      "^(aluminum )?zirconium\\b(?!.*lake)"
+    ]
+  },
+  {
+    "id": "jp-std-2-2-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Thiram",
+    "aliases": [
+      "チラム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Thiram",
+    "text": "Thiram is limited to 0.50 g/100 g in rinse-off products (soap, shampoo) and 0.30 g/100 g in other cosmetics in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: チラム).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "チラム"
+    ],
+    "limits": [
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 0.5
+      },
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-2-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Undecylenic acid monoethanolamide",
+    "aliases": [
+      "Undecylenamide MEA",
+      "ウンデシレン酸モノエタノールアミド"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Undecylenic acid monoethanolamide",
+    "text": "Undecylenic acid monoethanolamide is prohibited in cosmetics other than those washed away immediately (soap, shampoo) in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: ウンデシレン酸モノエタノールアミド).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ウンデシレン酸モノエタノールアミド"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "jp-std-2-2-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zinc p-phenolsulfonate",
+    "aliases": [
+      "Zinc Phenolsulfonate",
+      "パラフェノールスルホン酸亜鉛"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Zinc p-phenolsulfonate",
+    "text": "Zinc p-phenolsulfonate is limited to 2.0 g/100 g in cosmetics other than those washed away immediately in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: パラフェノールスルホン酸亜鉛).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "パラフェノールスルホン酸亜鉛"
+    ],
+    "limits": [
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 2.0
+      },
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-2-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-(2-Hydroxy-5-methylphenyl) benzotriazole",
+    "aliases": [
+      "2-(2-ヒドロキシ-5-メチルフェニル)ベンゾトリアゾール",
+      "2―(2―ヒドロキシ―5―メチルフェニル)ベンゾトリアゾール",
+      "Drometrizole"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: 2-(2-Hydroxy-5-methylphenyl) benzotriazole",
+    "text": "2-(2-Hydroxy-5-methylphenyl)benzotriazole is limited to 7.0 g/100 g in cosmetics other than those washed away immediately in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: 2―(2―ヒドロキシ―5―メチルフェニル)ベンゾトリアゾール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2―(2―ヒドロキシ―5―メチルフェニル)ベンゾトリアゾール"
+    ],
+    "limits": [
+      {
+        "appliesTo": "LEAVE_ON",
+        "maxPct": 7.0
+      },
+      {
+        "appliesTo": "RINSE_OFF",
+        "maxPct": 100
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-2-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium lauroyl sarcosinate",
+    "aliases": [
+      "ラウロイルサルコシンナトリウム"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Sodium lauroyl sarcosinate",
+    "text": "Sodium lauroyl sarcosinate is prohibited in cosmetics other than those washed away immediately, and limited to 0.50 g/100 g in toothpaste, in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: ラウロイルサルコシンナトリウム).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ラウロイルサルコシンナトリウム"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ],
+    "limits": [
+      {
+        "whenCategory": "ORAL_HYGIENE",
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-2-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cysteamine Hydrochloride",
+    "aliases": [
+      "Cysteamine HCl",
+      "システアミン塩酸塩"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Cysteamine Hydrochloride",
+    "text": "Cysteamine hydrochloride is allowed only in rinse-off hair setting products used only on hair, up to 8.63 g/100 g, in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: システアミン塩酸塩).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "システアミン塩酸塩"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ],
+    "fields": [
+      "HAIR_CARE"
+    ],
+    "limits": [
+      {
+        "maxPct": 8.63
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-2-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Estradiol, estrone and ethinylestradiol",
+    "aliases": [
+      "Estradiol",
+      "Estrone",
+      "Ethinylestradiol",
+      "エストラジオール、エストロン又はエチニルエストラジオール"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Estradiol, estrone and ethinylestradiol",
+    "text": "Estradiol, estrone and ethinylestradiol are limited to 20000 IU in total per 100 g in products for the head, mucosa or mouth and in alcohol-containing products, and 50000 IU otherwise, in Japan; the limit is in international units, so check it by hand (Standards for Cosmetics, Appendix 2-2; Japanese: エストラジオール、エストロン又はエチニルエストラジオール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "エストラジオール、エストロン又はエチニルエストラジオール"
+    ]
+  },
+  {
+    "id": "jp-std-2-2-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Aminoether type antihistamines",
+    "aliases": [
+      "Diphenhydramine",
+      "Diphenhydramine HCl",
+      "アミノエーテル型の抗ヒスタミン剤"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Aminoether type antihistamines",
+    "text": "Aminoether-type antihistamines (such as diphenhydramine) are allowed only in cosmetics used only on the head, up to 0.010 g/100 g, in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: アミノエーテル型の抗ヒスタミン剤).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "アミノエーテル型の抗ヒスタミン剤"
+    ],
+    "fields": [
+      "HAIR_CARE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.01
+      }
+    ]
+  },
+  {
+    "id": "jp-std-2-2-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Diethylene glycol",
+    "aliases": [
+      "ジエチレングリコール"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Diethylene glycol",
+    "text": "Diethylene glycol must not be used in toothpaste in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: ジエチレングリコール).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ジエチレングリコール"
+    ],
+    "excludedFields": [
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-std-2-2-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium pyroborate",
+    "aliases": [
+      "Borax",
+      "Sodium Borate",
+      "ホウ砂"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Japan Standards for Cosmetics Appendix 2-2: Sodium pyroborate",
+    "text": "Sodium pyroborate (borax) is allowed only to emulsify beeswax or white beeswax, up to 0.76 g/100 g and no more than half the beeswax, in Japan (Standards for Cosmetics, Appendix 2-2; Japanese: ホウ砂).",
+    "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ホウ砂"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.76
+      }
+    ]
+  }
+]

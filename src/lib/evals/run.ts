@@ -1052,6 +1052,181 @@ export const CHINA_GOLDEN_CASES: GoldenEvalCase[] = [
   },
 ];
 
+const JP_STD = "Japan Standards for Cosmetics";
+const JP_TAR = "Japan Tar Color Ordinance";
+
+/** Japan (MHLW), Phase 3. Written before the data (step 3.1). */
+export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "jp-banned-monobenzone",
+    description: "Hydroquinone monobenzyl ether (INCI Monobenzone) is banned (Appendix 1/18)",
+    input: { productName: "Toner", market: "JP_MHLW", ingredients: ["Monobenzone"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 1/18`,
+  },
+  {
+    id: "jp-banned-formaldehyde",
+    description: "Formalin/formaldehyde is banned in Japan (Appendix 1/29)",
+    input: { productName: "Shampoo", market: "JP_MHLW", ingredients: ["Formaldehyde"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 1/29`,
+  },
+  {
+    id: "jp-banned-methanol",
+    description: "Methyl alcohol is banned (Appendix 1/30)",
+    input: { productName: "Toner", market: "JP_MHLW", ingredients: ["Methyl Alcohol"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 1/30`,
+  },
+  {
+    id: "jp-banned-boric-acid",
+    description: "Boric acid is banned (Appendix 1/28)",
+    input: { productName: "Powder", market: "JP_MHLW", ingredients: ["Boric Acid"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 1/28`,
+  },
+  {
+    id: "jp-banned-hydrogen-peroxide",
+    description: "Hydrogen peroxide is banned in cosmetics (Appendix 1/7); oxidative hair dyes are quasi-drugs",
+    input: { productName: "Hair Bleach", market: "JP_MHLW", ingredients: ["Hydrogen Peroxide"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 1/7`,
+  },
+  {
+    id: "jp-banned-mercury-japanese",
+    description: "The Japanese name 水銀 matches mercury and its compounds (Appendix 1/13)",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: ["水銀"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 1/13`,
+  },
+  {
+    id: "jp-preservative-phenoxyethanol-over",
+    description: "Phenoxyethanol 1.2% exceeds 1.0 g/100 g (Appendix 3-1)",
+    input: { productName: "Lotion", market: "JP_MHLW", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 1.2 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 3-1: Phenoxyethanol`,
+  },
+  {
+    id: "jp-preservative-phenoxyethanol-within",
+    description: "Phenoxyethanol 0.5% is within its cap (Appendix 3-1): WARN to confirm",
+    input: { productName: "Lotion", market: "JP_MHLW", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 0.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_STD} Appendix 3-1: Phenoxyethanol`,
+  },
+  {
+    id: "jp-preservative-paraben-over",
+    description: "Methylparaben 1.2% exceeds the 1.0 g total for p-oxybenzoic acid esters (Appendix 3-1)",
+    input: { productName: "Cream", market: "JP_MHLW", ingredients: [{ name: "Methylparaben", concentrationPct: 1.2 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 3-1: p-Oxybenzoic acid esters and their sodium salts`,
+  },
+  {
+    id: "jp-preservative-zpt-leave-on",
+    description: "Zinc pyrithione 0.05% in a leave-on non-mucosa product exceeds 0.010 (Appendix 3-2)",
+    input: { productName: "Scalp Tonic", market: "JP_MHLW", productType: "LEAVE_ON", ingredients: [{ name: "Zinc Pyrithione", concentrationPct: 0.05 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 3-2: Zinc pyrithione`,
+  },
+  {
+    id: "jp-preservative-zpt-rinse-off",
+    description: "Zinc pyrithione 0.08% in a rinse-off product is within 0.10 (Appendix 3-2): WARN",
+    input: { productName: "Shampoo", market: "JP_MHLW", productType: "RINSE_OFF", ingredients: [{ name: "Zinc Pyrithione", concentrationPct: 0.08 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_STD} Appendix 3-2: Zinc pyrithione`,
+  },
+  {
+    id: "jp-preservative-mci-mit-leave-on",
+    description: "MCI/MIT solution is allowed only in rinse-off non-mucosa products (Appendix 3-2): FAIL in leave-on",
+    input: { productName: "Body Lotion", market: "JP_MHLW", productType: "LEAVE_ON", ingredients: ["Methylchloroisothiazolinone"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 3-2: Methylchloro isothiazolinone and methyl isothiazolinone solution`,
+  },
+  {
+    id: "jp-uv-ehmc-within",
+    description: "Ethylhexyl methoxycinnamate 10% is within 20 g/100 g (Appendix 4-2): WARN",
+    input: { productName: "Sunscreen", market: "JP_MHLW", productCategory: "SUNSCREEN", ingredients: [{ name: "Ethylhexyl Methoxycinnamate", concentrationPct: 10 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${JP_STD} Appendix 4-2: 2-Ethylhexyl p-methoxycinnamate`,
+  },
+  {
+    id: "jp-uv-ehmc-over",
+    description: "Ethylhexyl methoxycinnamate 25% exceeds 20 g/100 g (Appendix 4-2)",
+    input: { productName: "Sunscreen", market: "JP_MHLW", productCategory: "SUNSCREEN", ingredients: [{ name: "Ethylhexyl Methoxycinnamate", concentrationPct: 25 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 4-2: 2-Ethylhexyl p-methoxycinnamate`,
+  },
+  {
+    id: "jp-uv-octocrylene-over",
+    description: "Octocrylene 12% exceeds 10 g/100 g (Appendix 4-1)",
+    input: { productName: "Sunscreen", market: "JP_MHLW", ingredients: [{ name: "Octocrylene", concentrationPct: 12 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 4-1: 2-Cyano-3,3-diphenyl prop-2-enoic acid 2-ethylhexyl ester (octocrylene)`,
+  },
+  {
+    id: "jp-uv-oxybenzone-lip",
+    description: "Benzophenone-3 6% in a lip product exceeds the 5.0 mucosa cap (Appendix 4-2)",
+    input: { productName: "Lip Balm SPF", market: "JP_MHLW", productCategory: "LIP_PRODUCT", ingredients: [{ name: "Benzophenone-3", concentrationPct: 6 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 4-2: 2-Hydroxy-4-methoxybenzophenone`,
+  },
+  {
+    id: "jp-restricted-thiram-leave-on",
+    description: "Thiram 0.4% in a leave-on product exceeds 0.30 g (Appendix 2-2)",
+    input: { productName: "Cream", market: "JP_MHLW", productType: "LEAVE_ON", ingredients: [{ name: "Thiram", concentrationPct: 0.4 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 2-2: Thiram`,
+  },
+  {
+    id: "jp-restricted-sarcosinate-leave-on",
+    description: "Sodium lauroyl sarcosinate is prohibited in leave-on cosmetics (Appendix 2-2)",
+    input: { productName: "Cream", market: "JP_MHLW", productType: "LEAVE_ON", ingredients: ["Sodium Lauroyl Sarcosinate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 2-2: Sodium lauroyl sarcosinate`,
+  },
+  {
+    id: "jp-restricted-ubiquinone-over",
+    description: "Ubidecarenone (INCI Ubiquinone) 0.05% exceeds 0.03 g (Appendix 2-3)",
+    input: { productName: "Serum", market: "JP_MHLW", ingredients: [{ name: "Ubiquinone", concentrationPct: 0.05 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_STD} Appendix 2-3: Ubidecarenone`,
+  },
+  {
+    id: "jp-tar-red-202-lipstick",
+    description: "Red No.202 is a Part 2 tar color, allowed in all cosmetics: PASS in a lipstick",
+    input: { productName: "Lipstick", market: "JP_MHLW", productCategory: "LIP_PRODUCT", ingredients: ["Red 202"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 2/2`,
+  },
+  {
+    id: "jp-tar-part3-lipstick",
+    description: "Red No.404 is a Part 3 tar color, only for cosmetics not used on mucosa: FAIL in a lipstick",
+    input: { productName: "Lipstick", market: "JP_MHLW", productCategory: "LIP_PRODUCT", ingredients: ["Red 404"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_TAR} Part 3/2`,
+  },
+  {
+    id: "jp-tar-red-219-skin",
+    description: "Red No.219 may be used only in hair and nail cosmetics (Standards §4): FAIL in a skin cream",
+    input: { productName: "Tinted Cream", market: "JP_MHLW", productCategory: "SKIN_CARE", ingredients: ["Red 219"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_TAR} Part 2/13`,
+  },
+  {
+    id: "jp-tar-red-219-nail",
+    description: "Red No.219 in a nail polish: PASS",
+    input: { productName: "Nail Polish", market: "JP_MHLW", productCategory: "NAIL_PRODUCT", ingredients: ["赤色219号"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${JP_TAR} Part 2/13`,
+  },
+  {
+    id: "jp-tar-unlisted",
+    description: "A numbered tar color not in the Ordinance (Red No.299, synthetic test name) is not permitted: FAIL",
+    input: { productName: "Blush", market: "JP_MHLW", ingredients: ["Red 299"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${JP_TAR}: not listed`,
+  },
+];
+
 /** Run all golden eval cases and report overall accuracy. */
 export async function runEvals(
   cases: GoldenEvalCase[] = GOLDEN_CASES,
