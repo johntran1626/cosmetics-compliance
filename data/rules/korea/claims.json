@@ -1,0 +1,1228 @@
+[
+  {
+    "id": "kr-claim-func-1",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Whitening (미백)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "미백|화이트닝|\\bwhiten(ing|s)?\\b|\\bskin[- ]?whitening\\b|(기미|주근깨).*완화에 도움"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(1)-(2)",
+    "text": "Whitening (미백) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(1)-(2)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피부의 미백에 도움을 주는 기능을 가진 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-3",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Wrinkle improvement (주름 개선)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "주름.{0,6}(개선|완화)|링클|\\bwrinkles?\\b"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(3)",
+    "text": "Wrinkle improvement (주름 개선) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(3)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피부에 탄력을 주어 피부의 주름을 완화 또는 개선하는 기능을 가진 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-4",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Tanning (피부를 곱게 태워주는)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "선탠|태닝|곱게 태워|\\bsun ?tan(ning)?\\b"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(4)",
+    "text": "Tanning (피부를 곱게 태워주는) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(4)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "강한 햇볕을 방지하여 피부를 곱게 태워주는 기능을 가진 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-5",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "UV protection (자외선 차단)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "자외선.{0,4}(차단|보호|산란)|\\buv\\b.{0,12}(차단|protect|block|filter|defen[cs]e)|\\bspf ?\\d|\\bpa ?\\+|\\bsunscreen\\b|\\bsun ?(block|protection)\\b|\\bbroad[- ]spectrum\\b"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(5)",
+    "text": "UV protection (자외선 차단) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(5)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "자외선을 차단 또는 산란시켜 자외선으로부터 피부를 보호하는 기능을 가진 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-6",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Hair colour change (모발의 색상 변화)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "^(?!.*(일시적|temporary|wash[- ]?out|보호|유지|염색모|염색 ?(한|된|후)|protect|preserv|maintain|lock|keep|safe for|color[- ]treated|colou?red hair)).*(염모|염색|탈색|탈염|\\bhair ?(dye|colou?r(ing|ant)?|bleach)\\b)"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(6)",
+    "text": "Hair colour change (모발의 색상 변화) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(6)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "모발의 색상을 변화",
+      "일시적으로 모발의 색상을 변화시키는 제품은 제외한다"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-7",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Hair removal (체모 제거)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "^(?!.*(면도|왁스|wax|shav|물리적)).*(제모|체모.{0,4}제거|\\bdepilat|\\bhair remov)"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(7)",
+    "text": "Hair removal (체모 제거) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(7)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "체모를 제거하는 기능을 가진 화장품",
+      "물리적으로 체모를 제거하는 제품은 제외한다"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-8",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Relief of hair-loss symptoms (탈모 증상 완화)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "탈모 ?증상.{0,6}완화|빠지는 모발.{0,4}감소|\\bhair ?loss\\b|\\bhair fall\\b"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(8)",
+    "text": "Relief of hair-loss symptoms (탈모 증상 완화) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(8)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "탈모 증상의 완화에 도움을 주는 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-9",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Relief of acne-prone skin (여드름성 피부 완화)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "여드름성 ?피부.{0,4}완화|\\bacne[- ]prone skin\\b.{0,20}(relie|sooth|calm|improv)|\\bacne (care|relief)\\b"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(9)",
+    "text": "Relief of acne-prone skin (여드름성 피부 완화) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(9)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "여드름성 피부를 완화하는 데 도움을 주는 화장품",
+      "인체세정용 제품류로 한정한다"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-10",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Skin barrier and itch (피부장벽, 가려움 개선)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "피부 ?장벽.{0,12}(회복|가려움)|가려움.{0,12}피부 ?장벽|\\b(skin )?barrier\\b.{0,20}\\b(itch|restor|repair)"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(10)",
+    "text": "Skin barrier and itch (피부장벽, 가려움 개선) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(10)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피부장벽(피부의 가장 바깥 쪽에 존재하는 각질층의 표피를 말한다)의 기능을 회복하여 가려움 등의 개선에 도움을 주는 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-func-11",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "Stretch marks (튼살 붉은 선)",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "functional cosmetic (기능성화장품) with MFDS review or report before sale (Cosmetics Act Art.4)",
+    "claimPatterns": [
+      "튼살.{0,12}붉은 ?선|\\bstretch ?marks?\\b"
+    ],
+    "citation": "Korea Cosmetics Act Enforcement Rule Art.2(11)",
+    "text": "Stretch marks (튼살 붉은 선) is a functional cosmetic claim in Korea (Korea Cosmetics Act Enforcement Rule Art.2(11)). A product that is not a reviewed or reported functional cosmetic may not be labelled or advertised with it (Annex 5, 2.나; Cosmetics Act Art.13(1)2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292311",
+    "effectiveDate": "2026-11-27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "튼살로 인한 붉은 선을 엷게 하는 데 도움을 주는 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-1",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "아토피",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "아토피|\\batop(ic|y)\\b|\\beczema\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 아토피",
+    "text": "'아토피' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "아토피"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-2",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "모낭충",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "모낭충|\\bdemodex\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 모낭충",
+    "text": "'모낭충' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "모낭충"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-3",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "건선, 소양증",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "건선|소양증|\\bpsoriasis\\b|\\bpruritus\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 건선, 소양증",
+    "text": "'건선, 소양증' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "건선",
+      "소양증"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-4",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "살균·소독",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "살균|소독|\\bdisinfect|\\bsteriliz"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 살균·소독",
+    "text": "'살균·소독' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "살균",
+      "소독"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-5",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "항염·진통, 통증 경감, 근육 이완",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "항염|진통|통증|근육 ?이완|\\banti[- ]?inflammat|\\bpain ?relie|\\bmuscle relax"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 항염·진통, 통증 경감, 근육 이완",
+    "text": "'항염·진통, 통증 경감, 근육 이완' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "항염",
+      "진통",
+      "통증 경감",
+      "근육 이완"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-6",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "해독, 이뇨, 항암",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "해독|이뇨|항암|\\bdiuretic\\b|\\banti[- ]?cancer\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 해독, 이뇨, 항암",
+    "text": "'해독, 이뇨, 항암' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "해독",
+      "이뇨",
+      "항암"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-7",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "항진균·항바이러스",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "항진균|항바이러스|\\bantifungal\\b|\\banti[- ]?viral\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 항진균·항바이러스",
+    "text": "'항진균·항바이러스' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "항진균",
+      "항바이러스"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-8",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "면역 강화, 항알레르기",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "면역|항알레르기|\\bimmun|\\banti[- ]?allerg"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 면역 강화, 항알레르기",
+    "text": "'면역 강화, 항알레르기' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "면역 강화, 항알레르기"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-9",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "찰과상, 화상 치료·회복",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "찰과상|화상 ?(치료|회복)|\\bburns?\\b.{0,10}(heal|treat)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 찰과상, 화상 치료·회복",
+    "text": "'찰과상, 화상 치료·회복' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "찰과상, 화상 치료"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-10",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "기저귀 발진",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "기저귀 ?발진|\\bdiaper rash\\b|\\bnappy rash\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 기저귀 발진",
+    "text": "'기저귀 발진' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "기저귀 발진"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-11",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "검버섯, 사마귀, 쥐젖, 곤지름, 질염, 헤르페스, 무좀, 백선, 비염, 지루성 두피염",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "검버섯|사마귀|쥐젖|곤지름|질염|헤르페스|무좀|백선|비염|지루성 ?(두피염|피부염)|\\bwarts?\\b|\\bherpes\\b|\\bathlete'?s foot\\b|\\bseborrh?eic dermatitis\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 검버섯, 사마귀, 쥐젖, 곤지름, 질염, 헤르페스, 무좀, 백선, 비염, 지루성 두피염",
+    "text": "'검버섯, 사마귀, 쥐젖, 곤지름, 질염, 헤르페스, 무좀, 백선, 비염, 지루성 두피염' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "검버섯(지루각화증), 사마귀, 쥐젖",
+      "곤지름(콘딜로마), 질염, 헤르페스",
+      "무좀, 백선",
+      "비염",
+      "지루성 두피염"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-12",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "여드름",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(가려|conceal|cover)).*(여드름(?!성 ?피부.{0,4}(완화|에 사용에 적합|사용에 적합))|\\bacne\\b(?![- ]prone))"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 여드름",
+    "text": "'여드름' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "여드름",
+      "단, 기능성화장품의 심사(보고)된",
+      "‘효능효과’ 표현 또는 [별표2] 1.에"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-13",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "기미, 주근깨",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*완화에 도움).*(기미|주근깨|과색소침착)|\\bfreckles?\\b|\\bmelasma\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 기미, 주근깨",
+    "text": "'기미, 주근깨' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "기미, 주근깨(과색소침착증)"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-14",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "항균",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "항균|\\banti[- ]?bacterial\\b|\\bantimicrobial\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 항균",
+    "text": "'항균' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "항균"
+    ],
+    "noSoftening": true,
+    "condition": "항균: allowed only as a substantiated claim for body-cleansing products (인체세정용 제품, guideline Annex 2), and never as a comparison based on triclosan or triclocarban in liquid soap"
+  },
+  {
+    "id": "kr-claim-ad-15",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "임신선, 튼살",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "임신선|^(?!.*붉은 ?선).*튼살"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 임신선, 튼살",
+    "text": "'임신선, 튼살' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "임신선, 튼살"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-16",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "피부 독소를 제거한다(디톡스, detox)",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "디톡스|독소.{0,6}제거|\\bdetox"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 피부 독소를 제거한다(디톡스, detox)",
+    "text": "'피부 독소를 제거한다(디톡스, detox)' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "독소를",
+      "제거한다(디톡스,",
+      "detox)"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-17",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "흉터, 흔적 제거",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*가려).*(흉터|반흔|흔적).{0,8}(제거|없애|완화)|\\bscars?\\b.{0,12}(remov|fad|eras)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 흉터, 흔적 제거",
+    "text": "'흉터, 흔적 제거' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "상처로",
+      "인한 반흔을 제거 또는",
+      "의 흔적을 없애준다."
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-18",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "가려움을 완화, 개선, 해결한다",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(보습.*일시적|일시적.*보습|피부 ?장벽)).*가려움|^(?!.*(moistur|hydrat).*(temporar)).*\\b(anti[- ]?itch|relieves? itch)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 가려움을 완화, 개선, 해결한다",
+    "text": "'가려움을 완화, 개선, 해결한다' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "가려움을 완화, 개선, 해결한다."
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-19",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "홍조, 홍반, 뾰루지 개선",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "홍조|홍반|뾰루지|\\brosacea\\b|\\berythema\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 홍조, 홍반, 뾰루지 개선",
+    "text": "'홍조, 홍반, 뾰루지 개선' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "홍조, 홍반을 개선, 제거한다.",
+      "뾰루지를 개선한다."
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-20",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "손상 치료·회복·복구",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(피부 ?장벽 ?손상의 개선|모발의? 손상)).*손상.{0,6}(치료|회복|복구)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 손상 치료·회복·복구",
+    "text": "'손상 치료·회복·복구' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "손상을 치료하거나 회복 또는",
+      "복구한다."
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-21",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "피부노화, 셀룰라이트, 붓기, 다크서클",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(피부 ?노화 ?(지수 ?감소|징후 ?감소|완화)|일시적 ?셀룰라이트 ?감소|붓기 ?완화|다크서클 ?완화)).*(피부 ?노화|셀룰라이트|붓기|다크서클)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 피부노화, 셀룰라이트, 붓기, 다크서클",
+    "text": "'피부노화, 셀룰라이트, 붓기, 다크서클' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피부노화",
+      "셀룰라이트",
+      "붓기",
+      "다크서클"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-22",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "피부구성 물질 증가, 감소 또는 활성화",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(콜라겐|효소|엘라스틴).{0,8}(증가|감소|활성|생성|합성)|\\b(collagen|elastin)\\b.{0,12}(boost|increas|stimulat|production|synthes)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 피부구성 물질 증가, 감소 또는 활성화",
+    "text": "'피부구성 물질 증가, 감소 또는 활성화' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "물질(예 : 효소, 콜라겐",
+      "등)을 증가, 감소 또는 활성화시"
+    ],
+    "noSoftening": true,
+    "condition": "Collagen or enzyme increase is allowed only for a wrinkle functional cosmetic whose MFDS review data (or separate substantiation) covers it (guideline Annex 2, 1.)"
+  },
+  {
+    "id": "kr-claim-ad-23",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "발모·육모·양모",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "발모|육모|양모(?!지)|모발.{0,4}(성장|두께)|(속눈썹|눈썹).{0,4}자란|\\bhair (re)?growth\\b|\\bgrows? (hair|lashes|brows)\\b|\\blash growth\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 발모·육모·양모",
+    "text": "'발모·육모·양모' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "발모·육모·양모",
+      "모발 등의 성장을 촉진 또는 억제",
+      "속눈썹, 눈썹이 자란다."
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-24",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "탈모방지, 탈모치료",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "탈모 ?(방지|치료|예방)|\\b(prevents?|stops?|treats?) hair ?loss\\b|\\banti[- ]?hair ?loss\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 탈모방지, 탈모치료",
+    "text": "'탈모방지, 탈모치료' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "탈모방지, 탈모치료"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-25",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "혈액순환",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "혈액 ?순환|혈행|\\bblood circulation\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 혈액순환",
+    "text": "'혈액순환' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "혈액순환"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-26",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "피부재생, 세포 재생",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(피부|세포) ?재생|\\b(skin|cell(ular)?) regenerat"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 피부재생, 세포 재생",
+    "text": "'피부재생, 세포 재생' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피부재생, 세포 재생"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-27",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "호르몬, 유익균, 질 내 산도, 땀 억제, 세포 성장·활력, 유전자(DNA) 활성화",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "호르몬|유익균|질 ?내 ?산도|땀.{0,4}억제|세포 ?(성장|활력|활성)|유전자|dna|\\bhormon"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 호르몬, 유익균, 질 내 산도, 땀 억제, 세포 성장·활력, 유전자(DNA) 활성화",
+    "text": "'호르몬, 유익균, 질 내 산도, 땀 억제, 세포 성장·활력, 유전자(DNA) 활성화' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "호르몬 분비촉진 등 내분비 작용",
+      "유익균의 균형 보호",
+      "질 내 산도 유지, 질염 예방",
+      "땀 발생을 억제한다.",
+      "세포 성장을 촉진한다."
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-28",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "다이어트, 체중감량",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "다이어트|체중 ?감량|\\bdiet\\b|\\bweight ?loss\\b|\\blose weight\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 다이어트, 체중감량",
+    "text": "'다이어트, 체중감량' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "다이어트, 체중감량"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-29",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "피하지방 분해, 체형변화, 몸매 개선, 가슴 확대, 얼굴 크기",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "지방 ?분해|체형 ?변화|몸매 ?개선|가슴.{0,6}(확대|탄력)|얼굴 ?크기|\\bfat[- ]?burn|\\bbreast (enlarg|firm)|\\bslimming\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 피하지방 분해, 체형변화, 몸매 개선, 가슴 확대, 얼굴 크기",
+    "text": "'피하지방 분해, 체형변화, 몸매 개선, 가슴 확대, 얼굴 크기' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피하지방 분해",
+      "체형변화",
+      "가슴에 탄력을 주거나 확대시킨다.",
+      "얼굴 크기가 작아진다."
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-30",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "얼굴 윤곽개선, V라인, 이중턱 개선",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*연출).*(윤곽 ?개선|v ?라인|이중턱|중안부 ?축소)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 얼굴 윤곽개선, V라인, 이중턱 개선",
+    "text": "'얼굴 윤곽개선, V라인, 이중턱 개선' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "얼굴 윤곽개선, V라인, 이중턱"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-31",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "메디슨(medicine), 드럭(drug), 코스메슈티컬, 치유",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "메디슨|드럭|코스메슈티컬|치유|\\bmedicine\\b|\\bdrug\\b|\\bcosmeceutical|\\bmedicated\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 메디슨(medicine), 드럭(drug), 코스메슈티컬, 치유",
+    "text": "'메디슨(medicine), 드럭(drug), 코스메슈티컬, 치유' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)1: may be mistaken for a drug).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "메디슨(medicine), 드럭(drug), 코스",
+      "메슈티컬, 치유"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-32",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "식약처 미백 고시 성분 함유 등 기능성 오인 원료 표현",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "식약처 ?(미백|주름|기능성) ?고시 ?성분|고기능성"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 식약처 미백 고시 성분 함유 등 기능성 오인 원료 표현",
+    "text": "'식약처 미백 고시 성분 함유 등 기능성 오인 원료 표현' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)2: may be mistaken for a functional cosmetic).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "‘식약처 미백 고시",
+      "성분 OO 함유’ 등의 표현",
+      "고기능성 OO"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-33",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "병원용, 병원전용, 피부과전용, 피부과시술용, 약국용, 약국전용 화장품",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "병원 ?(용|전용)|피부과 ?(전용|시술용)|약국 ?(용|전용)|\\b(hospital|pharmacy|dermatologist)[- ]?(only|use|exclusive|grade)\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 병원용, 병원전용, 피부과전용, 피부과시술용, 약국용, 약국전용 화장품",
+    "text": "'병원용, 병원전용, 피부과전용, 피부과시술용, 약국용, 약국전용 화장품' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "병원용, 병원전용, 피부과전용, 피부",
+      "과시술용, 약국용, 약국전용 화장품"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-34",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "의사·병원·협회의 개발·추천·인증",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(의사|병원|의료기관|협회).{0,8}(개발|추천|인증|공동)|\\bdoctor[- ]?(developed|recommended|formulated)\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 의사·병원·협회의 개발·추천·인증",
+    "text": "'의사·병원·협회의 개발·추천·인증' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "아토피 협회 인증 화장품",
+      "의사가 개발한 화장품",
+      "병원에서 추천하는 안전한"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-35",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "배합금지 원료를 사용하지 않았다는 표현(무첨가, free 포함)",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "무 ?스테로이드|無 ?스테로이드|\\bsteroid[- ]?free\\b|무 ?벤조피렌|\\bbenzo\\[?a\\]?pyrene[- ]?free\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 배합금지 원료를 사용하지 않았다는 표현(무첨가, free 포함)",
+    "text": "'배합금지 원료를 사용하지 않았다는 표현(무첨가, free 포함)' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "배합금지",
+      "원료를 사용하지 않았",
+      "다는 표현(무첨가, free 포함)"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-36",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "부작용이 전혀 없다, 먹을 수 있다, 명현현상",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "부작용.{0,4}(전혀 )?없|먹을 ?수 ?있|명현|\\bno side effects\\b|\\bedible\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 부작용이 전혀 없다, 먹을 수 있다, 명현현상",
+    "text": "'부작용이 전혀 없다, 먹을 수 있다, 명현현상' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "부작용이 전혀 없다.",
+      "먹을 수 있다.",
+      "일시적 악화(명현현상)가 있을 수"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-37",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "지방볼륨생성, 보톡스, 시술, 의료기기",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "지방 ?볼륨|보톡스|레이저|카복시|의료 ?기기|메디컬 ?디바이스|\\bbotox\\b|\\bmedical device\\b"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 지방볼륨생성, 보톡스, 시술, 의료기기",
+    "text": "'지방볼륨생성, 보톡스, 시술, 의료기기' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "지방볼륨생성",
+      "보톡스",
+      "레이저, 카복시 등 시술 관련 표현",
+      "의료기기,",
+      "메디컬",
+      "디바이스"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-38",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "체내 노폐물 제거",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "체내 ?노폐물"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 체내 노폐물 제거",
+    "text": "'체내 노폐물 제거' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "체내 노폐물 제거"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-39",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "필러(filler)",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(채워|연출)).*(필러|\\bfiller\\b)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 필러(filler)",
+    "text": "'필러(filler)' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "필러(filler)"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-40",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "인체 유래 줄기세포",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(식물|plant|phyto|사과|apple|유래 ?배양|callus)).*(줄기 ?세포|\\bstem ?cells?\\b)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 인체 유래 줄기세포",
+    "text": "'인체 유래 줄기세포' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "인체에서 유래한 줄기세포가 들어",
+      "줄기세포 화장품, stem"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-41",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "엑소좀, ECM 등 인체 유래 성분",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(우유|식물|milk|plant|phyto)).*(엑소좀|\\bexosomes?\\b|\\becm\\b)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 엑소좀, ECM 등 인체 유래 성분",
+    "text": "'엑소좀, ECM 등 인체 유래 성분' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "엑소좀 화장품, 엑소좀,",
+      "ECM 화장품, ECM 등"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-42",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "성생활 관련 표현",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "러브젤|여성 ?크림|성 ?윤활|질 ?(보습|수축)|쾌감"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 성생활 관련 표현",
+    "text": "'성생활 관련 표현' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "러브젤, 여성크림, 성 윤활작용",
+      "질 보습, 질 수축 작용"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-43",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "바늘, 니들, 마이크로니들 등 사용방법 오인 표현",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "바늘|니들|미세침|\\bmts\\b|\\bmicro[- ]?needl|이너 ?케어|질 ?내 ?(주입|사용)|바르는 ?질유산균"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 바늘, 니들, 마이크로니들 등 사용방법 오인 표현",
+    "text": "'바늘, 니들, 마이크로니들 등 사용방법 오인 표현' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "바늘, 니들, 마이크로니들,",
+      "미세침, MTS(Microneedle Therapy",
+      "‘질 내 주입/사용’, ‘바르"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "kr-claim-ad-44",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "식품의약품안전처 허가, 인증",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(식약처|식품의약품안전처|mfds|kfda).{0,6}(허가|인증|승인|approv|certif)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 식품의약품안전처 허가, 인증",
+    "text": "'식품의약품안전처 허가, 인증' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "동 제품은 식품의약품안전처 허가,",
+      "인증을 받은 제품임"
+    ],
+    "noSoftening": true,
+    "condition": "Wording about a completed functional-cosmetic review or report is excepted (guideline Annex 1)"
+  },
+  {
+    "id": "kr-claim-ad-45",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "CLAIM",
+    "target": "피부 나이 감소, 어려진다",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "피부 ?나이.{0,8}(\\d|감소|어려)|\\bskin age\\b.{0,10}(\\d|younger)"
+    ],
+    "citation": "Korea MFDS Ad Guideline Annex 1: 피부 나이 감소, 어려진다",
+    "text": "'피부 나이 감소, 어려진다' is a prohibited expression for cosmetics in Korea (MFDS labeling and advertising guideline 2026, Annex 1; Cosmetics Act Art.13(1)4: misleading).",
+    "sourceUrl": "https://www.mfds.go.kr/brd/m_1060/view.do?seq=16018",
+    "effectiveDate": "2026-11-30",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피부 나이 n(세 등 기간을 의미하는",
+      "감소 또는 어려진다는 표현"
+    ],
+    "noSoftening": true
+  }
+]

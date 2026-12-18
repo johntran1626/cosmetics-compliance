@@ -99,8 +99,10 @@
   - Fixes found by the common-ingredient sweep: plain Talc and Limonene now WARN (quality-conditional bans), not FAIL; three names ending in "1)" (Disperse Blue 1, toluidine sulfate (1:1), phytonadione (vitamin K1)) were misread as dye exceptions and are BANNED again
   - Review batch 3.1b approved 2026-12-18
   - Colorants built 2026-12-18 (`scripts/ingest_korea_colorants.py` → `data/rules/korea/colorants.json`, `colorants-review.md`): MFDS Notice 2023-61 (in force 2023-09-21) Annex 1, 129 entries, saved as `data/sources/korea/colorants-annex1.hwpx/.pdf` and `colorants-notice.html`. Positive list on Korean colorant names and CI numbers ("Korea MFDS Colorant Notice: not listed"); Art.4 lakes, with no Ba/Sr/Zr lakes for the 33 entries marked *. Names only as printed in the annex. 13 golden cases pass. 🔒 review batch: colorants-review.md
-  - Still open: Korea functional-cosmetic claims (3.2); KR_MFDS stays PLANNED until the colorant batch is approved
+  - Colorant batch approved 2026-12-18 (commit b213056)
 - [ ] 3.2 Japan's permitted efficacy-claim list; Korea functional-cosmetic claims
+  - Korea built 2026-12-18 (`scripts/build_korea_claims.py` → `data/rules/korea/claims.json`, `claims-review.md`): 10 functional-claim cards (Enforcement Rule Art.2, in force 2026-11-27; WARN, needs MFDS review or report) and 45 prohibited-expression cards (MFDS advertising guideline 안내서-0086-08, 2026-11-30, Annex 1; FAIL, 3 kept as conditions). Sources saved in `data/sources/korea/` (enforcement-rule.html, enforcement-rule-annex5.pdf/.txt/.hwp, ad-guideline-2026.pdf/.txt). 21 golden cases, 30 lookalikes and a provenance test pass. review batch approved 2026-12-18; KR_MFDS stays PLANNED (switching to ACTIVE needs approval)
+  - Japan still to do (efficacy-range-2011.pdf saved)
 
 ### Phase 4: Taiwan (TFDA) + India (CDSCO)
 - [ ] 4.1 Same pattern: golden cases → thin slice → full load 🔒 batch review

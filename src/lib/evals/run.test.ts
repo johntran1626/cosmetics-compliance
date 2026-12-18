@@ -170,7 +170,7 @@ describe("Korea: provenance and lookalikes", () => {
       .map((x) => flat(x.replace(/<[^>]+>/g, "")))
       .join(" ");
     const { loadAllRuleCards } = await import("@/lib/rag/ingest");
-    const korea = loadAllRuleCards().filter((c) => c.markets.includes("KR_MFDS"));
+    const korea = loadAllRuleCards().filter((c) => c.markets.includes("KR_MFDS") && c.kind === "INGREDIENT");
     expect(korea).toHaveLength(1077 + 248 + 129);
     expect(korea.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
     const missing = korea.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
@@ -215,6 +215,45 @@ describe("Korea: provenance and lookalikes", () => {
     expect(cards.some((c) => c.target === "α-다마스콘(시스-로즈 케톤-1)")).toBe(true);
     const blue = cards.find((c) => c.target === "1,4,5,8-테트라아미노안트라퀴논(디스퍼스블루1)");
     expect(blue?.ruleStatus).toBe("BANNED");
+  });
+
+  // Ordinary or Annex 2 (substantiation) claims, and stated exceptions: none may match a Korea claim card.
+  const KR_ACCEPTABLE = [
+    "보습", "Moisturizing", "Hydrating toner", "피부결 개선", "피부톤 개선", "진정", "Soothing", "각질 제거",
+    "모공 노폐물 제거", "피부 피지분비 조절", "붓기 완화", "다크서클 완화", "피부노화 완화", "일시적 셀룰라이트 감소",
+    "피부장벽 손상의 개선에 도움", "모발의 손상을 개선한다", "여드름성 피부에 사용에 적합", "여드름 흉터를 가려준다",
+    "V라인 연출", "필러처럼 볼륨을 채워준다", "식물 줄기세포 추출물", "우유 엑소좀", "Dermatologist tested",
+    "Protects hair color", "염색모 케어", "Safe for color-treated hair", "미세먼지 흡착 방지", "Brightening glow",
+    "Long-lasting fragrance", "보습으로 건조로 인한 가려움의 일시적 완화에 도움",
+  ];
+
+  it.each(KR_ACCEPTABLE)("'%s' matches no Korea claim rule", async (claim) => {
+    const { retrieveRelevantRuleCards } = await import("@/lib/rag/retrieve");
+    const { ComplianceCheckAnyMarketSchema } = await import("@/lib/schemas/compliance");
+    const retrieved = retrieveRelevantRuleCards(
+      ComplianceCheckAnyMarketSchema.parse({ productName: "Lookalike", market: "KR_MFDS", ingredients: ["Glycerin"], claims: [claim] }),
+    ).filter((r) => r.card.kind === "CLAIM");
+    expect(retrieved.map((r) => r.card.citation)).toEqual([]);
+  });
+
+  it("every Korea claim card quotes the saved Enforcement Rule or MFDS advertising guideline", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
+    const rule = flat(readFileSync("data/sources/korea/enforcement-rule.html", "utf8").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " "));
+    const ad = flat(readFileSync("data/sources/korea/ad-guideline-2026.txt", "utf8"));
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const claims = loadAllRuleCards().filter((c) => c.markets.includes("KR_MFDS") && c.kind === "CLAIM");
+    expect(claims).toHaveLength(55);
+    const missing = claims.flatMap((c) => c.sourceQuotes.filter((q) => !(rule + ad).includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(missing).toEqual([]);
+  });
+
+  it("softened wording does not lower a Korea drug claim to WARN", async () => {
+    const verdict = await evaluateCompliance(
+      { productName: "Cream", market: "KR_MFDS", ingredients: ["Glycerin"], claims: ["Helps with skin regeneration"] } as never,
+      { allowPlannedMarkets: true },
+    );
+    expect(verdict.status).toBe("FAIL");
   });
 
   it("sodium lauroyl sarcosinate is rinse-off only; triethanolamine 1% in leave-on is within 2.5%", async () => {
