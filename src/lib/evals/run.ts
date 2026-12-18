@@ -686,6 +686,237 @@ export const ASEAN_GOLDEN_CASES: GoldenEvalCase[] = [
   },
 ];
 
+const STSC = "China STSC 2015";
+const IECIC = "IECIC 2021";
+
+/**
+ * China golden cases, written before the data was loaded. Expected answers come from
+ * IECIC 2021 (NMPA 2021 No.62), STSC 2015 and its amendments: banned lists 2021 No.74,
+ * 2023 No.41 (#1285), 2024 No.12 (#1286–1290), 2026 No.6 (#1291–1297, revised limits),
+ * 2026 No.48 (o-phenylphenol, mercury), 2026 No.113 (#1298, hair dyes #76–78).
+ * Cases avoid limits that change between today's rule and a pending revision, except
+ * the two future-ban cases, whose expected WARN is a policy awaiting review.
+ */
+export const CHINA_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "cn-iecic-listed-glycerin",
+    description: "Glycerin is IECIC 2021 #2421 and has no STSC restriction: PASS",
+    input: { productName: "Hydrating Toner", market: "CN_NMPA", ingredients: ["Glycerin"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${IECIC}/2421`,
+  },
+  {
+    id: "cn-iecic-listed-chinese-name",
+    description: "The standard Chinese name 甘油 matches the same IECIC entry",
+    input: { productName: "Hydrating Toner", market: "CN_NMPA", ingredients: ["甘油"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${IECIC}/2421`,
+  },
+  {
+    id: "cn-not-on-iecic",
+    description: "China is a positive-list market: an ingredient absent from IECIC fails (synthetic test name)",
+    input: { productName: "Serum", market: "CN_NMPA", ingredients: ["Glycerin", "Zzx Unlisted Test Peptide-999"] },
+    expectedStatus: "FAIL",
+    expectedCitation: "Inventory of Existing Cosmetic Ingredients in China (IECIC): not listed",
+  },
+  {
+    id: "cn-banned-hydroquinone",
+    description: "Hydroquinone is in IECIC (#5428, marked banned) but STSC Table 1/34 bans it: the ban wins",
+    input: { productName: "Brightening Cream", market: "CN_NMPA", productType: "LEAVE_ON", ingredients: ["Hydroquinone"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/34`,
+  },
+  {
+    id: "cn-banned-hydroquinone-chinese",
+    description: "The Chinese name 氢醌 matches Table 1/34",
+    input: { productName: "Brightening Cream", market: "CN_NMPA", ingredients: ["氢醌"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/34`,
+  },
+  {
+    id: "cn-banned-benvitimod-2023",
+    description: "本维莫德 (benvitimod) added to Table 1 as #1285 by NMPA 2023 No.41",
+    input: { productName: "Soothing Cream", market: "CN_NMPA", ingredients: ["本维莫德"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/1285`,
+  },
+  {
+    id: "cn-banned-bimatoprost-2024",
+    description: "比马前列素 (bimatoprost) added to Table 1 as #1286 by NMPA 2024 No.12",
+    input: { productName: "Lash Serum", market: "CN_NMPA", productCategory: "EYE_PRODUCT", ingredients: ["比马前列素"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/1286`,
+  },
+  {
+    id: "cn-banned-bimatoprost-english",
+    description: "The English INN Bimatoprost matches Table 1/1286 (curated name; the notice gives Chinese only)",
+    input: { productName: "Lash Serum", market: "CN_NMPA", productCategory: "EYE_PRODUCT", ingredients: ["Bimatoprost"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/1286`,
+  },
+  {
+    id: "cn-banned-tapinarof-english",
+    description: "Tapinarof (benvitimod) matches Table 1/1285",
+    input: { productName: "Soothing Cream", market: "CN_NMPA", ingredients: ["Tapinarof"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/1285`,
+  },
+  {
+    id: "cn-banned-mercury",
+    description: "Mercury and its compounds: Table 1/888 (revised by 2026 No.48)",
+    input: { productName: "Whitening Cream", market: "CN_NMPA", ingredients: ["Mercury"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/888`,
+  },
+  {
+    id: "cn-banned-plant-aconitum",
+    description: "Aconitum (毛茛科乌头属植物) is banned plant/animal Table 2/1: genus-level entry",
+    input: { productName: "Herbal Balm", market: "CN_NMPA", ingredients: ["Aconitum Carmichaelii Root Extract"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 2/1`,
+  },
+  {
+    id: "cn-plant-other-species-passes",
+    description: "A species pattern must not catch other species of the genus: Brassica Oleracea Capitata (Cabbage) Leaf Extract passes",
+    input: { productName: "Mask", market: "CN_NMPA", ingredients: ["Brassica Oleracea Capitata (Cabbage) Leaf Extract"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${IECIC}/4065`,
+  },
+  {
+    id: "cn-banned-plant-konjac",
+    description: "Konjac (Amorphophallus konjac) is banned plant Table 2/93, whatever the part or preparation",
+    input: { productName: "Konjac Sponge Cleanser", market: "CN_NMPA", ingredients: ["Amorphophallus Konjac Root Powder"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 2/93`,
+  },
+  {
+    id: "cn-banned-plant-species-only",
+    description: "Brassica juncea (mustard) is banned at species level (Table 2/95); Brassica oleracea (e.g. IECIC #4065) is not",
+    input: { productName: "Mask", market: "CN_NMPA", ingredients: ["Brassica Juncea Seed Extract"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 2/95`,
+  },
+  {
+    id: "cn-plant-genus-exception-candelilla",
+    description: "Euphorbia is banned (Table 2/44) except candelilla wax: Euphorbia Cerifera (Candelilla) Wax passes",
+    input: { productName: "Lip Balm", market: "CN_NMPA", ingredients: ["Euphorbia Cerifera (Candelilla) Wax"] },
+    expectedStatus: "PASS",
+    expectedCitation: `${IECIC}/7145`,
+  },
+  {
+    id: "cn-plant-fragrance-condition",
+    description: "Peru balsam is banned only 'when used as a fragrance ingredient' (Table 2/45): WARN",
+    input: { productName: "Balm", market: "CN_NMPA", ingredients: ["Myroxylon Pereirae (Balsam Peru) Oil"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 2/45`,
+  },
+  {
+    id: "cn-salicylic-leave-on-within",
+    description: "Salicylic acid 1.0% in a leave-on face cream is within Table 3/8 (2.0%): WARN",
+    input: { productName: "Clarifying Cream", market: "CN_NMPA", productType: "LEAVE_ON", productCategory: "SKIN_CARE", ingredients: [{ name: "Salicylic Acid", concentrationPct: 1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 3/8`,
+  },
+  {
+    id: "cn-salicylic-leave-on-over",
+    description: "Salicylic acid 2.5% in a leave-on face cream exceeds Table 3/8 (2.0%): FAIL",
+    input: { productName: "Clarifying Cream", market: "CN_NMPA", productType: "LEAVE_ON", productCategory: "SKIN_CARE", ingredients: [{ name: "Salicylic Acid", concentrationPct: 2.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 3/8`,
+  },
+  {
+    id: "cn-o-phenylphenol-leave-on-over",
+    description: "o-Phenylphenol 0.25% leave-on exceeds Table 4/34 under both the old (0.2%) and 2026 No.48 (0.15%) limits",
+    input: { productName: "Body Lotion", market: "CN_NMPA", productType: "LEAVE_ON", ingredients: [{ name: "o-Phenylphenol", concentrationPct: 0.25 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 4/34`,
+  },
+  {
+    id: "cn-o-phenylphenol-rinse-off-within",
+    description: "o-Phenylphenol 0.1% rinse-off is within Table 4/34: WARN",
+    input: { productName: "Body Wash", market: "CN_NMPA", productType: "RINSE_OFF", ingredients: [{ name: "o-Phenylphenol", concentrationPct: 0.1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 4/34`,
+  },
+  {
+    id: "cn-basic-violet-2-non-oxidative-over",
+    description: "Basic Violet 2 (CI 42520) 0.8% in a non-oxidative dye exceeds Table 7/78 (0.5%, 2026 No.113)",
+    input: { productName: "Color Gloss", market: "CN_NMPA", productCategory: "HAIR_DYE_NON_OXIDATIVE", ingredients: [{ name: "Basic Violet 2", concentrationPct: 0.8 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 7/78`,
+  },
+  {
+    id: "cn-basic-violet-2-oxidative-within",
+    description: "Basic Violet 2 0.8% in an oxidative dye is within Table 7/78 (1.0%): WARN",
+    input: { productName: "Permanent Hair Color", market: "CN_NMPA", productCategory: "HAIR_DYE_OXIDATIVE", ingredients: [{ name: "Basic Violet 2", concentrationPct: 0.8 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 7/78`,
+  },
+  {
+    id: "cn-thimerosal-now-banned",
+    description: "Thimerosal: its preservative entry (Table 4/47) was abolished from 2026-07-01 (2026 No.48); mercury compounds are banned, Table 1/888",
+    input: { productName: "Eye Drops-style Lotion", market: "CN_NMPA", ingredients: ["Thimerosal"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/888`,
+  },
+  {
+    id: "cn-hair-dye-outside-hair-dye",
+    description: "Basic Violet 2 is permitted only in hair dye products (Table 7/78): FAIL in a skin cream",
+    input: { productName: "Tinted Cream", market: "CN_NMPA", productCategory: "SKIN_CARE", ingredients: [{ name: "Basic Violet 2", concentrationPct: 0.1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 7/78`,
+  },
+  {
+    id: "cn-colorant-rinse-off-only",
+    description: "CI 10006 is in Table 6 column 4 (brief skin contact only): FAIL in a leave-on product",
+    input: { productName: "Face Cream", market: "CN_NMPA", productType: "LEAVE_ON", ingredients: ["CI 10006"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 6/1`,
+  },
+  {
+    id: "cn-uv-filter-ban-announced",
+    description: "4-Methylbenzylidene camphor is still a permitted UV filter (Table 5/2) but banned from 2027-01-01 (Table 1/1291): WARN",
+    input: { productName: "Sunscreen", market: "CN_NMPA", productCategory: "SUNSCREEN", ingredients: [{ name: "4-Methylbenzylidene Camphor", concentrationPct: 3 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 1/1291`,
+  },
+  {
+    id: "cn-preservative-revision-announced",
+    description: "Methylisothiazolinone in a leave-on product: the 2028 revision (Table 4/31, 2026 No.6) allows rinse-off only; WARN until then",
+    input: { productName: "Body Lotion", market: "CN_NMPA", productType: "LEAVE_ON", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.001 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 4/31`,
+  },
+  {
+    id: "cn-paraben-salt-name",
+    description: "Sodium methylparaben matches the 4-hydroxybenzoic acid salts and esters entry (Table 4/35)",
+    input: { productName: "Toner", market: "CN_NMPA", ingredients: [{ name: "Sodium Methylparaben", concentrationPct: 0.2 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 4/35`,
+  },
+  {
+    id: "cn-banned-paraben-precedence",
+    description: "Isobutylparaben is excluded from the paraben preservative entry (Table 4 note 3) and banned (Table 1/849)",
+    input: { productName: "Toner", market: "CN_NMPA", ingredients: ["Isobutylparaben"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${STSC} Table 1/849`,
+  },
+  {
+    id: "cn-future-ban-butylphenyl-methylpropional",
+    description: "Butylphenyl methylpropional: Table 1/1293 (2026 No.6) applies from 2028-01-01; before that WARN (policy under review)",
+    input: { productName: "Perfumed Lotion", market: "CN_NMPA", ingredients: ["Butylphenyl Methylpropional"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 1/1293`,
+  },
+  {
+    id: "cn-future-ban-ir3535",
+    description: "IR3535 (Ethyl Butylacetylaminopropionate): Table 1/1298 (2026 No.113) applies from 2028-12-01; before that WARN (policy under review)",
+    input: { productName: "Insect Repellent Lotion", market: "CN_NMPA", ingredients: ["Ethyl Butylacetylaminopropionate"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${STSC} Table 1/1298`,
+  },
+];
+
 /** Run all golden eval cases and report overall accuracy. */
 export async function runEvals(
   cases: GoldenEvalCase[] = GOLDEN_CASES,

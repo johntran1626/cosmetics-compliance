@@ -1,0 +1,418 @@
+# China STSC Tables 3–7 parse report
+
+- Table 3: 47 cards
+- Table 4: 51 cards
+- Table 5: 27 cards
+- Table 6: 157 cards
+- Table 7: 78 cards
+- Revision cards (WARN until in force, then replace the 2015 entry): 11; new hair dyes (2026 No.113): 3
+- Superseded rows: T4#43 on 2026-07-01, T4#47 on 2026-07-01, T5#2 on 2027-01-01, T7#34 on 2027-01-01, T3#21 on 2028-01-01, T4#51 on 2028-01-01
+- Cards with structured limits: 163
+- Restricted with no structured limit (WARN with full conditions): 49
+- Parse notes: T6#157: field columns []
+
+## Names not found in IECIC (29): check spelling or add curated aliases
+
+- China STSC 2015 Table 3/1 Alkyl(C -C ) 12 22 trimonium chloride
+- China STSC 2015 Table 3/2 Benzalkonium chloride, bromide and saccharinate
+- China STSC 2015 Table 3/3 Boric acid, borates and tetraborates with the exception of substances in table of prohibited substances Tetraborates
+- China STSC 2015 Table 3/4 Benzoic acid Sodium benzoate
+- China STSC 2015 Table 3/5 Oxyquinoline, oxyquinoline sulfate
+- China STSC 2015 Table 3/27 Alkali sulfides Alkaline earth sulfides
+- China STSC 2015 Table 3/29 Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cl and the aluminium z zirconium chloride hydroxide glycine complexes
+- China STSC 2015 Table 3/32 Potassium hydroxide, sodium hydroxide
+- China STSC 2015 Table 3/33 Nitromethane
+- China STSC 2015 Table 3/35 Talc: hydrated magnesium silicate
+- China STSC 2015 Table 3/37 α-Hydroxy acids and their salts, esters
+- China STSC 2015 Table 3/41 Dichloromethane
+- China STSC 2015 Table 4/4 Alkyl(C -C ) trimethyl 12 22 ammonium, bromide and chloride
+- China STSC 2015 Table 4/5 Benzalkonium chloride, bromide and saccharinate
+- China STSC 2015 Table 4/11 Chlorhexidine and its digluconate, diacetate and dihydrochloride
+- China STSC 2015 Table 4/23 Formaldehyde and paraformaldehyde
+- China STSC 2015 Table 4/24 Formic acid and its sodium salt
+- China STSC 2015 Table 4/39 1-Hydroxy-4-methyl-6(2,4,4-trimet hylpentyl)2-pyridon and its monoethanolamine salt
+- China STSC 2015 Table 5/1 3-Benzylidene camphor
+- China STSC 2015 Table 5/4 Benzophenone-4 Benzophenone-5
+- China STSC 2015 Table 5/22 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium, and triethanolamine salts
+- China STSC 2015 Table 6/114 CI 75300
+- China STSC 2015 Table 6/148 Aluminum, Zinc, Magnesinm And Calcium Stearate
+- China STSC 2015 Table 6/156 Sorghum Red
+- China STSC 2015 Table 7/4 1-Hydroxyethyl 4,5-diaminopyrazole sulfate
+- China STSC 2015 Table 7/46 HC Red No.3
+- China STSC 2015 Table 7/47 HC Yellow No.2
+- China STSC 2015 Table 7/48 HC Yellow No.4
+- China STSC 2015 Table 7/75 其他允许用于染发产品的着色剂
+
+## Every card
+
+- China STSC 2015 Table 3/1: Alkyl(C -C ) 12 22 trimonium chloride |    
+- China STSC 2015 Table 3/2: Benzalkonium chloride, bromide and saccharinate |    
+- China STSC 2015 Table 3/3: Boric acid, borates and tetraborates with the exception of substances in table of prohibited substances Tetraborates |    
+- China STSC 2015 Table 3/4: Benzoic acid Sodium benzoate | [{'appliesTo': 'LEAVE_ON', 'maxPct': 0.5}, {'appliesTo': 'RINSE_OFF', 'maxPct': 2.5}]   
+- China STSC 2015 Table 3/5: Oxyquinoline, oxyquinoline sulfate |    
+- China STSC 2015 Table 3/6: Phenoxyisopropanol | [{'appliesTo': 'RINSE_OFF', 'maxPct': 2.0}] ['RINSE_OFF']  
+- China STSC 2015 Table 3/7: Polyacrylamides |    
+- China STSC 2015 Table 3/8: Salicylic acid | [{'appliesTo': 'LEAVE_ON', 'maxPct': 2.0}, {'appliesTo': 'RINSE_OFF', 'maxPct': 3.0}]   
+- China STSC 2015 Table 3/9: Strontium peroxide |    
+- China STSC 2015 Table 3/10: Laureth-9 (CAS No.3055-99-0) | [{'appliesTo': 'LEAVE_ON', 'maxPct': 3.0}, {'appliesTo': 'RINSE_OFF', 'maxPct': 4.0}]   
+- China STSC 2015 Table 3/11: Trialkylamines, trialkanolamines and their salts |    
+- China STSC 2015 Table 3/12: Quinine and its salts |    
+- China STSC 2015 Table 3/13: Resorcinol |    
+- China STSC 2015 Table 3/14: Selenium disulfide |    
+- China STSC 2015 Table 3/15: Strontium chloride |    
+- China STSC 2015 Table 3/16: Diaminopyrimidine oxide |    
+- China STSC 2015 Table 3/17: Dimethylol ethylene thiourea |    
+- China STSC 2015 Table 3/18: Etidronic acid and its salts(1-hydroxyethylidene-di-phosphonic acid and its salts) |    
+- China STSC 2015 Table 3/19: Hydrogen peroxide, and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide |    
+- China STSC 2015 Table 3/20: Oxalic acid, its esters and alkaline salts |    
+- China STSC 2015 Table 3/21: Zinc pyrithione | [{'appliesTo': 'LEAVE_ON', 'maxPct': 0.1}, {'appliesTo': 'RINSE_OFF', 'maxPct': 1.5}]   
+- China STSC 2015 Table 3/22: Calcium hydroxide |    
+- China STSC 2015 Table 3/23: Inorganic sulfites and hydrogensulfites |    
+- China STSC 2015 Table 3/24: Lithium hydroxide |    
+- China STSC 2015 Table 3/25: Thioglycollic acid and its salts |    
+- China STSC 2015 Table 3/26: Silver nitrate |    
+- China STSC 2015 Table 3/27: Alkali sulfides Alkaline earth sulfides |    
+- China STSC 2015 Table 3/28: Strontium hydroxide |    
+- China STSC 2015 Table 3/29: Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cl and the aluminium z zirconium chloride hydroxide glycine complexes |    
+- China STSC 2015 Table 3/30: Zinc phenolsulfonate |    
+- China STSC 2015 Table 3/31: Formaldehyde |    
+- China STSC 2015 Table 3/32: Potassium hydroxide, sodium hydroxide |    
+- China STSC 2015 Table 3/33: Nitromethane |    
+- China STSC 2015 Table 3/34: Sodium nitrite |    
+- China STSC 2015 Table 3/35: Talc: hydrated magnesium silicate |    
+- China STSC 2015 Table 3/36: Benzyl alcohol |    
+- China STSC 2015 Table 3/37: α-Hydroxy acids and their salts, esters | [{'maxPct': 6.0}]   
+- China STSC 2015 Table 3/38: Ammonia | [{'maxPct': 6.0}]   
+- China STSC 2015 Table 3/39: Chloramine T | [{'maxPct': 0.2}]   
+- China STSC 2015 Table 3/40: Chlorates of alkali metals | [{'maxPct': 3.0}]   
+- China STSC 2015 Table 3/41: Dichloromethane |    
+- China STSC 2015 Table 3/42: Dichlorophen | [{'maxPct': 0.5}]   
+- China STSC 2015 Table 3/43: Fatty acid dialkylamides and dialkanolamides |    
+- China STSC 2015 Table 3/44: Monoalkylamines, monoalkanolamines and their salts |    
+- China STSC 2015 Table 3/45: Musk ketone |    
+- China STSC 2015 Table 3/46: Musk xylene |    
+- China STSC 2015 Table 3/47: Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesulphonate and zinc pyrithione | [{'maxPct': 1.0}]   
+- China STSC 2015 Table 4/1: 2-Bromo-2-nitropropane-1,3-diol | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/2: 5-Bromo-5-nitro-1,3-dioxane | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/3: 7-Ethylbicyclooxazolidine | [{'maxPct': 0.3}]   
+- China STSC 2015 Table 4/4: Alkyl(C -C ) trimethyl 12 22 ammonium, bromide and chloride |    
+- China STSC 2015 Table 4/5: Benzalkonium chloride, bromide and saccharinate |    
+- China STSC 2015 Table 4/6: Benzethonium chloride | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/7: Benzoic acid, its salts and esters | [{'appliesTo': 'LEAVE_ON', 'maxPct': 0.5}, {'appliesTo': 'RINSE_OFF', 'maxPct': 2.5}]   
+- China STSC 2015 Table 4/8: Benzyl alcohol |    
+- China STSC 2015 Table 4/9: Benzylhemiformal | [{'appliesTo': 'RINSE_OFF', 'maxPct': 0.15}] ['RINSE_OFF']  
+- China STSC 2015 Table 4/10: Bromochlorophene | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/11: Chlorhexidine and its digluconate, diacetate and dihydrochloride | [{'maxPct': 0.3}]   
+- China STSC 2015 Table 4/12: Chlorobutanol | [{'maxPct': 0.5}]   
+- China STSC 2015 Table 4/13: Chlorophene | [{'maxPct': 0.2}]   
+- China STSC 2015 Table 4/14: Chloroxylenol | [{'maxPct': 0.5}]   
+- China STSC 2015 Table 4/15: Chlorphenesin | [{'maxPct': 0.3}]   
+- China STSC 2015 Table 4/16: Climbazole | [{'maxPct': 0.5}]   
+- China STSC 2015 Table 4/17: 3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts | [{'maxPct': 0.6}]   
+- China STSC 2015 Table 4/18: Diazolidinyl urea | [{'maxPct': 0.5}]   
+- China STSC 2015 Table 4/19: 3,3’-Dibromo-4,4’-hexamethylenedioxydibenzamidine and its salts (including isethionate) | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/20: Dichlorobenzyl alcohol | [{'maxPct': 0.15}]   
+- China STSC 2015 Table 4/21: Dimethyl oxazolidine | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/22: DMDM hydantoin | [{'maxPct': 0.6}]   
+- China STSC 2015 Table 4/23: Formaldehyde and paraformaldehyde |    
+- China STSC 2015 Table 4/24: Formic acid and its sodium salt | [{'maxPct': 0.5}]   
+- China STSC 2015 Table 4/25: Glutaral | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/26: 1,6-Di(4-amidinophenoxy)-n-hexane and its salts (including isethionate and p-hydroxybenzoate) | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/27: Hexetidine | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/28: Imidazolidinyl urea | [{'maxPct': 0.6}]   
+- China STSC 2015 Table 4/29: Inorganic sulfites and hydrogensulfites |    
+- China STSC 2015 Table 4/30: Iodopropynyl butylcarbamate |    
+- China STSC 2015 Table 4/31: Methylisothiazolinone | [{'maxPct': 0.01}]   
+- China STSC 2015 Table 4/32: Mixture of methylchloroisothiazolinone and methylisothiazolinone with magnesium chloride and magnesium nitrate | [{'maxPct': 0.0015}]   
+- China STSC 2015 Table 4/33: o-Cymen-5-ol | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 4/34: Biphenyl-2-ol and its salts | [{'maxPct': 0.2}]   
+- China STSC 2015 Table 4/35: 4-Hydroxybenzoic acid and its salts and esters |    
+- China STSC 2015 Table 4/36: p-Chloro-m-cresol | [{'maxPct': 0.2}]   
+- China STSC 2015 Table 4/37: Phenoxyethanol | [{'maxPct': 1.0}]   
+- China STSC 2015 Table 4/38: Phenoxyisopropanol | [{'appliesTo': 'RINSE_OFF', 'maxPct': 2.0}] ['RINSE_OFF']  
+- China STSC 2015 Table 4/39: 1-Hydroxy-4-methyl-6(2,4,4-trimet hylpentyl)2-pyridon and its monoethanolamine salt |    
+- China STSC 2015 Table 4/40: Polyaminopropyl biguanide | [{'maxPct': 0.3}]   
+- China STSC 2015 Table 4/41: Propionic acid and its salts | [{'maxPct': 2.0}]   
+- China STSC 2015 Table 4/42: Salicylic acid and its salts | [{'appliesTo': 'LEAVE_ON', 'maxPct': 2.0}, {'appliesTo': 'RINSE_OFF', 'maxPct': 3.0}]   
+- China STSC 2015 Table 4/43: Phenylmercuric salts (including borate) |    
+- China STSC 2015 Table 4/44: Silver chloride deposited on titanium dioxide | [{'maxPct': 0.004}]   
+- China STSC 2015 Table 4/45: Sodium hydroxymethylglycinate | [{'maxPct': 0.5}]   
+- China STSC 2015 Table 4/46: Sorbic acid (hexa-2,4-dienoic acid) and its salts | [{'maxPct': 0.6}]   
+- China STSC 2015 Table 4/47: Thimerosal |    
+- China STSC 2015 Table 4/48: Triclocarban | [{'maxPct': 0.2}]   
+- China STSC 2015 Table 4/49: Triclosan | [{'maxPct': 0.3}]   
+- China STSC 2015 Table 4/50: Undec-10-enoic acid and its salts | [{'maxPct': 0.2}]   
+- China STSC 2015 Table 4/51: Zinc pyrithione | [{'appliesTo': 'LEAVE_ON', 'maxPct': 0.1}, {'appliesTo': 'RINSE_OFF', 'maxPct': 1.5}]   
+- China STSC 2015 Table 5/1: 3-Benzylidene camphor | [{'maxPct': 2.0}]   
+- China STSC 2015 Table 5/2: 4-Methylbenzylidene camphor | [{'maxPct': 4.0}]   
+- China STSC 2015 Table 5/3: Benzophenone-3 | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/4: Benzophenone-4 Benzophenone-5 | [{'maxPct': 5.0}]   
+- China STSC 2015 Table 5/5: Alpha-(2-oxoborn-3-ylidene)-toluene-4-sulfonic acid and its salts | [{'maxPct': 6.0}]   
+- China STSC 2015 Table 5/6: Bis-ethylhexyloxyphenol methoxyphenyl triazine | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/7: Butyl methoxydibenzoylmethane | [{'maxPct': 5.0}]   
+- China STSC 2015 Table 5/8: Camphor benzalkonium methosulfate | [{'maxPct': 6.0}]   
+- China STSC 2015 Table 5/9: Diethylamino hydroxybenzoyl hexyl benzoate | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/10: Diethylhexyl butamido triazone | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/11: Disodium phenyl dibenzimidazole tetrasulfonate | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/12: Drometrizole trisiloxane | [{'maxPct': 15.0}]   
+- China STSC 2015 Table 5/13: Ethylhexyl dimethyl PABA | [{'maxPct': 8.0}]   
+- China STSC 2015 Table 5/14: Ethylhexyl methoxycinnamate | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/15: Ethylhexyl salicylate | [{'maxPct': 5.0}]   
+- China STSC 2015 Table 5/16: Ethylhexyl triazone | [{'maxPct': 5.0}]   
+- China STSC 2015 Table 5/17: Homosalate | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/18: Isoamyl p-methoxycinnamate | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/19: Methylene bis-benzotriazolyl tetramethylbutylphenol | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/20: Octocrylene | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/21: PEG-25 PABA | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/22: 2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium, and triethanolamine salts | [{'maxPct': 8.0}]   
+- China STSC 2015 Table 5/23: Polyacrylamidomethyl benzylidene camphor | [{'maxPct': 6.0}]   
+- China STSC 2015 Table 5/24: Polysilicone-15 | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/25: 3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 5/26: Titanium dioxide |    
+- China STSC 2015 Table 5/27: Zinc oxide |    
+- China STSC 2015 Table 6/1: CI 10006 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/2: CI 10020 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/3: CI 10316 |    ['EYE_PRODUCT']
+- China STSC 2015 Table 6/4: CI 11680 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/5: CI 11710 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/6: CI 11725 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/7: CI 11920 |    
+- China STSC 2015 Table 6/8: CI 12010 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/9: CI 12085 |    
+- China STSC 2015 Table 6/10: CI 12120 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/11: CI 12370 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/12: CI 12420 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/13: CI 12480 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/14: CI 12490 |    
+- China STSC 2015 Table 6/15: CI 12700 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/16: CI 13015 |    
+- China STSC 2015 Table 6/17: CI 14270 |    
+- China STSC 2015 Table 6/18: CI 14700 |    
+- China STSC 2015 Table 6/19: CI 14720 |    
+- China STSC 2015 Table 6/20: CI 14815 |    
+- China STSC 2015 Table 6/21: CI 15510 |    ['EYE_PRODUCT']
+- China STSC 2015 Table 6/22: CI 15525 |    
+- China STSC 2015 Table 6/23: CI 15580 |    
+- China STSC 2015 Table 6/24: CI 15620 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/25: CI 15630 |    
+- China STSC 2015 Table 6/26: CI 15800 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/27: CI 15850 |    
+- China STSC 2015 Table 6/28: CI 15865 |    
+- China STSC 2015 Table 6/29: CI 15880 |    
+- China STSC 2015 Table 6/30: CI 15980 |    
+- China STSC 2015 Table 6/31: CI 15985 |    
+- China STSC 2015 Table 6/32: CI 16035 |    
+- China STSC 2015 Table 6/33: CI 16185 |    
+- China STSC 2015 Table 6/34: CI 16230 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/35: CI 16255 |    
+- China STSC 2015 Table 6/36: CI 16290 |    
+- China STSC 2015 Table 6/37: CI 17200 |    
+- China STSC 2015 Table 6/38: CI 18050 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/39: CI 18130 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/40: CI 18690 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/41: CI 18736 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/42: CI 18820 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/43: CI 18965 |    
+- China STSC 2015 Table 6/44: CI 19140 |    
+- China STSC 2015 Table 6/45: CI 20040 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/46: CI 20470 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/47: CI 21100 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/48: CI 21108 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/49: CI 21230 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/50: CI 24790 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/51: CI 27755 |    
+- China STSC 2015 Table 6/52: CI 28440 |    
+- China STSC 2015 Table 6/53: CI 40215 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/54: CI 40800 |    
+- China STSC 2015 Table 6/55: CI 40820 |    
+- China STSC 2015 Table 6/56: CI 40825 |    
+- China STSC 2015 Table 6/57: CI 40850 |    
+- China STSC 2015 Table 6/58: CI 42045 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/59: CI 42051 |    
+- China STSC 2015 Table 6/60: CI 42053 |    
+- China STSC 2015 Table 6/61: CI 42080 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/62: CI 42090 |    
+- China STSC 2015 Table 6/63: CI 42100 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/64: CI 42170 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/65: CI 42510 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/66: CI 42520 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/67: CI 42735 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/68: CI 44045 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/69: CI 44090 |    
+- China STSC 2015 Table 6/70: CI 45100 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/71: CI 45190 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/72: CI 45220 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/73: CI 45350 |    
+- China STSC 2015 Table 6/74: CI 45370 |    
+- China STSC 2015 Table 6/75: CI 45380 |    
+- China STSC 2015 Table 6/76: CI 45396 |    
+- China STSC 2015 Table 6/77: CI 45405 |    ['EYE_PRODUCT']
+- China STSC 2015 Table 6/78: CI 45410 |    
+- China STSC 2015 Table 6/79: CI 45425 |    
+- China STSC 2015 Table 6/80: CI 45430 |    
+- China STSC 2015 Table 6/81: CI 47000 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/82: CI 47005 |    
+- China STSC 2015 Table 6/83: CI 50325 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/84: CI 50420 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/85: CI 51319 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/86: CI 58000 |    
+- China STSC 2015 Table 6/87: CI 59040 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/88: CI 60724 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/89: CI 60725 |    
+- China STSC 2015 Table 6/90: CI 60730 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/91: CI 61565 |    
+- China STSC 2015 Table 6/92: CI 61570 |    
+- China STSC 2015 Table 6/93: CI 61585 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/94: CI 62045 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/95: CI 69800 |    
+- China STSC 2015 Table 6/96: CI 69825 |    
+- China STSC 2015 Table 6/97: CI 71105 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/98: CI 73000 |    
+- China STSC 2015 Table 6/99: CI 73015 |    
+- China STSC 2015 Table 6/100: CI 73360 |    
+- China STSC 2015 Table 6/101: CI 73385 |    
+- China STSC 2015 Table 6/102: CI 73900 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/103: CI 73915 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/104: CI 74100 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/105: CI 74160 |    
+- China STSC 2015 Table 6/106: CI 74180 |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/107: CI 74260 |    ['EYE_PRODUCT']
+- China STSC 2015 Table 6/108: CI 75100 |    
+- China STSC 2015 Table 6/109: CI 75120 |    
+- China STSC 2015 Table 6/110: CI 75125 |    
+- China STSC 2015 Table 6/111: CI 75130 |    
+- China STSC 2015 Table 6/112: CI 75135 |    
+- China STSC 2015 Table 6/113: CI 75170 |    
+- China STSC 2015 Table 6/114: CI 75300 |    
+- China STSC 2015 Table 6/115: CI 75470 |    
+- China STSC 2015 Table 6/116: CI 75810 |    
+- China STSC 2015 Table 6/117: CI 77000 |    
+- China STSC 2015 Table 6/118: CI 77002 |    
+- China STSC 2015 Table 6/119: CI 77004 |    
+- China STSC 2015 Table 6/120: CI 77007 |    
+- China STSC 2015 Table 6/121: CI 77015 |    
+- China STSC 2015 Table 6/122: CI 77019 |    
+- China STSC 2015 Table 6/123: CI 77120 |    
+- China STSC 2015 Table 6/124: CI 77163 |    
+- China STSC 2015 Table 6/125: CI 77220 |    
+- China STSC 2015 Table 6/126: CI 77231 |    
+- China STSC 2015 Table 6/127: CI 77266 |    
+- China STSC 2015 Table 6/128: CI 77267 |    
+- China STSC 2015 Table 6/129: CI 77268:1 |    
+- China STSC 2015 Table 6/130: CI 77288 |    
+- China STSC 2015 Table 6/131: CI 77289 |    
+- China STSC 2015 Table 6/132: CI 77346 |    
+- China STSC 2015 Table 6/133: CI 77400 |    
+- China STSC 2015 Table 6/134: CI 77480 |    
+- China STSC 2015 Table 6/135: CI 77489 |    
+- China STSC 2015 Table 6/136: CI 77491 |    
+- China STSC 2015 Table 6/137: CI 77492 |    
+- China STSC 2015 Table 6/138: CI 77499 |    
+- China STSC 2015 Table 6/139: CI 77510 |    
+- China STSC 2015 Table 6/140: CI 77713 |    
+- China STSC 2015 Table 6/141: CI 77718 |    
+- China STSC 2015 Table 6/142: CI 77742 |    
+- China STSC 2015 Table 6/143: CI 77745 |    
+- China STSC 2015 Table 6/144: CI 77820 |    
+- China STSC 2015 Table 6/145: CI 77891 |    
+- China STSC 2015 Table 6/146: CI 77947 |    
+- China STSC 2015 Table 6/147: Acid Red 195 |    ['LIP_PRODUCT', 'EYE_PRODUCT', 'ORAL_HYGIENE']
+- China STSC 2015 Table 6/148: Aluminum, Zinc, Magnesinm And Calcium Stearate |    
+- China STSC 2015 Table 6/149: Anthocyanins |    
+- China STSC 2015 Table 6/150: Beet Root Red |    
+- China STSC 2015 Table 6/151: Bromocresol Green |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/152: Bromothymol Blue |  ['RINSE_OFF']  
+- China STSC 2015 Table 6/153: Capsanthin/ Capsorubin |    
+- China STSC 2015 Table 6/154: Caramel |    
+- China STSC 2015 Table 6/155: Lactoflavin |    
+- China STSC 2015 Table 6/156: Sorghum Red |    ['EYE_PRODUCT']
+- China STSC 2015 Table 6/157: Galla Rhois Gallnut Extract |    
+- China STSC 2015 Table 7/1: 1,3-Bis-(2,4-diaminophenoxy) propane HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.2}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/2: 1,3-Bis-(2,4-diaminophenoxy)propane | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.2}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/3: 1,5-Naphthalenediol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/4: 1-Hydroxyethyl 4,5-diaminopyrazole sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.125}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/5: 1-Naphthol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/6: 2,4-Diaminophenoxyethanol HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/7: 2,4-Diaminophenoxyethanol sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/8: 2,6-Diaminopyridine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.15}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/9: 2,6-Diaminopyridine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.002}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/10: 2,6-Dihydroxyethylaminotoluene | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/11: 2,6-Dimethoxy-3,5-pyridinediamine HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.25}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/12: 2,7-Naphthalenediol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/13: 2-Amino-3-hydroxypyridine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.3}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/14: 2-Amino-4-hydroxyethylaminoanisole | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/15: 2-Amino-4-hydroxyethylaminoanisole sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/16: 2-Amino-6-chloro-4-nitrophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/17: 2-Amino-6-chloro-4-nitrophenol HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/18: 2-Chloro-p-phenylenediamine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.05}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.1}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/19: 2-Chloro-p-phenylenediamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/20: 2-Hydroxyethyl picramic acid | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/21: 2-Methyl-5-hydroxyethylaminophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/22: 2-Methylresorcinol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.8}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/23: 3-Nitro-p-hydroxyethylaminophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 3.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.85}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/24: 4-Amino-2-hydroxytoluene | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/25: 4-Amino-3-nitrophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/26: 4-Amino-m-cresol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/27: 4-Chlororesorcinol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/28: 4-Hydroxypropylamino-3-nitrophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.6}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 2.6}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/29: 4-Nitro-o-phenylenediamine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/30: 4-Nitro-o-phenylenediamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/31: 5-Amino-4-chloro-o-cresol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/32: 5-Amino-4-Chloro-o-Cresol HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/33: 5-Amino-6-chloro-o-cresol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/34: 6-Amino-m-cresol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.2}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 2.4}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/35: 6-Hydroxyindole | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/36: 6-Methoxy-2-methylamino-3-aminopyridine HCl |   ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/37: Acid Violet 43 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/38: Basic orange 31 | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.1}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.2}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/39: Basic red 51 | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.1}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.2}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/40: Basic red 76 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/41: Basic yellow 87 | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.1}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.2}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/42: Disperse Black 9 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.3}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/43: Disperse Violet 1 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/44: HC Orange No.1 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/45: HC Red No.1 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/46: HC Red No.3 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/47: HC Yellow No.2 | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.75}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/48: HC Yellow No.4 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.5}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/49: Hydroxybenzomorpholine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/50: Hydroxyethyl-2-nitro-p-toluidine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/51: Hydroxyethyl-3,4-methylenedioxyaniline HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/52: Hydroxyethyl-p-phenylenediamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/53: Hydroxypropyl bis(N-hydroxyethyl-p-phenylenediamine) HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.4}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/54: m-Aminophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/55: m-Aminophenol HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/56: m-Aminophenol sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/57: N,N-bis(2-hydroxyethyl)-p-phenylenediamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/58: N-phenyl-p-phenylenediamine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 3.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/59: N-phenyl-p-phenylenediamine HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 3.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/60: N-phenyl-p-phenylenediamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 3.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/61: p-Aminophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/62: p-Aminophenol HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/63: p-Aminophenol sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/64: Phenyl methyl pyrazolone | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.25}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/65: p-Methylaminophenol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.68}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/66: p-Methylaminophenol sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.68}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/67: p-Phenylenediamine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/68: p-Phenylenediamine HCl | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/69: p-Phenylenediamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/70: Resorcinol | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.25}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/71: Sodium picramate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 0.05}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.1}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/72: Tetraaminopyrimidine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.5}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 3.4}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/73: Toluene-2,5-diamine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 4.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/74: Toluene-2,5-diamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 4.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/75: 其他允许用于染发产品的着色剂 |    
+- China STSC 2015 Table 3/8 (rev 2028-01-01): Salicylic acid | [{'appliesTo': 'LEAVE_ON', 'maxPct': 2.0}, {'appliesTo': 'RINSE_OFF', 'maxPct': 3.0}]   
+- China STSC 2015 Table 4/16 (rev 2028-01-01): Climbazole |    
+- China STSC 2015 Table 4/31 (rev 2028-01-01): Methylisothiazolinone | [{'appliesTo': 'RINSE_OFF', 'maxPct': 0.0015}] ['RINSE_OFF']  
+- China STSC 2015 Table 4/40 (rev 2028-01-01): Polyaminopropyl biguanide | [{'maxPct': 0.1}]   
+- China STSC 2015 Table 5/3 (rev 2028-01-01): Benzophenone-3 | [{'maxPct': 6.0}]   
+- China STSC 2015 Table 5/17 (rev 2028-01-01): Homosalate | [{'maxPct': 7.34}]   
+- China STSC 2015 Table 5/20 (rev 2028-01-01): Octocrylene | [{'maxPct': 10.0}]   
+- China STSC 2015 Table 7/73 (rev 2028-01-01): Toluene-2,5-diamine | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 7/74 (rev 2028-01-01): Toluene-2,5-diamine sulfate | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 2.0}]  ['HAIR_DYE_OXIDATIVE'] 
+- China STSC 2015 Table 4/34 (rev 2028-06-01): Biphenyl-2-ol and its salts | [{'appliesTo': 'RINSE_OFF', 'maxPct': 0.2}, {'appliesTo': 'LEAVE_ON', 'maxPct': 0.15}]   
+- China STSC 2015 Table 7/37 (rev 2028-06-01): Acid Violet 43 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/76: Acid Yellow 23 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/77: Acid Blue 9 | [{'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_NON_OXIDATIVE'] 
+- China STSC 2015 Table 7/78: Basic Violet 2 | [{'whenCategory': 'HAIR_DYE_OXIDATIVE', 'maxPct': 1.0}, {'whenCategory': 'HAIR_DYE_NON_OXIDATIVE', 'maxPct': 0.5}]  ['HAIR_DYE_OXIDATIVE', 'HAIR_DYE_NON_OXIDATIVE'] 

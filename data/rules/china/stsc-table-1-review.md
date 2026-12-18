@@ -1,0 +1,356 @@
+# China STSC Table 1 (banned raw materials) parse report
+
+- Cards: 1298 (#1–1284 from NMPA 2021 No.74; #1285–1298 from later notices)
+- Revised entries: #888 (NMPA 2026 No.48)
+- Not yet in force (WARN with start date): China STSC 2015 Table 1/1291 from 2027-01-01, China STSC 2015 Table 1/1292 from 2027-01-01, China STSC 2015 Table 1/1293 from 2028-01-01, China STSC 2015 Table 1/1294 from 2028-01-01, China STSC 2015 Table 1/1295 from 2027-01-01, China STSC 2015 Table 1/1296 from 2027-01-01, China STSC 2015 Table 1/1297 from 2028-01-01, China STSC 2015 Table 1/1298 from 2028-12-01
+- Group entries (named examples are aliases): 4
+- Entries with Chinese names only (no English label name to match): China STSC 2015 Table 1/259, China STSC 2015 Table 1/262, China STSC 2015 Table 1/263, China STSC 2015 Table 1/264, China STSC 2015 Table 1/266, China STSC 2015 Table 1/460, China STSC 2015 Table 1/1285, China STSC 2015 Table 1/1286, China STSC 2015 Table 1/1287, China STSC 2015 Table 1/1288, China STSC 2015 Table 1/1289, China STSC 2015 Table 1/1290
+- Parse problems: none
+
+## Conditional entries (345): WARN with the full entry
+
+- China STSC 2015 Table 1/240: 6-氨基-2-（2,4-二甲苯基）-1H-苯基[de] 异喹啉-1,3（2H）-二酮 （溶剂黄44） 及其盐类 / 6-Amino-2-(2,4-dimethylphenyl)-1H-benz[de]isoquinoline-1,3(2H)-dione (Solvent Yellow 44) (CAS No .2478-20-8) and its salts, when used as a sub
+- China STSC 2015 Table 1/253: （8-（（4-氨基-2-硝基苯基）偶氮）-7-羟基-2-萘基）三甲铵及其盐类（在碱性棕 17 中作为杂质存在的碱性红 118 除外） / (8-((4-Amino-2-nitrophenyl)azo)-7-hydroxy-2-naphthyl) trimethylammonium (CAS No. 71134-97-9) and its salts, except Basic Red 118 as
+- China STSC 2015 Table 1/267: 苯并[a]芘的含量大于 0.005%（w/w）的吸收油, 来自双环芳烃和杂环碳氢化合物馏分 / Absorption oils, bicyclo arom and heterocylic hydrocarbon fraction (CAS No 101316-45-4), if they contain> 0.005% (w/w) benzo [a] pyrene
+- China STSC 2015 Table 1/275: 丙烯酰胺, 在规范别处规定的除外 / Acrylamide (CAS No. 79-06-1),unless regulated elsewhere in the Standard
+- China STSC 2015 Table 1/280: 丁二烯含量大于 0.1%（w/w）的 C1-2 链烷烃 / Alkanes, C1-2 (CAS No. 68475-57-0), if they contain > 0.1%(w/w) Butadiene
+- China STSC 2015 Table 1/281: C12-26 支链和直链烷烃, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Alkanes, C12-26-branched and linear (CAS No 90622-53-0), except if the full refining history is known and it can be shown that the substance from which it
+- China STSC 2015 Table 1/282: 丁二烯含量大于 0.1%（w/w）的富 C3 的 C1-4 烷烃 / Alkanes, C1-4, C3-rich (CAS No. 90622-55-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/283: 丁二烯含量大于 0.1%（w/w）的 C2-3 链烷烃 / Alkanes, C2-3 (CAS No. 68475-58-1), if they contain > 0.1%(w/w) Butadiene
+- China STSC 2015 Table 1/284: 丁二烯含量大于 0.1%（w/w）的 C3-4 链烷烃 / Alkanes, C3-4 (CAS No. 68475-59-2), if they contain > 0.1%(w/w) Butadiene
+- China STSC 2015 Table 1/285: 丁二烯含量大于 0.1%（w/w）的 C4-5 链烷烃 / Alkanes, C4-5 (CAS No. 68475-60-5), if they contain > 0.1%(w/w) Butadiene
+- China STSC 2015 Table 1/304: 苯并[a]芘的含量大于 0.005%（w/w）的 C20-28 多环烃芳碳氢化合物, 来自煤焦油沥青与聚乙烯聚丙烯混合物的热解衍生物 / Aromatic hydrocarbons, C20-28, polycyclic, mixed coal-tar pitch-polyethylene polypropylene pyrolysis-derived (CAS No. 101794-74-5),
+- China STSC 2015 Table 1/305: 苯并[a]芘的含量大于 0.005%（w/w）的 C20-28 多环芳烃碳氢化合物, 来自煤焦油沥青与聚乙烯混合物的热解衍生物 / Aromatic hydrocarbons, C20-28, polycyclic, mixed coal-tar pitch-polyethylene pyrolysis-derived (CAS No.101794-75-6), if they contain >
+- China STSC 2015 Table 1/306: 苯并[a]芘的含量大于 0.005%（w/w）的 C20-28 多环芳烃碳氢化合物, 来自煤焦油沥青与聚苯乙烯混合物的热解衍生物 / Aromatic hydrocarbons, C20-28, polycyclic, mixed coal-tar pitch-polystyrene pyrolysis-derived (CAS No .101794-76-7), if they contain 
+- China STSC 2015 Table 1/316: 钡盐类（除硫酸钡, 化妆品限用组分中的硫化钡及化妆品准用着色剂中着色剂的不溶性钡盐, 色淀和颜料外） / Barium salts, with the exception of barium sulfate, barium sulfide under the conditions laid down in restricted substances in cosmetics products, a
+- China STSC 2015 Table 1/341: 4-羟基-3-甲氧基肉桂醇的苯甲酸酯（天然香料中的正常含量除外） / Benzoates of 4-hydroxy-3-methoxycinnamyl alcohol (coniferyl alcohol) except for normal content in natural essences used
+- China STSC 2015 Table 1/368: 丁二烯含量大于或等于 0.1%（w/w）的丁烷 / Butane (CAS No. 106-97-8), if it contains≥0.1%(w/w) butadiene
+- China STSC 2015 Table 1/419: 苯并[a]芘的含量大于 0.005%（w/w）的液体溶剂萃取的液态煤 / Coal liquids, liq solvent extn (CAS No. 94114-48-4), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/420: 苯并[a]芘的含量大于 0.005%（w/w）的液态煤，来自液体溶剂萃取的煤溶液 / Coal liquids, liq solvent extn soln(CAS No. 94114-47-3), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/440: 苯并[a]芘的含量大于 0.005%（w/w）的不含二氢苊的的杂酚油，来自二氢苊馏分 / Creosote oil, acenaphthene fraction, acenaphthene-free (CAS No. 90640-85-0), if it contains > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/441: 苯并[a]芘的含量大于 0.005%（w/w）的杂酚油, 来自洗涤油的二氢苊馏分 / Creosote oil, acenaphthene fraction, wash oil, if it contains > 0.005 %(w/w)benzo[a]pyrene (CAS No. 90640-84-9)
+- China STSC 2015 Table 1/442: 苯并[a]芘的含量大于 0.005%（w/w）的杂酚油, 来自洗涤油的高沸点馏分 / Creosote oil, high-boiling distillate, wash oil, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 70321-79-8)
+- China STSC 2015 Table 1/443: 苯并[a]芘的含量大于 0.005%（w/w）的杂酚油 / Creosote oil, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 61789-28-4)
+- China STSC 2015 Table 1/444: 苯并[a]芘的含量大于 0.005%（w/w）的杂酚油, 来自洗涤油的低沸点馏分 / Creosote oil, low-boiling distillate, wash oil, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 70321-80-1)
+- China STSC 2015 Table 1/445: 苯并[a]芘的含量大于 0.005%（w/w）的杂酚油 / Creosote, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 8001-58-9)
+- China STSC 2015 Table 1/488: 地乐酚（2-（1-甲基正丙基）-4,6-二硝基苯酚）及其盐类和酯类, 在规范别处规定的除外 / Dinoseb (CAS No. 88-85-7),its salts and esters with the exception of those specified elsewhere in the Standard
+- China STSC 2015 Table 1/499: 分散红 15, 作为杂质存在于分散紫 1 中的除外 / Disperse Red 15 (CAS No. 116-85-8), except as impurity in Disperse Violet 1
+- China STSC 2015 Table 1/501: 苯并[a]芘的含量大于 0.005%（w/w）的含稠环芳烃的煤-石油馏分 / Distillates (coal-petroleum), condensed-ring arom (CAS No. 68188-48-7), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/502: 酸处理的（石油）轻馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), acid-treated light (CAS No. 64742-14-9), except if the full refining history is known and it can be shown that the substance from wh
+- China STSC 2015 Table 1/503: 酸处理的（石油）中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), acid-treated middle (CAS No. 64742-13-8), except if the full refining history is known and it can be shown that the substance from 
+- China STSC 2015 Table 1/504: 丁二烯含量大于 0.1%（w/w）富戊间二烯的含 C3-6 的石油馏分 / Distillates (petroleum), C3-6, piperylene-rich (CAS No. 68477-35-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/505: 活性炭处理的轻石蜡馏分（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), carbon-treated light paraffinic (CAS No. 100683-97-4), except if the full refining history is known and it can be shown that the
+- China STSC 2015 Table 1/506: 催化重整分馏塔处理的（石油）残液高沸点馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), catalytic reformer fractionator residue, high-boiling (CAS No. 68477-29-2), except if the full refining history is known a
+- China STSC 2015 Table 1/507: 催化重整分馏塔处理的（石油）残液中沸点馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), catalytic reformer fractionator residue, intermediate-boiling (CAS No. 68477-30-5), except if the full refining history is
+- China STSC 2015 Table 1/508: 催化重整分馏塔处理的（石油）残液低沸点馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), catalytic reformer fractionator residue, low-boiling (CAS No. 68477-31-6), except if the full refining history is known an
+- China STSC 2015 Table 1/509: 含浓重芳烃的催化重整（石油）馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), catalytic reformer, heavy arom conc(CAS No. 91995-34-5), except if the full refininghistory is known and it can be shown that t
+- China STSC 2015 Table 1/510: 化学中和的（石油）中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), chemically neutralised middle (CAS No. 64742-30-9), except if the full refining history is known and it can be shown that the subs
+- China STSC 2015 Table 1/511: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的重环烷（石油）馏分 / Distillates (petroleum), clay-treated heavy naphthenic (CAS No. 64742-44-5), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/512: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的重石蜡（石油）馏分 / Distillates (petroleum), clay-treated heavy paraffinic (CAS No. 64742-36-5), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/513: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的轻环烷（石油）馏分 / Distillates (petroleum), clay-treated light naphthenic (CAS No. 64742-45-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/514: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的轻石蜡（石油）馏分 / Distillates (petroleum), clay-treated light paraffinic (CAS No. 64742-37-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/515: 粘土处理的（石油）中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), clay-treated middle (CAS No. 64742-38-7), except if the full refining history is known and it can be shown that the substance from
+- China STSC 2015 Table 1/516: 二甲基亚砜提取物含量大于 3%（w/w）的复合脱蜡处理的重石蜡馏分 （石油） / Distillates (petroleum), complex dewaxed heavy paraffinic (CAS No. 90640-91-8), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/517: 二甲基亚砜提取物含量大于 3%（w/w）的复合脱蜡处理的轻石蜡馏分 （石油） / Distillates (petroleum), complex dewaxed light paraffinic (CAS No. 90640-92-9), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/518: 二甲基亚砜提取物含量大于 3%（w/w）的加氢脱蜡的重环烷馏分（石油） / Distillates (petroleum), dewaxed heavy paraffinic, hydrotreated (CAS No. 91995-39-0) if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/519: 二甲基亚砜提取物含量大于 3%（w/w）的加氢脱蜡的轻环烷馏分（石油） / Distillates (petroleum), dewaxed light paraffinic, hydrotreated (CAS No. 91995-40-3), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/520: 二甲基亚砜提取物含量大于 3%（w/w）的重加氢裂解的（石油）馏分 / Distillates (petroleum), heavy hydrocracked (CAS No. 64741-76-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/521: 深度精练的（石油）中间馏分, 除非清楚全部精炼过程并且能够证明所 获得的物质不是致癌物 / Distillates (petroleum), highly refined middle (CAS No. 90640-93-0), except if the full refining history is known and it can be shown that the substance f
+- China STSC 2015 Table 1/522: 二甲基亚砜提取物含量大于 3%（w/w）的加氢裂解溶剂精制的轻馏分 （石油） / Distillates (petroleum), hydrocracked solvent-refined light (CAS No. 97488-73-8), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/523: 二甲基亚砜提取物含量大于 3%（w/w）的脱蜡的加氢裂解溶剂精制馏分（石油） / Distillates (petroleum), hydrocracked solvent-refined, dewaxed (CAS No. 91995-45-8), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/527: 加氢脱硫处理的（石油）中间馏分, 除非清楚全部精炼过程并且能够证 明所获得的物质不是致癌物 / Distillates (petroleum), hydrodesulfurised middle (CAS No. 64742-80-9), except if the full refining history is known and it can be shown that the substa
+- China STSC 2015 Table 1/528: 二甲基亚砜提取物含量大于 3%（w/w）的加氢重环烷（石油）馏分 / Distillates (petroleum), hydrotreated heavy naphthenic (CAS No. 64742-52-5), if they contain > 3% (w/w) DMSO extract
+- China STSC 2015 Table 1/529: 二甲基亚砜提取物含量大于 3%（w/w）的加氢重石蜡（石油）馏分 / Distillates (petroleum), hydrotreated heavy paraffinic (CAS No. 64742-54-7), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/530: 二甲基亚砜提取物含量大于 3%（w/w）的加氢轻环烷（石油）馏分 / Distillates (petroleum), hydrotreated light naphthenic (CAS No. 64742-53-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/531: 二甲基亚砜提取物含量大于 3%（w/w）的加氢轻石蜡（石油）馏分 / Distillates (petroleum), hydrotreated light paraffinic (CAS No. 64742-55-8), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/532: 加氢的（石油）中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), hydrotreated middle (CAS No. 64742-46-7), except if the full refining history is known and it can be shown that the substance from w
+- China STSC 2015 Table 1/533: 活性炭处理的中间馏分石蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), intermediate paraffinic, carbon-treated (CAS No. 100683-98-5), except if the full refining history is known and it can be shown
+- China STSC 2015 Table 1/534: 粘土处理的中间馏分石蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), intermediate paraffinic, clay-treated (CAS No. 100683-99-6), except if the full refining history is known and it can be shown th
+- China STSC 2015 Table 1/536: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的溶剂脱蜡的重石蜡馏馏分（石油） / Distillates (petroleum), solvent dewaxed heavy paraffinic, clay-treated (CAS No. 90640-94-1), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/537: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的溶剂脱蜡轻石蜡馏分（石油） / Distillates (petroleum), solvent dewaxed light paraffinic, clay-treated (CAS No. 90640-96-3), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/538: 二甲基亚砜提取物含量大于 3%（w/w）的氢化的溶剂脱蜡轻石蜡馏分（石油） / Distillates (petroleum), solvent dewaxed light paraffinic, hydrotreated (CAS No. 90640-97-4), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/539: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂脱蜡处理的重环烷（石油）馏分 / Distillates (petroleum), solvent-dewaxed heavy naphthenic (CAS No. 64742-63-8), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/540: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂脱蜡处理的重石蜡（石油）馏分 / Distillates (petroleum), solvent-dewaxed heavy paraffinic (CAS No. 64742-65-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/541: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂脱蜡处理的轻环烷（石油）馏分 / Distillates (petroleum), solvent-dewaxed light naphthenic (CAS No. 64742-64-9), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/542: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂脱蜡处理的轻石蜡（石油）馏分 / Distillates (petroleum), solvent-dewaxed light paraffinic (CAS No. 64742-56-9), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/543: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制处理的重环烷（石油）馏分 / Distillates (petroleum), solvent-refined heavy naphthenic (CAS No. 64741-96-4), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/544: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制处理的重石蜡（石油）馏分 / Distillates (petroleum), solvent-refined heavy paraffinic (CAS No. 64741-88-4), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/545: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制的加氢裂解轻馏分（石油） / Distillates (petroleum), solvent-refined hydrocracked light (CAS No. 94733-09-2), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/546: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制的加氢重馏分（石油） / Distillates (petroleum), solvent-refined hydrogenated heavy (CAS No. 97488-74-9), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/547: 二甲基亚砜提取物含量大于 3%（w/w）的加氢的溶剂精制氢化重馏分（石油） / Distillates (petroleum), solvent-refined hydrotreated heavy, hydrogenated (CAS No. 94733-08-1), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/548: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制处理的轻环烷（石油）馏分 / Distillates (petroleum), solvent-refined light naphthenic (CAS No. 64741-97-5), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/549: 二甲基亚砜提取物含量大于 3%（w/w）的加氢的溶剂精制的轻环烷馏 分（石油） / Distillates (petroleum), solvent-refined light naphthenic, hydrotreated (CAS No. 91995-54-9), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/550: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制处理的轻度石蜡（石油）馏分 / Distillates (petroleum), solvent-refined light paraffinic (CAS No. 64741-89-5), if they contain > 3% (w/w) DMSO extract
+- China STSC 2015 Table 1/551: 溶剂精制的（石油）中间馏分,除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), solvent-refined middle (CAS No. 64741-91-9), except if the full refining history is known and it can be shown that the substance fr
+- China STSC 2015 Table 1/552: 脱硫的（石油）中间馏分,除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Distillates (petroleum), sweetened middle (CAS No. 64741-86-2), except if the full refining history is known and it can be shown that the substance from which
+- China STSC 2015 Table 1/604: 苯并[a]芘的含量大于 0.005%（w/w）的褐煤提取残渣 / Extract residues (coal), brown (CAS No. 91697-23-3), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/605: 苯并[a]芘的含量大于 0.005%（w/w）的煤提取残渣, 来自洗涤油提取残渣的酸化杂酚油 / Extract residues (coal), creosote oil acid, wash oil extract residue, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 122384-77-4)
+- China STSC 2015 Table 1/606: 二甲基亚砜提取物含量大于 3%（w/w）的含高浓度芳烃的重环烷馏分溶剂提取液（石油） / Extracts (petroleum), heavy naphthenic distillate solvent, arom. Conc,. (CAS No. 68783-00-6), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/607: 二甲基亚砜提取物含量大于 3%（w/w）的加氢脱硫重环烷馏分溶剂提取（石油） / Extracts (petroleum), heavy naphthenic distillate solvent, hydrodesulfurised (CAS No .93763-10-1), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/608: 二甲基亚砜提取物含量大于 3%（w/w）的加氢重环烷馏分溶剂提取物（石油） / Extracts (petroleum), heavy naphthenic distillate solvent, hydrotreated (CAS No. 90641-07-9), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/609: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的重石蜡馏分的溶剂提取物 / Extracts (petroleum), heavy paraffinic distillate solvent, clay-treated (CAS No. 92704-08-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/610: 二甲基亚砜提取物含量大于 3%（w/w）的加氢重石蜡馏分溶剂提取物（石油） / Extracts (petroleum), heavy paraffinic distillate solvent, hydrotreated (CAS No. 90641-08-0), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/611: 二甲基亚砜提取物含量大于 3%（w/w）的重石蜡馏分溶剂脱沥青提取液（石油） / Extracts (petroleum), heavy paraffinic distillates, solvent-deasphalted (CAS No. 68814-89-1), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/612: 二甲基亚砜提取物含量大于 3%（w/w）的加氢轻石蜡馏分溶剂提取物（石油） / Extracts (petroleum), hydrotreated light paraffinic distillate solvent (CAS No. 91995-73-2), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/613: 二甲基亚砜提取物含量大于 3%（w/w）的加氢脱硫轻环烷馏分溶剂提取物（石油） / Extracts (petroleum), light naphthenic distillate solvent, hydrodesulfurised (CAS No. 91995-75-4), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/614: 二甲基亚砜提取物含量大于 3%（w/w）的酸处理的轻石蜡馏出液溶剂提取物（石油） / Extracts (petroleum), light paraffinic distillate solvent, acid-treated (CAS No. 91995-76-5), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/615: 二甲基亚砜提取物含量大于 3%（w/w）的活性炭处理的轻石蜡馏分的溶剂提取物（石油） / Extracts (petroleum), light paraffinic distillate solvent, carbon-treated (CAS No. 100684-02-4), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/616: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的轻石蜡馏分的溶剂提取物（石油） / Extracts (petroleum), light paraffinic distillate solvent, clay-treated (CAS No. 100684- 03-5), if they contain > 3 %(w/w) DMSO extract
+- China STSC 2015 Table 1/617: 二甲基亚砜提取物含量大于 3%（w/w）的加氢脱硫的轻石蜡馏出液溶剂提取物（石油） / Extracts (petroleum), light paraffinic distillate solvent, hydrodesulfurised (CAS No. 91995-77-6), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/618: 二甲基亚砜提取物含量大于 3%（w/w）的加氢轻石蜡馏分溶剂提取物（石油） / Extracts (petroleum), light paraffinic distillate solvent, hydrotreated (CAS No. 90641-09-1), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/619: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的轻减压柴油溶剂提取物（石油） / Extracts (petroleum), light vacuum gas oil solvent, clay-treated (CAS No. 100684-05-7), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/620: 二甲基亚砜提取物含量大于 3%（w/w）的加氢的轻减压瓦斯油溶剂提取物（石油） / Extracts (petroleum), light vacuum gas oil solvent, hydrotreated (CAS No. 91995-79-8), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/621: 二甲基亚砜提取物含量大于 3%（w/w）的活性炭处理的轻减压柴油溶剂提取物（石油） / Extracts (petroleum), light vacuum, gas oil solvent, carbon-treated (CAS No. 100684-04-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/622: 二甲基亚砜提取物含量大于 3%（w/w）的加氢脱硫的溶剂脱蜡重石蜡馏分溶剂提取物 / Extracts (petroleum), solvent-dewaxed heavy paraffinic distillate solvent, hydrodesulfurised (CAS No. 93763-11-2), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/623: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制处理的重石蜡馏分溶剂提取液（石油） / Extracts (petroleum), solvent-refined heavy paraffinic distillate solvent (CAS No. 68783-04-0), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/645: 二甲基亚砜提取物含量大于 3%（w/w）的脚子油（石油） / Foots oil (petroleum) (CAS No. 64742-67-2), if it contains > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/646: 二甲基亚砜提取物含量大于 3%（w/w）的酸处理的脚子油（石油） / Foots oil (petroleum), acid-treated (CAS No. 93924-31-3), if it contains > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/647: 二甲基亚砜提取物含量大于 3%（w/w）的活性炭处理的脚子油（石油） / Foots oil (petroleum), carbon-treated (CAS No. 97862-76-5), if it contains > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/648: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的脚子油（石油） / Foots oil (petroleum), clay-treated (CAS No. 93924-32-4), if it contains > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/649: 二甲基亚砜提取物含量大于 3%（w/w）的加氢脚子油（石油） / Foots oil (petroleum), hydrotreated (CAS No. 92045-12-0), if it contains > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/650: 二甲基亚砜提取物含量大于 3%（w/w）的硅酸处理的脚子油（石油） / Foots oil (petroleum), silicic acid-treated (CAS No. 97862-77-6), if it contains > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/652: 丁二烯含量大于 0.1%（w/w）的可燃气 / Fuel gases (CAS No. 68476-26-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/653: 丁二烯含量大于 0.1%（w/w）的可燃气, 来自原油馏分 / Fuel gases, crude oil distillates (CAS No. 68476-29-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/658: 柴油机燃料, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Fuels, diesel (CAS No. 68334-30-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinog
+- China STSC 2015 Table 1/666: 呋喃香豆素类（如: 三甲沙林, 8-甲氧基补骨脂素（花椒毒素）, 5-甲氧 基补骨脂素（佛手柑内酯）等）, 天然香料中存在的正常含量除外。在 防晒和晒黑产品中, 呋喃香豆素的含量应小于 / 1mg/kg。 Furocoumarines (e.g. Trioxysalen (INN) (CAS No. 3902-71-4), 8-methoxypsoralen (CAS No. 298-81-7),
+- China STSC 2015 Table 1/669: 酸处理的柴油 （石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Gas oils (petroleum), acid-treated (CAS No. 64742-12-7), except if the full refining history is known and it can be shown that the substance from which it is
+- China STSC 2015 Table 1/670: 化学中和的柴油 （石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Gas oils (petroleum), chemically neutralised (CAS No. 64742-29-6), except if the full refining history is known and it can be shown that the substance from 
+- China STSC 2015 Table 1/672: 加氢脱硫的柴油（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Gas oils (petroleum), hydrodesulfurised (CAS No. 64742-79-6), except if the full refining history is known and it can be shown that the substance from which 
+- China STSC 2015 Table 1/673: 溶剂精制的柴油（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Gas oils (petroleum), solvent-refined (CAS No. 64741-90-8), except if the full refining history is known and it can be shown that the substance from which it
+- China STSC 2015 Table 1/681: 加氢柴油, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Gas oils, hydrotreated (CAS No. 97862-78-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a 
+- China STSC 2015 Table 1/682: 石蜡柴油, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Gas oils, paraffinic (CAS No. 93924-33-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a ca
+- China STSC 2015 Table 1/683: 丁二烯含量大于 0.1%（w/w）的采用烷基化进料的汽油（石油） / Gases (petroleum), alkylation feed (CAS No. 68606-27-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/684: 丁二烯含量大于 0.1%（w/w）的氨系统进料汽油（石油） / Gases (petroleum), amine system feed (CAS No. 68477-65-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/685: 丁二烯含量大于 0.1%（w/w）的苯单元产生的加氢脱硫的汽油（石油）尾气 / Gases (petroleum), benzene unit hydrodesulfurised off (CAS No. 68477-66-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/686: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自苯单元加氢脱戊烷塔塔顶馏馏分 / Gases (petroleum), benzene unit hydrotreater depentaniser overheads (CAS No. 68602-82-4), if they contain> 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/687: 丁二烯含量大于 0.1%（w/w）富氢的苯系统循环的汽油（石油） / Gases (petroleum), benzene unit recycle, hydrogen-rich (CAS No. 68477-67-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/688: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自富氢氮的调合油 / Gases (petroleum), blend oil, hydrogen-nitrogen-rich (CAS No. 68477-68-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/689: 丁二烯含量大于 0.1%（w/w）的汽油（石油）,丁烷分离塔塔顶馏分 / Gases (petroleum), butane splitter overheads (CAS No. 68477-69-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/690: 丁二烯含量大于 0.1%（w/w）的含 C1-5 湿汽油（石油） / Gases (petroleum), C1-5, wet (CAS No. 68602-83-5), if they contain > 0.1%(w/w) Butadiene
+- China STSC 2015 Table 1/691: 丁二烯含量大于 0.1%（w/w）的含 C2-3 汽油（石油） / Gases (petroleum), C2-3 (CAS No. 68477-70-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/692: 丁二烯含量大于 0.1%（w/w）的脱硫的 C2-4 汽油（石油） / Gases (petroleum), C2-4, sweetened (CAS No. 68783-65-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/693: 丁二烯含量大于 0.1%（w/w）的 C2 溢流汽油（石油） / Gases (petroleum), C2-return stream (CAS No. 68477-84-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/694: 丁二烯含量大于 0.1%（w/w）的含 C3-4 汽油（石油） / Gases (petroleum), C3-4 (CAS No. 68131-75-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/695: 丁二烯含量大于 0.1%（w/w）富异丁烷的含 C3-4 的汽油（石油） / Gases (petroleum), C3-4, isobutane-rich (CAS No. 68477-33-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/696: 丁二烯含量大于 0.1%（w/w）的烯烃-烷烃烷基化进料的 C3-5 汽油（石油） / Gases (petroleum), C3-5 olefinic-paraffinic alkylation feed (CAS No. 68477-83-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/697: 丁二烯含量大于 0.1%（w/w）的富 C4 汽油（石油） / Gases (petroleum), C4-rich (CAS No. 68477-85-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/698: 丁二烯含量大于 0.1%（w/w）的 C6-8 催化重整的汽油（石油） / Gases (petroleum), C6-8 catalytic reformer (CAS No. 68477-81-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/699: 丁二烯含量大于 0.1%（w/w）的 C6-8 催化重整循环的汽油（石油） / Gases (petroleum), C6-8 catalytic reformer recycle (CAS No. 68477-80-5), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/700: 丁二烯含量大于 0.1%（w/w）的催化重整循环的富氢 C6-8 汽油（石油） / Gases (petroleum), C6-8 catalytic reformer recycle, hydrogen-rich (CAS No. 68477-82-7), if they contain > 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/701: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自催化裂解石脑油脱丁烷塔 / Gases (petroleum), catalytic cracked naphtha debutaniser (CAS No. 68952-76-1), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/702: 丁二烯含量大于 0.1%（w/w）的富 C3 无酸汽油（石油）, 来自催化裂解石脑油脱丙烷塔塔顶馏分 / Gases (petroleum), catalytic cracked naphtha depropaniser overhead, C3-rich acid-free (CAS No. 68477-73-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/703: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自催化裂解塔顶馏分 / Gases (petroleum), catalytic cracked overheads (CAS No. 68409-99-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/704: 丁二烯含量大于 0.1%（w/w）的催化重整的汽油（石油） / Gases (petroleum), catalytic cracker (CAS No. 68477-74-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/705: 丁二烯含量大于 0.1%（w/w）的富 C1-5 催化裂解重整的汽油（石油） / Gases (petroleum), catalytic cracker, C1-5-rich (CAS No. 68477-75-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/706: 丁二烯含量大于 0.1%（w/w）的催化裂解汽油（石油） / Gases (petroleum), catalytic cracking (CAS No. 68783-64-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/707: 丁二烯含量大于 0.1%（w/w）的富 C2-4 汽油（石油）, 来自催化聚合石脑油稳定塔塔顶馏分 / Gases (petroleum), catalytic polymd naphtha stabiliser overhead, C2-4-rich (CAS No. 68477-76-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/708: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自催化重整石脑油汽提塔塔顶馏分 / Gases (petroleum), catalytic reformed naphtha stripper overheads (CAS No. 68477-77-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/709: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自催化重整直馏石脑油稳定塔塔顶馏分 / Gases (petroleum), catalytic reformed straight-run naphtha stabiliser overheads (CAS No. 68513-14-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/710: 丁二烯含量大于 0.1%（w/w）的催化重整的富 C1-4 汽油（石油） / Gases (petroleum), catalytic reformer, C1-4-rich (CAS No. 68477-79-2), if they contain > 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/711: 丁二烯含量大于 0.1%（w/w）的富 C4 无酸汽油（石油）, 来自催化裂解柴油脱丙烷塔塔底物 / Gases (petroleum), catalytic-cracked gas oil depropaniser bottoms, C4-rich acid-free (CAS No. 68477-71-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/712: 丁二烯含量大于 0.1%（w/w）的富 C3-5 汽油（石油）, 来自催化裂解石脑油脱丁烷塔塔底物 / Gases (petroleum), catalytic-cracked naphtha debutaniser bottoms, C3-5-rich (CAS No. 68477-72-5), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/713: 丁二烯含量大于 0.1%（w/w）的原油蒸馏及催化裂解的汽油（石油） / Gases (petroleum), crude distn and catalytic cracking (CAS No. 68989-88-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/714: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自原油分馏尾气 / Gases (petroleum), crude oil fractionation off (CAS No. 68918-99-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/715: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自脱乙烷塔塔顶馏分 / Gases (petroleum), deethaniser overheads (CAS No. 68477-86-1), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/716: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自脱己烷尾气 / Gases (petroleum), dehexaniser off (CAS No. 68919-00-6), if they contain > 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/717: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自脱异丁烷塔塔顶馏分 / Gases (petroleum), deisobutaniser tower overheads (CAS No. 68477-87-2), if they contain > 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/718: 丁二烯含量大于 0.1%（w/w）的汽油, 来自脱丙烷油脚分馏塔尾气 / Gases (petroleum), depropaniser bottoms fractionation off (CAS No. 68606-34-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/719: 丁二烯含量大于 0.1%（w/w）的富丙烯汽油（石油）, 来自脱丙烷干塔 / Gases (petroleum), depropaniser dry, propene-rich (CAS No. 68477-90-7), if they contain > 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/720: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自脱丙烷塔塔顶馏分 / Gases (petroleum), depropaniser overheads (CAS No. 68477-91-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/721: 丁二烯含量大于 0.1%（w/w）的汽油, 来自加氢精制脱硫汽提塔馏分尾气 / Gases (petroleum), distillate unifiner desulfurisation stripper off (CAS No. 68919-01-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/722: 丁二烯含量大于 0.1%（w/w）的干酸汽油（石油）尾气, 来自汽油浓缩单 元 / Gases (petroleum), dry sour, gas-concn- unit-off (CAS No. 68477-92-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/723: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自流化催化裂解分馏塔尾气 / Gases (petroleum), fluidised catalytic cracker fractionation off (CAS No. 68919-02-8) if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/724: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自流化催化裂解洗气二级吸收塔尾气 / Gases (petroleum), fluidised catalytic cracker scrubbing secondary absorber off (CAS No. 68919-03-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/725: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自流化催化裂解分流塔塔顶馏分 / Gases (petroleum), fluidised catalytic cracker splitter overheads (CAS No. 68919-20-0), if they contain > 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/726: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自全程馏分的直馏石脑油脱己烷塔尾气 / Gases (petroleum), full-range straight-run naphtha dehexaniser off (CAS No. 68513-15-5), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/727: 丁二烯含量大于 0.1%（w/w）的经汽油浓缩再吸收塔蒸馏的汽油（石油） / Gases (petroleum), gas concn reabsorber distn(CAS No. 68477-93-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/728: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自二乙醇胺洗涤塔尾气 的柴油 / Gases (petroleum), gas oil diethanolamine scrubber off (CAS No. 92045-15-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/729: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自加氢脱硫的柴油流出液 / Gases (petroleum), gas oil hydrodesulfurisation effluent (CAS No. 92045-16-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/730: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自加氢脱硫清洗的柴油 / Gases (petroleum), gas oil hydrodesulfurisation purge (CAS No. 92045-17-5), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/731: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自汽油回收工厂脱丙烷塔塔顶馏分 / Gases (petroleum), gas recovery plant depropaniser overheads (CAS No. 68477-94-1), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/732: 丁二烯含量大于 0.1%（w/w）的经 Girbatol 单元进料处理的汽油（石油） / Gases (petroleum), Girbatol unit feed (CAS No. 68477-95-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/733: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自加氢脱硫汽提塔重馏分尾气 / Gases (petroleum), heavy distillate hydrotreater desulfurisation stripper off (CAS No. 68919-04-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/734: 丁二烯含量大于 0.1%（w/w）的富碳氢汽油（石油）, 来自加氢裂解脱丙烷塔尾气 / Gases (petroleum), hydrocracking depropaniser off, hydrocarbon-rich (CAS No. 68513-16-6), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/735: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自加氢裂解低压分离塔 / Gases (petroleum), hydrocracking low-pressure separator (CAS No. 68783-06-2), if they contain > 0.1%(w/w)butadiene
+- China STSC 2015 Table 1/736: 丁二烯含量大于 0.1%（w/w）的汽油（石油）尾气, 来自氢吸收塔 / Gases (petroleum), hydrogen absorber off (CAS No. 68477-96-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/737: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自加氢流出液闪蒸槽尾气 / Gases (petroleum), hydrogenator effluent flash drum off (CAS No. 92045-18-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/738: 丁二烯含量大于 0.1%（w/w）的富氢汽油（石油） / Gases (petroleum), hydrogen-rich (CAS No. 68477-97-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/739: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自加氢酸化煤油脱戊烷 稳定塔的尾气 / Gases (petroleum), hydrotreated sour kerosine depentaniser stabiliser off (CAS No. 68911-58-0), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/740: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自加氢酸化煤油闪蒸槽 / Gases (petroleum), hydrotreated sour kerosine flash drum (CAS No. 68911-59-1), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/741: 丁二烯含量大于 0.1%（w/w）的富氢-氮汽油（石油）, 来自循环加氢调和油 / Gases (petroleum), hydrotreater blend oil recycle, hydrogen-nitrogen-rich (CAS No. 68477-98-5), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/742: 丁二烯含量大于 0.1%（w/w）的无硫化氢富 C4 汽油（石油）, 来自异构化 石脑油分馏塔 / Gases (petroleum), isomerised naphtha fractionator, C4-rich, hydrogen sulfide-free (CAS No. 68477-99-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/743: 丁二烯含量大于 0.1%（w/w）的轻蒸汽裂浓丁二烯的汽油（石油） / Gases (petroleum), light steam-cracked, butadiene conc (CAS No. 68955-28-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/744: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自轻直馏汽油分馏稳定塔尾气 / Gases (petroleum), light straight run gasoline fractionation stabiliser off (CAS No. 68919-05-1), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/745: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自轻直馏石脑油稳定塔尾气 / Gases (petroleum), light straight-run naphtha stabiliser off (CAS No. 68513-17-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/746: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自石脑油蒸汽裂解的高压残液 / Gases (petroleum), naphtha steam cracking high-pressure residual (CAS No. 92045-19-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/747: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自石脑油精制脱硫汽提塔尾气 / Gases (petroleum), naphtha unifiner desulfurisation stripper off (CAS No. 68919-06-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/748: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自炼油厂汽油蒸馏尾气 / Gases (petroleum), oil refinery gas distn off (CAS No. 68527-15-1), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/749: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自铂重整产品分离塔尾气 / Gases (petroleum), platformer products separator off (CAS No. 68814-90-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/750: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自轻馏分分馏的铂重整 稳定塔尾气 / Gases (petroleum), platformer stabiliser off, light ends fractionation (CAS No. 68919-07-3), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/751: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自原油蒸馏的预闪蒸塔尾气 / Gases (petroleum), preflash tower off, crude distn (CAS No. 68919-08-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/752: 丁二烯含量大于 0.1%（w/w）的循环处理的富氢汽油（石油） / Gases (petroleum), recycle, hydrogen-rich (CAS No. 68478-00-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/753: 丁二烯含量大于 0.1%（w/w）的炼油厂汽油（石油） / Gases (petroleum), refinery (CAS No. 68814-67-5), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/754: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自精炼厂的调合油 / Gases (petroleum), refinery blend (CAS No. 68783-07-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/755: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自重整流出液高压闪蒸槽尾气 / Gases (petroleum), reformer effluent high-pressure flash drum off (CAS No. 68513-18-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/756: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自重整流出液低压闪蒸槽尾气 / Gases (petroleum), reformer effluent low-pressure flash drum off (CAS No. 68513-19-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/757: 丁二烯含量大于 0.1%（w/w）的重整补偿的富氢汽油（石油） / Gases (petroleum), reformer make-up, hydrogen-rich (CAS No. 68478-01-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/758: 丁二烯含量大于 0.1%（w/w）的重整加氢汽油（石油） / Gases (petroleum), reforming hydrotreater (CAS No. 68478-02-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/759: 丁二烯含量大于 0.1%（w/w）的富氢汽油（石油）, 来自补偿重整加氢塔 / Gases (petroleum), reforming hydrotreater make-up, hydrogen-rich (CAS No. 68478-04-6), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/760: 丁二烯含量大于 0.1%（w/w）的富氢-甲烷汽油（石油）, 来自重整加氢塔 / Gases (petroleum), reforming hydrotreater, hydrogen-methane-rich (CAS No. 68478-03-5), if they contain> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/761: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自残渣减粘轻度裂解尾气 / Gases (petroleum), residue visbreaking off (CAS No. 92045-20-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/762: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自流化催化裂解塔顶馏出物分馏塔的二级吸收塔尾气 / Gases (petroleum), secondary absorber off, fluidised catalytic cracker overheads fractionator (CAS No .68602-84-6), if they contain > 0.1%(w/w) but
+- China STSC 2015 Table 1/763: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自流化催化裂解及柴油 脱硫塔顶馏分分馏的海绵吸收塔尾气 / Gases (petroleum), sponge absorber off, fluidised catalytic cracker and gas oil desulfuriser overhead fractionation (CAS No. 68955-33-9), if th
+- China STSC 2015 Table 1/764: 丁二烯含量大于 0.1%（w/w）的蒸汽裂解富 C3 汽油（石油） / Gases (petroleum), steam-cracker C3-rich (CAS No. 92045-22-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/765: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自直馏石脑油催化重整稳定塔塔顶馏分 / Gases (petroleum), straight-run naphtha catalytic reformer stabiliser overhead (CAS No. 68955-34-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/766: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自直馏石脑油催化重整尾气 / Gases (petroleum), straight-run naphtha catalytic reforming off (CAS No. 68919-09-5), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/767: 丁二烯含量大于 0.1%（w/w）的汽油（石油）, 来自直馏稳定塔尾气 / Gases (petroleum), straight-run stabiliser off (CAS No. 68919-10-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/768: 丁二烯含量大于 0.1%（w/w）的来自焦油汽提塔尾气的汽油（石油） / Gases (petroleum), tar stripper off (CAS No. 68919-11-9), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/769: 丁二烯含量大于 0.1%（w/w）的热裂解蒸馏汽油（石油） / Gases (petroleum), thermal cracking distn (CAS No. 68478-05-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/770: 丁二烯含量大于 0.1%（w/w）的来自加氢精制汽提塔尾气的汽油（石油） / Gases (petroleum), unifiner stripper off (CAS No. 68919-12-0), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/797: 来自溶剂萃取的轻环烷烃 C11-17 碳氢化合物, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Hydrocarbons, C11-17, solvent-extd light naphthenic (CAS No. 97722-08-2), except if the full refining history is known and it can be shown that 
+- China STSC 2015 Table 1/798: 来自加氢石蜡轻馏分的 C12-20 碳氢化合物, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Hydrocarbons, C12-20, hydrotreated paraffinic, distn lights (CAS No. 97675-86-0), except if the full refining history is known and it can be show
+- China STSC 2015 Table 1/799: 丁二烯含量大于 0.1%（w/w）的 C1-3 碳氢化合物 / Hydrocarbons, C1-3 (CAS No. 68527-16-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/800: 二甲基亚砜提取物含量大于 3%（w/w）的 C13-27 碳氢化合物, 来自溶剂提取的轻环烷 / Hydrocarbons, C13-27, solvent-extd light naphthenic (CAS No. 97722-09-3), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/801: 二甲基亚砜提取物含量大于 3%（w/w）的 C13-30 碳氢化合物, 来自富芳烃的溶剂提取的环烷馏分 / Hydrocarbons, C13-30, arom-rich, solvent-extd naphthenic distillate (CAS No. 95371-04-3), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/802: 丁二烯含量大于 0.1%（w/w）的 C1-4 碳氢化合物 / Hydrocarbons, C1-4 (CAS No. 68514-31-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/803: 丁二烯含量大于 0.1%（w/w）的脱丁烷馏分 C1-4 碳氢化合物 / Hydrocarbons, C1-4, debutaniser fraction (CAS No. 68527-19-5), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/804: 丁二烯含量大于 0.1%（w/w）的脱硫 C1-4 碳氢化合物 / Hydrocarbons, C1-4, sweetened (CAS No. 68514-36-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/805: 二甲基亚砜提取物含量大于 3%（w/w）的 C14-29 碳氢化合物, 来自溶剂提取的轻环烷 / Hydrocarbons, C14-29, solvent-extd light naphthenic (CAS No. 97722-10-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/806: 来自加氢中间馏分的轻 C16-20 碳氢化合物, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Hydrocarbons, C16-20, hydrotreated middle distillate, distn Lights (CAS No. 97675-85-9), except if the full refining history is known and it can 
+- China STSC 2015 Table 1/807: 二甲基亚砜提取物含量大于 3%（w/w）的 C16-32 碳氢化合物, 来自富芳烃的溶剂提取的环烷馏分 / Hydrocarbons, C16-32, arom rich, solvent-extd naphthenic distillate (CAS No. 95371-05-4), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/808: 二甲基亚砜提取物含量大于 3%（w/w）的 C17-30 碳氢化合物, 来自加氢蒸馏的轻馏分 / Hydrocarbons, C17-30, hydrotreated distillates, distn Lights (CAS No .97862-82-3), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/809: 二甲基亚砜提取物含量大于 3%（w/w）的 C17-30 碳氢化合物, 来自加氢溶剂脱沥青常压蒸馏的残液的轻馏分 / Hydrocarbons, C17-30, hydrotreated solvent-deasphalted atm distn residue, distn lights (CAS No. 97675-87-1), if they contain > 3 % (w/w) DMSO
+- China STSC 2015 Table 1/810: 二甲基亚砜提取物含量大于 3%（w/w）的 C17-40 碳氢化合物, 来自加氢溶剂脱沥青蒸馏残液的减压蒸馏轻馏分 / Hydrocarbons, C17-40, hydrotreated solvent-deasphalted distn residue, vacuum distn lights (CAS No. 97722-06-0), if they contain > 3 % (w/w) 
+- China STSC 2015 Table 1/811: 二甲基亚砜提取物含量大于 3%（w/w）的 C20-50 碳氢化合物, 来自残油 的氢化减压馏分 / Hydrocarbons, C20-50, residual oil hydrogenation vacuum distillate (CAS No. 93924-61-9), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/812: 二甲基亚砜提取物含量大于 3%（w/w）的氢化的溶剂脱蜡重石蜡 C20-50 碳氢化合物 / Hydrocarbons, C20-50, solvent dewaxed heavy paraffinic, hydrotreated (CAS No. 90640-95-2), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/813: 二甲基亚砜提取物含量大于 3%（w/w）的加氢 C20-58 碳氢化合物 / Hydrocarbons, C20-58, hydrotreated (CAS No. 97926-70-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/814: 丁二烯含量大于 0.1%（w/w）的 C2-4 碳氢化合物 / Hydrocarbons, C2-4 (CAS No. 68606-25-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/815: 丁二烯含量大于 0.1%（w/w）富 C3 的 C2-4 碳氢化合物 / Hydrocarbons, C2-4, C3-rich (CAS No. 68476-49-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/817: 二甲基亚砜提取物含量大于 3%（w/w）的脱芳构化 C27-42 碳氢化合物 / Hydrocarbons, C27-42, dearomatised (CAS No. 97862-81-2), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/818: 二甲基亚砜提取物含量大于 3%（w/w）的 C27-42 环烷烃碳氢化合物 / Hydrocarbons, C27-42, naphthenic (CAS No. 97926-71-1), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/819: 二甲基亚砜提取物含量大于 3%（w/w）的脱芳构化 C27-45 碳氢化合物 / Hydrocarbons, C27-45, dearomatised (CAS No. 97926-68-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/820: 二甲基亚砜提取物含量大于 3%（w/w）的 C27-45 碳氢化合物, 来自环烷减压蒸馏 / Hydrocarbons, C27-45, naphthenic vacuum distn (CAS No. 97862-83-4), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/821: 丁二烯含量大于 0.1%（w/w）的 C3 碳氢化合物 / Hydrocarbons, C3 (CAS No. 68606-26-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/822: 丁二烯含量大于 0.1%（w/w）的 C3-4 碳氢化合物 / Hydrocarbons, C3-4 (CAS No. 68476-40-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/823: 丁二烯含量大于 0.1%（w/w）的碳氢化合物, 来自富 C3-4 的石油馏分 / Hydrocarbons, C3-4-rich, petroleum distillate (CAS No. 68512-91-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/824: 二甲基亚砜提取物含量大于 3%（w/w）的 C37-65 碳氢化合物, 来自加氢脱沥青的减压蒸馏的残液 / Hydrocarbons, C37-65, hydrotreated deasphalted vacuum distn Residues (CAS No. 95371-08-7), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/825: 二甲基亚砜提取物含量大于 3%（w/w）的 C37-68 碳氢化合物, 来自脱蜡脱沥青加氢的减压蒸馏的残液 / Hydrocarbons, C37-68, dewaxed deasphalted hydrotreated vacuum distn Residues (CAS No. 95371-07-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/826: 丁二烯含量大于 0.1%（w/w）的 C4 碳氢化合物 / Hydrocarbons, C4 (CAS No. 87741-01-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/827: 丁二烯含量大于 0.1%（w/w）的无 1,3-丁二烯和异丁烯的 C4 碳氢化合物 / Hydrocarbons, C4, 1,3-butadiene- and isobutene-free (CAS No. 95465-89-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/828: 丁二烯含量大于 0.1%（w/w）的蒸汽裂解 C4 馏分的碳氢化合物 / Hydrocarbons, C4, steam-cracker distillate (CAS No. 92045-23-3), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/829: 丁二烯含量大于 0.1%（w/w）的 C4-5 碳氢化合物 / Hydrocarbons, C4-5 (CAS No. 68476-42-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/830: 二甲基亚砜提取物含量大于 3%（w/w）的碳氢化合物, 来自溶剂脱蜡的加氢裂的石蜡蒸馏残液 / Hydrocarbons, hydrocracked paraffinic distn residues, solvent-dewaxed (CAS No. 93763-38-3), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/834: 8-羟基喹啉及其硫酸盐（化妆品限用组分中的8-羟基喹啉硫酸盐除外） / Hydroxy-8-quinoline (CAS No. 148-24-3) and its sulfate (CAS No. 134-31-6), except for the uses of the sulphate provided in restricted substances in cosmetics produc
+- China STSC 2015 Table 1/842: 无机亚硝酸盐类（亚硝酸钠除外） / Inorganic nitrites (CAS No. 14797-65-0), with the exception of sodium nitrite
+- China STSC 2015 Table 1/848: 丁二烯含量大于或等于 0.1%（w/w）的异丁烷 / Isobutane (CAS No. 75-28-5), if it contains ≥0.1%(w/w) butadiene
+- China STSC 2015 Table 1/864: 润滑脂, 除非清楚全部精炼过程并且能够证明所获得的物质不是致 癌物 / Lubricating greases (CAS No. 74869-21-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a car
+- China STSC 2015 Table 1/865: 二甲基亚砜提取物含量大于 3%（w/w）的润滑油 / Lubricating oils (CAS No. 74869-22-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/866: 二甲基亚砜提取物含量大于 3%（w/w）的来自原油的石蜡润滑油（石油） / Lubricating oils (petroleum), base oils, paraffinic (CAS No. 93572-43-1), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/867: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂萃取、脱沥青、脱蜡加氢 处理的碳原子数大于 25 的润滑油（石油） / Lubricating oils (petroleum), C>25, solvent-extd, deasphalted, dewaxed, hydrogenated (CAS No. 101316-69-2), if they contain > 3 % (w/w) DMSO 
+- China STSC 2015 Table 1/868: 二甲基亚砜提取物含量大于 3%（w/w） 的加氢中性油基高粘 C15-30 润滑油（石油） / Lubricating oils (petroleum), C15-30, hydrotreated neutral oil-based (CAS No. 72623-86-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/869: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂萃取、脱蜡加氢的 C17-32 润滑油（石油） / Lubricating oils (petroleum), C17-32, solvent-extd, dewaxed, hydrogenated (CAS No. 101316-70-5), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/870: 二甲基亚砜提取物含量大于 3%（w/w）的加氢的溶剂萃取及脱蜡的 C17-35 润滑油（石油） / Lubricating oils (petroleum), C17-35, solvent-extd, dewaxed, hydrotreated (CAS No. 92045-42-6), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/871: 二甲基亚砜提取物含量大于 3%（w/w）的加氢裂解溶剂脱蜡的 C18-27 润滑油（石油） / Lubricating oils (petroleum), C18-27, hydrocracked solvent-dewaxed (CAS No. 97488-95-4), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/872: 二甲基亚砜提取物含量大于 3%（w/w）的 C18-40 润滑油, 以溶剂脱蜡的加氢裂解轻馏分为基础 / Lubricating oils (petroleum), C18-40, solvent-dewaxed hydrocracked distillate-based (CAS No. 94733-15-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/873: 二甲基亚砜提取物含量大于 3%（w/w）的 C18-40 润滑油, 以溶剂脱蜡的加氢残油为基础 / Lubricating oils (petroleum), C18-40, solvent-dewaxed hydrogenated raffinate-based (CAS No. 94733-16-1), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/874: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂萃取、脱蜡加氢的 C20-35 润滑油（石油） / Lubricating oils (petroleum), C20-35, solvent-extd, dewaxed, hydrogenated (CAS No. 101316-71-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/875: 二甲基亚砜提取物含量大于 3%（w/w） 的加氢中性油基高粘 C20-50 润 滑油（石油） / Lubricating oils (petroleum), C20-50, hydrotreated neutral oil-based (CAS No. 72623- 87-1), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/876: 二甲基亚砜提取物含量大于 3%（w/w）的加氢中性油基高粘 C20-50 润滑油（石油） / Lubricating oils (petroleum), C20-50, hydrotreated neutral oil-based, high-viscosity (CAS No. 72623-85-9), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/877: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂萃取、脱蜡加氢的 C24-50 润滑油（石油） / Lubricating oils (petroleum), C24-50, solvent-extd, dewaxed, hydrogenated (CAS No. 101316-72-7), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/878: 二甲基亚砜提取物含量大于 3%（w/w）的加氢裂解非芳香性的溶剂脱 石蜡处理的润滑油（石油） / Lubricating oils (petroleum), hydrocracked nonarom solvent-deparaffined (CAS No. 92045-43-7), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/883: 牛源性物质：脑、眼、脊髓、头骨、脊椎骨（不包括尾椎骨）、脊柱、 扁桃体、回肠末端、背根神经节、三叉神经节、血液和血液制品、舌 （指舌肌含有杯状乳突）；羊源性物质：头骨（包括脑、神经节和眼）、 脊柱（包括神经节和脊髓）、扁桃体、胸腺、脾脏、小肠、肾上腺、胰腺、肝脏以及这些组织制备的蛋白制品，血液和血液制品、舌（指舌 肌含有杯状乳突）；但是，卫生部 2007 年第 116 号公告中的限用牛源 性物质（
+- China STSC 2015 Table 1/903: 甲基丁香酚，天然香料含有的除外 / Methyleugenol (CAS No 93-15-2) except for normal content in the natural essences used
+- China STSC 2015 Table 1/909: 矿石棉, （不规则晶体排列, 且碱金属氧化物和碱土金属氧化物（Na2O + K2O + CaO + MgO + BaO）含量大于18%（以重量计）的人造玻璃质 （硅酸盐）纤维）, 在规范中别处详细说明的那些除外 / Mineral wool,with the exception of those specified elsewhere in the Standard; (Man-made vitr
+- China STSC 2015 Table 1/950: 溶剂精制、加氢脱硫的重石脑油（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Naphtha (petroleum), solvent-refined hydrodesulfurised heavy (CAS No. 97488-96-5), except if the full refining history is known and it can be shown th
+- China STSC 2015 Table 1/952: 二甲基亚砜提取物含量大于 3%（w/w）的催化脱蜡处理的重环烷油（石油） / Naphthenic oils (petroleum), catalytic dewaxed heavy (CAS No. 64742-68-3), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/953: 二甲基亚砜提取物含量大于 3%（w/w）的催化脱蜡处理的轻环烷油（石油） / Naphthenic oils (petroleum), catalytic dewaxed light (CAS No. 64742-69-4), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/954: 二甲基亚砜提取物含量大于 3%（w/w）的复合脱蜡处理的重环烷油（石油） / Naphthenic oils (petroleum), complex dewaxed heavy (CAS No. 64742-75-2), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/955: 二甲基亚砜提取物含量大于 3%（w/w）的复合脱蜡处理的轻环烷油（石油） / Naphthenic oils (petroleum), complex dewaxed light (CAS No. 64742-76-3), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1000: 二甲基亚砜提取物含量大于 3%（w/w）的催化脱蜡处理的重石蜡油（石油） / Paraffin oils (petroleum), catalytic dewaxed heavy (CAS No. 64742-70-7), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1001: 二甲基亚砜提取物含量大于 3%（w/w）的催化脱蜡处理的轻石蜡油（石油） / Paraffin oils (petroleum), catalytic dewaxed light (CAS No. 64742-71-8), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1002: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制的脱蜡重石蜡油（石油） / Paraffin oils (petroleum), solvent-refined dewaxed heavy (CAS No. 92129-09-4), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1003: 苯并[a]芘的含量大于 0.005%（w/w）的固体石蜡, 来自褐煤高温煤焦油 / Paraffin waxes (coal), brown-coal high-temp tar (CAS No. 92045-71-1), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1004: 苯并[a]芘的含量大于 0.005%（w/w）的固体石蜡, 来自活性炭处理的褐煤高温煤焦油 / Paraffin waxes (coal), brown-coal high-temp tar, carbon-treated (CAS No. 97926-76-6), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1005: 苯并[a]芘的含量大于 0.005%（w/w）的固体石蜡, 来自粘土处理的褐煤高温煤焦油 / Paraffin waxes (coal), brown-coal high-temp tar, clay-treated (CAS No. 97926-77-7), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1006: 苯并[a]芘的含量大于 0.005%（w/w）的固体石蜡, 来自加氢处理的褐煤高温煤焦油 / Paraffin waxes (coal), brown-coal high-temp tar, hydrotreated (CAS No. 92045-72-2), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1007: 苯并[a]芘的含量大于 0.005%（w/w）的固体石蜡, 来自硅酸处理的褐煤高温煤焦油 / Paraffin waxes (coal), brown-coal high-temp tar, silicic acid-treated (CAS No. 97926-78-8), if they contain> 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1018: 矿脂, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌 物 / Petrolatum (CAS No. 8009-03-8), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- China STSC 2015 Table 1/1019: 氧化铝处理的矿脂（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Petrolatum (petroleum), alumina-treated (CAS No. 85029-74-9), except if the full refining history is known and it can be shown that the substance from which
+- China STSC 2015 Table 1/1020: 活性炭处理的矿脂（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Petrolatum (petroleum), carbon-treated (CAS No. 97862-97-0), except if the full refining history is known and it can be shown that the substance from which 
+- China STSC 2015 Table 1/1021: 粘土处理的矿脂（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Petrolatum (petroleum), clay-treated (CAS No. 100684-33-1), except if the full refining history is known and it can be shown that the substance from which it
+- China STSC 2015 Table 1/1022: 加氢的矿脂（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Petrolatum (petroleum), hydrotreated (CAS No. 92045-77-7), except if the full refining history is known and it can be shown that the substance from which it is
+- China STSC 2015 Table 1/1023: 氧化处理的矿脂（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Petrolatum (petroleum), oxidised (CAS No. 64743-01-7), except if the full refining history is known and it can be shown that the substance from which it is p
+- China STSC 2015 Table 1/1024: 硅酸处理的矿脂（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Petrolatum (petroleum), silicic acid-treated (CAS No. 97862-98-1), except if the full refining history is known and it can be shown that the substance from w
+- China STSC 2015 Table 1/1026: 丁二烯含量大于 0.1%（w/w）的液化石油气 / Petroleum gases, liquefied (CAS No. 68476-85-7), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1027: 丁二烯含量大于 0.1%（w/w）的脱硫液化石油气 / Petroleum gases, liquefied, sweetened (CAS No. 68476-86-8), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1028: 丁二烯含量大于 0.1%（w/w）的脱硫 C4 馏分液化石油气 / Petroleum gases, liquefied, sweetened, C4 fraction (CAS No. 92045-80-2), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1029: 丁二烯含量大于 0.1%（w/w）的石油产品, 来自炼油厂汽油 / Petroleum products, refinery gases (CAS No. 68607-11-4), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1052: 苯并[a]芘的含量大于0.005%（w/w）的沥青 / Pitch (CAS No. 61789-60-4) if it contains >0.005%((w/w)) benzo[a]pyrene
+- China STSC 2015 Table 1/1053: 苯并[a]芘的含量大于 0.005%（w/w）的沥青, 来自热处理的高温煤焦油 / Pitch, coal tar, high-temp, heat-treated (CAS No. 121575-60-8), if it contains > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1054: 苯并[a]芘的含量大于 0.005%（w/w）的沥青, 来自高温煤焦油次级馏分 / Pitch, coal tar, high-temp, secondary (CAS No. 94114-13-3), if it contains > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1055: 苯并[a]芘的含量大于 0.005%（w/w）的沥青, 来自低温煤焦油 / Pitch, coal tar, low-temp(CAS No. 90669-57-1), if it contains > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1056: 苯并[a]芘的含量大于 0.005%（w/w）的沥青, 来自热处理的低温煤焦油 / Pitch, coal tar, low-temp, heat-treated (CAS No. 90669-58-2), if it contains > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1057: 苯并[a]芘的含量大于 0.005%（w/w）的沥青, 来自氧化的低温煤焦油 / Pitch, coal tar, low-temp, oxidised (CAS No. 90669-59-3), if it contains > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1058: 苯并[a]芘的含量大于 0.005%（w/w）的沥青, 来自煤焦油-石油 / Pitch, coal tar-petroleum (CAS No. 68187-57-5), if it contains > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1083: 丁二烯含量大于 0.1%（w/w）的含饱和及不饱和 C3-5 的残油（石油）, 来自蒸汽裂解 C4 馏分的乙酸亚铜铵萃取物 / Raffinates (petroleum), steam-cracked C4 fraction cuprous ammonium acetate extn, C3-5 and C3-5 unsatd, if they contain > 0.1%(w/w) butad
+- China STSC 2015 Table 1/1086: 二甲基亚砜提取物含量大于 3%（w/w）的活性炭处理的溶剂脱蜡的残 油（石油） / Residual oils (petroleum), carbon-treated solvent-dewaxed (CAS No. 100684-37-5), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1087: 二甲基亚砜提取物含量大于 3%（w/w）的催化脱蜡的石油残油 / Residual oils (petroleum), catalytic dewaxed (CAS No. 91770-57-9), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1088: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的（石油）残油 / Residual oils (petroleum), clay-treated (CAS No. 64742-41-2), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1089: 二甲基亚砜提取物含量大于 3%（w/w）的粘土处理的溶剂脱蜡的残油 （石油） / Residual oils (petroleum), clay-treated solvent-dewaxed (CAS No. 100684-38-6), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1090: 二甲基亚砜提取物含量大于 3%（w/w）的加氢裂解酸处理及溶剂脱蜡 处理的残油（石油） / Residual oils (petroleum), hydrocracked acid-treated solvent-dewaxed (CAS No. 92061-86-4), if they contain> 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1091: 二甲基亚砜提取物含量大于 3%（w/w）的加氢（石油）残油 / Residual oils (petroleum), hydrotreated (CAS No. 64742-57-0), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1092: 二甲基亚砜提取物含量大于 3%（w/w）的加氢溶剂脱蜡的（石油）残油 / Residual oils (petroleum), hydrotreated solvent dewaxed (CAS No. 90669-74-2), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1093: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂脱沥青处理的（石油）残油 / Residual oils (petroleum), solvent deasphalted (CAS No 64741-95-3), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1094: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂脱蜡处理的（石油）残油 / Residual oils (petroleum), solvent-dewaxed (CAS No. 64742-62-7), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1095: 二甲基亚砜提取物含量大于 3%（w/w）的溶剂精制处理的（石油）残油 / Residual oils (petroleum), solvent-refined (CAS No. 64742-01-4), if they contain > 3 % (w/w) DMSO extract
+- China STSC 2015 Table 1/1096: 苯并[a]芘的含量大于 0.005%（w/w）的煤焦油残渣, 来自杂酚油蒸馏 / Residues (coal tar), creosote oil distn., if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No.92061-93-3)
+- China STSC 2015 Table 1/1097: 苯并[a]芘的含量大于 0.005%（w/w）的液体溶剂萃取的煤残留物 / Residues (coal), liq solvent extn (CAS No. 94114-46-2), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1098: 丁二烯含量大于 0.1%（w/w）的来自烷基化分流塔的富 C4 石油残渣 / Residues (petroleum), alkylation splitter, C4-rich (CAS No. 68513-66-6), if they contain > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1123: 黄樟素（黄樟脑）, [当加入化妆品中的天然香料中含有, 且不超过如下浓度时除外: 化妆品成品中 / 100mg/kg] Safrole except for normal content in the natural essences used and provided the concentration does not exceed: 100mg/kg in the finished prod
+- China STSC 2015 Table 1/1126: 硒及其化合物（化妆品限用组分中在限定条件下使用的二硫化硒除外） / Selenium (CAS No. 7782-49-2) and its compounds with the exception of selenium disulfide under the conditions set out under the reference in restricted substances in c
+- China STSC 2015 Table 1/1128: 软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum) (CAS No. 64742-61-6), except if the full refining history is known and it can be shown that the substance from which it is produced is not a
+- China STSC 2015 Table 1/1129: 酸处理的软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), acid-treated (CAS No. 90669-77-5), except if the full refining history is known and it can be shown that the substance from which it is
+- China STSC 2015 Table 1/1130: 活性炭处理的软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), carbon-treated (CAS No. 100684-49-9), except if the full refining history is known and it can be shown that the substance from which 
+- China STSC 2015 Table 1/1131: 粘土处理的软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), clay-treated (CAS No. 90669-78-6), except if the full refining history is known and it can be shown that the substance from which it i
+- China STSC 2015 Table 1/1132: 加氢的软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), hydrotreated (CAS No. 92062-09-4), except if the full refining history is known and it can be shown that the substance from which it is 
+- China STSC 2015 Table 1/1133: 低熔点软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), low-melting (CAS No. 92062-10-7), except if the full refining history is known and it can be shown that the substance from which it is p
+- China STSC 2015 Table 1/1134: 活性炭处理的低熔点软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), low-melting, carbon-treated (CAS No. 97863-04-2), except if the full refining history is known and it can be shown that the substa
+- China STSC 2015 Table 1/1135: 粘土处理的低熔点软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), low-melting, clay-treated (CAS No. 97863-05-3), except if the full refining history is known and it can be shown that the substance
+- China STSC 2015 Table 1/1136: 加氢的低溶点软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), low-melting, hydrotreated (CAS No. 92062-11-8), except if the full refining history is known and it can be shown that the substance f
+- China STSC 2015 Table 1/1137: 硅酸处理的低熔点软蜡（石油）, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物 / Slack wax (petroleum), low-melting, silicic acid-treated (CAS No. 97863-06-4), except if the full refining history is known and it can be shown that the s
+- China STSC 2015 Table 1/1153: 对中枢神经系统起作用的拟交感胺类，精神类药品（包含药用和非药用，由国务院药品监督管理部门、国务院公安部门和国务院卫生主管部门联合制定、调整并公布，咖啡因除外） / Sympathicomimetic amines acting on the central nervous system; the medicins , medicinal and non-medicinal, controlled 
+- China STSC 2015 Table 1/1155: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化裂解澄清油及热裂解分馏回流接收器的减压渣油 / Tail gas (petroleum), catalytic cracked clarified oil and thermal cracked vacuum residue fractionation reflux drum (CAS No. 68478-21-7), if it conta
+- China STSC 2015 Table 1/1156: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自石油催化裂解的馏分及催化裂解石脑油馏分吸收塔 / Tail gas (petroleum), catalytic cracked distillate and catalytic cracked naphtha fractionation absorber (CAS No. 68307-98-2), if it contains > 0.1%(w
+- China STSC 2015 Table 1/1157: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化裂解馏分及石脑油 的稳定塔 / Tail gas (petroleum), catalytic cracked distillate and naphtha stabiliser (CAS No. 68952-77-2), if it contains> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1158: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化裂解石脑油稳定吸 收塔 / Tail gas (petroleum), catalytic cracked naphtha stabilisation absorber (CAS No. 68478-22-8), if it contains> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1159: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化裂解分馏吸收塔 / Tail gas (petroleum), catalytic cracker refractionation absorber (CAS No. 68478-25-1), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1160: 丁二烯含量大于 0.1%（w/w）的石油尾气，来自催化裂解，催化重整及加氢脱硫联合分馏塔 / Tail gas (petroleum), catalytic cracker, catalytic reformer and hydrodesulfurised combined fractionater (CAS No. 68478-24-0), if it contains > 0.1%(w/w) 
+- China STSC 2015 Table 1/1161: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化加氢脱硫石脑油分离塔 / Tail gas (petroleum), catalytic hydrodesulfurised naphtha separator (CAS No. 68952-79-4), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1162: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化聚合石脑油分馏稳定塔 / Tail gas (petroleum), catalytic polymn. naphtha fractionation stabiliser (CAS No. 68307-99-3), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1163: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化重整石脑油分馏稳定塔 / Tail gas (petroleum), catalytic reformed naphtha fractionation stabiliser (CAS No. 68478-26-2), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1164: 丁二烯含量大于 0.1%（w/w）的无硫化氢石油尾气, 来自催化重整石脑油分馏稳定塔 / Tail gas (petroleum), catalytic reformed naphtha fractionation stabiliser, hydrogen sulfide-free (CAS No. 68308-00-9), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1165: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自经催化重整石脑油分离器 / Tail gas (petroleum), catalytic reformed naphtha separator (CAS No. 68478-27-3), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1166: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自催化重整石脑油稳定塔 / Tail gas (petroleum), catalytic reformed naphtha stabiliser (CAS No. 68478-28-4), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1167: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自加氢分离塔的裂解馏分 / Tail gas (petroleum), cracked distillate hydrotreater separator (CAS No. 68478-29-5), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1168: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自石油裂解馏分催化加氢汽提塔 / Tail gas (petroleum), cracked distillate hydrotreater stripper (CAS No. 68308-01-0), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1169: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自柴油催化裂解吸收塔 / Tail gas (petroleum), gas oil catalytic cracking absorber (CAS No. 68308-03-2), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1170: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自汽油回收工厂 / Tail gas (petroleum), gas recovery plant (CAS No. 68308-04-3), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1171: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自汽油回收工厂脱乙烷塔 / Tail gas (petroleum), gas recovery plant deethaniser (CAS No. 68308-05-4), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1172: 丁二烯含量大于 0.1%（w/w）的无酸石油尾气, 来自加氢脱硫馏分及加氢脱硫石脑油分馏塔 / Tail gas (petroleum), hydrodesulfurised distillate and hydrodesulfurised naphtha fractionator, acid-free (CAS No. 68308-06-5), if it contains > 0.1%(w/w
+- China STSC 2015 Table 1/1173: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自加氢脱硫直馏石脑油分离塔 / Tail gas (petroleum), hydrodesulfurised straight-run naphtha separator (CAS No. 68478-30-8), if it contains> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1174: 丁二烯含量大于 0.1%（w/w）的无硫化氢石油尾气, 来自加氢脱硫真空柴油汽提塔 / Tail gas (petroleum), hydrodesulfurised vacuum gas oil stripper, hydrogen sulfide-free (CAS No. 68308-07-6), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1175: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自异构化石脑油分馏稳定塔 / Tail gas (petroleum), isomerised naphtha fractionation stabiliser (CAS No. 68308-08-7), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1176: 丁二烯含量大于 0.1%（w/w）的无硫化氢石油尾气, 来自直馏石脑油分馏稳定塔的轻馏分 / Tail gas (petroleum), light straight-run naphtha stabiliser, hydrogen sulfide-free (CAS No. 68308-09-8), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1177: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自丙烷-丙烯烷基化进料预处理脱乙烷塔 / Tail gas (petroleum), propane-propylene alkylation feed prep deethaniser (CAS No. 68308-11-2), if it contains> 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1178: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自饱和汽油工厂的富 C4 混流 / Tail gas (petroleum), saturate gas plant mixed stream, C4-rich (CAS No. 68478-32-0), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1179: 丁二烯含量大于 0.1%（w/w）的富 C1-2 石油尾气, 来自饱和汽油回收工厂 / Tail gas (petroleum), saturate gas recovery plant, C1-2-rich (CAS No. 68478-33-1), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1180: 丁二烯含量大于 0.1%（w/w）的无硫化氢石油尾气, 来自加氢脱硫处理的直馏馏分 / Tail gas (petroleum), straight-run distillate hydrodesulfurised, hydrogen sulfide-free (CAS No. 68308-10-1), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1181: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自加氢脱硫的直馏石脑油 / Tail gas (petroleum), straight-run naphtha hydrodesulfurised (CAS No. 68952-80-7), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1182: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自热裂解碳氢化合物分馏稳定塔的石油焦化产物 / Tail gas (petroleum), thermal cracked hydrocarbon fractionation stabiliser, petroleum coking (CAS No .68952-82-9), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1183: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自热裂解馏分、柴油及石脑油吸收塔 / Tail gas (petroleum), thermal-cracked distillate, gas oil and naphtha absorber (CAS No. 68952-81-8), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1184: 丁二烯含量大于 0.1%（w/w）的无硫化氢石油尾气, 来自加氢脱硫的真空瓦斯油 / Tail gas (petroleum), vacuum gas oil hydrodesulfurised, hydrogen sulfide-free (CAS No. 68308-12-3), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1185: 丁二烯含量大于 0.1%（w/w）的石油尾气, 来自热裂解真空渣油 / Tail gas (petroleum), vacuum residues thermal cracker (CAS No. 68478-34-2), if it contains > 0.1%(w/w) butadiene
+- China STSC 2015 Table 1/1207: 硫脲及其衍生物（化妆品限用组分中限用的除外） / Thiourea (CAS No. 62-56-6) and its derivatives, with the exception of the one listed in restricted substances in cosmetics products
+- China STSC 2015 Table 1/1247: 人类药用的疫苗、毒素或血清，尤其包括下述几种： （1） 用于产生主 动免疫力的制剂，如：霍乱疫苗、卡介苗、脊髓灰质炎疫苗、天花疫 苗；（2） 用于诊断免疫功能状态的制剂，尤其包括结核菌素和结核菌 素纯蛋白衍生物、锡克试验毒素、迪克试验毒素、布氏菌素；（3） 白喉抗毒素、抗天花球蛋白、抗淋巴细胞球蛋白等用于产生被动免疫力 的药物制剂。 / Vaccines, toxins and serums th
+- China STSC 2015 Table 1/1254: 苯并[a]芘的含量大于 0.005%（w/w）的固体废弃物, 来自煤焦油的沥青炼焦过程 / Waste solids, coal-tar pitch coking (CAS No. 92062-34-5), if they contain > 0.005% (w/w) benzo[a]pyrene
+- China STSC 2015 Table 1/1259: 锆及其化合物（化妆品限用组分中的物质, 以及化妆品准用着色剂中着色剂的锆色淀, 盐和颜料除外） / Zirconium (CAS No. 7440-67-7) and its compounds,with the exception of the substances listed in restricted substances in cosmetics products, and of zir

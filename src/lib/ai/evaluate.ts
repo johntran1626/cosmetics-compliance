@@ -121,6 +121,11 @@ function applicableLimit(
   return Math.min(...candidates.map((l) => l.maxPct));
 }
 
+/** Today's date as YYYY-MM-DD (UTC), compared with a card's effectiveDate. */
+function todayISO(): string {
+  return new Date().toISOString().slice(0, 10);
+}
+
 function findingFor(
   rule: RetrievedRule,
   input: ComplianceCheckInput
@@ -133,6 +138,15 @@ function findingFor(
     severity,
     message,
   });
+
+  // Published but not yet in force (approved 2026-12-18): WARN with the start date.
+  if (card.effectiveDate && card.effectiveDate > todayISO()) {
+    return make(
+      "WARN",
+      "WARNING",
+      `From ${card.effectiveDate}: ${card.text} Not yet in force; products on the market by then must comply.`
+    );
+  }
 
   switch (card.ruleStatus) {
     case "BANNED":

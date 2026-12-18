@@ -96,6 +96,56 @@ const FIXTURE_CARDS: RegulatoryRuleCard[] = ingestRuleCards([
     citation: "FIXTURE IECIC 1",
     text: "Fixture: on the positive list.",
   },
+  {
+    id: "fx-future-ban",
+    markets: ["ASEAN_ACD"],
+    kind: "INGREDIENT",
+    target: "Fixture Future Ban",
+    ruleStatus: "BANNED",
+    citation: "FIXTURE Future/1",
+    text: "Fixture: banned from a future date.",
+    effectiveDate: "2099-01-01",
+  },
+  {
+    id: "fx-past-ban",
+    markets: ["ASEAN_ACD"],
+    kind: "INGREDIENT",
+    target: "Fixture Past Ban",
+    ruleStatus: "BANNED",
+    citation: "FIXTURE Past/1",
+    text: "Fixture: banned since a past date.",
+    effectiveDate: "2000-01-01",
+  },
+  {
+    id: "fx-replaced",
+    markets: ["ASEAN_ACD"],
+    kind: "INGREDIENT",
+    target: "Fixture Revised Acid",
+    ruleStatus: "RESTRICTED",
+    citation: "FIXTURE Old/1",
+    text: "Fixture: old limit, replaced in 2001.",
+    supersededOn: "2001-01-01",
+  },
+  {
+    id: "fx-replacing",
+    markets: ["ASEAN_ACD"],
+    kind: "INGREDIENT",
+    target: "Fixture Revised Acid",
+    ruleStatus: "RESTRICTED",
+    citation: "FIXTURE New/1",
+    text: "Fixture: new limit from 2001.",
+    effectiveDate: "2001-01-01",
+  },
+  {
+    id: "fx-pattern",
+    markets: ["ASEAN_ACD"],
+    kind: "INGREDIENT",
+    target: "Fixture genus",
+    namePatterns: ["(^|\\()fixturea speciesb\\b"],
+    ruleStatus: "BANNED",
+    citation: "FIXTURE Plants/1",
+    text: "Fixture: a banned species.",
+  },
 ]);
 
 /** Build a parsed input directly, bypassing the active-market check (planned markets). */
@@ -123,7 +173,7 @@ describe("Market registry", () => {
   it("rejects markets without verified rule data", () => {
     const result = ComplianceCheckInputSchema.safeParse({
       productName: "Cream",
-      market: "CN_NMPA",
+      market: "JP_MHLW",
       ingredients: ["Glycerin"],
     });
     expect(result.success).toBe(false);
@@ -379,5 +429,34 @@ describe("LLM output safety", () => {
     await expect(
       evaluateCompliance(request, { llmGenerate: async () => "not json" })
     ).rejects.toThrow();
+  });
+});
+
+describe("Effective dates", () => {
+  it("a ban not yet in force warns with its start date", () => {
+    const v = check(input({ market: "ASEAN_ACD", ingredients: [{ name: "Fixture Future Ban" }] }));
+    expect(v.status).toBe("WARN");
+    expect(v.findings[0]?.message).toContain("2099-01-01");
+  });
+
+  it("a ban already in force fails", () => {
+    const v = check(input({ market: "ASEAN_ACD", ingredients: [{ name: "Fixture Past Ban" }] }));
+    expect(v.status).toBe("FAIL");
+  });
+});
+
+describe("Superseded cards and name patterns", () => {
+  it("a card replaced by an in-force revision is no longer retrieved", () => {
+    const v = check(input({ market: "ASEAN_ACD", ingredients: [{ name: "Fixture Revised Acid" }] }));
+    expect(v.findings.map((f) => f.citation)).toEqual(["FIXTURE New/1"]);
+  });
+
+  it("species patterns match extracts and bracketed Latin names, not other species", () => {
+    const status = (name: string) =>
+      check(input({ market: "ASEAN_ACD", ingredients: [{ name }] })).status;
+    expect(status("Fixturea Speciesb Root Extract")).toBe("FAIL");
+    expect(status("某植物（FIXTUREA SPECIESB）叶提取物")).toBe("FAIL");
+    expect(status("Fixturea Speciesc Leaf Extract")).toBe("PASS");
+    expect(status("Notfixturea Speciesb Oil")).toBe("PASS");
   });
 });

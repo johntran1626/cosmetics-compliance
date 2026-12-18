@@ -22,12 +22,15 @@ function tokenize(text: string): string[] {
 }
 
 /**
- * Ingredients match only on the exact normalized name or an alias. Partial matches
- * are unsafe at scale: "Salicylic Acid" must never match a card for another acid.
+ * Ingredients match only on the exact normalized name or an alias, or on a card's own
+ * anchored namePatterns (genus/species entries). Loose partial matches are unsafe at
+ * scale: "Salicylic Acid" must never match a card for another acid.
  */
 function ingredientMatches(name: string, card: RegulatoryRuleCard): boolean {
   const normalized = normalizeTarget(name);
-  return normalized === card.target || card.aliases.includes(normalized);
+  if (normalized === card.target || card.aliases.includes(normalized)) return true;
+  // Genus/species entries (e.g. banned plants): anchored patterns written per card.
+  return card.namePatterns.some((p) => new RegExp(p, "iu").test(normalized));
 }
 
 /** Below this, a word-overlap claim match is too weak to act on ("removes makeup" vs "removes scars"). */
@@ -73,7 +76,11 @@ export function retrieveRelevantRuleCards(
   );
   // A national card replaces the inherited cards it names (e.g. an Indonesian exception to an ASEAN ban).
   const overridden = new Set(inLineage.flatMap((card) => card.overrides));
-  const marketCards = inLineage.filter((card) => !overridden.has(card.id));
+  // A card replaced by a revision that is now in force no longer applies.
+  const today = new Date().toISOString().slice(0, 10);
+  const marketCards = inLineage.filter(
+    (card) => !overridden.has(card.id) && !(card.supersededOn && card.supersededOn <= today)
+  );
 
   const results = new Map<string, RetrievedRule>();
 
