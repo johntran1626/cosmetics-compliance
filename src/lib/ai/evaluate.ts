@@ -180,6 +180,14 @@ function findingFor(
       if (category && card.excludedFields.includes(category)) {
         return make("FAIL", "CRITICAL", `${card.text} Not permitted in ${categoryLabel(category)}.`);
       }
+      if (input.productType && card.productTypes.length > 0 && !card.productTypes.includes(input.productType)) {
+        const allowed = card.productTypes.map((t) => t.toLowerCase().replace("_", "-")).join(" or ");
+        return make(
+          "FAIL",
+          "CRITICAL",
+          `${card.text} Only allowed in ${allowed} products; not permitted in ${input.productType.toLowerCase().replace("_", "-")} products.`
+        );
+      }
       if (card.fields.length > 0) {
         const allowed = card.fields.map(categoryLabel).join(", ");
         if (!category) {

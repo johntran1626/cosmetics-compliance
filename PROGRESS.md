@@ -97,8 +97,9 @@
   - Built 2026-12-18 (`scripts/ingest_korea_standards.py` → `data/rules/korea/annex-1.json`, `annex-2.json`, `review.md`): 1,077 Annex 1 cards (62 dye-exception RESTRICTED, 63 conditional WARN) and 248 Annex 2 cards (38 kept as text). 21 golden cases pass; provenance test checks every quote against the HWPX text; lookalike tests cover common ingredients
   - CAS bridge tightened: a source card's names are used only when all its CAS numbers are in the Korean entry, or the Korean entry is itself a group inside the source card (stops TEA-salicylate taking the salicylic acid names). 1,007 entries bridged; 86 curated names, each checked against EU CosIng (INCI name with matching CAS, or exact INCI where no CAS) by `scripts/verify_korea_curated.py`; unverifiable synonyms dropped
   - Fixes found by the common-ingredient sweep: plain Talc and Limonene now WARN (quality-conditional bans), not FAIL; three names ending in "1)" (Disperse Blue 1, toluidine sulfate (1:1), phytonadione (vitamin K1)) were misread as dye exceptions and are BANNED again
-  - Review batch 3.1b approved 2026-12-18; KR_MFDS stays PLANNED until colorants are loaded
-  - Still to fetch: colorant notice (화장품의 색소 종류와 기준 및 시험방법), functional-cosmetic claims
+  - Review batch 3.1b approved 2026-12-18
+  - Colorants built 2026-12-18 (`scripts/ingest_korea_colorants.py` → `data/rules/korea/colorants.json`, `colorants-review.md`): MFDS Notice 2023-61 (in force 2023-09-21) Annex 1, 129 entries, saved as `data/sources/korea/colorants-annex1.hwpx/.pdf` and `colorants-notice.html`. Positive list on Korean colorant names and CI numbers ("Korea MFDS Colorant Notice: not listed"); Art.4 lakes, with no Ba/Sr/Zr lakes for the 33 entries marked *. Names only as printed in the annex. 13 golden cases pass. 🔒 review batch: colorants-review.md
+  - Still open: Korea functional-cosmetic claims (3.2); KR_MFDS stays PLANNED until the colorant batch is approved
 - [ ] 3.2 Japan's permitted efficacy-claim list; Korea functional-cosmetic claims
 
 ### Phase 4: Taiwan (TFDA) + India (CDSCO)
