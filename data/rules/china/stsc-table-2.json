@@ -1,0 +1,1921 @@
+[
+ {
+  "id": "cn-stsc-2-1",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "毛茛科乌头属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()aconitum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/1",
+  "text": "Aconitum L, (Ranunculaceae). (毛茛科乌头属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #1). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-2",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "毛茛科侧金盏花属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()adonis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/2",
+  "text": "Adonis L, (Ranunculaceae). (毛茛科侧金盏花属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #2). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-3",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "土木香根油，用作香料香精成分时",
+  "aliases": [
+   "Alanroot oil",
+   "Elecampane oil"
+  ],
+  "namePatterns": [
+   "(^|\\()inula helenium\\b.*\\boil\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/3",
+  "text": "Alanroot oil (Inula helenium L.), when used as a fragrance ingredient (土木香根油，用作香料香精成分时) must not be used in cosmetics in China (STSC 2015 Table 2 #3). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18",
+  "condition": "Alanroot oil (Inula helenium L.), when used as a fragrance ingredient"
+ },
+ {
+  "id": "cn-stsc-2-4",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "尖尾芋",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()alocasia cucullata\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/4",
+  "text": "Alocasia cucullata (Lour.) Schott (尖尾芋) must not be used in cosmetics in China (STSC 2015 Table 2 #4). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-5",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "海芋",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()alocasia odora\\b",
+   "(^|\\()alocasia macrorrhiza\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/5",
+  "text": "Alocasia odora (Roxb.) K. Koch; Alocasia macrorrhiza (synonym) (海芋) must not be used in cosmetics in China (STSC 2015 Table 2 #5). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-6",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "大阿米芹",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()ammi majus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/6",
+  "text": "Ammi majus L. (大阿米芹) must not be used in cosmetics in China (STSC 2015 Table 2 #6). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-7",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "印防己（果实）",
+  "aliases": [
+   "印防己"
+  ],
+  "namePatterns": [
+   "(^|\\()anamirta cocculus\\b.*\\bfruit"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/7",
+  "text": "Anamirta cocculus L. (fruit) (印防己（果实）) must not be used in cosmetics in China (STSC 2015 Table 2 #7). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-8",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "打破碗花花",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()anemone hupehensis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/8",
+  "text": "Anemone hupehensis Lemoine (打破碗花花) must not be used in cosmetics in China (STSC 2015 Table 2 #8). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-9",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "白芷",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()angelica dahurica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/9",
+  "text": "Angelica dahurica (Fisch. Ex Hoffm.) Benth. et Hook.f. (白芷) must not be used in cosmetics in China (STSC 2015 Table 2 #9). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-10",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "茄科山莨菪属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()anisodus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/10",
+  "text": "Anisodus Link et Otto, (Solanaceae). (茄科山莨菪属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #10). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-11",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "加拿大大麻（夹竹桃麻，大麻叶罗布麻）",
+  "aliases": [
+   "加拿大大麻"
+  ],
+  "namePatterns": [
+   "(^|\\()apocynum cannabinum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/11",
+  "text": "Apocynum cannabinum L (加拿大大麻（夹竹桃麻，大麻叶罗布麻）) must not be used in cosmetics in China (STSC 2015 Table 2 #11). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-12",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "槟榔",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()areca catechu\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/12",
+  "text": "Areca catechu L. (槟榔) must not be used in cosmetics in China (STSC 2015 Table 2 #12). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-13",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "马兜铃科马兜铃属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()aristolochia\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/13",
+  "text": "Aristolochia L, (Aristolochiaceae ) (马兜铃科马兜铃属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #13). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-14",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "马兜铃科细辛属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()asarum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/14",
+  "text": "Asarum L, (Aristolochiaceae). (马兜铃科细辛属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #14). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-15",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "颠茄",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()atropa belladonna\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/15",
+  "text": "Atropa belladonna L. (颠茄) must not be used in cosmetics in China (STSC 2015 Table 2 #15). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-16",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "鸦胆子",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()brucea javanica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/16",
+  "text": "Brucea javanica (L.) Merr. (鸦胆子) must not be used in cosmetics in China (STSC 2015 Table 2 #16). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-17",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "蟾酥",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()bufo bufo gargarizans\\b",
+   "(^|\\()bufo melanostictus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/17",
+  "text": "Bufo bufo gargarizans Cantor; Bufo melanostictus Schneider (蟾酥) must not be used in cosmetics in China (STSC 2015 Table 2 #17). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-18",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "斑蝥",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()cantharis vesicatoria\\b",
+   "(^|\\()mylabris phalerata\\b",
+   "(^|\\()mylabris cichorii\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/18",
+  "text": "Cantharis vesicatoria (Mylabris phalerata Pallas.; Mylabris cichorii linnaeus) (斑蝥) must not be used in cosmetics in China (STSC 2015 Table 2 #18). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-19",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "长春花",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()catharanthus roseus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/19",
+  "text": "Catharanthus roseus (L.)G. Don (长春花) must not be used in cosmetics in China (STSC 2015 Table 2 #19). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-20",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "吐根及其近缘种",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()carapichea ipecacuanha\\b",
+   "(^|\\()cephaelis ipecacuanha\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/20",
+  "text": "Carapichea ipecacuanha (Brot.) L.Andersson; Cephaelis ipecacuanha (Synonym) and related species (吐根及其近缘种) must not be used in cosmetics in China (STSC 2015 Table 2 #20). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-21",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "海杧果",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()cerbera manghas\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/21",
+  "text": "Cerbera manghas L. (海杧果) must not be used in cosmetics in China (STSC 2015 Table 2 #21). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-22",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "白屈菜",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()chelidonium majus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/22",
+  "text": "Chelidonium majus L. (白屈菜) must not be used in cosmetics in China (STSC 2015 Table 2 #22). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-23",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "藜",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()chenopodium album\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/23",
+  "text": "Chenopodium album L. (藜) must not be used in cosmetics in China (STSC 2015 Table 2 #23). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-24",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "土荆芥（精油）",
+  "aliases": [
+   "土荆芥"
+  ],
+  "namePatterns": [
+   "(^|\\()chenopodium ambrosioides\\b.*\\boil\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/24",
+  "text": "Chenopodium ambrosioides L. (essential oil) (土荆芥（精油）) must not be used in cosmetics in China (STSC 2015 Table 2 #24). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-25",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "麦角菌",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()claviceps purpurea\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/25",
+  "text": "Claviceps purpurea Tul. (麦角菌) must not be used in cosmetics in China (STSC 2015 Table 2 #25). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-26",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "秋水仙",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()colchicum autumnale\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/26",
+  "text": "Colchicum autumnale L. (秋水仙) must not be used in cosmetics in China (STSC 2015 Table 2 #26). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-27",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "毒参",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()conium maculatum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/27",
+  "text": "Conium maculatum L. (毒参) must not be used in cosmetics in China (STSC 2015 Table 2 #27). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-28",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "铃兰",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()convallaria majalis\\b",
+   "(^|\\()convallaria keiskei\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/28",
+  "text": "Convallaria majalis L.; Convallaria keiskei (synonym) (铃兰) must not be used in cosmetics in China (STSC 2015 Table 2 #28). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-29",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "马桑",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()coriaria nepalensis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/29",
+  "text": "Coriaria nepalensis Wall. (马桑) must not be used in cosmetics in China (STSC 2015 Table 2 #29). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-30",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "紫堇",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()corydalis edulis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/30",
+  "text": "Corydalis edulis Maxim. (紫堇) must not be used in cosmetics in China (STSC 2015 Table 2 #30). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-31",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "云木香根油（木香根油），用作香料香精成分时",
+  "aliases": [
+   "Costus root oil"
+  ],
+  "namePatterns": [
+   "(^|\\()saussurea lappa\\b.*\\boil\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/31",
+  "text": "Costus root oil (Saussurea lappa Clarke), when used as a fragrance ingredient (云木香根油（木香根油），用作香料香精成分时) must not be used in cosmetics in China (STSC 2015 Table 2 #31). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18",
+  "condition": "Costus root oil (Saussurea lappa Clarke), when used as a fragrance ingredient"
+ },
+ {
+  "id": "cn-stsc-2-32",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "文殊兰",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()crinum asiaticum\\b.*\\bsinicum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/32",
+  "text": "Crinum asiaticum L. var. sinicum (文殊兰) must not be used in cosmetics in China (STSC 2015 Table 2 #32). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-33",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "农吉利（野百合）",
+  "aliases": [
+   "农吉利"
+  ],
+  "namePatterns": [
+   "(^|\\()crotalaria sessiliflora\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/33",
+  "text": "Crotalaria sessiliflora L (农吉利（野百合）) must not be used in cosmetics in China (STSC 2015 Table 2 #33). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-34",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "大戟科巴豆属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()croton\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/34",
+  "text": "Croton L, (Euphorbiaceae). (大戟科巴豆属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #34). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-35",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "芫花",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()daphne genkwa\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/35",
+  "text": "Daphne genkwa Sieb. et Zucc. (芫花) must not be used in cosmetics in China (STSC 2015 Table 2 #35). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-36",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "茄科曼陀罗属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()datura\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/36",
+  "text": "Datura L., (Solanaceae). (茄科曼陀罗属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #36). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-37",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "鱼藤",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()derris trifoliata\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/37",
+  "text": "Derris trifoliata Lour. (鱼藤) must not be used in cosmetics in China (STSC 2015 Table 2 #37). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-38",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "玄参科毛地黄属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()digitalis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/38",
+  "text": "Digitalis L, (Scrophulariaceae). (玄参科毛地黄属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #38). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-39",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "白薯莨",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()dioscorea hispida\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/39",
+  "text": "Dioscorea hispida Dennst. (白薯莨) must not be used in cosmetics in China (STSC 2015 Table 2 #39). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-40",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "茅膏菜",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()drosera peltata\\b",
+   "(^|\\()drosera peltata\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/40",
+  "text": "Drosera peltata Willd.; Drosera peltata var. multisepala (synonym) (茅膏菜) must not be used in cosmetics in China (STSC 2015 Table 2 #40). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-41",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "粗茎鳞毛蕨（绵马贯众）",
+  "aliases": [
+   "粗茎鳞毛蕨"
+  ],
+  "namePatterns": [
+   "(^|\\()dryopteris crassirhizoma\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/41",
+  "text": "Dryopteris crassirhizoma Nakai (粗茎鳞毛蕨（绵马贯众）) must not be used in cosmetics in China (STSC 2015 Table 2 #41). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-42",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "麻黄科麻黄属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()ephedra\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/42",
+  "text": "EphedraTourn. ex L, (Ephedraceae). (麻黄科麻黄属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #42). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-43",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "葛上亭长",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()epicauta gorhami\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/43",
+  "text": "Epicauta gorhami Mars. (葛上亭长) must not be used in cosmetics in China (STSC 2015 Table 2 #43). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-44",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "大戟科大戟属植物（小烛树蜡除外）",
+  "aliases": [
+   "大戟科大戟属植物"
+  ],
+  "namePatterns": [
+   "(^|\\()euphorbia\\b(?!.*\\b(cerifera|antisyphilitica)\\b)(?!.*candelilla)"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/44",
+  "text": "Euphorbia L,( Euphorbiaceae ) ( except. candelilla wax ) (大戟科大戟属植物（小烛树蜡除外）) must not be used in cosmetics in China (STSC 2015 Table 2 #44). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-45",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "秘鲁香树脂（粗制），用作香料香精成分时",
+  "aliases": [
+   "Peru balsam"
+  ],
+  "namePatterns": [
+   "(^|\\()myroxylon pereirae\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/45",
+  "text": "Exudation of Myroxylon pereirae (Royle) Klotzch (Peru balsam, crude) when used as a fragrance ingredient (秘鲁香树脂（粗制），用作香料香精成分时) must not be used in cosmetics in China (STSC 2015 Table 2 #45). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18",
+  "condition": "Exudation of Myroxylon pereirae (Peru balsam, crude), when used as a fragrance ingredient"
+ },
+ {
+  "id": "cn-stsc-2-46",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "无花果叶净油，用作香料香精成分时",
+  "aliases": [
+   "Fig leaf absolute"
+  ],
+  "namePatterns": [
+   "(^|\\()ficus carica\\b.*\\bleaf\\b.*\\babsolute\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/46",
+  "text": "Fig leaf absolute (Ficus carica L.), when used as a fragrance ingredient (无花果叶净油，用作香料香精成分时) must not be used in cosmetics in China (STSC 2015 Table 2 #46). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18",
+  "condition": "Fig leaf absolute (Ficus carica L.), when used as a fragrance ingredient"
+ },
+ {
+  "id": "cn-stsc-2-47",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "藤黄",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()garcinia hanburyi\\b",
+   "(^|\\()garcinia morella\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/47",
+  "text": "Garcinia hanburyi Hook. F.; Garcinia morella (synonym) (藤黄) must not be used in cosmetics in China (STSC 2015 Table 2 #47). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-48",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "钩吻",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()gelsemium elegans\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/48",
+  "text": "Gelsemium elegans Benth. (钩吻) must not be used in cosmetics in China (STSC 2015 Table 2 #48). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-49",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "红娘子",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()huechys sanguinea\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/49",
+  "text": "Huechys sanguinea De Geer. (红娘子) must not be used in cosmetics in China (STSC 2015 Table 2 #49). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-50",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "天仙子（莨菪）",
+  "aliases": [
+   "天仙子"
+  ],
+  "namePatterns": [
+   "(^|\\()hyoscyamus niger\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/50",
+  "text": "Hyoscyamus niger L. (天仙子（莨菪）) must not be used in cosmetics in China (STSC 2015 Table 2 #50). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-51",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "五味子科八角属植物（八角除外）",
+  "aliases": [
+   "五味子科八角属植物"
+  ],
+  "namePatterns": [
+   "(^|\\()illicium\\b(?! verum\\b)"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/51",
+  "text": "Illicium L. ( Schisandraceae ) ( except. Illicium verumt ) (五味子科八角属植物（八角除外）) must not be used in cosmetics in China (STSC 2015 Table 2 #51). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-52",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "山慈姑",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()iphigenia indica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/52",
+  "text": "Iphigenia indica Kunth et Benth. (山慈姑) must not be used in cosmetics in China (STSC 2015 Table 2 #52). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-53",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "叉子圆柏",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()juniperus sabina\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/53",
+  "text": "Juniperus sabina L. (叉子圆柏) must not be used in cosmetics in China (STSC 2015 Table 2 #53). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-54",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "桔梗科半边莲属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()lobelia\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/54",
+  "text": "Lobelia L, (Campanulaceae) (桔梗科半边莲属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #54). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-55",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "石蒜",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()lycoris radiata\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/55",
+  "text": "Lycoris radiata Herb. (石蒜) must not be used in cosmetics in China (STSC 2015 Table 2 #55). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-56",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "青娘子",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()lytta caraganae\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/56",
+  "text": "Lytta caraganae Pallas (青娘子) must not be used in cosmetics in China (STSC 2015 Table 2 #56). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-57",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "博落回",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()macleaya cordata\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/57",
+  "text": "Macleaya cordata (Willd.) R. Br. (博落回) must not be used in cosmetics in China (STSC 2015 Table 2 #57). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-58",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "地胆",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()meloe coarctatus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/58",
+  "text": "Meloe coarctatus Motsch. (地胆) must not be used in cosmetics in China (STSC 2015 Table 2 #58). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-59",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "含羞草",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()mimosa pudica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/59",
+  "text": "Mimosa pudica L. (含羞草) must not be used in cosmetics in China (STSC 2015 Table 2 #59). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-60",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "夹竹桃",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()nerium oleander\\b",
+   "(^|\\()nerium indicum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/60",
+  "text": "Nerium oleander L.; Nerium indicum (synonym) (夹竹桃) must not be used in cosmetics in China (STSC 2015 Table 2 #60). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-61",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "月桂树籽油",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()laurus nobilis\\b.*\\bseed\\b.*\\boil\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/61",
+  "text": "Oil from the seeds of Laurus nobilis L. (月桂树籽油) must not be used in cosmetics in China (STSC 2015 Table 2 #61). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-62",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "臭常山",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()orixa japonica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/62",
+  "text": "Orixa japonica Thunb. (臭常山) must not be used in cosmetics in China (STSC 2015 Table 2 #62). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-63",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "杠柳（北五加皮、香加皮）",
+  "aliases": [
+   "杠柳"
+  ],
+  "namePatterns": [
+   "(^|\\()periploca sepium\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/63",
+  "text": "Periploca sepium Bge. (杠柳（北五加皮、香加皮）) must not be used in cosmetics in China (STSC 2015 Table 2 #63). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-64",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "毒扁豆",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()physostigma venenosum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/64",
+  "text": "Physostigma venenosum Balf (毒扁豆) must not be used in cosmetics in China (STSC 2015 Table 2 #64). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-65",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "毛果芸香",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()pilocarpus jaborandi\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/65",
+  "text": "Pilocarpus jaborandi Holmes (毛果芸香) must not be used in cosmetics in China (STSC 2015 Table 2 #65). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-66",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "半夏",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()pinellia ternata\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/66",
+  "text": "Pinellia ternata (Thunb.)Breit. (半夏) must not be used in cosmetics in China (STSC 2015 Table 2 #66). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-67",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "紫花丹",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()plumbago indica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/67",
+  "text": "Plumbago indica L. (紫花丹) must not be used in cosmetics in China (STSC 2015 Table 2 #67). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-68",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "白花丹",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()plumbago zeylanica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/68",
+  "text": "Plumbago zeylanica L. (白花丹) must not be used in cosmetics in China (STSC 2015 Table 2 #68). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-69",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "桂樱",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()prunus laurocerasus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/69",
+  "text": "Prunus laurocerasus L. (桂樱) must not be used in cosmetics in China (STSC 2015 Table 2 #69). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-70",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "补骨脂",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()cullen corylifolium\\b",
+   "(^|\\()psoralea corylifolia\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/70",
+  "text": "Cullen corylifolium (L.)Medik.; Psoralea corylifolia (synonym) (补骨脂) must not be used in cosmetics in China (STSC 2015 Table 2 #70). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-71",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "除虫菊",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()tanacetum cinerariifolium\\b",
+   "(^|\\()pyrethrum cinerariifolium\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/71",
+  "text": "Tanacetum cinerariifolium (Trevir.) Sch.-Bip.; Pyrethrum cinerariifolium (synonym) (除虫菊) must not be used in cosmetics in China (STSC 2015 Table 2 #71). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-72",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "毛茛科毛茛属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()ranunculus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/72",
+  "text": "Ranunculus L, (Ranunculaceae). (毛茛科毛茛属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #72). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-73",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "萝芙木",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()rauvolfia verticillata\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/73",
+  "text": "Rauvolfia verticillata (Lour.)Baill. (萝芙木) must not be used in cosmetics in China (STSC 2015 Table 2 #73). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-74",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "羊踯躅",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()rhododendron molle\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/74",
+  "text": "Rhododendron molle G. Don (羊踯躅) must not be used in cosmetics in China (STSC 2015 Table 2 #74). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-75",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "万年青",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()rohdea japonica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/75",
+  "text": "Rohdea japonica Roth (万年青) must not be used in cosmetics in China (STSC 2015 Table 2 #75). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-76",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "乌桕",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()sapium sebiferum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/76",
+  "text": "Sapium sebiferum (L.)Roxb. (乌桕) must not be used in cosmetics in China (STSC 2015 Table 2 #76). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-77",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "种子藜芦（沙巴草）",
+  "aliases": [
+   "种子藜芦"
+  ],
+  "namePatterns": [
+   "(^|\\()schoenocaulon officinale\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/77",
+  "text": "Schoenocaulon officinale Lind. (种子藜芦（沙巴草）) must not be used in cosmetics in China (STSC 2015 Table 2 #77). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-78",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "一叶萩",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()flueggea suffruticosa\\b",
+   "(^|\\()securinega suffruticosa\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/78",
+  "text": "Flueggea suffruticosa(Pall.)Baill.; Securinega suffruticosa (synonym) (一叶萩) must not be used in cosmetics in China (STSC 2015 Table 2 #78). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-79",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "苦参实",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()sophora flavescens\\b.*\\bseed"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/79",
+  "text": "Sophora flavescens Ait. (seed) (苦参实) must not be used in cosmetics in China (STSC 2015 Table 2 #79). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-80",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "龙葵",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()solanum nigrum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/80",
+  "text": "Solanum nigrum L. (龙葵) must not be used in cosmetics in China (STSC 2015 Table 2 #80). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-81",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "夹竹桃科羊角拗属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()strophanthus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/81",
+  "text": "Strophanthus DC, (Apocynaceae) (夹竹桃科羊角拗属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #81). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-82",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "菊科千里光属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()senecio\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/82",
+  "text": "Senecio L, (Compositae). (菊科千里光属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #82). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-83",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "茵芋",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()skimmia reevesiana\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/83",
+  "text": "Skimmia reevesiana Fortune (茵芋) must not be used in cosmetics in China (STSC 2015 Table 2 #83). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-84",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "狼毒",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()stellera chamaejasme\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/84",
+  "text": "Stellera chamaejasme L. (狼毒) must not be used in cosmetics in China (STSC 2015 Table 2 #84). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-85",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "马钱科马钱属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()strychnos\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/85",
+  "text": "Strychnos L, (Loganiaceae) (马钱科马钱属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #85). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-86",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "黄花夹竹桃",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()thevetia peruviana\\b",
+   "(^|\\()thevetia neriifolia\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/86",
+  "text": "Thevetia peruviana (Pers.) K. Schum.; Thevetia neriifolia Jussieu (黄花夹竹桃) must not be used in cosmetics in China (STSC 2015 Table 2 #86). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-87",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "卫矛科雷公藤属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()tripterygium\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/87",
+  "text": "Tripterygium L, (Celastraceae) (卫矛科雷公藤属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #87). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-88",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "独角莲（白附子）",
+  "aliases": [
+   "独角莲"
+  ],
+  "namePatterns": [
+   "(^|\\()sauromatum giganteum\\b",
+   "(^|\\()typhonium giganteum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/88",
+  "text": "Sauromatum giganteum (Engler) Cusimano & Hetterscheid;Typhonium giganteum (synonym) (独角莲（白附子）) must not be used in cosmetics in China (STSC 2015 Table 2 #88). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-89",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "（白）海葱",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()drimia maritima\\b",
+   "(^|\\()urginea scilla\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/89",
+  "text": "Drimia maritima (L.)Stearn; Urginea scilla (synonym). (（白）海葱) must not be used in cosmetics in China (STSC 2015 Table 2 #89). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-90",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "百合科藜芦属植物",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()veratrum\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/90",
+  "text": "Veratrum L, (Liliaceae) (百合科藜芦属植物) must not be used in cosmetics in China (STSC 2015 Table 2 #90). The ban covers the whole genus, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-91",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "马鞭草油及其衍生物，用作香料香精成分时，净油除外",
+  "aliases": [
+   "Verbena essential oil",
+   "Verbena oil"
+  ],
+  "namePatterns": [
+   "(^|\\()lippia citriodora\\b.*\\boil\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/91",
+  "text": "Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute when used as a fragrance ingredient (马鞭草油及其衍生物，用作香料香精成分时，净油除外) must not be used in cosmetics in China (STSC 2015 Table 2 #91). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18",
+  "condition": "Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute, when used as a fragrance ingredient"
+ },
+ {
+  "id": "cn-stsc-2-92",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "了哥王",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()wikstroemia indica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/92",
+  "text": "Wikstroemia indica(L.)C.A.Mey. (了哥王) must not be used in cosmetics in China (STSC 2015 Table 2 #92). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-93",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "花魔芋（魔芋）",
+  "aliases": [
+   "花魔芋"
+  ],
+  "namePatterns": [
+   "(^|\\()amorphophallus konjac\\b",
+   "(^|\\()amorphophallus rivieri\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/93",
+  "text": "Amorphophallus konjac K. Koch; Amorphophallus rivieri (synonym) (花魔芋（魔芋）) must not be used in cosmetics in China (STSC 2015 Table 2 #93). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-94",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "东亚魔芋",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()amorphophallus kiusianus\\b",
+   "(^|\\()amorphophallus sinensis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/94",
+  "text": "Amorphophallus kiusianus (Makino) Makino; Amorphophallus sinensis (synonym) (东亚魔芋) must not be used in cosmetics in China (STSC 2015 Table 2 #94). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-95",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "芥菜（芥）",
+  "aliases": [
+   "芥菜"
+  ],
+  "namePatterns": [
+   "(^|\\()brassica juncea\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/95",
+  "text": "Brassica juncea(L.) Czern. (芥菜（芥）) must not be used in cosmetics in China (STSC 2015 Table 2 #95). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-96",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "白芥",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()sinapis alba\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/96",
+  "text": "Sinapis alba L. (白芥) must not be used in cosmetics in China (STSC 2015 Table 2 #96). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-97",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "威灵仙",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()clematis chinensis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/97",
+  "text": "Clematis chinensis Osbeck (威灵仙) must not be used in cosmetics in China (STSC 2015 Table 2 #97). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-98",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "棉团铁线莲",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()clematis hexapetala\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/98",
+  "text": "Clematis hexapetala Pall. (棉团铁线莲) must not be used in cosmetics in China (STSC 2015 Table 2 #98). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-99",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "辣蓼铁线莲",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()clematis terniflora\\b.*\\bmandshurica\\b",
+   "(^|\\()clematis mandshurica\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/99",
+  "text": "Clematis terniflora var. mandshurica(Rupr.) Ohwi; Clematis mandshurica (synonym) (辣蓼铁线莲) must not be used in cosmetics in China (STSC 2015 Table 2 #99). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-100",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "泰国大风子（大风子）",
+  "aliases": [
+   "泰国大风子"
+  ],
+  "namePatterns": [
+   "(^|\\()hydnocarpus anthelminthicus\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/100",
+  "text": "Hydnocarpus anthelminthicus Pierre in Laness. (泰国大风子（大风子）) must not be used in cosmetics in China (STSC 2015 Table 2 #100). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-101",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "海南大风子",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()hydnocarpus hainanensis\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/101",
+  "text": "Hydnocarpus hainanensis (Merr.)Sleumer (海南大风子) must not be used in cosmetics in China (STSC 2015 Table 2 #101). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-102",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "牵牛",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()ipomoea nil\\b",
+   "(^|\\()pharbitis nil\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/102",
+  "text": "Ipomoea nil (L.)Roth; Pharbitis nil (synonym) (牵牛) must not be used in cosmetics in China (STSC 2015 Table 2 #102). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-103",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "圆叶牵牛",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()ipomoea purpurea\\b",
+   "(^|\\()pharbitis purpurea\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/103",
+  "text": "Ipomoea purpurea(L.) Roth; Pharbitis purpurea (synonym) (圆叶牵牛) must not be used in cosmetics in China (STSC 2015 Table 2 #103). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-104",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "商陆",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()phytolacca acinosa\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/104",
+  "text": "Phytolacca acinosa Roxb (商陆) must not be used in cosmetics in China (STSC 2015 Table 2 #104). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-105",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "垂序商陆",
+  "aliases": [],
+  "namePatterns": [
+   "(^|\\()phytolacca americana\\b"
+  ],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/105",
+  "text": "Phytolacca americana L. (垂序商陆) must not be used in cosmetics in China (STSC 2015 Table 2 #105). The ban covers the whole plant or animal, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-106",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "万寿菊花（TAGETES ERECTA）提取物，万寿菊花（TAGETES ERECTA）油",
+  "aliases": [
+   "Tagetes erecta flower extract",
+   "Tagetes erecta flower oil"
+  ],
+  "namePatterns": [],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/106",
+  "text": "Tagetes erecta flower extract; Tagetes erecta flower oil (万寿菊花（TAGETES ERECTA）提取物，万寿菊花（TAGETES ERECTA）油) must not be used in cosmetics in China (STSC 2015 Table 2 #106). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-107",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "大麻（CANNABIS SATIVA）仁果",
+  "aliases": [
+   "Cannabis sativa fruit"
+  ],
+  "namePatterns": [],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/107",
+  "text": "CANNABIS SATIVA FRUIT (大麻（CANNABIS SATIVA）仁果) must not be used in cosmetics in China (STSC 2015 Table 2 #107). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-108",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "大麻（CANNABIS SATIVA）籽油",
+  "aliases": [
+   "Cannabis sativa seed oil"
+  ],
+  "namePatterns": [],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/108",
+  "text": "CANNABIS SATIVA SEED OIL (大麻（CANNABIS SATIVA）籽油) must not be used in cosmetics in China (STSC 2015 Table 2 #108). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "cn-stsc-2-109",
+  "markets": [
+   "CN_NMPA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "大麻（CANNABIS SATIVA）叶提取物",
+  "aliases": [
+   "Cannabis sativa leaf extract"
+  ],
+  "namePatterns": [],
+  "ruleStatus": "BANNED",
+  "citation": "China STSC 2015 Table 2/109",
+  "text": "CANNABIS SATIVA LEAF EXTRACT (大麻（CANNABIS SATIVA）叶提取物) must not be used in cosmetics in China (STSC 2015 Table 2 #109). The ban covers the named material, including extracts and preparations, unless the entry names a part (Table 2 notes 2–3).",
+  "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194838304011165.doc",
+  "lastVerified": "2026-12-18"
+ }
+]

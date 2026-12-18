@@ -151,7 +151,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     id: "CN_NMPA",
     name: "China (NMPA / CSAR)",
     region: "EAST_ASIA",
-    status: "PLANNED",
+    status: "ACTIVE",
     unlistedIngredient: "FAIL",
     unlistedCitation:
       "Inventory of Existing Cosmetic Ingredients in China (IECIC): not listed",
@@ -159,6 +159,9 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "Product registration (special cosmetics) or filing (general cosmetics)",
       "Efficacy claim substantiation summary",
       "Domestic responsible person and Chinese-language labeling",
+      "Finished-product limits checked by testing, not by the ingredient list: microbes, and harmful substances such as mercury (1 mg/kg), lead, arsenic, dioxane, and unavoidable impurities (benzene 2 mg/kg, D4 below 0.1%)",
+      "Banned materials with no label name to match: bovine/ovine tissues (STSC Table 1 #883) and vaccines, toxins and serums (#1247); check sourcing by hand",
+      "Function-dependent limits: an ingredient listed both as a preservative (Table 4) and for other uses (Table 3), or as UV filter (Table 5) and colorant (Table 6), is checked against its highest cap only; confirm the limit for its actual function",
     ],
   },
   JP_MHLW: {

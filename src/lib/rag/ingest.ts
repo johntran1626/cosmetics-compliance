@@ -13,6 +13,11 @@ import aseanCuratedAliases from "../../../data/rules/asean/curated-aliases.json"
 import aseanClaims from "../../../data/rules/asean/claims.json";
 import indonesiaOverlay from "../../../data/rules/indonesia/overlay.json";
 import aseanMemberExceptions from "../../../data/rules/asean/member-exceptions.json";
+import chinaIecic from "../../../data/rules/china/iecic.json";
+import chinaStscTable1 from "../../../data/rules/china/stsc-table-1.json";
+import chinaStscTable2 from "../../../data/rules/china/stsc-table-2.json";
+import chinaStscTables3to7 from "../../../data/rules/china/stsc-tables-3-7.json";
+import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
 export const RuleKindSchema = z.enum(["INGREDIENT", "CLAIM"]);
@@ -71,6 +76,23 @@ export const RegulatoryRuleCardSchema = z
       )
       .default([]),
     /**
+     * Ingredient cards only: regexes tested against the normalized ingredient name, for
+     * entries that cover a whole genus or species (any part, extract or oil), e.g.
+     * "(^|\\()aconitum\\b". Exact names still go in target/aliases.
+     */
+    namePatterns: z
+      .array(
+        z.string().refine((p) => {
+          try {
+            new RegExp(p, "iu");
+            return true;
+          } catch {
+            return false;
+          }
+        }, "invalid regular expression")
+      )
+      .default([]),
+    /**
      * Ids of inherited cards this card replaces for its own markets, e.g. an Indonesian rule
      * replacing the ASEAN ban it carves out. Other markets still get the inherited card.
      */
@@ -89,6 +111,11 @@ export const RegulatoryRuleCardSchema = z
     /** Provenance, so stale or unsourced cards can be found. */
     sourceUrl: z.string().url().optional(),
     effectiveDate: z.string().date().optional(),
+    /**
+     * The date a published revision replaces this card. From then on the card is no longer
+     * retrieved; the replacing card (whose effectiveDate is the same day) applies instead.
+     */
+    supersededOn: z.string().date().optional(),
     lastVerified: z.string().date().optional(),
   })
   .refine((c) => c.ruleStatus !== "RECLASSIFIES" || c.reclassifiesAs, {
@@ -184,6 +211,10 @@ const PARSED_RULE_FILES: unknown[][] = [
   aseanAnnexVI,
   aseanAnnexVII,
   aseanClaims,
+  chinaIecic,
+  chinaStscTable1,
+  chinaStscTable2,
+  chinaStscTables3to7,
 ];
 
 /**
@@ -193,7 +224,7 @@ const PARSED_RULE_FILES: unknown[][] = [
 const OVERLAY_RULE_FILES: unknown[][] = [indonesiaOverlay, aseanMemberExceptions];
 
 /** Curated label (INCI) names keyed by card id; names only, never status or limits. */
-const CURATED_ALIAS_FILES: Record<string, unknown>[] = [aseanCuratedAliases];
+const CURATED_ALIAS_FILES: Record<string, unknown>[] = [aseanCuratedAliases, chinaCuratedAliases];
 
 /** Add curated aliases to their cards. An id that matches no card is an error, not a silent no-op. */
 export function applyCuratedAliases(

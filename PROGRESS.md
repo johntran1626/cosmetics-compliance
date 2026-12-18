@@ -1,7 +1,7 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) live 2026-12-18; next Phase 2 (China)
+- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) live 2026-12-18; Phase 2 (China) live 2026-12-18; next 2.3 (special-cosmetic claims)
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 
 ## Completed
@@ -58,8 +58,22 @@
 - [x] 1.6 2026-12-18: ASEAN_ACD and all 10 members switched to ACTIVE (accepted by the API and listed in the UI). Launch gate: no pending golden cases. 56 tests pass
 
 ### Phase 2: China (NMPA / CSAR)
-- [ ] 2.1 Golden cases incl. "ingredient not on IECIC → FAIL"
-- [ ] 2.2 Load IECIC positive list (Chinese + INCI names as aliases) and STSC prohibited/restricted tables 🔒 batch review
+- [x] 2.1 2026-12-18: 17 China golden cases in `CHINA_GOLDEN_CASES` (16 pending until 2.2; "not on IECIC → FAIL" already passes). Citation formats: `China STSC 2015 Table N/#`, `IECIC 2021/#`. 58 tests pass
+  - Sources in `data/sources/china/`: IECIC 2021 (NMPA 2021 No.62, xlsx, 8,964 numbered entries incl. max historical use %), STSC 2015 PDF (563 pp), banned lists 2021 No.74 (Table 1 raw materials, Table 2 plants/animals)
+  - STSC amendments found on the NMPA index (all 9 pages) and saved in `amendments/`: 2023 No.41 (#1285 benvitimod; benzene impurity 2 mg/kg), 2024 No.12 (#1286–1290 prostaglandin analogues), 2026 No.6 (18 items: bans #1291 4-MBC, #1292 6-amino-m-cresol, #1293 lilial, #1294 D4 (impurity <0.1%), #1295 PFOS, #1296 PFOA, #1297 zinc pyrithione; revised salicylic acid, climbazole, MIT 0.0015% rinse-off only, PHMB, BP-3, homosalate, octocrylene, toluene-2,5-diamine (+sulfate), dioxane 10 mg/kg, microbial ≤100 CFU for eye/lip/children; effective 2027-01-01 for microbial, dioxane, 4-MBC, 6-amino-m-cresol, PFOS, PFOA, the rest 2028-01-01), 2026 No.48 (o-phenylphenol 0.2% rinse-off / 0.15% leave-on; Acid Violet 43; mercury 1 mg/kg, preservatives #43/#47 abolished), 2026 No.113 (#1298 IR3535 from 2028-12-01; hair dyes #76 Acid Yellow 23, #77 Acid Blue 9, #78 Basic Violet 2)
+  - Not the governing source yet: GB 《化妆品安全通用要求》 (published 2026-08-06, in force 2028-01-01). Re-check China when it takes effect
+  - Open for 2.2: confirm the 2026 No.48 effective date (No.99 has the transition rules); check for IECIC additions after 2021; IECIC still lists banned ingredients, so a ban must outrank the listing
+- [x] Review batch 2.1 approved 2026-12-18: (1) a published rule not yet in force gives WARN with its start date, then applies normally from that date (`effectiveDate` on the card; evaluator compares with today, UTC); (2) citation formats `China STSC 2015 Table N/#` and `IECIC 2021/#`, amending notice recorded in the card text. 60 tests pass
+- [x] 2.2 2026-12-18: China data loaded (all 29 China golden cases pass, 63 tests). Review batch 2.2 open 🔒
+  - IECIC 2021: 8,965 ALLOWED cards (`scripts/ingest_china_iecic.py`), INCI + Chinese + former Chinese names; 7 serials are absent in the source sheet itself
+  - STSC Table 1 banned: 1,298 cards (`scripts/ingest_china_stsc_banned.py`): #1–1284 from 2021 No.74, #1285–1298 from later notices with start dates (WARN until in force), #888 mercury revised (2026 No.48, in force 2026-07-01, preservative exception removed). 345 conditional entries WARN (281 petroleum fractions "if they contain >0.1% benzene/butadiene"; petrolatum, butane, isobutane). Group entries (antihistamines, hormones, adrenergic agents) match their named examples
+  - STSC Table 2 banned plants/animals: 109 cards (`scripts/ingest_china_stsc_banned_plants.py`) with genus/species `namePatterns` (notes 2–3: whole plant incl. extracts unless a part is named); hand patterns for fragrance-only, part-only and "except" entries (candelilla wax, star anise)
+  - STSC Tables 3–7: 371 cards (`scripts/china_stsc_tables.py` reads ruled cells; `scripts/ingest_china_stsc_limits.py` builds cards): 163 with structured limits, 49 WARN with full conditions; colorant columns use the approved ASEAN mapping; hair dyes limited to hair dye categories; 11 revisions (2026 No.6/No.48) as WARN-until-in-force cards, old rows `supersededOn` that date; 3 new hair dyes (2026 No.113); mercury preservative rows superseded 2026-07-01
+  - New card fields: `namePatterns` (anchored regex on the ingredient name), `supersededOn` (card stops applying when a revision takes effect). Provenance test checks all 29 amendment quotes against the saved notice files
+  - Curated names in `data/rules/china/curated-aliases.json` (all in IECIC or the entry text); Table 4 note 1c salts/esters generated and kept only if IECIC lists them
+  - Registry `notCovered` for China: finished-product test limits, #883/#1247 sourcing bans, function-dependent limits
+- [x] Review batch 2.2 approved 2026-12-18: China ACTIVE; conditional bans WARN (incl. petrolatum, butane, isobutane); plant bans cover the whole plant unless a part is named; group bans match named examples only; dual-listed preservatives use the highest cap across uses; curated and note-1c generated names. English INNs added for Table 1 #1285–1288, #1290 (none for #1289 他氟乙酰胺). AHA (Table 3 #37) gets no glycolic/lactic/mandelic aliases: decided not to
+- [x] 2.5 2026-12-18: CN_NMPA switched to ACTIVE (API + UI). Launch gate: no pending China cases; 31 China golden cases pass; 64 tests
 - [ ] 2.3 Special-cosmetic claim cards (whitening, sunscreen, hair dye, anti-hair-loss, etc.)
 - [ ] 2.4 Storage check: if rule count makes in-memory retrieval slow, move to Postgres + pgvector 🔒 new infrastructure
 

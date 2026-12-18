@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ASEAN_GOLDEN_CASES, GOLDEN_CASES, runEvals } from "@/lib/evals/run";
+import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, runEvals } from "@/lib/evals/run";
 import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
 import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
 import {
@@ -61,9 +61,22 @@ describe("ASEAN golden cases (Phase 1)", () => {
   });
 });
 
+describe("China golden cases (Phase 2)", () => {
+  it("passes every non-pending China case with the exact citation", async () => {
+    const summary = await runEvals(CHINA_GOLDEN_CASES.filter((c) => !c.pending));
+    expect(summary.results.filter((r) => !r.passed)).toEqual([]);
+  });
+
+  it("pending cases document real gaps (they must still fail today)", async () => {
+    const summary = await runEvals(CHINA_GOLDEN_CASES.filter((c) => c.pending));
+    // If one starts passing, remove its `pending` flag.
+    expect(summary.results.filter((r) => r.passed).map((r) => r.id)).toEqual([]);
+  });
+});
+
 describe("Launch gate", () => {
   it("no ACTIVE market has pending golden cases", () => {
-    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES].filter(
+    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES].filter(
       (c) => c.pending && marketLineage(c.input.market as MarketId).some((m) => MARKETS[m].status === "ACTIVE")
     );
     expect(blocked.map((c) => c.id)).toEqual([]);
@@ -148,6 +161,42 @@ describe("Indonesia overlay: provenance", () => {
       expect(card.overrides.length).toBeGreaterThan(0);
       for (const id of card.overrides) expect(byId.get(id)?.text).toContain(country);
     }
+  });
+});
+
+describe("China STSC amendments: provenance", () => {
+  it("every amended Table 1 entry quotes its saved NMPA notice attachment", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, " ").trim();
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const amended = loadAllRuleCards().filter(
+      (c) => c.id.startsWith("cn-stsc-") && c.sourceQuotes.length > 0
+    );
+    // Table 1: #1285–1298 added since 2021 and #888 revised by 2026 No.48 (15).
+    // Tables 3–7: 11 revisions (2026 No.6, No.48) and 3 new hair dyes (2026 No.113).
+    expect(amended.filter((c) => c.id.startsWith("cn-stsc-1-"))).toHaveLength(15);
+    expect(amended.filter((c) => !c.id.startsWith("cn-stsc-1-"))).toHaveLength(14);
+    const missing = amended.flatMap((c) => {
+      const file = /Source file: (\S+?)\.?$/.exec(c.text)?.[1];
+      if (!file) return [`${c.id}: no source file`];
+      const source = flat(readFileSync(file, "utf8"));
+      return c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`);
+    });
+    expect(missing).toEqual([]);
+  });
+});
+
+describe("China launch (2.5)", () => {
+  it("China is ACTIVE and a live check runs without the planned-market override", async () => {
+    expect(MARKETS.CN_NMPA.status).toBe("ACTIVE");
+    const { evaluateCompliance } = await import("@/lib/ai/evaluate");
+    const verdict = await evaluateCompliance({
+      productName: "Lash Serum",
+      market: "CN_NMPA",
+      ingredients: ["Glycerin", "Bimatoprost"],
+    });
+    expect(verdict.status).toBe("FAIL");
+    expect(verdict.findings.map((f) => f.citation)).toContain("China STSC 2015 Table 1/1286");
   });
 });
 

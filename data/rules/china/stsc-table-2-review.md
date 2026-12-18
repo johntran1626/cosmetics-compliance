@@ -1,0 +1,115 @@
+# China STSC Table 2 (banned plant/animal materials) parse report
+
+- Cards: 109; hand-written patterns for #3, #7, #17, #18, #24, #31, #32, #42, #44, #45, #46, #51, #61, #79, #91, #99, #106, #107, #108, #109
+
+## Every entry and its match pattern
+
+- #1 毛茛科乌头属植物 | Aconitum L, (Ranunculaceae). → (^|\()aconitum\b
+- #2 毛茛科侧金盏花属植物 | Adonis L, (Ranunculaceae). → (^|\()adonis\b
+- #3 土木香根油，用作香料香精成分时 | Alanroot oil (Inula helenium L.), when used as a fragrance ingredient → (^|\()inula helenium\b.*\boil\b [WARN: Alanroot oil (Inula helenium L.), when used as a fragrance ingredient]
+- #4 尖尾芋 | Alocasia cucullata (Lour.) Schott → (^|\()alocasia cucullata\b
+- #5 海芋 | Alocasia odora (Roxb.) K. Koch; Alocasia macrorrhiza (synonym) → (^|\()alocasia odora\b, (^|\()alocasia macrorrhiza\b
+- #6 大阿米芹 | Ammi majus L. → (^|\()ammi majus\b
+- #7 印防己（果实） | Anamirta cocculus L. (fruit) → (^|\()anamirta cocculus\b.*\bfruit
+- #8 打破碗花花 | Anemone hupehensis Lemoine → (^|\()anemone hupehensis\b
+- #9 白芷 | Angelica dahurica (Fisch. Ex Hoffm.) Benth. et Hook.f. → (^|\()angelica dahurica\b
+- #10 茄科山莨菪属植物 | Anisodus Link et Otto, (Solanaceae). → (^|\()anisodus\b
+- #11 加拿大大麻（夹竹桃麻，大麻叶罗布麻） | Apocynum cannabinum L → (^|\()apocynum cannabinum\b
+- #12 槟榔 | Areca catechu L. → (^|\()areca catechu\b
+- #13 马兜铃科马兜铃属植物 | Aristolochia L, (Aristolochiaceae ) → (^|\()aristolochia\b
+- #14 马兜铃科细辛属植物 | Asarum L, (Aristolochiaceae). → (^|\()asarum\b
+- #15 颠茄 | Atropa belladonna L. → (^|\()atropa belladonna\b
+- #16 鸦胆子 | Brucea javanica (L.) Merr. → (^|\()brucea javanica\b
+- #17 蟾酥 | Bufo bufo gargarizans Cantor; Bufo melanostictus Schneider → (^|\()bufo bufo gargarizans\b, (^|\()bufo melanostictus\b
+- #18 斑蝥 | Cantharis vesicatoria (Mylabris phalerata Pallas.; Mylabris cichorii linnaeus) → (^|\()cantharis vesicatoria\b, (^|\()mylabris phalerata\b, (^|\()mylabris cichorii\b
+- #19 长春花 | Catharanthus roseus (L.)G. Don → (^|\()catharanthus roseus\b
+- #20 吐根及其近缘种 | Carapichea ipecacuanha (Brot.) L.Andersson; Cephaelis ipecacuanha (Synonym) and related species → (^|\()carapichea ipecacuanha\b, (^|\()cephaelis ipecacuanha\b
+- #21 海杧果 | Cerbera manghas L. → (^|\()cerbera manghas\b
+- #22 白屈菜 | Chelidonium majus L. → (^|\()chelidonium majus\b
+- #23 藜 | Chenopodium album L. → (^|\()chenopodium album\b
+- #24 土荆芥（精油） | Chenopodium ambrosioides L. (essential oil) → (^|\()chenopodium ambrosioides\b.*\boil\b
+- #25 麦角菌 | Claviceps purpurea Tul. → (^|\()claviceps purpurea\b
+- #26 秋水仙 | Colchicum autumnale L. → (^|\()colchicum autumnale\b
+- #27 毒参 | Conium maculatum L. → (^|\()conium maculatum\b
+- #28 铃兰 | Convallaria majalis L.; Convallaria keiskei (synonym) → (^|\()convallaria majalis\b, (^|\()convallaria keiskei\b
+- #29 马桑 | Coriaria nepalensis Wall. → (^|\()coriaria nepalensis\b
+- #30 紫堇 | Corydalis edulis Maxim. → (^|\()corydalis edulis\b
+- #31 云木香根油（木香根油），用作香料香精成分时 | Costus root oil (Saussurea lappa Clarke), when used as a fragrance ingredient → (^|\()saussurea lappa\b.*\boil\b [WARN: Costus root oil (Saussurea lappa Clarke), when used as a fragrance ingredient]
+- #32 文殊兰 | Crinum asiaticum L. var. sinicum → (^|\()crinum asiaticum\b.*\bsinicum\b
+- #33 农吉利（野百合） | Crotalaria sessiliflora L → (^|\()crotalaria sessiliflora\b
+- #34 大戟科巴豆属植物 | Croton L, (Euphorbiaceae). → (^|\()croton\b
+- #35 芫花 | Daphne genkwa Sieb. et Zucc. → (^|\()daphne genkwa\b
+- #36 茄科曼陀罗属植物 | Datura L., (Solanaceae). → (^|\()datura\b
+- #37 鱼藤 | Derris trifoliata Lour. → (^|\()derris trifoliata\b
+- #38 玄参科毛地黄属植物 | Digitalis L, (Scrophulariaceae). → (^|\()digitalis\b
+- #39 白薯莨 | Dioscorea hispida Dennst. → (^|\()dioscorea hispida\b
+- #40 茅膏菜 | Drosera peltata Willd.; Drosera peltata var. multisepala (synonym) → (^|\()drosera peltata\b, (^|\()drosera peltata\b
+- #41 粗茎鳞毛蕨（绵马贯众） | Dryopteris crassirhizoma Nakai → (^|\()dryopteris crassirhizoma\b
+- #42 麻黄科麻黄属植物 | EphedraTourn. ex L, (Ephedraceae). → (^|\()ephedra\b
+- #43 葛上亭长 | Epicauta gorhami Mars. → (^|\()epicauta gorhami\b
+- #44 大戟科大戟属植物（小烛树蜡除外） | Euphorbia L,( Euphorbiaceae ) ( except. candelilla wax ) → (^|\()euphorbia\b(?!.*\b(cerifera|antisyphilitica)\b)(?!.*candelilla)
+- #45 秘鲁香树脂（粗制），用作香料香精成分时 | Exudation of Myroxylon pereirae (Royle) Klotzch (Peru balsam, crude) when used as a fragrance ingredient → (^|\()myroxylon pereirae\b [WARN: Exudation of Myroxylon pereirae (Peru balsam, crude), when used as a fragrance ingredient]
+- #46 无花果叶净油，用作香料香精成分时 | Fig leaf absolute (Ficus carica L.), when used as a fragrance ingredient → (^|\()ficus carica\b.*\bleaf\b.*\babsolute\b [WARN: Fig leaf absolute (Ficus carica L.), when used as a fragrance ingredient]
+- #47 藤黄 | Garcinia hanburyi Hook. F.; Garcinia morella (synonym) → (^|\()garcinia hanburyi\b, (^|\()garcinia morella\b
+- #48 钩吻 | Gelsemium elegans Benth. → (^|\()gelsemium elegans\b
+- #49 红娘子 | Huechys sanguinea De Geer. → (^|\()huechys sanguinea\b
+- #50 天仙子（莨菪） | Hyoscyamus niger L. → (^|\()hyoscyamus niger\b
+- #51 五味子科八角属植物（八角除外） | Illicium L. ( Schisandraceae ) ( except. Illicium verumt ) → (^|\()illicium\b(?! verum\b)
+- #52 山慈姑 | Iphigenia indica Kunth et Benth. → (^|\()iphigenia indica\b
+- #53 叉子圆柏 | Juniperus sabina L. → (^|\()juniperus sabina\b
+- #54 桔梗科半边莲属植物 | Lobelia L, (Campanulaceae) → (^|\()lobelia\b
+- #55 石蒜 | Lycoris radiata Herb. → (^|\()lycoris radiata\b
+- #56 青娘子 | Lytta caraganae Pallas → (^|\()lytta caraganae\b
+- #57 博落回 | Macleaya cordata (Willd.) R. Br. → (^|\()macleaya cordata\b
+- #58 地胆 | Meloe coarctatus Motsch. → (^|\()meloe coarctatus\b
+- #59 含羞草 | Mimosa pudica L. → (^|\()mimosa pudica\b
+- #60 夹竹桃 | Nerium oleander L.; Nerium indicum (synonym) → (^|\()nerium oleander\b, (^|\()nerium indicum\b
+- #61 月桂树籽油 | Oil from the seeds of Laurus nobilis L. → (^|\()laurus nobilis\b.*\bseed\b.*\boil\b
+- #62 臭常山 | Orixa japonica Thunb. → (^|\()orixa japonica\b
+- #63 杠柳（北五加皮、香加皮） | Periploca sepium Bge. → (^|\()periploca sepium\b
+- #64 毒扁豆 | Physostigma venenosum Balf → (^|\()physostigma venenosum\b
+- #65 毛果芸香 | Pilocarpus jaborandi Holmes → (^|\()pilocarpus jaborandi\b
+- #66 半夏 | Pinellia ternata (Thunb.)Breit. → (^|\()pinellia ternata\b
+- #67 紫花丹 | Plumbago indica L. → (^|\()plumbago indica\b
+- #68 白花丹 | Plumbago zeylanica L. → (^|\()plumbago zeylanica\b
+- #69 桂樱 | Prunus laurocerasus L. → (^|\()prunus laurocerasus\b
+- #70 补骨脂 | Cullen corylifolium (L.)Medik.; Psoralea corylifolia (synonym) → (^|\()cullen corylifolium\b, (^|\()psoralea corylifolia\b
+- #71 除虫菊 | Tanacetum cinerariifolium (Trevir.) Sch.-Bip.; Pyrethrum cinerariifolium (synonym) → (^|\()tanacetum cinerariifolium\b, (^|\()pyrethrum cinerariifolium\b
+- #72 毛茛科毛茛属植物 | Ranunculus L, (Ranunculaceae). → (^|\()ranunculus\b
+- #73 萝芙木 | Rauvolfia verticillata (Lour.)Baill. → (^|\()rauvolfia verticillata\b
+- #74 羊踯躅 | Rhododendron molle G. Don → (^|\()rhododendron molle\b
+- #75 万年青 | Rohdea japonica Roth → (^|\()rohdea japonica\b
+- #76 乌桕 | Sapium sebiferum (L.)Roxb. → (^|\()sapium sebiferum\b
+- #77 种子藜芦（沙巴草） | Schoenocaulon officinale Lind. → (^|\()schoenocaulon officinale\b
+- #78 一叶萩 | Flueggea suffruticosa(Pall.)Baill.; Securinega suffruticosa (synonym) → (^|\()flueggea suffruticosa\b, (^|\()securinega suffruticosa\b
+- #79 苦参实 | Sophora flavescens Ait. (seed) → (^|\()sophora flavescens\b.*\bseed
+- #80 龙葵 | Solanum nigrum L. → (^|\()solanum nigrum\b
+- #81 夹竹桃科羊角拗属植物 | Strophanthus DC, (Apocynaceae) → (^|\()strophanthus\b
+- #82 菊科千里光属植物 | Senecio L, (Compositae). → (^|\()senecio\b
+- #83 茵芋 | Skimmia reevesiana Fortune → (^|\()skimmia reevesiana\b
+- #84 狼毒 | Stellera chamaejasme L. → (^|\()stellera chamaejasme\b
+- #85 马钱科马钱属植物 | Strychnos L, (Loganiaceae) → (^|\()strychnos\b
+- #86 黄花夹竹桃 | Thevetia peruviana (Pers.) K. Schum.; Thevetia neriifolia Jussieu → (^|\()thevetia peruviana\b, (^|\()thevetia neriifolia\b
+- #87 卫矛科雷公藤属植物 | Tripterygium L, (Celastraceae) → (^|\()tripterygium\b
+- #88 独角莲（白附子） | Sauromatum giganteum (Engler) Cusimano & Hetterscheid;Typhonium giganteum (synonym) → (^|\()sauromatum giganteum\b, (^|\()typhonium giganteum\b
+- #89 （白）海葱 | Drimia maritima (L.)Stearn; Urginea scilla (synonym). → (^|\()drimia maritima\b, (^|\()urginea scilla\b
+- #90 百合科藜芦属植物 | Veratrum L, (Liliaceae) → (^|\()veratrum\b
+- #91 马鞭草油及其衍生物，用作香料香精成分时，净油除外 | Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute when used as a fragrance ingredient → (^|\()lippia citriodora\b.*\boil\b [WARN: Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute, when used as a fragrance ingredient]
+- #92 了哥王 | Wikstroemia indica(L.)C.A.Mey. → (^|\()wikstroemia indica\b
+- #93 花魔芋（魔芋） | Amorphophallus konjac K. Koch; Amorphophallus rivieri (synonym) → (^|\()amorphophallus konjac\b, (^|\()amorphophallus rivieri\b
+- #94 东亚魔芋 | Amorphophallus kiusianus (Makino) Makino; Amorphophallus sinensis (synonym) → (^|\()amorphophallus kiusianus\b, (^|\()amorphophallus sinensis\b
+- #95 芥菜（芥） | Brassica juncea(L.) Czern. → (^|\()brassica juncea\b
+- #96 白芥 | Sinapis alba L. → (^|\()sinapis alba\b
+- #97 威灵仙 | Clematis chinensis Osbeck → (^|\()clematis chinensis\b
+- #98 棉团铁线莲 | Clematis hexapetala Pall. → (^|\()clematis hexapetala\b
+- #99 辣蓼铁线莲 | Clematis terniflora var. mandshurica(Rupr.) Ohwi; Clematis mandshurica (synonym) → (^|\()clematis terniflora\b.*\bmandshurica\b, (^|\()clematis mandshurica\b
+- #100 泰国大风子（大风子） | Hydnocarpus anthelminthicus Pierre in Laness. → (^|\()hydnocarpus anthelminthicus\b
+- #101 海南大风子 | Hydnocarpus hainanensis (Merr.)Sleumer → (^|\()hydnocarpus hainanensis\b
+- #102 牵牛 | Ipomoea nil (L.)Roth; Pharbitis nil (synonym) → (^|\()ipomoea nil\b, (^|\()pharbitis nil\b
+- #103 圆叶牵牛 | Ipomoea purpurea(L.) Roth; Pharbitis purpurea (synonym) → (^|\()ipomoea purpurea\b, (^|\()pharbitis purpurea\b
+- #104 商陆 | Phytolacca acinosa Roxb → (^|\()phytolacca acinosa\b
+- #105 垂序商陆 | Phytolacca americana L. → (^|\()phytolacca americana\b
+- #106 万寿菊花（TAGETES ERECTA）提取物，万寿菊花（TAGETES ERECTA）油 | Tagetes erecta flower extract; Tagetes erecta flower oil → (exact names only)
+- #107 大麻（CANNABIS SATIVA）仁果 | CANNABIS SATIVA FRUIT → (exact names only)
+- #108 大麻（CANNABIS SATIVA）籽油 | CANNABIS SATIVA SEED OIL → (exact names only)
+- #109 大麻（CANNABIS SATIVA）叶提取物 | CANNABIS SATIVA LEAF EXTRACT → (exact names only)
