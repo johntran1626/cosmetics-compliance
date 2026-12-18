@@ -114,7 +114,7 @@ describe("Japan: provenance and lookalikes", () => {
       .map((f) => flat(strip(readFileSync(f, "utf8"))))
       .join(" ");
     const { loadAllRuleCards } = await import("@/lib/rag/ingest");
-    const japan = loadAllRuleCards().filter((c) => c.markets.includes("JP_MHLW"));
+    const japan = loadAllRuleCards().filter((c) => c.markets.includes("JP_MHLW") && c.kind === "INGREDIENT");
     expect(japan).toHaveLength(219);
     expect(japan.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
     const missing = japan.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))));
@@ -272,6 +272,51 @@ describe("Korea: provenance and lookalikes", () => {
 
   it("potassium sorbate over the 0.6% preservative cap fails", async () => {
     expect((await check("Potassium Sorbate")).status).toBe("FAIL");
+  });
+});
+
+describe("Japan claims: provenance and the 56 efficacies", () => {
+  const jpClaimCards = async (claim: string) => {
+    const { retrieveRelevantRuleCards } = await import("@/lib/rag/retrieve");
+    const { ComplianceCheckAnyMarketSchema } = await import("@/lib/schemas/compliance");
+    return retrieveRelevantRuleCards(
+      ComplianceCheckAnyMarketSchema.parse({ productName: "Lookalike", market: "JP_MHLW", ingredients: ["Glycerin"], claims: [claim] }),
+    )
+      .filter((r) => r.card.kind === "CLAIM")
+      .map((r) => r.card.citation);
+  };
+
+  it("none of the 56 efficacies in the 2011 notice matches a claim card", async () => {
+    const { readFileSync } = await import("node:fs");
+    const text = readFileSync("data/sources/japan/efficacy-range-2011.txt", "utf8").normalize("NFKC");
+    const efficacies = [...text.matchAll(/^\s*\((\d+)\)\s*(.+)$/gm)].map((m) => (m[2] ?? "").trim());
+    // (56) appears twice: in the amendment and in the table.
+    expect(new Set(efficacies).size).toBe(56);
+    const hits: string[] = [];
+    for (const e of new Set(efficacies)) {
+      const c = await jpClaimCards(e);
+      if (c.length) hits.push(`${e} -> ${c.join(", ")}`);
+    }
+    expect(hits).toEqual([]);
+  });
+
+  it.each(["化粧くずれを防ぐ", "小じわを目立たなく見せる", "みずみずしい肌に見せる", "清涼感を与える", "爽快にする", "売上げNo.1", "Moisturizing", "Brightening", "フケ、カユミを抑える"])(
+    "'%s' (makeup effect, feel or allowed wording) matches no Japan claim rule",
+    async (claim) => {
+      expect(await jpClaimCards(claim)).toEqual([]);
+    },
+  );
+
+  it("every Japan claim card quotes the saved MHLW Standards or notes", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
+    const source = ["data/sources/japan/ad-standards-2017.txt", "data/sources/japan/ad-standards-notes-2017.txt"]
+      .map((f) => flat(readFileSync(f, "utf8")))
+      .join("");
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const claims = loadAllRuleCards().filter((c) => c.markets.includes("JP_MHLW") && c.kind === "CLAIM");
+    expect(claims).toHaveLength(13);
+    expect(claims.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))))).toEqual([]);
   });
 });
 

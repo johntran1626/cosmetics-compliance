@@ -20,6 +20,7 @@ import chinaStscTables3to7 from "../../../data/rules/china/stsc-tables-3-7.json"
 import chinaClaims from "../../../data/rules/china/claims.json";
 import japanStandards from "../../../data/rules/japan/standards.json";
 import japanTarColors from "../../../data/rules/japan/tar-colors.json";
+import japanClaims from "../../../data/rules/japan/claims.json";
 import koreaAnnex1 from "../../../data/rules/korea/annex-1.json";
 import koreaAnnex2 from "../../../data/rules/korea/annex-2.json";
 import koreaColorants from "../../../data/rules/korea/colorants.json";
@@ -235,6 +236,7 @@ const PARSED_RULE_FILES: unknown[][] = [
   chinaClaims,
   japanStandards,
   japanTarColors,
+  japanClaims,
   koreaAnnex1,
   koreaAnnex2,
   koreaColorants,
