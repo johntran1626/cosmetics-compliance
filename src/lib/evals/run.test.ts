@@ -373,6 +373,17 @@ describe("Taiwan: provenance and lookalikes", () => {
     expect(missing).toEqual([]);
   });
 
+  it("every sunscreen-list card quotes the saved TFDA sunscreen list (PDF text)", async () => {
+    const source = await pdfText(["data/sources/taiwan/sunscreen-2024.pdf"]);
+    const cards = await taiwanCards("tw-sunscreen-");
+    // Entries 1–27; Benzophenone-5, the sodium salt in entry 3, has a card of its own.
+    expect(new Set(cards.map((c) => c.citation)).size).toBe(27);
+    expect(cards.every((c) => c.effectiveDate === "2024-07-01")).toBe(true);
+    expect(cards.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(missing).toEqual([]);
+  });
+
   const check = (name: string) =>
     evaluateCompliance(
       {
@@ -389,7 +400,7 @@ describe("Taiwan: provenance and lookalikes", () => {
   // other parts of a part-limited plant, the stated exceptions, synthetic "human" peptides.
   it.each([
     "Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Limonene",
-    "Zinc Oxide", "Sodium Hyaluronate", "Barium Sulfate",
+    "Sodium Hyaluronate", "Barium Sulfate",
     "Laurus Nobilis Leaf Oil", "Ficus Carica Fruit Extract", "Croton Tiglium Leaf Extract", "Human Oligopeptide-1",
     "Cannabis Sativa Seed Oil", "Lead-free", "Mercurialis Annua Extract",
   ])("%s raises no warning or failure", async (name) => {
@@ -400,7 +411,17 @@ describe("Taiwan: provenance and lookalikes", () => {
     for (const name of ["Talc", "Titanium Dioxide", "Retinol"]) {
       const findings = (await check(name)).findings.filter((f) => f.severity !== "INFO");
       expect(findings.length).toBeGreaterThan(0);
-      expect(findings.every((f) => f.citation.startsWith("Taiwan TFDA Restricted List (2027)/") && f.message.startsWith("From 2027-10-01"))).toBe(true);
+      // Titanium dioxide is also on the sunscreen list (#27), as text.
+      const restricted = findings.filter((f) => f.citation !== "Taiwan TFDA Sunscreen List/27");
+      expect(restricted.length).toBeGreaterThan(0);
+      expect(restricted.every((f) => f.citation.startsWith("Taiwan TFDA Restricted List (2027)/") && f.message.startsWith("From 2027-10-01"))).toBe(true);
+    }
+  });
+
+  it("zinc oxide and titanium dioxide warn from the sunscreen list without a % check (also colorants)", async () => {
+    for (const [name, n] of [["Zinc Oxide", 11], ["Titanium Dioxide", 27]] as const) {
+      const findings = (await check(name)).findings.filter((f) => f.citation === `Taiwan TFDA Sunscreen List/${n}`);
+      expect(findings.map((f) => f.severity)).toEqual(["WARNING"]);
     }
   });
 
