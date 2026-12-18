@@ -1,0 +1,2043 @@
+    化粧品成分使用限制表修正總說明
+ 為加強化粧品之使用安全，依據化粧品衛生安全管理法第六條第
+三項規定：「第一項禁止使用與微量殘留、前項限制使用之成分或有
+其他影響衛生安全情事者，其成分、含量、使用部位、使用方法及其
+他應遵行事項，由中央主管機關公告之」。爰衛生福利部於一百零八
+年五月三十日公告訂定「化粧品成分使用限制表」(下稱本表)，並於
+一百十三年五月三十日公告修正。
+ 為保障消費者衛生安全，並參酌國際間化粧品管理規範，修正本
+表之產品類型、限制規定及注意事項，新增計三十四項、修正計七十
+四項、刪除計一項成分及修正表末說明，爰修正本表。
+                                                 化粧品成分使用限制表修正對照表
+                                  修 正 規 定                                                       現 行 規 定
+                                  產品類型/                 應刊載之注                                   產品類型/                 應刊載之注       說 明
+編號 成分名        INCI 名 CAS No.              限量標準   限制規定         編號 成分名        INCI 名 CAS No.              限量標準   限制規定
+                                  使用範圍                  意事項                                     使用範圍                  意事項
+ 1 Allantoin Allantoin 97-59-6            0.5%                 1 Allantoin Allantoin 97-59-6            0.5%                  一、 參 酌 國 際
+ 2 Aluminum Potassium 10043-              1%                   2 Aluminum Potassium 10043-              1%                        間化粧品
+   potassium alum        67-1/                                   potassium alum        67-1/                                      之管理規
+   bis(sul-              7784-24-                                bis(sul-              7784-24-                                   範：
+   fate)                 9                                       fate)                 9                                      (一) 增 列 N,N’-
+                                                                                                                                  Bis(2-Hy-
+ 3 Alcloxa Alcloxa 1317-25-               1%                   3 Alcloxa Alcloxa 1317-25-               1%
+                                                                                                                                  droxy-
+                         5                                                             5
+                                                                                                                                  ethyl)-2-
+ 4 Bismuth Bismuth 1304-85-               3%                   4 Bismuth Bismuth 1304-85-               3%                        Nitro-p-
+   nitrate,   subnitrate 4                                       nitrate,   subnitrate 4                                          Phenylene-
+   basic                                                         basic                                                            diamine 等
+ 5 Urea       Urea       57-13-6 (a)染髮產品 10%                   5 Urea       Urea       57-13-6 (a)染髮產品 10%                        三十四項(修
+                                  (b)其他產品 5%                                                    (b)其他產品 5%                        正規定編號
+ 6 Zinc 4-hy- Zinc phe- 127-82-2          2%                   6 Zinc 4-hy- Zinc phe- 127-82-2          2%                        186 至219)，
+   droxyben- nol-                                                droxyben- nol-                                                   修         正
+   zene sul- sulfonate                                           zene sul- sulfonate                                              Disperse
+   phonate                                                       phonate                                                          Violet 1( 現
+                                                                                                                                  行編號 70)
+ 7 Canthari- -           -        髮類產品 1%(總量)                  7 Canthari- -           -        髮類產品 1%(總量)
+                                                                                                                                  染髮成分
+   des tinc-                                                     des tinc-
+                                                                                                                                  限制規定。
+   ture/                                                         ture/
+                                                                                                                              (二) 分 別 修 正
+   Capsicum                                                      Capsicum
+                                                                                                                                  Kojic
+   tincture/                                                     tincture/
+                                                                                                                                  acid、 Ar-
+   Ginger                                                        Ginger
+                                                                                                                                  butin     及
+   tincture                                                      tincture
+                                                                                                                                  Strontium
+ 8 Ascorbic Magne- 114040-                3%                   8 Ascorbic Magne- 114040-                3%                        acetate (現
+   acid, mo- sium        31-2/                                   acid, mo- sium        31-2/                                      行編號 9、
+   noester    ascorbyl 113170-                                   noester    ascorbyl 113170-                                      11 及 61)等
+   with phos- phosphate 55-1                                     with phos- phosphate 55-1                                        三項成分
+   phoric                                                        phoric                                                           之產品類
+   acid, mag-                                                    acid, mag-                                                       型/使用範
+   nesium                                                        nesium                                                           圍 、 INCI
+   salt (2:3)                                                    salt (2:3)                                                       名及應刊
+ 9 5-Hy-      Kojic acid 501-30-4 臉部及手部 1%                     9 5-Hy-      Kojic acid 501-30-4         2%                        載之注意
+   droxy-2-                       產品                             droxy-2-                                                         事項。
+   hy-                                                           hy-                                                          (三) 修         正
+   droxyme-                                                      droxyme-                                                         Camphor
+   thyl-4-py-                                                    thyl-4-py-                                                       等十三項
+   rone                                                          rone
+10 2-O-al-    Ascorbyl 129499-    2%                          10 2-O-al-    Ascorbyl 129499-    2%                          成分之注
+   pha-D-     glucoside 78-1                                     pha-D-     glucoside 78-1                                  意事項或
+   Glucopy-                                                      Glucopy-                                                   產品類型
+   ranosyl-L-                                                    ranosyl-L-                                                 敘述，將
+   ascorbic                                                      ascorbic                                                   「立即沖
+   acid                                                          acid                                                       洗產品」修
+11 4-Hydrox- -Arbutin 497-76-7   7%     製品中所含                11 4-Hydrox- Arbutin 497-76-7     7%     製品中所含                正為「沖洗
+   yphenyl-                              之不純物                    yphenyl-                              之不純物                 產品」   ，「非
+   beta-D-                               (Hydroqui-              beta-D-                               (Hydroqui-           立即沖洗
+   glucopyra-                            none)應在                 glucopyra-                            none)應在              產品」修正
+   noside                                20 ppm 以                noside                                20 ppm 以             為「非沖洗
+                                         下。                                                            下。                   產品」   。
+                                                                                                                        (四) 刪除 Boric
+12 Sodium Sodium 66170-           3%                          12 Sodium Sodium 66170-           3%
+                                                                                                                            acid 成 分
+   ascorbyl ascorbyl 10-3                                        ascorbyl ascorbyl 10-3
+                                                                                                                            ( 現行編號
+   phosphate phosphate                                           phosphate phosphate
+                                                                                                                            62) ，其 後
+13 2,3,7,8-    Ellagic 476-66-4   0.5%                        13 2,3,7,8-    Ellagic 476-66-4   0.5%                        成分之編
+   Tetrahy- acid                                                 Tetrahy- acid                                              號，依序向
+   droxy-[1]-                                                    droxy-[1]-                                                 前遞移。
+   benzopy-                                                      benzopy-                                               二、 參 酌 衛 生
+   rano[5,4,3,                                                   rano[5,4,3,                                                福利部相
+   -cde]-[1]-                                                    -cde]-[1]-                                                 關法規，修
+   benzopy-                                                      benzopy-                                                   正
+   ran-5,10-                                                     ran-5,10-                                                  Camphor
+   dione                                                         dione                                                      等二十八
+14 Chamo- -            -          0.5%                        14 Chamo- -            -          0.5%                        項成分之
+   mile ET                                                       mile ET                                                    孩童用詞
+15 1,7,7-Tri- Camphor 464-49-3/   3%                  可能使用於   15 1,7,7-Tri- Camphor 464-49-3/   3%                可能使用於     為兒童（含
+   methylbi-           76-22-2                        二歲以下兒      methylbi-           76-22-2                      二歲以下孩     嬰兒）   。
+   cy-                                                童之產品       cy-                                              童之產品 三、 2-Methyl-5-
+   clo[2.2.1]-                                        （沖洗產品      clo[2.2.1]-                                      （立即沖洗     hydroxy-
+   2-hep-                                             得免刊載該      2-hep-                                           產品得免刊     ethylamino-
+   tanone;                                            注意事        tanone;                                          載該注意事     phenol (現
+   Bornan-2-                                          項）：二歲      Bornan-2-                                        項）：二歲     行編號 74)
+   one                                                以下兒童使      one                                              以下孩童使     等三十三
+                                                      用前請諮詢                                                       用前請諮詢     項 成分限
+                                                      醫師或藥                                                        醫師或藥      制規定之
+                                                      師。                                                          師。        「 microgra
+16 Menthol    Menthol   -                可能使用於          16 Menthol    Menthol   -                可能使用於        m」修正為
+                                         二歲以下兒                                                   二歲以下孩        「μg」
+                                                                                                                 ，「亞
+                                         童之產品                                                    童之產品         硝基化劑」
+                                         （沖洗產品                                                   （立即沖洗        修正為「亞
+                                         得免刊載該                                                   產品得免刊        硝化劑」 ，
+                                         注意事                                                     載該注意事        「亞 硝 基
+                                         項）：二歲                                                   項）  ：二歲      酸鹽」修正
+                                         以下兒童使                                                   以下孩童使        為「亞硝酸
+                                         用前請諮詢                                                   用前請諮詢        鹽」。
+                                         醫師或藥                                                    醫師或藥 四、 表 末 說 明
+                                         師。                                                      師。           酌作文字
+17 Methyl sa- Methyl sa- 119-36-8   1%   注意事項           17 Methyl sa- Methyl sa- 119-36-8   1%   注意事項         修正。
+   licylate   licylate                   （沖洗產品             licylate   licylate                   （立即沖洗
+                                         得免刊載該                                                   產品得免刊
+                                         注意事                                                     載該注意事
+                                         項）：                                                     項）  ：
+                                         1. 可能使用                                                 1. 可能使用
+                                           於二歲以                                                    於二歲以
+                                           下兒童之                                                    下孩童之
+                                           產品：二                                                    產品：二
+                                           歲以下兒                                                    歲以下孩
+                                           童使用前                                                    童使用前
+                                           請諮詢醫                                                    請諮詢醫
+                                           師或藥                                                     師或藥
+                                           師。                                                      師。
+                                         2. Methyl                                               2. Methyl
+                                           Salicylate                                              Salicylate
+                                           之每日用                                                    之每日用
+                                           量不得超                                                    量不得超
+                                           過 1.8 g，                                                過 1.8
+                                           以免引起                                                    gm，以免
+                                           水楊酸中                                                    引起水楊
+                                           毒症狀，                                                    酸中毒症
+                                           諸如呼吸                                                    狀，諸如
+                                           困難及其                                                    呼吸困難
+                                           他中樞神                                                    及其他中
+                                           經中毒等                                                    樞神經中
+                                           症狀；對                                                    毒等症
+                                           阿斯匹靈                                                    狀；對阿
+                                           或水楊酸                                                    斯匹靈或
+                                           有過敏或                                                    水楊酸有
+                                           敏感現                                                     過敏或敏
+                                           象，使用                                                    感現象，
+                                           前請諮詢                                                    使用前請
+                                           醫師或藥                                                    諮詢醫師
+                                           師。                                                      或藥師。
+18 Aryl-        Aryl-     -       指甲用產品 25%                         18 Arylsulfon-Arylsulfon--        指甲用產品 25%
+   sulfona- sulfona-                                                   amide–for- amide–for-
+   mide–for- mide–for-                                                 maldehyde maldehyde
+   malde-       malde-                                                 resin        resin
+   hyde resin hyde resin
+19 Benzene, Toluene 108-88-3 指甲用產品 25%                  避免兒童接 19 Benzene, Toluene 108-88-3 指甲用產品 25%                        避免兒童接
+   methyl-                                              觸。             methyl-                                              觸。
+20 3-O-Ethyl 3-O-Ethyl 86404-           2%                          20 3-O-Ethyl 3-O-Ethyl 86404-           2%
+   ascorbic ascorbic 04-8                                              ascorbic ascorbic 04-8
+   acid         acid                                                   acid         acid
+21 Cyclohex- Tranex- 1197-18-8          3%                          21 Cyclohex- Tranex- 1197-18-8          3%
+   anecar-      amic acid                                              anecar-      amic acid
+   boxylic                                                             boxylic
+   acid, 4-                                                            acid, 4-
+   (ami-                                                               (ami-
+   nome-                                                               nome-
+   thyl)-,                                                             thyl)-,
+   trans-                                                              trans-
+22 Benzoic Potassium 152312-            3%                          22 Benzoic Potassium 152312-            3%
+   acid, 2-hy- methox- 71-5                                            acid, 2-hy- methox- 71-5
+   droxy-4- ysalicylate                                                droxy-4- ysalicylate
+   methoxy-,                                                           methoxy-,
+   monopo-                                                             monopo-
+   tassium                                                             tassium
+   salt                                                                salt
+23 5,5'-Di-     Tetrahy- 20601-         0.5%                        23 5,5'-Di-     Tetrahy- 20601-         0.5%
+   propyl-bi- dro-        85-8                                         propyl-bi- dro-        85-8
+   phenyl-      magnolol                                               phenyl-      magnolol
+   2,2'-diol                                                           2,2'-diol
+24 Cyclohex- Cetyl        913541-       3%                          24 Cyclohex- Cetyl        913541-       3%
+   anecar-      tranex-   96-5                                         anecar-      tranex-   96-5
+   boxylic      amate HCl                                              boxylic      amate HCl
+   acid, 4-                                                            acid, 4-
+   (Ami-                                                               (Ami-
+   nome-                                                               nome-
+   thyl)-,                                                             thyl)-,
+   hexadecyl                                                           hexadecyl
+   ester, hy-                                                          ester, hy-
+   drochlo-                                                            drochlo-
+   ride, trans-                                                        ride, trans-
+25 α-Hy-        -         -             pH≧3.5; 有關 pH 值 1. α-Hy-    25 α-Hy-        -         -             pH≧3.5; 有關 pH 值 1. α-Hy-
+   droxy ac-                            惟沖洗之洗 檢測方式，       droxy ac-    droxy ac-                            惟使用後立 檢測方式， droxy ac-
+   ids (AHA)                            髮或潤髮等 依產品實際 ids 對皮膚            ids (AHA)                            即沖洗之洗 依產品實際 ids 對皮膚
+                                                          容易引起                                                                容易引起
+                                        產品，其 情形，參照 刺激性，                                                     髮或潤髮等 情形，參照 刺激性，
+AHA 含量    「『中華民     消費者使       產品，其      「『中華民     消費者使
+為 3%以下    國標準』      用時應注       AHA 含量    國標準』      用時應注
+時，其 pH    （CNS）化 意下列事          為 3%以下    （CNS）化 意下列事
+                    項：                             項：
+值得為 3.2   粧品 pH 值 (1) 皮膚敏      時，其 pH    粧品 pH 值 (1) 皮膚敏
+以上至 3.5   酸鹼性試驗 感者，使           值得為 3.2   酸鹼性試驗 感者，使
+以下。       法（總號       用前請先      以上至 3.5   法（總號       用前請先
+          9036 類號    作皮膚敏      以下。       9036 類號    作皮膚敏
+          S2073）」檢 感性測                   S2073）」檢 感性測
+          驗之。        試。                  驗之。        試。
+                  (2) 皮膚有                        (2) 皮膚有
+                     損傷、傷                           損傷、傷
+                     口或紅腫                           口或紅腫
+                     時不得使                           時不得使
+                     用。                             用。
+                  (3) 兒童不                        (1) 嬰兒及
+                     宜使用本                           孩童不宜
+                     產品。                            使用本產
+                  (4) 使用時                           品。
+                     皮膚如有                        (3) 使用時
+                     異常現                            皮膚如有
+                     象，請暫                           異常現
+                     停使用。                           象，請暫
+                  (5) 使用後                           停使用。
+                     皮膚如有                        (4) 使用後
+                     持續紅腫                           皮膚如有
+                     或出現不                           持續紅腫
+                     適應症狀                           或出現不
+                     時，請立                           適應症狀
+                     即就醫診                           時，請立
+                     治。                             即就醫診
+                  (6) 本產品                           治。
+                     含α-                         (5) 本產品
+                     Hydroxy                        含α-
+                     acids 成                        Hydroxy
+                     分，可能                           acids 成
+                     增加皮膚                           分，可能
+                     對陽光敏                           增加皮膚
+                     感及曬傷                           對陽光敏
+                     可能性。                           感及曬傷
+                  (7) 使用本                           可能性。
+                     產品後必                        (6) 使用本
+                     須使用防                           產品後必
+                     曬劑、穿                           須使用防
+                     著有保護                           曬劑、穿
+                     衣物及一                           著有保護
+                     個星期內                           衣物及一
+                     應避免陽                           個星期內
+                     光曝曬。                           應避免陽
+                  2. 化粧品中                           光曝曬。
+                    含 α-                         2. 化粧品中
+                    Hydroxy                        含 α-
+                    acids 成                        Hydroxy
+                                                         分，其含                                                              acids 成
+                                                         量為 10%                                                            分，其含
+                                                         以下，且                                                              量為 10%
+                                                         產品 pH                                                             以下，且
+                                                         值為 3.5                                                            產品 pH
+                                                         以上，作                                                              值為 3.5
+                                                         為 pH 值                                                            以上，作
+                                                         調整液                                                               為 pH 值
+                                                         時，其標                                                              調整液
+                                                         籤、仿單                                                              時，其標
+                                                         或包裝，                                                              籤、仿單
+                                                         得免刊載                                                              或包裝，
+                                                         前開注意                                                              得免刊載
+                                                         事項。                                                               前開注意
+                                                                                                                           事項。
+26 1-Phenox- Phenoxy- 770-35-4    沖洗產品 2%                         26 1-Phenox- Phenoxy- 770-35-4    立即沖洗產 2%
+   ypropan- isopropa-             (口腔製劑                              ypropan- isopropa-             品(口腔製
+   2-ol 註    nol                  除外)                                2-ol 註    nol                  劑除外)
+27 Ben-      Ben-      91080-     沖洗之髮用 3%(以 ben-        使用時避免    27 Ben-      Ben-      91080-     立即沖洗之 3%(以 ben-        使用時避免
+   zalkonium zalkonium 29-4/      產品      zalkonium      接觸眼睛。       zalkonium zalkonium 29-4/      髮用產品 zalkonium         接觸眼睛。
+   chloride, bromide/ 63449-              chloride 計)                chloride, bromide/ 63449-              chloride 計)
+   bromide Ben-        41-2/              Ben-                       bromide Ben-        41-2/              Ben-
+   and sac- zalkonium 68391-              zalkonium                  and sac- zalkonium 68391-              zalkonium
+   charinate chloride/ 01-5/              chloride,                  charinate chloride/ 01-5/              chloride,
+   註                                                                 註
+             Ben-      68424-             bromide 及                            Ben-      68424-             bromide 及
+             zalkonium 85-1/              saccharinate                         zalkonium 85-1/              saccharinate
+             sac-      85409-             成分之烷基                                sac-      85409-             成分之烷基
+             charinate 22-9/              鏈長為 C14                              charinate 22-9/              鏈長為 C14
+                       68989-             以下者，其                                          68989-             以下者，其
+                       01-5               限量為                                            01-5               限量為
+                                          0.1%(以                                                            0.1%(以
+                                          ben-                                                              ben-
+                                          zalkonium                                                         zalkonium
+                                          chloride 計)                                                       chloride 計)
+28 Inorganic                      (a)氧化性染 (a)0.67%(以              28 Inorganic                      (a)氧化性染 (a)0.67%(以
+   sulfites                       髮產品     free SO2 計)                sulfites                       髮產品     free SO2 計)
+   and bisul-                     (b)燙髮產品 (b)6.7%(以                  and bisul-                     (b)燙髮產品 (b)6.7%(以
+   fites 註                                free SO2 計)                fites 註                                free SO2 計)
+29 Pyrithione Zinc pyri- 13463-   非沖洗之髮 0.1%                      29 Pyrithione Zinc pyri- 13463-   非立即沖洗 0.1%
+   zinc 註     thione     41-7     用產品                                zinc 註     thione     41-7     之髮用產品
+30 Ethyl-N- Ethyl Lau- 60372-     (a)香皂   0.8%                    30 Ethyl-N- Ethyl Lau- 60372-     (a)香皂   0.8%
+   al-        royl Ar- 77-2       (b)抗頭皮屑                            al-        royl Ar- 77-2       (b)抗頭皮屑
+   phadodec- ginate HCl           洗髮產品                               phadodec- ginate HCl           洗髮產品
+   anoyl-                         (c)制臭劑                             anoyl-                         (c)制臭劑
+   Larginate-                     (噴霧劑型                              Larginate-                     (噴霧劑型
+   hydro-                         除外)                                hydro-                         除外)
+   chloride 註                                                        chloride 註
+31 C16-al-    Cetrimo- 112-02-7/ (a)沖洗之髮 (a)2.5%(單     31 C16-al-    Cetrimo- 112-02-7/ (a)立即沖洗 (a)2.5%(單
+   kyltrime- nium chlo- 112-03-8 用產品     一使用或混            kyltrime- nium chlo- 112-03-8 之髮用產品 一使用或混
+   thylammo ride/                        合使用              thylammo ride/                        合使用
+   nium chlo- Steartri-                  cetrimonium      nium chlo- Steartri-                  cetrimonium
+        註                                                      註
+   ride /     monium                     chloride 及       ride /     monium                     chloride 及
+   C18-al-    chloride                   steartrimo-      C18-al-    chloride                   steartrimo-
+   kyltrime-                             nium chlo-       kyltrime-                             nium chlo-
+   thylammo                              ride )           thylammo                              ride )
+   nium chlo-                    (b)非沖洗之 (b)1%(單一         nium chlo-                    (b)非立即沖 (b)1%(單一
+        註                                                      註
+   ride                          髮用產品 使用或混合               ride                          洗之髮用產 使用或混合
+                                         使用                                             品       使用
+                                         cetrimonium                                            cetrimonium
+                                         chloride 及                                             chloride 及
+                                         steartrimo-                                            steartrimo-
+                                         nium chlo-                                             nium chlo-
+                                         ride)                                                  ride)
+                                 (c)非沖洗之 (c)0.5%(單                                      (c)非立即沖 (c)0.5%(單
+                                 臉部產品 一使用或混                                             洗之臉部產 一使用或混
+                                         合使用                                            品       合使用
+                                         cetrimonium                                            cetrimonium
+                                         chloride 及                                             chloride 及
+                                         steartrimo-                                            steartrimo-
+                                         nium chlo-                                             nium chlo-
+                                         ride)                                                  ride)
+32 C22-al-    Behentri- 17301-   (a)沖洗之髮 (a)5%(單一      32 C22-al-    Behentri- 17301-   (a)立即沖洗 (a)5%(單一
+   kyltrime- monium 53-0         用產品     使用或混合            kyltrime- monium 53-0         之髮用產品 使用或混合
+   thylammo chloride                     使用               thylammo chloride                     使用
+                                         cetrimonium                                            cetrimonium
+   nium chlo-                            chloride,        nium chlo-                            chloride,
+   ride 註                                steartrimo-      ride 註                                steartrimo-
+                                         nium chlo-                                             nium chlo-
+                                         ride 及 be-                                             ride 及 be-
+                                         hentrimo-                                              hentrimo-
+                                         nium chlo-                                             nium chlo-
+                                         ride)，惟                                                ride)，惟
+                                         cetrimonium                                            cetrimonium
+                                         chloride 及                                             chloride 及
+                                         steartrimo-                                            steartrimo-
+                                         nium chlo-                                             nium chlo-
+                                         ride 成分之                                               ride 成分之
+                                         限量不得超                                                  限量不得超
+                                         過編號 31                                                 過編號 31
+                                         之規定。                                                   之規定。
+                                 (b)非沖洗之 (b)3%(單一                                       (b)非立即沖 (b)3%(單一
+                                 髮用產品 使用或混合                                             洗之髮用產 使用或混合
+                                         使用                                             品       使用
+                                         cetrimonium                                            cetrimonium
+                                         chloride,                                              chloride,
+                                       steartrimo-                                                                steartrimo-
+                                       nium chlo-                                                                 nium chlo-
+                                       ride 及 be-                                                                 ride 及 be-
+                                       hentrimo-                                                                  hentrimo-
+                                       nium chlo-                                                                 nium chlo-
+                                       ride)，惟                                                                    ride)，惟
+                                       cetrimonium                                                                cetrimonium
+                                       chloride 及                                                                 chloride 及
+                                       steartrimo-                                                                steartrimo-
+                                       nium chlo-                                                                 nium chlo-
+                                       ride 成分之                                                                   ride 成分之
+                                       限量不得超                                                                      限量不得超
+                                       過編號 31                                                                     過編號 31
+                                       之規定。                                                                       之規定。
+                               (c)非沖洗之 (c)3%(單一                                                           (c)非立即沖 (c)3%(單一
+                               臉部產品 使用或混合                                                                 洗之臉部產 使用或混合
+                                       使用                                                                 品       使用
+                                       cetrimonium                                                                cetrimonium
+                                       chloride,                                                                  chloride,
+                                       steartrimo-                                                                steartrimo-
+                                       nium chlo-                                                                 nium chlo-
+                                       ride 及 be-                                                                 ride 及 be-
+                                       hentrimo-                                                                  hentrimo-
+                                       nium chlo-                                                                 nium chlo-
+                                       ride)，惟                                                                    ride)，惟
+                                       cetrimonium                                                                cetrimonium
+                                       chloride 及                                                                 chloride 及
+                                       steartrimo-                                                                steartrimo-
+                                       nium chlo-                                                                 nium chlo-
+                                       ride 成分之                                                                   ride 成分之
+                                       限量不得超                                                                      限量不得超
+                                       過編號 31                                                                     過編號 31
+                                       之規定。                                                                       之規定。
+33 Thiogly- Thiogly- 68-11-1   (a)燙髮產品 (a1)8%(以 (a1)pH:7-9.5 (a)含 Thio-    33 Thiogly- Thiogly- 68-11-1   (a)燙髮產品 (a1)8%(以 (a1)pH:7-9.5 (a)含 Thio-
+   colic acid colic acid       (b)沖洗之髮 thioglycolic (a2) pH: 7- glycolate。    colic acid colic acid       (b)立即沖洗 thioglycolic (a2) pH: 7- glycolate。
+   and its                     用產品     acid 計)      9.5；限美 (b)含 thio-         and its                     之髮用產品 acid 計)        9.5；限美 (b)含 thio-
+   salts                               (a2)11% (以 髮專業技術 glycolate;使           salts                               (a2)11% (以 髮專業技術 glycolate;
+                                       thioglycolic 人士使用 用前請詳閱                                                    thioglycolic 人士使用 使用前請詳
+                                       acid 計)      (b)pH: 7-9.5 說明書，並                                            acid 計)      (b)pH: 7-9.5 閱說明書，
+                                       (b)2% (以                  依據使用方                                            (b)2% (以                  並依據使用
+                                       thioglycolic              法正確使                                             thioglycolic              方法正確使
+                                       acid 計)                   用;應放置                                            acid 計)                   用;應放置
+                                                                 於兒童伸手                                                                      於孩童伸手
+                                                                 不及之場所                                                                      不及之場所
+                                                                 儲存。                                                                        儲存。
+34 Potassium Potassium 1310-58-   (a)燙髮產品 (a1)2%     (a)Sodium (a)含強鹼         34 Potassium Potassium 1310-58-   (a)燙髮產品 (a1)2%     (a)Sodium (a)含強鹼
+   or sodium hydroxide/ 3/        (b)指甲角質 (a2)4.5%   hydroxide、 (alkali)、可       or sodium hydroxide/ 3/        (b)指甲角質 (a2)4.5%   hydroxide、 (alkali)、可
+   hydroxide Sodium 1310-73-      劑       (b)5%      Potassium 能引起失              hydroxide Sodium 1310-73-      劑       (b)5%      Potassium 能引起失
+             hydroxide 2          (c)其他用             hydroxide 明。                          hydroxide 2          (c)其他用             hydroxide 明。
+                                  途，如 pH             及 Lithium (b)含強鹼                                           途，如 pH             及 Lithium (b)含強鹼
+                                  調整液                hydroxide (alkali);使                                       調整液                hydroxide (alkali);使
+                                                     之限量濃度 用時避免接                                                                   之限量濃度 用時避免接
+                                                     是以          觸眼睛，因                                                             是以          觸眼睛，因
+                                                     Sodium hy- 可能引起失                                                              Sodium hy- 可能引起失
+                                                     droxide 之 明，應放置                                                               droxide 之 明，應放置
+                                                     重量計。倘 於兒童伸手                                                                   重量計。倘 於孩童伸手
+                                                     添加上開混 不及之場所                                                                   添加上開混 不及之場所
+                                                     合之成分， 儲存。                                                                     合之成分， 儲存。
+                                                     其總量不得                                                                         其總量不得
+                                                     超過其限量                                                                         超過其限量
+                                                     規定。                                                                           規定。
+                                                     (a2)限美髮                                                                       (a2)限美髮
+                                                     專業技術人                                                                         專業技術人
+                                                     士使用                                                                           士使用
+                                                     (c)pH<11                                                                      (c)pH<11
+35 Lithium Lithium 1310-65- (a)燙髮產品 (a1)2%           (a)Sodium (a)含強鹼         35 Lithium Lithium 1310-65- (a)燙髮產品 (a1)2%           (a)Sodium (a)含強鹼
+   hydroxide hydroxide 2    (b)其他用 (a2)4.5%          hydrox-     (alkali)、可      hydroxide hydroxide 2    (b)其他用 (a2)4.5%          hydrox-     (alkali)、可
+                            途，如 pH                   ide 、 Po- 能引起失                                       途，如 pH                   ide 、 Po- 能引起失
+                            調整液(限                    tassium hy- 明。                                       調整液(限                    tassium hy- 明。
+                            沖洗產品)                    droxide 及                                            立即沖洗產                    droxide 及
+                                                     Lithium hy-                                          品)                       Lithium hy-
+                                                     droxide 之                                                                     droxide 之
+                                                     限量濃度是                                                                         限量濃度是
+                                                     以 Sodium                                                                      以 Sodium
+                                                     hydroxide                                                                     hydroxide
+                                                     之重量計。                                                                         之重量計。
+                                                     倘添加上開                                                                         倘添加上開
+                                                     混合之成                                                                          混合之成
+                                                     分，其總量                                                                         分，其總量
+                                                     不得超過其                                                                         不得超過其
+                                                     限量規定。                                                                         限量規定。
+                                                     (a2)限美髮                                                                       (a2)限美髮
+                                                     專業技術人                                                                         專業技術人
+                                                     士使用                                                                           士使用
+                                                     (b)pH<11                                                                      (b)pH<11
+36 Calcium Calcium 1305-62- (a)含氫氧化 (a)7% (以                      (a)含強鹼        36 Calcium Calcium 1305-62- (a)含氫氧化 (a)7% (以                      (a)含強鹼
+   hydroxide hydroxide 0           鈣和胍鹽之 calcium hy-              (alkali)、可       hydroxide hydroxide 0           鈣和胍鹽之 calcium hy-              (alkali)、可
+                                   燙髮劑    droxide 計)              能引起失                                             燙髮劑    droxide 計)              能引起失
+                                   (b)其他用              (b)pH<11   明。                                               (b)其他用              (b)pH<11   明。
+                                   途，如 pH                                                                          途，如 pH
+                                   調整液、加                                                                           調整液、加
+                                   工助劑                                                                             工助劑
+37 1,3-ben- Resorcinol 108-46-3 (a)氧化性染 (a)1.25%                  (b)含 Resor-   37 1,3-ben- Resorcinol 108-46-3 (a)氧化性染 (a)1.25%                  (b)含 Resor-
+   zenediol                        髮產品    (b)0.5%                 cinol。           zenediol                        髮產品    (b)0.5%                 cinol。
+                                   (b)髮用乳                                                                          (b)髮用乳
+                                   (液)及洗髮                                                                          (液)及洗髮
+                                   產品                                                                              產品
+38 Water-sol- Zinc ace- -                 1%(以 zinc                             38 Water-sol- Zinc ace- -                 1%(以 zinc
+   uble zinc tate/                        計)                                       uble zinc tate/                        計)
+   salts with Zinc chlo-                                                           salts with Zinc chlo-
+   the excep- ride/                                                                the excep- ride/
+   tion of    Zinc glu-                                                            tion of    Zinc glu-
+   zinc 4-hy- conate/                                                              zinc 4-hy- conate/
+   droxy-     Zinc glu-                                                            droxy-     Zinc glu-
+   benzene tamate                                                                  benzene tamate
+   sulphonate                                                                      sulphonate
+   and zinc                                                                        and zinc
+   pyrithione                                                                      pyrithione
+39 Verbena -             8024-12-         0.2%                                  39 Verbena -             8024-12-         0.2%
+   absolute              2                                                         absolute              2
+   (Lippia                                                                         (Lippia
+   citriodora                                                                      citriodora
+   Kunth.)                                                                         Kunth.)
+40 Ammo- Ammo- 20859-              口腔製劑 0.15%(以 F      倘混合使用 1. 非藥用牙            40 Ammo- Ammo- 20859-              口腔製劑 0.15%(以 F      倘混合使用 1. 非藥用牙
+   nium       nium       38-5/            計)           其他我國準 膏之氟含                  nium       nium       38-5/            計)           其他我國準 膏之氟含
+   mono-      mono-      66115-19-                     用之氟化合 量達 0.1                mono-      mono-      66115-19-                     用之氟化合 量達 0.1
+   fluoro-    fluoro-    3                             物，其氟總 至 0.15%               fluoro-    fluoro-    3                             物，其氟總 至 0.15%
+   phosphate phosphate                                 量不得超過 者，倘未                  phosphate phosphate                                 量不得超過 者，倘未
+41 Disodium Sodium 10163-          口腔製劑 0.15%(以 F      0.15%。  刊載禁止             41 Disodium Sodium 10163-          口腔製劑 0.15%(以 F      0.15%。  刊載禁止
+   fluoro-    mono-      15-2/            計)                   兒童使用                fluoro-    mono-      15-2/            計)                   孩童使用
+   phosphate fluoro-     7631-97-                              之標示，                phosphate fluoro-     7631-97-                              之標示，
+              phosphate 2                                      則應刊                            phosphate 2                                      則應刊
+                                                               載：六歲                                                                            載：六歲
+42 Dipotas- Potassium 14104-       口腔製劑 0.15%(以 F                               42 Dipotas- Potassium 14104-       口腔製劑 0.15%(以 F
+                                                               以下兒童                                                                            以下孩童
+   sium       mono-      28-0             計)                                       sium       mono-      28-0             計)
+                                                               之使用量                                                                            之使用量
+   fluoro-    fluoro-                                                              fluoro-    fluoro-
+                                                               約為豌豆                                                                            約為豌豆
+   phosphate phosphate                                                             phosphate phosphate
+43 Calcium Calcium 7789-74-           口腔製劑   0.15%(以 F     尺寸，且    43 Calcium Calcium 7789-74-           口腔製劑   0.15%(以 F     尺寸，且
+   fluoro-     mono-       4                 計)            盡量避免       fluoro-     mono-       4                 計)            盡量避免
+   phosphate fluoro-                                       吞食。若       phosphate fluoro-                                       吞食。若
+               phosphate                                   以其他途                   phosphate                                   以其他途
+44 Calcium Calcium 7789-75-           口腔製劑   0.15%(以 F     徑攝取氟    44 Calcium Calcium 7789-75-           口腔製劑   0.15%(以 F     徑攝取氟
+   fluoride fluoride 5                       計)            化物者，       fluoride fluoride 5                       計)            化物者，
+                                                           應諮詢牙                                                               應諮詢牙
+45 Sodium Sodium 7681-49-             口腔製劑   0.15%(以 F             45 Sodium Sodium 7681-49-             口腔製劑   0.15%(以 F
+                                                           醫師或醫                                                               醫師或醫
+   fluoride fluoride 4                       計)                       fluoride fluoride 4                       計)
+                                                           師。                                                                 師。
+46 Potassium Potassium 7789-23-       口腔製劑   0.15%(以 F   2. 非藥用牙   46 Potassium Potassium 7789-23-       口腔製劑   0.15%(以 F   2. 非藥用牙
+   fluoride fluoride 3                       計)            膏含氟化       fluoride fluoride 3                       計)            膏含氟化
+47 Ammo- Ammo- 12125-                 口腔製劑   0.15%(以 F     合物者，    47 Ammo- Ammo- 12125-                 口腔製劑   0.15%(以 F     合物者，
+   nium fluo- nium fluo- 01-8                計)            應刊載其       nium fluo- nium fluo- 01-8                計)            應刊載其
+   ride        ride                                        氟含量。       ride        ride                                        氟含量。
+48 Alumin- Alumin- 7784-18-           口腔製劑   0.15%(以 F             48 Alumin- Alumin- 7784-18-           口腔製劑   0.15%(以 F
+   ium fluo- ium fluo- 1                     計)                       ium fluo- ium fluo- 1                     計)
+   ride        ride                                                   ride        ride
+49 Tin difluo- Stannous 7783-47-      口腔製劑   0.15%(以 F             49 Tin difluo- Stannous 7783-47-      口腔製劑   0.15%(以 F
+   ride        fluoride 3                    計)                       ride        fluoride 3                    計)
+50 Hexadecyl Cetyla-       3151-59-   口腔製劑   0.15%(以 F             50 Hexadecyl Cetyla-       3151-59-   口腔製劑   0.15%(以 F
+   ammo-       mine hy- 5                    計)                       ammo-       mine hy- 5                    計)
+   nium fluo- drofluo-                                                nium fluo- drofluo-
+   ride        ride                                                   ride        ride
+51 9-Octade- Octade- 36505-           口腔製劑   0.15%(以 F             51 9-Octade- Octade- 36505-           口腔製劑   0.15%(以 F
+   cen-1-      cenyl-am- 83-6                計)                       cen-1-      cenyl-am- 83-6                計)
+   amine hy- monium                                                   amine hy- monium
+   drofluo- fluoride                                                  drofluo- fluoride
+   ride                                                               ride
+52 Disodium Sodium 16893-             口腔製劑   0.15%(以 F             52 Disodium Sodium 16893-             口腔製劑   0.15%(以 F
+   hex-        fluorosili- 85-9              計)                       hex-        fluorosili- 85-9              計)
+   afluorosil- cate                                                   afluorosil- cate
+   icate                                                              icate
+53 Dipotas- Potassium 16871-          口腔製劑   0.15%(以 F             53 Dipotas- Potassium 16871-          口腔製劑   0.15%(以 F
+   sium hex- fluorosili- 90-2                計)                       sium hex- fluorosili- 90-2                計)
+   afluorosil- cate                                                   afluorosil- cate
+   icate                                                              icate
+54 Ammo- Ammo- 16919-                 口腔製劑   0.15%(以 F             54 Ammo- Ammo- 16919-                 口腔製劑   0.15%(以 F
+   nium hex- nium          19-0              計)                       nium hex- nium          19-0              計)
+   afluorosil- fluorosili-                                            afluorosil- fluorosili-
+   icate       cate                                                   icate       cate
+55 Magne- Magne- 16949-               口腔製劑   0.15%(以 F             55 Magne- Magne- 16949-               口腔製劑   0.15%(以 F
+   sium hex- sium          65-8              計)                       sium hex- sium          65-8              計)
+   afluorosil- fluorosili-                                            afluorosil- fluorosili-
+   icate       cate                                                   icate       cate
+56 Magne- Magne- 7783-40-        口腔製劑   0.15%(以 F                          56 Magne- Magne- 7783-40-         口腔製劑   0.15%(以 F
+   sium fluo- sium fluo- 6              計)                                    sium fluo- sium fluo- 6               計)
+   ride       ride                                                            ride       ride
+57 3-Pyri-    Nicometh- 62756-   口腔製劑   0.15%(以 F                          57 3-Pyri-    Nicometh- 62756-    口腔製劑   0.15%(以 F
+   dinemeth- anol Hy- 44-9              計)                                    dinemeth- anol Hy- 44-9               計)
+   anol hy- drofluo-                                                          anol hy- drofluo-
+   drofluo- ride                                                              drofluo- ride
+   ride                                                                       ride
+58 3-(N-Hex-                     口腔製劑   0.15%(以 F                          58 3-(N-Hex-                      口腔製劑   0.15%(以 F
+   adecyl-N-                            計)                                    adecyl-N-                             計)
+   2-hydrox-                                                                  2-hydrox-
+   y-                                                                         y-
+   ethylamm                                                                   ethylamm
+   onio)prop                                                                  onio)prop
+   ylbis(2-                                                                   ylbis(2-
+   hydroxy-                                                                   hydroxy-
+   ethyl)am-                                                                  ethyl)am-
+   monium                                                                     monium
+   difluoride                                                                 difluoride
+59 N,N',N'-                      口腔製劑   0.15%(以 F                          59 N,N',N'-                       口腔製劑   0.15%(以 F
+   Tris(poly-                           計)                                    Tris(poly-                            計)
+   oxyeth-                                                                    oxyeth-
+   ylene)-N-                                                                  ylene)-N-
+   hexa-                                                                      hexa-
+   decylpro-                                                                  decylpro-
+   pylenedia-                                                                 pylenedia-
+   mine dihy-                                                                 mine dihy-
+   drofluo-                                                                   drofluo-
+   ride                                                                       ride
+60 Strontium Strontium 10476-    口腔製劑   3.5%(以    倘混合使用 1. 含               60 Strontium Strontium 10476-     口腔製劑   3.5%(以      倘混合使用 1. 含
+   chloride chloride 85-4               strontium 其他我國準 strontium             chloride chloride 85-4                strontium   其他我國準 strontium
+   hexahy-                              計)        用之             chloride。    hexahy-                               計)          用之             chloride。
+   drate                                          strontium 化 2. 不建議兒         drate                                             strontium 化 2. 不建議兒
+                                                  合物，其           童頻繁使                                                           合物，其           童頻繁使
+                                                  strontium 總 用。                                                                strontium 總 用。
+                                                  量不得超過                                                                         量不得超過
+                                                  3.5%。                                                                         3.5%。
+61 Strontium Strontium 543-94-2 口腔製劑    3.5%(以    倘混合使用 1. 含               61 Strontium Strontium 543-94-2   口腔製劑   3.5%(以      倘混合使用 1. 含
+   acetate   acetate                    strontium 其他我國準 strontium             acetate    acetate                    strontium   其他我國準 strontium
+   hemihy-                              計)        用之             acetate。     hemihy-                               計)          用之             chloride。
+   drate                                          strontium 化 2. 不建議兒         drate                                             strontium 化 2. 不建議兒
+                                                  合物，其           童頻繁使                                                           合物，其           童頻繁使
+                                                  strontium 總 用。                                                                strontium 總 用。
+                                                  量不得超過                                                                         量不得超過
+                                                  3.5%。                                                                         3.5%。
+                                                        62 Boric       Boric acid 10043-    非藥用牙膏 0.1%(以 bo- 不得使用於 1. 不得吞食
+                                                           acid, bo-              35-3/     及漱口水 ric acid 計) 三歲以下孩 2. 不得使用
+                                                           rates and              11113-50-                    童      於三歲以
+                                                           tetra-                 1                                   下孩童
+                                                           borates
+                                                           with the
+                                                           exception
+                                                           of sub-
+                                                           stance
+                                                           N,N-Di-
+                                                           methylani-
+                                                           linium
+                                                           tetrakis(pe
+                                                           ntafluoro-
+                                                           phenyl)bo
+                                                           rate
+62 6-Methyl- 6-Methyl- 92-48-8 口腔製劑 0.003%              63 6-Methyl- 6-Methyl- 92-48-8 口腔製劑 0.003%
+   coumarin coumarin                                       coumarin coumarin
+63 Chlorates Sodium 7775-09- 非藥用牙膏 5%                   64 Chlorates Sodium 7775-09- 非藥用牙膏 5%
+   of alkali chlorate/ 9/                                  of alkali chlorate/ 9/
+   metals     Potassium 3811-04-9                          metals      Potassium 3811-04-9
+              chlorate                                                 chlorate
+64 p-Phe-     p-Phe-     106-50-3/ 氧化性染髮 2% (以 free     65 p-Phe-      p-Phe-     106-50-3/ 氧化性染髮 2% (以 free
+   nylenedia- nylenedia- 624-18-0/ 產品    base 計)           nylenedia- nylenedia- 624-18-0/ 產品     base 計)
+   mine and mine/        16245-                            mine and mine/         16245-
+   its salts  p-Phe-     77-5                              its salts   p-Phe-     77-5
+              nylenedia-                                               nylenedia-
+              mine HCl/                                                mine HCl/
+              p-Phe-                                                   p-Phe-
+              nylenedia-                                               nylenedia-
+              mine sul-                                                mine sul-
+              fate                                                     fate
+65 1,4-Ben- Toluene- 95-70-5/ 氧化性染髮 2% (以 free          66 1,4-Ben- Toluene- 95-70-5/ 氧化性染髮 2% (以 free
+   zenedia- 2,5- dia- 615-50-9 產品        base 計)           zenedia- 2,5- dia- 615-50-9 產品         base 計)
+   mine, 2- mine/                        3.6% (以           mine, 2- mine/                         3.6% (以 sul-
+   methyl-/ Toluene-                     sulfate salt      methyl-/ Toluene-                      fate salt 計)
+   2,5-Dia- 2,5-dia-                     計)                2,5-Dia- 2,5-dia-
+   min-otolu- mine sul-                                    min-otolu- mine sul-
+   ene sul- fate                                           ene sul- fate
+   phate                                                   phate
+66 5-Amino- 4-Amino- 2835-95- 氧化性染髮 1.5%                67 5-Amino- 4-Amino- 2835-95- 氧化性染髮 1.5%
+   o-cresol 2-hydrox- 2            產品                      o-cresol 2-hydrox- 2             產品
+              ytoluene                                                 ytoluene
+67 m-Amino- m-Amino- 591-27-5/ 氧化性染髮 1.2%                            68 m-Amino- m-Amino- 591-27-5/ 氧化性染髮 1.2%
+   phenol      phenol/   51-81-0/ 產品                                    phenol and phenol/     51-81-0/ 產品
+   and its     m-Amino- 68239-                                          its salts    m-Amino- 68239-
+   salts       phenol    81-6/                                                       phenol    81-6/
+               HCl/      38171-                                                      HCl/      38171-
+               m-Amino- 54-9                                                         m-Amino- 54-9
+               phenol                                                                phenol
+               sulfate                                                               sulfate
+68 4-Amino- p-Amino- 123-30-8 氧化性染髮 0.9%                             69 4-Amino- p-Amino- 123-30-8 氧化性染髮 0.9%
+   phenol      phenol             產品                                    phenol       phenol             產品
+69 1,4-Dia- Disperse 128-95-0 非氧化性染 0.5%                產品中不純        70 1,4-Dia- Disperse 128-95-0 非氧化性染 0.5%
+   minoan- Violet 1               髮產品                   物 Disperse      minoan- Violet 1                髮產品
+   thraqui-                                             Red 15 應小       thraqui-
+   none                                                 於 1% (w/w)      none
+70 2,4-Dia- 2,4-Dia- 70643-       氧化性染髮 2% (以 hy-                    71 2,4-Dia- 2,4-Dia- 70643-        氧化性染髮 2% ( 以 hy-
+   minophe- minophe- 19-5/        產品      drochloride                   minophe- minophe- 19-5/         產品      drochloride
+   noxy-       noxy-     66422-           計)                            noxy-        noxy-     66422-           計)
+   ethanol, it ethanol   95-5/                                          ethanol, it ethanol    95-5/
+   s hydro- HCl/         70643-                                         s hydro- HCl/          70643-
+   chloride 2,4-Dia- 20-8                                               chloride 2,4-Dia- 20-8
+   and its     minophe-                                                 and its sul- minophe-
+   sulphate noxy-                                                       phate        noxy-
+               ethanol                                                               ethanol
+               sulfate                                                               sulfate
+71 Naphtha- 1,5-Naph- 83-56-7 (a)氧化性染 (a)1%                          72 Naphtha- 1,5-Naph- 83-56-7 (a)氧化性染 (a)1%
+   lene-1,5- tha-                 髮產品     (b)1%                         lene-1,5- tha-                  髮產品     (b)1%
+   diol        lenediol           (b)非氧化性                               diol         lenediol           (b)非氧化性
+                                  染髮產品                                                                  染髮產品
+72 Pyridine- 2,6-Dia- 141-86-6 氧化性染髮 0.15%                           73 Pyridine- 2,6-Dia- 141-86-6 氧化性染髮 0.15%
+   2,6-diyldi- mino-              產品                                    2,6-diyldi- mino-               產品
+   amine       pyridine                                                 amine        pyridine
+73 5-[(2-Hy- 2-Methyl- 55302-     氧化性染髮 1.5%            不得與亞硝        74 5-[(2-Hy- 2-Methyl- 55302-      氧化性染髮 1.5%          不得與亞硝
+   droxy-      5-hydrox- 96-0     產品                    化劑一起使           droxy-       5-hydrox- 96-0     產品                  基化劑一起
+   ethyl)amin yethyla-                                  用;              ethyl)amin yethyla-                                 使用;
+   o]-o-cre- minophe-                                   亞硝胺限            o]-o-cre- minophe-                                  亞硝胺限
+   sol         nol                                      量:50 μg/kg      sol          nol                                    量:50 mi-
+                                                        (ppb);                                                              crogram/kg
+                                                        應置於無亞                                                               (ppb);
+                                                        硝酸鹽之容                                                               應置於無亞
+                                                        器                                                                   硝基酸鹽之
+                                                                                                                            容器
+74 p-Methyl- p-Methyl- 150-75-4/ 氧化性染髮 0.68% (以       不得與亞硝        75 p-Methyl- p-Methyl- 150-75-4/ 氧化性染髮 0.68% (以       不得與亞硝
+   aminophe- aminophe- 55-55-0/ 產品     sulfate 計)     化劑一起使           aminophe- aminophe- 55-55-0/ 產品     sulfate 計)     基化劑一起
+   nol and its nol/        1936-57-                   用;              nol and its nol/        1936-57-                   使用;
+   sulphate p-Methyl- 8                               亞硝胺限            sulphate p-Methyl- 8                               亞硝胺限
+               aminophe-                              量:50 μg/kg                  aminophe-                              量:50 mi-
+               nol sulfate                            (ppb);                      nol sulfate                            crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+75 4-Nitro- 4-Nitro-o- 99-56-9      氧化性染髮 0.5%                     76 4-Nitro- 4-Nitro-o- 99-56-9      氧化性染髮 0.5%
+   1,2-phe- phe-                    產品                                1,2-phe- phe-                    產品
+   nylenedia- nylenedia-                                              nylenedia- nylenedia-
+   mine        mine                                                   mine        mine
+76 N-(4-ami- N-Phenyl- 101-54-2     氧化性染髮 3%                       77 N-(4-ami- N-Phenyl- 101-54-2     氧化性染髮 3%
+   nophe-      p-phe-               產品                                nophe-      p-phe-               產品
+   nyl)aniline nylenedia-                                             nyl)aniline nylenedia-
+               mine                                                               mine
+77 N-Phenyl- ‐            ‐         氧化性染髮 3%                       78 N-Phenyl- ‐            ‐         氧化性染髮 3%
+   p-phe-                           產品                                p-phe-                           產品
+   nylenedia-                                                         nylenedia-
+   mine ace-                                                          mine ace-
+   tate                                                               tate
+78 N-phe-      N-phenyl- 2198-59-   氧化性染髮 3%                       79 N-phe-      N-phenyl- 2198-59-   氧化性染髮 3%
+   nylben-     p-phe-     6/        產品                                nylben-     p-phe-     6/        產品
+   zene-p-di- nylenedia- 56426-                                       zene-p-di- nylenedia- 56426-
+   amine       mine HCl 15-4                                          amine       mine HCl 15-4
+   monohy-                                                            monohy-
+   drochlo-                                                           drochlo-
+   ride                                                               ride
+   (CI                                                                (CI 76085)
+   76085)
+79 2-Amino- Picramic 96-91-3/       (a)氧化性染 (a)0.6%                80 2-Amino- Picramic 96-91-3/       (a)氧化性染 (a)0.6%
+   4,6-dini- acid and 831-52-7      髮產品     (b)0.6%                   4,6-dini- acid and 831-52-7      髮產品     (b)0.6%
+   trophenol sodium                 (b)非氧化性                           trophenol sodium                 (b)非氧化性
+   and 2-      picramate            染髮產品                              and       2- picramate           染髮產品
+   Amino-                                                             Amino-
+   4,6-dini-                                                          4,6-dini-
+   trophenol,                                                         trophenol,
+   sodium                                                             sodium
+   salt                                                               salt
+80 2-Amino- 2-Amino- 6358-09-       (a)氧化性染 (a)2%                  81 2-Amino- 2-Amino- 6358-09-       (a)氧化性染 (a)2%
+   6-chloro- 6-chloro- 4            髮產品     (b)2%                     6-chloro- 6-chloro- 4            髮產品     (b)2%
+   4-nitro-    4-nitro-             (b)非氧化性                           4-nitro-     4-nitro-            (b)非氧化性
+   phenol      phenol               染髮產品                              phenol       phenol              染髮產品
+81 4-Amino- 4-Amino- 2835-99-     氧化性染髮 1.5%                          82 4-Amino- 4-Amino- 2835-99-     氧化性染髮 1.5%
+   m-cresol m-cresol 6            產品                                     m-cresol m-cresol 6            產品
+82 3-Amino- 3-Amino- 61693-       (a)氧化性染 (a)1.5% (以                  83 3-Amino- 3-Amino- 61693-       (a)氧化性染 (a)1.5% (以
+   2,4-di-     2,4-di-    42-3/   髮產品     hydrochlo-                     2,4-di-     2,4-di-    42-3/   髮產品     hydrochlo-
+   chlorophe- chlorophe- 61693-   (b)非氧化性 ride 計)                        chlorophe- chlorophe- 61693-   (b)非氧化性 ride 計)
+   nol and its nol/       43-4    染髮產品 (b)1.5% (以                        nol and its nol/       43-4    染髮產品 (b)1.5% (以
+   hydro-      3-Amino-                   hydrochlo-                     hydro-      3-Amino-                   hydrochlo-
+   chloride 2,4-di-                       ride 計)                        chloride 2,4-di-                       ride 計)
+               chlorophe-                                                            chlorophe-
+               nol HCl                                                               nol HCl
+83 2-[(3-      2-Amino- 83763-    氧化性染髮 1.5%             不得與亞硝        84 2-[(3-      2-Amino- 83763-    氧化性染髮 1.5%            不得與亞硝
+   Amino-4- 4-hydrox- 47-7/       產品                     化劑一起使           Amino-4- 4-hydrox- 47-7/       產品                    基化劑一起
+   methoxy- yethylami- 83763-                            用;              methoxy- yethylami- 83763-                           使用;
+   phenyl)am noanisole/ 48-8                             亞硝胺限            phenyl)am noanisole/ 48-8                            亞硝胺限
+   ino] etha- 2-Amino-                                   量:50 μg/kg      ino] etha- 2-Amino-                                  量:50 mi-
+   nol and its 4-hydrox-                                 (ppb);          nol and its 4-hydrox-                                crogram/kg
+   sulphate yethylami-                                   應置於無亞           sulphate yethylami-                                  (ppb);
+               noanisole                                 硝酸鹽之容                       noanisole                                應置於無亞
+               sulfate                                   器                           sulfate                                  硝基酸鹽之
+                                                                                                                              容器
+84 4-Amino- 4-Amino- 610-81-1 (a)氧化性染 (a)1.5%                         85 4-Amino- 4-Amino- 610-81-1 (a)氧化性染 (a)1.5%
+   3-nitro-     3-nitro-         髮產品     (b)1%                           3-nitro-     3-nitro-         髮產品     (b)1%
+   phenol       phenol           (b)非氧化性                                 phenol       phenol           (b)非氧化性
+                                 染髮產品                                                                  染髮產品
+85 4,4'-[1,3- 1,3-bis-    81892- (a)氧化性染 (a)1.2% (以                   86 4,4'-[1,3- 1,3-bis-    81892- (a)氧化性染 (a)1.2% ( 以
+   Pro-         (2,4-Dia- 72-0/  髮產品     free base 計)                    Pro-         (2,4-Dia- 72-0/  髮產品     free base 計)
+   panediylbi minophe- 74918-    (b)非氧化性 1.8% (以                         panediylbi minophe- 74918-    (b)非氧化性 1.8% (以 tet-
+   s(oxy)]bis noxy) pro- 21-1    染髮產品 tetrahydro-                        s(oxy)]bis noxy) pro- 21-1    染髮產品 rahydrochlo-
+   benzene- pane/                        chloride salt                   benzene- pane/                        ride salt 計)
+   1,3-dia- 1,3-bis-                     計)                              1,3-dia- 1,3-bis-                     (b)1.2% ( 以
+   mine and (2,4-Dia-                    (b)1.2% (以                      mine and (2,4-Dia-                    free base 計)
+   its tetrahy- minophe-                 free base 計)                    its tetrahy- minophe-                 1.8% (以 tet-
+   drochlo- noxy)pro-                    1.8% (以                         drochlo- noxy)pro-                    rahydrochlo-
+   ride salt pane HCl                    tetrahydro-                     ride salt pane HCl                    ride salt 計)
+                                         chloride salt
+                                         計)
+86 2,2'-[(4- N,N-bis(2- 54381-    氧化性染髮 2.5% (以      不得與亞硝        87 2,2'-[(4- N,N-bis(2- 54381-    氧化性染髮 2.5% (以 sul- 不得與亞硝
+   Amino- Hydroxy- 16-7           產品    sulfate 計)   化劑一起使           Amino- Hydroxy- 16-7           產品      fate 計)    基化劑一起
+   phe-       ethyl)-p-                              用;              phe-       ethyl)-p-                              使用;
+   nyl)imino] phe-                                   亞硝胺限            nyl)imino] phe-                                   亞硝胺限
+   bis(etha- nylenedia-                              量:50 μg/kg      bis(etha- nylenedia-                              量:50 mi-
+   nol) sul- mine sul-                               (ppb);          nol) sul- mine sul-                               crogram/kg
+   phate      fate                                   應置於無亞           phate      fate                                   (ppb);
+                                                     硝酸鹽之容                                                             應置於無亞
+                                                     器                                                                 硝基酸鹽之
+                                                                                                                       容器
+87 Phenol, 2- 2-Chloro- 131657-   (a)氧化性染 (a)1.5%    不得與亞硝        88 Phenol, 2- 2-Chloro- 131657-   (a)氧化性染 (a)1.5%    不得與亞硝
+   chloro-6- 6-ethyla- 78-8       髮產品     (b)3%      化劑一起使           chloro-6- 6-ethyla- 78-8       髮產品     (b)3%      基化劑一起
+   (ethyla- mino-4-ni-            (b)非氧化性            用;              (ethyla- mino-4-ni-            (b)非氧化性            使用;
+   mino)-4- trophenol             染髮產品               亞硝胺限            mino)-4- trophenol             染髮產品               亞硝胺限
+   nitro-                                            量:50 μg/kg      nitro-                                            量:50 mi-
+                                                     (ppb);                                                            crogram/kg
+                                                     應置於無亞                                                             (ppb);
+                                                     硝酸鹽之容                                                             應置於無亞
+                                                     器                                                                 硝基酸鹽之
+                                                                                                                       容器
+88 1,3-Ben- 4-Chlo- 95-88-5       氧化性染髮 2.5%                      89 1,3-Ben- 4-Chlo- 95-88-5       氧化性染髮 2.5%
+   zenediol,4 roresor-            產品                                 zenediol,4 roresor-            產品
+   -chloro- cinol                                                    -chloro- cinol
+89 6-Hy-      2,6-Dihy- 84540-    氧化性染髮 1%                        90 6-Hy-      2,6-Dihy- 84540-    氧化性染髮 1%
+   droxy-3,4- droxy-3,4- 47-6     產品                                 droxy-3,4- droxy-3,4- 47-6     產品
+   dimethyl- dime-                                                   dimethyl- dime-
+   2-pyri-    thylpyri-                                              2-pyri-    thylpyri-
+   done       dine                                                   done       dine
+90 2,6-Di-    2,6-Di-    56216-   氧化性染髮 0.25% (以                  91 2,6-Di-    2,6-Di-    56216-   氧化性染髮 0.25% (以
+   methoxy- methoxy- 28-5/        產品    hydrochlo-                   methoxy- methoxy- 28-5/        產品    hydrochlo-
+   3,5-pyri- 3,5-pyri- 85679-           ride 計)                      3,5-pyri- 3,5-pyri- 85679-           ride 計)
+   dinedia- dinedia- 78-3                                            dinedia- dinedia- 78-3
+   mine and mine/                                                    mine and mine/
+   its hydro- 2,6-Di-                                                its hydro- 2,6-Di-
+   chloride methoxy-                                                 chloride methoxy-
+              3,5-pyri-                                                         3,5-pyri-
+              dinedia-                                                          dinedia-
+              mine HCl                                                          mine HCl
+91 Ethanol, Disperse     20721-     非氧化性染 0.3%         2,2'-[4-(4-    92 Ethanol, Disperse     20721-     非氧化性染 0.3%          2,2'-[4-(4-
+   2,2'-[[4- Black 9     50-0       髮產品                amino-            2,2'-[[4- Black 9     50-0       髮產品                 amino-
+   [(4-amino-                                          pheny-            [(4-amino-                                           pheny-
+   phe-                                                lazo)pheny-       phe-                                                 lazo)pheny-
+   nyl)azo]ph                                          limino]di-        nyl)azo]ph                                           limino]di-
+   enyl]imin                                           ethanol 與         enyl]imin                                            ethanol 與
+   o]bis-                                              lignosulfate      o]bis-                                               lignosulfate
+                                                       混合比例為                                                                  混合比例為
+                                                       1:1                                                                    1:1
+92 2,2'-[[4- HC Blue     33229-     非氧化性染 2.8%         不得與亞硝          93 2,2'-[[4- HC Blue 33229-         非氧化性染 2.8%          不得與亞硝
+   [(2-Hy-     No. 2     34-4       髮產品                化劑一起使             [(2-Hy-     No. 2 34-4           髮產品                 基化劑一起
+   droxy-                                              用;                droxy-                                               使用;
+   ethyl)amin                                          亞硝胺限              ethyl)amin                                           亞硝胺限
+   o]-3-nitro-                                         量:50 μg/kg        o]-3-nitro-                                          量:50 mi-
+   phenyl]im                                           (ppb);            phenyl]im                                            crogram/kg
+   ino]biseth-                                         應置於無亞             ino]biseth-                                          (ppb);
+   anol                                                硝酸鹽之容             anol                                                 應置於無亞
+                                                       器                                                                      硝基酸鹽之
+                                                                                                                              容器
+93 1-[(2'-     HC Blue   23920-     非氧化性染 2%           不得與亞硝          94 1-[(2'-     HC Blue 23920-       非氧化性染 2%            不得與亞硝
+   Methoxy- No. 11       15-2       髮產品                化劑一起使             Methoxy- No. 11     15-2         髮產品                 基化劑一起
+   ethyl)amin                                          用;                ethyl)amin                                           使用;
+   o]-2-nitro-                                         亞硝胺限              o]-2-nitro-                                          亞硝胺限
+   4-[di-(2'-                                          量:50 μg/kg        4-[di-(2'-                                           量:50 mi-
+   hydroxy-                                            (ppb);            hydroxy-                                             crogram/kg
+   ethyl)amin                                          應置於無亞             ethyl)amin                                           (ppb);
+   o]benzene                                           硝酸鹽之容             o]benzene                                            應置於無亞
+                                                       器                                                                      硝基酸鹽之
+                                                                                                                              容器
+94 1-(beta- HC Blue 104516-         (a)氧化性染 (a)0.75%    不得與亞硝         95 1-(beta- HC Blue 104516-         (a)氧化性染 (a)0.75%    不得與亞硝
+   Hydroxy- No. 12        93-0/     髮產品     (以 hydro- 化劑一起使              Hydroxy- No. 12        93-0/     髮產品     (以 hydro- 基化劑一起
+   ethyl)amin             132885-   (b)非氧化性 chloride 計) 用;               ethyl)amin             132885-   (b)非氧化性 chloride 計) 使用;
+   o-2-nitro-             85-9      染髮產品 (b)1.5% (以 亞硝胺限                 o-2-nitro-             85-9      染髮產品 (b)1.5% (以 亞硝胺限
+   4-N-ethyl-                               hydrochlo- 量:50 μg/kg        4-N-ethyl-                               hydrochlo- 量:50 mi-
+   N-(beta-                                 ride 計)     (ppb);           N-(beta-                                 ride 計)     crogram/kg
+   hydroxy-                                             應置於無亞            hydroxy-                                             (ppb);
+   ethyl)ami-                                           硝酸鹽之容            ethyl)ami-                                           應置於無亞
+   nobenzene                                            器                nobenzene                                            硝基酸鹽之
+   and its hy-                                                           and its hy-                                          容器
+   drochlo-                                                              drochlo-
+   ride                                                                  ride
+95 4-[(2-Ni- HC Or-       54381-    非氧化性染 1%                          96 4-[(2-Ni- HC Or-       54381-    非氧化性染 1%
+   tro-        ange No. 1 08-7      髮產品                                  tro-        ange No. 1 08-7      髮產品
+   phenyl)am                                                             phenyl)am
+   ino]phenol                                                            ino]phenol
+96 1-(beta- HC Or-        85765-   非氧化性染 1%              不得與亞硝         97 1-(beta- HC       Or- 85765-    非氧化性染 1%              不得與亞硝
+   Ami-        ange No. 2 48-6     髮產品                   化劑一起使            Ami-        ange No. 2 48-6     髮產品                   基化劑一起
+   noethyl)a                                             用;               noethyl)a                                             使用;
+   mino-4-                                               亞硝胺限             mino-4-                                               亞硝胺限
+   (beta-hy-                                             量:50 μg/kg       (beta-hy-                                             量:50 mi-
+   droxy-                                                (ppb);           droxy-                                                crogram/kg
+   ethyl)oxy-                                            應置於無亞            ethyl)oxy-                                            (ppb);
+   2-nitro-                                              硝酸鹽之容            2-nitro-                                              應置於無亞
+   benzene                                               器                benzene                                               硝基酸鹽之
+   and its                                                                and its                                               容器
+   salts                                                                  salts
+97 2-Nitro- HC Red 2784-89-        非氧化性染 1%                            98 2-Nitro- HC Red 2784-89-        非氧化性染 1%
+   N1-phe- No. 1          6        髮產品                                    N1-phe- No. 1          6        髮產品
+   nyl-ben-                                                               nyl-ben-
+   zene-1,4-                                                              zene-1,4-
+   diamine                                                                diamine
+98 1-Amino- HC Red 95576-          (a)氧化性染 (a)1%         不得與亞硝         99 1-Amino- HC Red 95576-          (a)氧化性染 (a)1%         不得與亞硝
+   2-nitro-4- No. 10 + 89-9 +      髮產品     (b)2%         化劑一起使            2-nitro-4- No. 10 + 89-9 +      髮產品     (b)2%         基化劑一起
+   (2', 3'-di- HC Red 95576-       (b)非氧化性               用;               (2', 3'-di- HC Red 95576-       (b)非氧化性               使用;
+   hydroxy- No. 11        92-4     染髮產品                  亞硝胺限             hydroxy- No. 11        92-4     染髮產品                  亞硝胺限
+   pro-                                                  量:50 μg/kg       pro-                                                  量:50 mi-
+   pyl)amino                                             (ppb);           pyl)amino                                             crogram/kg
+   -5-chloro-                                            應置於無亞            -5-chloro-                                            (ppb);
+   benzene +                                             硝酸鹽之容            benzene +                                             應置於無亞
+   1,4-bis-                                              器                1,4-bis-                                              硝基酸鹽之
+   (2',3'-di-                                                             (2',3'-di-                                            容器
+   hydroxy-                                                               hydroxy-
+   pro-                                                                   pro-
+   pyl)amino                                                              pyl)amino
+   -2-nitro-5-                                                            -2-nitro-5-
+   chloroben-                                                             chloroben-
+   zene                                                                   zene
+99 2,2'-[(4- HC Red 29705-         (a)氧化性染 (a)1.25%                   100 2,2'-[(4- HC Red 29705-         (a)氧化性染 (a)1.25%
+   Amino-3- No. 13        39-3/    髮產品     (以 hydro-                      Amino-3- No. 13        39-3/    髮產品     (以 hydro-
+   nitro-                 94158-   (b)非氧化性 chloride 計)                    nitro-                 94158-   (b)非氧化性 chloride 計)
+   phenyl)im              13-1     染髮產品 (b)2.5% (以                        phenyl)im              13-1     染髮產品 (b)2.5% (以
+   ino]biseth-                             hydrochlo-                     ino]biseth-                             hydrochlo-
+   anol and                                ride 計)                        anol and                                ride 計)
+   its hydro-                                                             its hydro-
+   chloride                                                               chloride
+100 Etha-       HC Violet 82576-   (a)氧化性染 (a)0.25%   不得與亞硝        101 Etha-       HC Violet 82576-   (a)氧化性染 (a)0.25%   不得與亞硝
+    nol, 2-[(4- No. 1     75-8     髮產品     (b)0.28%   化劑一起使            nol, 2-[(4- No. 1     75-8     髮產品     (b)0.28%   基化劑一起
+    amino-2-                       (b)非氧化性            用;               amino-2-                       (b)非氧化性            使用;
+    methyl-5-                      染髮產品               亞硝胺限             methyl-5-                      染髮產品               亞硝胺限
+    nitro-                                            量:50 μg/kg       nitro-                                            量:50 mi-
+    phenyl)am                                         (ppb);           phenyl)am                                         crogram/kg
+    ino]- and                                         應置於無亞            ino]- and                                         (ppb);
+    its salts                                         硝酸鹽之容            its salts                                         應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+101 1-Propa- HC Violet 104226-     非氧化性染 2%           不得與亞硝        102 1-Propa- HC Violet 104226-     非氧化性染 2%           不得與亞硝
+    nol, 3-[[4- No. 2  19-9        髮產品                化劑一起使            nol, 3-[[4- No. 2  19-9        髮產品                基化劑一起
+    [bis(2-hy-                                        用;               [bis(2-hy-                                        使用;
+    droxy-                                            亞硝胺限             droxy-                                            亞硝胺限
+    ethyl)amin                                        量:50 μg/kg       ethyl)amin                                        量:50 mi-
+    o]-2-nitro-                                       (ppb);           o]-2-nitro-                                       crogram/kg
+    phenyl]am                                         應置於無亞            phenyl]am                                         (ppb);
+    ino]                                              硝酸鹽之容            ino]                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+102 2-[(2-Ni- HC Yel- 4926-55-     (a)氧化性染 (a)0.75%   不得與亞硝        103 2-[(2-Ni- HC Yel- 4926-55-     (a)氧化性染 (a)0.75%   不得與亞硝
+    tro-      low No. 2 0          髮產品     (b)1%      化劑一起使            tro-      low No. 2 0          髮產品     (b)1%      基化劑一起
+    phenyl)am                      (b)非氧化性            用;               phenyl)am                      (b)非氧化性            使用;
+    ino]etha-                      染髮產品               亞硝胺限             ino]etha-                      染髮產品               亞硝胺限
+    nol                                               量:50 μg/kg       nol                                               量:50 mi-
+                                                      (ppb);                                                             crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+103 2-[bis(2- HC Yel- 59820-       非氧化性染 1.5%         不得與亞硝        104 2-[bis(2- HC Yel- 59820-       非氧化性染 1.5%         不得與亞硝
+    Hydroxy- low No. 4 43-8        髮產品                化劑一起使            Hydroxy- low No. 4 43-8        髮產品                基化劑一起
+    ethyl)amin                                        用;               ethyl)amin                                        使用;
+    o]- 5-ni-                                         亞硝胺限             o]- 5-ni-                                         亞硝胺限
+    trophenol                                         量:50 μg/kg       trophenol                                         量:50 mi-
+                                                      (ppb);                                                             crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+104 1,5-Di-    HC Yel-   109023-   非氧化性染 0.1%      不得與亞硝        105 1,5-Di-    HC Yel-   109023-   非氧化性染 0.1%      不得與亞硝
+    (beta-hy- low No.    83-8      髮產品             化劑一起使            (beta-hy- low No.    83-8      髮產品             基化劑一起
+    droxy-     10                                  用;               droxy-     10                                  使用;
+    ethyla-                                        亞硝胺限             ethyla-                                        亞硝胺限
+    mino)-2-                                       量:50 μg/kg       mino)-2-                                       量:50 mi-
+    nitro-4-                                       (ppb);           nitro-4-                                       crogram/kg
+    chloroben-                                     應置於無亞            chloroben-                                     (ppb);
+    zene                                           硝酸鹽之容            zene                                           應置於無亞
+                                                   器                                                               硝基酸鹽之
+                                                                                                                   容器
+105 3,4-Dihy- Hy-      26021-      氧化性染髮 1%        不得與亞硝        106 3,4-Dihy- Hy-      26021-      氧化性染髮 1%        不得與亞硝
+    dro-2H- droxyben- 57-8         產品              化劑一起使            dro-2H- droxyben- 57-8         產品              基化劑一起
+    1,4-ben- zomor-                                用;               1,4-ben- zomor-                                使用;
+    zoxazin-6- pholine                             亞硝胺限             zoxazin-6- pholine                             亞硝胺限
+    ol                                             量:50 μg/kg       ol                                             量:50 mi-
+                                                   (ppb);                                                          crogram/kg
+                                                   應置於無亞                                                           (ppb);
+                                                   硝酸鹽之容                                                           應置於無亞
+                                                   器                                                               硝基酸鹽之
+                                                                                                                   容器
+106 2-(4-Me- Hydroxy- 100418-      (a)氧化性染 (a)1%   不得與亞硝        107 2-(4-Me- Hydroxy- 100418-      (a)氧化性染 (a)1%   不得與亞硝
+    thyl-2-ni- ethyl-2-ni- 33-5    髮產品     (b)1%   化劑一起使            thyl-2-ni- ethyl-2-ni- 33-5    髮產品     (b)1%   基化劑一起
+    troan-      tro-p-tolu-        (b)非氧化性         用;               troan-      tro-p-tolu-        (b)非氧化性         使用;
+    ilino)etha- idine              染髮產品            亞硝胺限             ilino)etha- idine              染髮產品            亞硝胺限
+    nol                                            量:50 μg/kg       nol                                            量:50 mi-
+                                                   (ppb);                                                          crogram/kg
+                                                   應置於無亞                                                           (ppb);
+                                                   硝酸鹽之容                                                           應置於無亞
+                                                   器                                                               硝基酸鹽之
+                                                                                                                   容器
+107 Hydroxy- Hydroxy- 94158-       氧化性染髮 1.5%      不得與亞硝        108 Hydroxy- Hydroxy- 94158-       氧化性染髮 1.5%      不得與亞硝
+    ethyl-3,4- ethyl-3,4- 14-2     產品              化劑一起使            ethyl-3,4- ethyl-3,4- 14-2     產品              基化劑一起
+    meth-       meth-                              用;               meth-       meth-                              使用;
+    ylenediox- ylenediox-                          亞硝胺限             ylenediox- ylenediox-                          亞硝胺限
+    yaniline yaniline                              量:50 μg/kg       yaniline yaniline                              量:50 mi-
+    and its hy- HCl                                (ppb);           and its hy- HCl                                crogram/kg
+    drochlo-                                       應置於無亞            drochlo-                                       (ppb);
+    ride                                           硝酸鹽之容            ride                                           應置於無亞
+                                                   器                                                               硝基酸鹽之
+                                                                                                                   容器
+108 Hydroxy- Hydroxy- 128729-       氧化性染髮 0.4% (以                    109 Hydroxy- Hydroxy- 128729-       氧化性染髮 0.4% (以
+    pro-         pro-       30-6/   產品    tetrahydro-                    pro-         pro-       30-6/   產品    tetrahydro-
+    pyl bis(N- pyl bis(N- 128729-         chloride 計)                    pyl bis(N- pyl bis(N- 128729-         chloride 計)
+    hydroxy- hydroxy- 28-2                                               hydroxy- hydroxy- 28-2
+    ethyl-p- ethyl-p-                                                    ethyl-p- ethyl-p-
+    phe-         phe-                                                    phe-         phe-
+    nylenedia- nylenedia-                                                nylenedia- nylenedia-
+    mine)and mine) HCl                                                   mine)and mine) HCl
+    its tetrahy-                                                         its tetrahy-
+    drochlo-                                                             drochlo-
+    ride                                                                 ride
+109 2-[(2-       2-Hydrox- 66095-   非氧化性染 0.2%          不得與亞硝        110 2-[(2-       2-Hydrox- 66095-   非氧化性染 0.2%          不得與亞硝
+    methoxy- yethyla- 81-6          髮產品                 化劑一起使            methoxy- yethyla- 81-6          髮產品                 基化劑一起
+    4-nitro-     mino-5-ni-                             用;               4-nitro-     mino-5-ni-                             使用;
+    phenyl)am troanisole                                亞硝胺限             phenyl)am troanisole                                亞硝胺限
+    ino]etha-                                           量:50 μg/kg       ino]etha-                                           量:50 mi-
+    nol and its                                         (ppb);           nol and its                                         crogram/kg
+    salts                                               應置於無亞            salts                                               (ppb);
+                                                        硝酸鹽之容                                                                應置於無亞
+                                                        器                                                                    硝基酸鹽之
+                                                                                                                             容器
+110 1-Hy-     2-Hydrox- 99610-      (a)氧化性染 (a)1.5%     不得與亞硝        111 1-Hy-     2-Hydrox- 99610-      (a)氧化性染 (a)1.5%     不得與亞硝
+    droxy- 2- yethyl pic- 72-7      髮產品     (b)2%       化劑一起使            droxy- 2- yethyl pic- 72-7      髮產品     (b)2%       基化劑一起
+    beta-hy- ramic acid             (b)非氧化性             用;               beta-hy- ramic acid             (b)非氧化性             使用;
+    droxy-                          染髮產品                亞硝胺限             droxy-                          染髮產品                亞硝胺限
+    ethyla-                                             量:50 μg/kg       ethyla-                                             量:50 mi-
+    mino-4,6-                                           (ppb);           mino-4,6-                                           crogram/kg
+    dinitro-                                            應置於無亞            dinitro-                                            (ppb);
+    benzene                                             硝酸鹽之容            benzene                                             應置於無亞
+                                                        器                                                                    硝基酸鹽之
+                                                                                                                             容器
+111 1-Hy-       4-Hydrox- 92952-    (a)氧化性染 (a)2.6%     不得與亞硝        112 1-Hy-       4-Hydrox- 92952-    (a)氧化性染 (a)2.6%     不得與亞硝
+    droxy-3- ypropyla- 81-3         髮產品     (b)2.6%     化劑一起使            droxy-3- ypropyla- 81-3         髮產品     (b)2.6%     基化劑一起
+    nitro-4-(3- mino-3-ni-          (b)非氧化性             用;               nitro-4-(3- mino-3-ni-          (b)非氧化性             使用;
+    hydroxy- trophenol              染髮產品                亞硝胺限             hydroxy- trophenol              染髮產品                亞硝胺限
+    propyla-                                            量:50 μg/kg       propyla-                                            量:50 mi-
+    mino)ben-                                           (ppb);           mino)ben-                                           crogram/kg
+    zene                                                應置於無亞            zene                                                (ppb);
+                                                        硝酸鹽之容                                                                應置於無亞
+                                                        器                                                                    硝基酸鹽之
+                                                                                                                             容器
+112 1,3-Ben- 2-Methyl- 608-25-3 (a)氧化性染 (a)1.8%                      113 1,3-Ben- 2-Methyl- 608-25-3 (a)氧化性染 (a)1.8%
+    zenediol, resorcinol        髮產品     (b)1.8%                          zenediol, resorcinol        髮產品     (b)1.8%
+    2-methyl                    (b)非氧化性                                  2-methyl                    (b)非氧化性
+                                染髮產品                                                                 染髮產品
+113 2-[3-(Me- 3-Methyl- 59820-     非氧化性染 0.15%        不得與亞硝        114 2-[3-(Me- 3-Methyl- 59820-     非氧化性染 0.15%        不得與亞硝
+    thyla-     amino-4- 63-2       髮產品                化劑一起使            thyla-     amino-4- 63-2       髮產品                基化劑一起
+    mino)-4- nitrophe-                                用;               mino)-4- nitrophe-                                使用;
+    nitrophe- noxy-                                   亞硝胺限             nitrophe- noxy-                                   亞硝胺限
+    noxy]etha- ethanol                                量:50 μg/kg       noxy]etha- ethanol                                量:50 mi-
+    nol                                               (ppb);           nol                                               crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+114 Naphtha- 2,7-Naph- 582-17-2 (a)氧化性染 (a)1%                      115 Naphtha- 2,7-Naph- 582-17-2 (a)氧化性染 (a)1%
+    lene-2,7- tha-              髮產品     (b)1%                          lene-2,7- tha-              髮產品     (b)1%
+    diol        lenediol        (b)非氧化性                                diol        lenediol        (b)非氧化性
+                                染髮產品                                                               染髮產品
+115 1-Naph- 1-Naph- 90-15-3 氧化性染髮 2%                               116 1-Naph- 1-Naph- 90-15-3 氧化性染髮 2%
+    thalenol thol               產品                                     thalenol thol               產品
+116 4-[(2-Hy- 3-Nitro-p- 65235- (a)氧化性染 (a)3%         不得與亞硝        117 4-[(2-Hy- 3-Nitro-p- 65235- (a)氧化性染 (a)3%         不得與亞硝
+    droxy-      hydroxy- 31-6   髮產品     (b)1.85%      化劑一起使            droxy-      hydroxy- 31-6   髮產品     (b)1.85%      基化劑一起
+    ethyl)amin ethyla-          (b)非氧化性               用;               ethyl)amin ethyla-          (b)非氧化性               使用;
+    o]-3-nitro- minophe-        染髮產品                  亞硝胺限             o]-3-nitro- minophe-        染髮產品                  亞硝胺限
+    phenol      nol                                   量:50 μg/kg       phenol      nol                                   量:50 mi-
+                                                      (ppb);                                                             crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+117 1-(beta- 4-Nitro- 27080-       (a)氧化性染 (a)0.25%   不得與亞硝        118 1-(beta- 4-Nitro- 27080-       (a)氧化性染 (a)0.25%   不得與亞硝
+    Ureidoeth phenyl    42-8       髮產品     (b)0.5%    化劑一起使            Ureidoeth phenyl    42-8       髮產品     (b)0.5%    基化劑一起
+    yl)amino- amino-               (b)非氧化性            用;               yl)amino- amino-               (b)非氧化性            使用;
+    4-nitro-  ethylurea            染髮產品               亞硝胺限             4-nitro-  ethylurea            染髮產品               亞硝胺限
+    benzene                                           量:50 μg/kg       benzene                                           量:50 mi-
+                                                      (ppb);                                                             crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+118 3-Methyl- Phenyl     89-25-8   氧化性染髮 0.25%                     119 3-Methyl- Phenyl     89-25-8   氧化性染髮 0.25%
+    1-phenyl- methyl py-           產品                                  1-phenyl- methyl py-           產品
+    5-pyrazo- razolone                                                 5-pyrazo- razolone
+    lone                                                               lone
+119 3-Amino- 5-Amino- 84540-       (a)氧化性染 (a)1%     120 3-Amino- 5-Amino- 84540-       (a)氧化性染 (a)1%
+    2-chloro- 6-chloro- 50-1/      髮產品     (b)0.5%       2-chloro- 6-chloro- 50-1/      髮產品     (b)0.5%
+    6-          o-cresol/ 80419-   (b)非氧化性               6-         o-cresol/ 80419-    (b)非氧化性
+    methylphe 5-Amino- 48-3        染髮產品                  methylphe 5-Amino- 48-3        染髮產品
+    nol/        6-chloro-                                nol/       6-chloro-
+    3-Amino- o-cresol                                    3-Amino- o-cresol
+    4-chloro- HCl                                        4-chloro- HCl
+    6-                                                   6-
+    methylphe                                            methylphe
+    nol HCl                                              nol HCl
+120 2-Amino- 2-Amino- 16867-       氧化性染髮 1%          121 2-Amino- 2-Amino- 16867-       氧化性染髮 1%
+    pyridin-3- 3-hydrox- 03-1      產品                    pyridin-3- 3-hydrox- 03-1      產品
+    ol          ypyridine                                ol         ypyridine
+121 2-[(4-      Basic Or- 97404-   (a)氧化性染 (a)0.5%   122 2-[(4-     Basic Or- 97404-    (a)氧化性染 (a)0.5%
+    Amino- ange 31 02-9            髮產品     (b)1%         Amino- ange 31 02-9            髮產品     (b)1%
+    phe-                           (b)非氧化性               phe-                           (b)非氧化性
+    nyl)azo]-                      染髮產品                  nyl)azo]-                      染髮產品
+    1,3-dime-                                            1,3-dime-
+    thyl-1H-                                             thyl-1H-
+    imidazo-                                             imidazo-
+    lium chlo-                                           lium chlo-
+    ride                                                 ride
+122 2-[[4-(Di- Basic Red 77061-    (a)氧化性染 (a)0.5%   123 2-[[4-(Di- Basic Red 77061-    (a)氧化性染 (a)0.5%
+    methyla- 51           58-6     髮產品     (b)1%         methyla- 51          58-6      髮產品     (b)1%
+    mino)                          (b)非氧化性               mino) phe-                     (b)非氧化性
+    phe-                           染髮產品                  nyl]azo]-                      染髮產品
+    nyl]azo]-                                            1,3-dime-
+    1,3-dime-                                            thyl-1H-
+    thyl-1H-                                             imidazo-
+    imidazo-                                             lium chlo-
+    lium chlo-                                           ride
+    ride
+123 [7-Hy-      Basic Red 68391-   非氧化性染 2%          124 [7-Hy-      Basic Red 68391-   非氧化性染 2%
+    droxy-8- 76           30-0     髮產品                   droxy-8- 76           30-0     髮產品
+    [(2-meth-                                            [(2-meth-
+    oxy-                                                 oxy-
+    phenyl)                                              phenyl)
+    azo]-2-                                              azo]-2-
+    naph-                                                naph-
+    thyl]trime-                                          thyl]trime-
+    thylammo                                             thylammo
+    nium chlo-                                           nium chlo-
+    ride                                                 ride
+124 Pyri-      Basic Yel- 68259-   (a)氧化性染 (a)1%                   125 Pyri-      Basic Yel- 68259-   (a)氧化性染 (a)1%
+    dinium, 1- low 87     00-7     髮產品     (b)1%                       dinium, 1- low 87     00-7     髮產品     (b)1%
+    methyl-4-                      (b)非氧化性                             methyl-4-                      (b)非氧化性
+    [(methylp                      染髮產品                                [(methylp                      染髮產品
+    henylhy-                                                           henylhy-
+    dra-                                                               dra-
+    zono)me-                                                           zono)me-
+    thyl]-,me-                                                         thyl]-,me-
+    thyl sul-                                                          thyl sul-
+    fate                                                               fate
+125 1-Methyl- 2,6-Dihy- 149330-    氧化性染髮 1%           不得與亞硝        126 1-Methyl- 2,6-Dihy- 149330-    氧化性染髮 1%           不得與亞硝
+    2,6-bis(2- droxy-     25-6     產品                 化劑一起使            2,6-bis(2- droxy-     25-6     產品                 基化劑一起
+    hydroxy- ethyla-                                  用;               hydroxy- ethyla-                                  使用;
+    ethyla-    minotolu-                              亞硝胺限             ethyla-    minotolu-                              亞硝胺限
+    mino)-     ene                                    量:50 μg/kg       mino)-     ene                                    量:50 mi-
+    benzene                                           (ppb);           benzene                                           crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+126 Ethanol, HC Red      2871-01- (a)氧化性染 (a)0.45%    不得與亞硝        127 Ethanol, HC Red 2871-01-       (a)氧化性染 (a)0.45%   不得與亞硝
+    2-((4-    No. 3      4        髮產品     (b)3%       化劑一起使            2-((4-    No. 3 4              髮產品     (b)3%      基化劑一起
+    amino-2-                      (b)非氧化性             用;               amino-2-                       (b)非氧化性            使用;
+    nitro-                        染髮產品                亞硝胺限             nitro-                         染髮產品               亞硝胺限
+    phenyl)am                                         量:50 μg/kg       phenyl)am                                         量:50 mi-
+    ino)-                                             (ppb);           ino)-                                             crogram/kg
+                                                      應置於無亞                                                              (ppb);
+                                                      硝酸鹽之容                                                              應置於無亞
+                                                      器                                                                  硝基酸鹽之
+                                                                                                                         容器
+127 3-(2-Hy-    Hydroxy- 93841-    氧化性染髮 2% (以 sul-                128 3-(2-Hy-    Hydroxy- 93841-    氧化性染髮 2% (以 sul-
+    droxy-      ethyl-p- 25-9      產品    fate 計)                       droxy-      ethyl-p- 25-9      產品    fate 計)
+    ethyl)-p-   phe-                                                   ethyl)-p-   phe-
+    phe-        nylenedia-                                             phe-        nylenedia-
+    nylenedi-   mine sul-                                              nylenedi-   mine sul-
+    ammo-       fate                                                   ammo-       fate
+    nium sul-                                                          nium sul-
+    phate                                                              phate
+128 6-Meth-     6-Meth- 90817-    (a)氧化性染 (a)0.68%     不得與亞硝      129 6-Meth- 6-Meth- 90817-        (a)氧化性染 (a)0.68%     不得與亞硝
+    oxy-N2-     oxy-2-me- 34-8/   髮產品     (以 free base 化劑一起使          oxy-N2- oxy-2-me- 34-8/       髮產品     (以 free base 基化劑一起
+    methyl-     thyla-    83732-  (b)非氧化性 計)           用;             methyl- thyla-    83732-      (b)非氧化性 計)           使用;
+    2,3-pyri-   mino-3- 72-3      染髮產品 1% (以 di- 亞硝胺限                 2,3-pyri- mino-3- 72-3        染髮產品 1% (以 di- 亞硝胺限
+    dinedia-    amino-                    hydrochlo- 量:50 μg/kg       dinedia- amino-                       hydrochlo- 量:50 mi-
+    mine hy-    pyridine                  ride 計)      (ppb);         mine hy- pyridine                     ride 計)      crogram/kg
+    drochlo-    HCl                       (b)0.68%     應置於無亞          drochlo- HCl                          (b)0.68%     (ppb);
+    ride and                              (以 free base 硝酸鹽之容          ride and                              (以 free base 應置於無亞
+    dihydro-                              計)           器              dihydro-                              計)           硝基酸鹽之
+    chloride                              1% (以 di-                   chloride                              1% (以 di- 容器
+    salt                                  hydrochlo-                  salt                                  hydrochlo-
+                                          ride 計)                                                           ride 計)
+129 bis(N-phe- N-Phenyl- 4698-29- 氧化性染髮 3% (以 free                130 bis(N-phe- N-Phenyl- 4698-29- 氧化性染髮 3% (以 free
+    nylben-    p-phe-     7       產品      base 計)                     nylben-    p-phe-     7       產品      base 計)
+    zene-p-di- nylenedia-                                             zene-p-di- nylenedia-
+    amine)     mine sul-                                              amine)     mine sul-
+    sulphate fate                                                     sulphate fate
+130 Triso-     Acid Yel- 1934-21- 非氧化性染 0.5%                      131 Triso-     Acid Yel- 1934-21- 非氧化性染 0.5%
+    dium 5- low 23/       0/      髮產品                                 dium 5- low 23/       0/      髮產品
+    hydroxy- Acid Yel- 12225-                                         hydroxy- Acid Yel- 12225-
+    1-(4-      low 23     21-7                                        1-(4-      low     23 21-7
+    sulpho-    Aluminum                                               sulpho-    Aluminum
+    phenyl)- lake                                                     phenyl)- lake
+    4-(4-                                                             4-(4-
+    sulpho-                                                           sulpho-
+    phenylazo                                                         phenylazo
+    )pyrazole-                                                        )pyrazole-
+    3-carbox-                                                         3-carbox-
+    ylate and                                                         ylate and
+    aluminium                                                         aluminium
+    lake                                                              lake
+    (CI                                                               (CI 19140)
+    19140)
+131 Ben-         Acid Blue 3844-45-   非氧化性染 0.5%   132 Ben-         Acid Blue 3844-45- 非氧化性染 0.5%
+    zenemeth- 9/           9/         髮產品              zenemeth- 9/           9/       髮產品
+    anamin- Acid Blue 2650-18-                         anamin- Acid Blue 2650-18-
+    ium, N- 9 Ammo- 2/                                 ium, N- 9 Ammo- 2/
+    ethyl-N- nium salt/ 68921-                         ethyl-N- nium salt/ 68921-
+    [4-[[4-      Acid Blue 42-6                        [4-[[4-      Acid Blue 42-6
+    [ethyl-[(3- 9 Alumi-                               [ethyl-[(3- 9 Alumi-
+    sul-         num lake                              sul-         num lake
+    fophenyl)-                                         fophenyl)-
+    methyl]-                                           methyl]-
+    amino]-                                            amino]-
+    phenyl](2-                                         phenyl](2-
+    sul-                                               sul-
+    fophenyl)                                          fophenyl)
+    meth-                                              meth-
+    ylene]-                                            ylene]-
+    2,5-cyclo-                                         2,5-cyclo-
+    hexadien-                                          hexadien-
+    1-yli-                                             1-yli-
+    dene]-3-                                           dene]-3-
+    sulfo, in-                                         sulfo, in-
+    ner                                                ner
+    salts, diso-                                       salts, diso-
+    dium salt                                          dium salt
+    and its                                            and its am-
+    ammo-                                              monium
+    nium and                                           and alu-
+    aluminium                                          minium
+    salts                                              salts
+    (CI                                                (CI 42090)
+    42090)
+132 Diso-        Curry Red 25956-     非氧化性染 0.4%   133 Diso-       Curry Red 25956-   非氧化性染 0.4%
+    dium 6-                17-6       髮產品              dium 6-               17-6     髮產品
+    hydroxy-                                           hydroxy-
+    5-[(2-                                             5-[(2-
+    methoxy-                                           methoxy-
+    4-sulpho-                                          4-sulpho-
+    nato-m-                                            nato-m-
+    tolyl)azo]                                         tolyl)azo]
+    naphtha-                                           naphtha-
+    lene-2-sul-                                        lene-2-sul-
+    phonate                                            phonate
+    (CI                                                (CI 16035)
+    16035)
+133 Triso-      Acid Red 2611-82-   非氧化性染 0.5%                     134 Triso-      Acid Red 2611-82- 非氧化性染 0.5%
+    dium 1-(1- 18/        7/        髮產品                                dium 1-(1- 18/       7/       髮產品
+    naph-       Acid Red 12227-                                        naph-       Acid Red 12227-
+    thylazo)- 18 Alumi- 64-4                                           thylazo)- 18 Alumi- 64-4
+    2-hy-       num lake                                               2-hy-       num lake
+    droxynaph                                                          droxynaph
+    thalene-                                                           thalene-
+    4',6,8-tri-                                                        4',6,8-tri-
+    sulphonate                                                         sulphonate
+    and alu-                                                           and alu-
+    minium                                                             minium
+    lake                                                               lake
+    (CI                                                                (CI 16255)
+    16255)
+134 Hydrogen- Acid Red 3520-42-     (a)氧化性染 (a)1.5%                135 Hydrogen- Acid Red 3520-42-     (a)氧化性染 (a)1.5%
+    3,6-bis(di- 52        1         髮產品     (b)0.6%                    3,6-bis(di- 52     1            髮產品     (b)0.6%
+    ethyla-                         (b)非氧化性                            ethyla-                         (b)非氧化性
+    mino)-9-                        染髮產品                               mino)-9-                        染髮產品
+    (2,4-disul-                                                        (2,4-disul-
+    phona-                                                             phona-
+    tophenyl)x                                                         tophenyl)x
+    anthylium,                                                         anthylium,
+     sodium                                                             sodium
+    salt                                                               salt
+    (CI                                                                (CI 45100)
+    45100)
+135 Sodium 1- Acid Blue 4368-56-    非氧化性染 0.5%        不得與亞硝        136 Sodium 1- Acid Blue 4368-56- 非氧化性染 0.5%           不得與亞硝
+    amino-4- 62           3         髮產品               化劑一起使            amino-4- 62         3        髮產品                  基化劑一起
+    (cyclohex-                                        用;               (cyclohex-                                        使用;
+    ylamino)-                                         亞硝胺限             ylamino)-                                         亞硝胺限
+    9,10-dihy-                                        量:50 μg/kg       9,10-dihy-                                        量:50 mi-
+    dro-9,10-                                         (ppb);           dro-9,10-                                         crogram/kg
+    dioxoan-                                          應置於無亞            dioxoan-                                          (ppb);
+    thracene-                                         硝酸鹽之容            thracene-                                         應置於無亞
+    2-sulpho-                                         器                2-sulpho-                                         硝基酸鹽之
+    nate                                                               nate                                              容器
+    (CI                                                                (CI 62045)
+    62045)
+136 2,3-Dihy- Dihydrox- 29539-      非氧化性染 2%                       137 2,3-Dihy- Dihydrox- 29539-      非氧化性染 2%
+    dro-1H-in- yindoline/ 03-5/     髮產品                                dro-1H- yindoline/ 03-5/        髮產品
+    dole-5,6- Dihydrox- 138937-                                        indole-     Dihydrox- 138937-
+    diol and yindoline 28-7                                            5,6-diol yindoline 28-7
+    its hydro- HBr                                                     and its hy- HBr
+    bromide                                                            drobro-
+    salt                                                               mide salt
+137 Diso-       Acid Red 3567-66-    非氧化性染 0.5%           138 Diso-       Acid Red 3567-66- 非氧化性染 0.5%
+    dium 5- 33            6          髮產品                      dium 5- 33           6        髮產品
+    amino-4-                                                  amino-4-
+    hydroxy-                                                  hydroxy-
+    3-(phe-                                                   3-(phe-
+    nylazo)na-                                                nylazo)na-
+    phathlene-                                                phathlene-
+    2, 7-disul-                                               2, 7-disul-
+    phonate                                                   phonate
+    (CI                                                       (CI 17200)
+    17200)
+138 2,4,5,6-    Tetraamin 5392-28-   (a)氧化性染 (a)3.4% (以   139 2,4,5,6-  Tetraamin 5392-28-    (a)氧化性染 (a)3.4% (以
+    Tetraamin opyrimi- 9             髮產品     sulfate 計)       Tetraamin opyrimi- 9            髮產品     sulfate 計)
+    opyrimi- dine sul-               (b)非氧化性 (b)3.4% (以       opyrimi- dine sul-              (b)非氧化性 (b)3.4% (以
+    dine sul- fate                   染髮產品 sulfate 計)          dine sul- fate                  染髮產品 sulfate 計)
+    phate                                                     phate
+139 1H-In-      Dihydrox- 3131-52-   (a)氧化性染 (a)0.5%      140 1H-In-    Dihydrox- 3131-52-    (a)氧化性染 (a)0.5%
+    dole-5,6- yindole     0          髮產品                      dole-5,6- yindole   0           髮產品
+    diol                             (b)非氧化性 (b)0.5%          diol                            (b)非氧化性 (b)0.5%
+                                     染髮產品                                                     染髮產品
+140 5-Amino- 5-Amino- 110102-        氧化性染髮 1.5% (以        141 5-Amino- 5-Amino- 110102-       氧化性染髮 1.5% (以 hy-
+    4-chloro- 4-Chloro- 85-7         產品      hydrochlo-       4-chloro- 4-Chloro- 85-7        產品      drochloride
+    2-         o-Cresol                      ride 計)          2-         o-Cresol                     計)
+    methylphe HCl                                             methylphe HCl
+    nol hydro-                                                nol hydro-
+    chloride                                                  chloride
+141 1H-In-     Isatin    91-56-5     非氧化性染 1.6%           142 1H-In-     Isatin    91-56-5    非氧化性染 1.6%
+    dole-2,3-                        髮產品                      dole-2,3-                       髮產品
+    Dione                                                     Dione
+142 2-Methyl- 1-Ace-     5697-02-    氧化性染髮 2%             143 2-Methyl- 1-Ace-     5697-02-   氧化性染髮 2%
+    1-naphthyl toxy-2-   9           產品                       1-naphthyl toxy-2-   9          產品
+    acetate    methyl-                                        acetate    methyl-
+               naphtha-                                                  naphtha-
+               lene                                                      lene
+143 1-Hy-      2-Methyl- 7469-77-    氧化性染髮 2%             144 1-Hy-      2-Methyl- 7469-77-   氧化性染髮 2%
+    droxy-2- 1-naphthol 4            產品                       droxy-2- 1-naphthol 4           產品
+    methyl-                                                   methyl-
+    naphtha-                                                  naphtha-
+    lene                                                      lene
+144 Diso-      Acid Yel- 846-70-8   (a)氧化性染 (a)1%                   145 Diso-      Acid Yel- 846-70-8   (a)氧化性染 (a)1%
+    dium 5,7- low 1                 髮產品                                 dium 5,7- low 1                 髮產品
+    dinitro-8-                      (b)非氧化性 (b)0.2%                     dinitro-8-                      (b)非氧化性 (b)0.2%
+    oxido-2-                        染髮產品                                oxido-2-                        染髮產品
+    naphtha-                                                            naphtha-
+    lenesul-                                                            lenesul-
+    fonate                                                              fonate
+    (CI                                                                 (CI 10316)
+    10316)
+145 1-Meth- HC Yel- 86419-          非氧化性染 0.5% (以      不得與亞硝        146 1-Meth- HC Yel- 86419-          非氧化性染 0.5% (以 hy- 不得與亞硝
+    oxy-3-(β- low No. 9 69-4        髮產品   hydrochlo-   化劑一起使            oxy-3-(β- low No. 9 69-4        髮產品   drochloride 基化劑一起
+    ami-                                  ride 計)      用;               ami-                                  計)          使用;
+    noethyl)a                                          亞硝胺限             noethyl)a                                         亞硝胺限
+    mino-4-ni-                                         量:50 μg/kg       mino-4-ni-                                        量:50 mi-
+    troben-                                            (ppb);           troben-                                           crogram/kg
+    zene, hy-                                          應置於無亞            zene, hy-                                         (ppb);
+    drochlo-                                           硝酸鹽之容            drochlo-                                          應置於無亞
+    ride                                               器                ride                                              硝基酸鹽之
+                                                                                                                          容器
+146 1-(4’-      HC Yel- 104226-     非氧化性染 0.25%                     147 1-(4’-      HC Yel- 104226-     非氧化性染 0.25%
+    Amino- low No. 7 21-3           髮產品                                 Amino- low No. 7 21-3           髮產品
+    phe-                                                                phe-
+    nylazo)-2-                                                          nylazo)-2-
+    methyl-4-                                                           methyl-4-
+    (bis-2-hy-                                                          (bis-2-hy-
+    droxy-                                                              droxy-
+    ethyl)ami-                                                          ethyl)ami-
+    nobenzene                                                           nobenzene
+147 Benzena- Basic Yel- 68391-      非氧化性染 2%                        148 Benzena- Basic Yel- 68391-      非氧化性染 2%
+    min-        low 57  31-1        髮產品                                 min-        low 57  31-1        髮產品
+    ium, 3-                                                             ium, 3-
+    [(4,5-dihy-                                                         [(4,5-dihy-
+    dro-3-me-                                                           dro-3-me-
+    thyl-5-                                                             thyl-5-
+    oxo-1-                                                              oxo-1-
+    phenyl-                                                             phenyl-
+    1H-pyra-                                                            1H-pyra-
+    zol-4-                                                              zol-4-
+    yl)azo]-                                                            yl)azo]-
+    N,N,Ntri-                                                           N,N,Ntri-
+    me-                                                                 me-
+    thyl-, chlo                                                         thyl-, chlo
+    ride                                                                ride
+148 9,10-An- HC Blue      99788-      非氧化性染 0.3%         不得與亞硝        149 9,10-An- HC Blue 99788-            非氧化性染 0.3%         不得與亞硝
+    thracene- No. 14      75-7        髮產品                化劑一起使            thracene- No. 14 75-7              髮產品                基化劑一起
+    dione, 1,4-                                          用;               dione, 1,4-                                           使用;
+    bis[(2,3-                                            亞硝胺限             bis[(2,3-                                             亞硝胺限
+    dihydrox-                                            量:50 μg/kg       dihydrox-                                             量:50 mi-
+    ypro-                                                (ppb);           ypro-                                                 crogram/kg
+    pyl)amino                                            應置於無亞            pyl)amino                                             (ppb);
+    ]-                                                   硝酸鹽之容            ]-                                                    應置於無亞
+                                                         器                                                                      硝基酸鹽之
+                                                                                                                                容器
+149 4,5-Dia- 1-Hydrox- 155601-        氧化性染髮 3%                        150 4,5-Dia- 1-Hydrox- 155601-         氧化性染髮 3%
+    mino-1- yethyl-        30-2       產品                                  mino-1- yethyl-         30-2       產品
+    (2-hydrox- 4,5-dia-                                                   (2-hydrox- 4,5-dia-
+    yethyl)- mino py-                                                     yethyl)- mino pyra-
+    1H-pyra- razole sul-                                                  1H-pyra- zole sul-
+    zole sul- fate                                                        zole sul- fate
+    fate (1:1)                                                            fate (1:1)
+150 Quinolin- 4-Formyl- 223398-       氧化性染髮 2.5%                      151 Quinolin- 4-Formyl- 223398-        氧化性染髮 2.5%
+    ium, 4-     1-         02-5       產品                                  ium, 4-      1-         02-5       產品
+    formyl-1- methylqui                                                   formyl-1- methylqui
+    me-         nolinium-                                                 me-          nolinium-
+    thyl-, salt p-tol-                                                    thyl-, salt p-tol-
+    with 4-     uenesul-                                                  with      4- uenesul-
+    methylben fonate                                                      methylben fonate
+    zenesul-                                                              zenesul-
+    fonic acid                                                            fonic acid
+    (1:1)                                                                 (1:1)
+151 2,6-Pyri- 2,6-Dia- 28365-         (a)氧化性染 (a)0.25%                152 2,6-Pyri- 2,6-Dia- 28365-          (a)氧化性染 (a)0.25%
+    dinedia- mino-3- 08-4             髮產品     (b)0.25%                    dinedia- mino-3- 08-4              髮產品     (b)0.25%
+    mine, 3- ((pyridine-              (b)非氧化性                             mine, 3- ((pyridine-               (b)非氧化性
+    (3-pyridi- 3-                     染髮產品                                (3-pyridi- 3-                      染髮產品
+    nylazo)     yl)azo)pyr                                                nylazo)      yl)azo)pyr
+                idine                                                                  idine
+152 4-((4-      Basic Vio- 3248-91-   (a)氧化性染 (a)1%                   153 4-((4-       Basic Vio- 3248-91-   (a)氧化性染 (a)1%
+    Amino-3- let 2         7          髮產品     (b)0.5%                     Amino-3- let 2          7          髮產品     (b)0.5%
+    methylphe                         (b)非氧化性                             methylphe                          (b)非氧化性
+    nyl)(4-                           染髮產品                                nyl)(4-                            染髮產品
+    imino-3-                                                              imino-3-
+    methyl-                                                               methyl-
+    2,5-cyclo-                                                            2,5-cyclo-
+    hexadien-                                                             hexadien-
+    1-ylidene)                                                            1-ylidene)
+    methyl)-2-                                                            methyl)-2-
+    methylphe                                                             methylphe
+    nylamine                                                              nylamine
+    monohy-                                                           monohy-
+    drochlo-                                                          drochlo-
+    ride                                                              ride
+    (CI                                                               (CI 42520)
+    42520)
+153 2,3-Dia- 2,3-Dia- 857035-      氧化性染髮 2%                       154 2,3-Dia- 2,3-Dia- 857035-     氧化性染髮 2%
+    mino-6,7- minodihy- 95-1       產品                                 mino-6,7- minodihy- 95-1      產品
+    dihydro- dropyra-                                                 dihydro- dropyra-
+    1H,5H-py- zolopyra-                                               1H,5H-py- zolopyra-
+    ra-        zolone di-                                             ra-         zolone di-
+    zolo[1,2- methosul-                                               zolo[1,2- methosul-
+    a] Pyra- fonate                                                   a] Pyrazol- fonate
+    zol-1-one                                                         1-one di-
+    dime-                                                             me-
+    thanesul-                                                         thanesul-
+    fonate                                                            fonate
+154 1-Methyl- 2-Nitro-5- 80062-    (a)氧化性染 (a)0.8%   不得與亞硝        155 1-Methyl- 2-Nitro-5- 80062-   (a)氧化性染 (a)0.8%   不得與亞硝
+    amino-2- glyceryl- 31-3        髮產品     (b)1%     化劑一起使            amino-2- glyceryl- 31-3       髮產品     (b)1%     基化劑一起
+    nitro-5-   methylani-          (b)非氧化性           用;               nitro-5-    methylani-        (b)非氧化性           使用;
+    (2,3-dihy- line                染髮產品              亞硝胺限             (2,3-dihy- line               染髮產品              亞硝胺限
+    droxy-                                           量:50 μg/kg       droxy-                                          量:50 mi-
+    propy-                                           (ppb);           propy-                                          crogram/kg
+    loxy)-ben-                                       應置於無亞            loxy)-ben-                                      (ppb);
+    zene                                             硝酸鹽之容            zene                                            應置於無亞
+                                                     器                                                                硝基酸鹽之
+                                                                                                                      容器
+155 1-Pro-     HC Blue   502453-   非氧化性染 3%          不得與亞硝        156 1-Pro-     HC Blue 502453-    非氧化性染 3%          不得與亞硝
+    panamin- No. 16      61-4      髮產品               化劑一起使            panamin- No. 16    61-4       髮產品               基化劑一起
+    ium, 3-                                          用;               ium, 3-                                         使用;
+    [[9,10-di-                                       亞硝胺限             [[9,10-di-                                      亞硝胺限
+    hydro-4-                                         量:50 μg/kg       hydro-4-                                        量:50 mi-
+    (methyla-                                        (ppb);           (methyla-                                       crogram/kg
+    mino)-                                           應置於無亞            mino)-                                          (ppb);
+    9,10-di-                                         硝酸鹽之容            9,10-di-                                        應置於無亞
+    oxo-1-an-                                        器                oxo-1-an-                                       硝基酸鹽之
+    thra-                                                             thra-                                           容器
+    cenyl]ami                                                         cenyl]ami
+    no]-N,N-                                                          no]-N,N-
+    dimethyl-                                                         dimethyl-
+    N-propyl-,                                                        N-propyl-,
+    bromide                                                           bromide
+156 Phe-         2,2'-Meth- 27311-52- (a)氧化性染 (a)1%     157 Phe-         2,2'-Meth- 27311-52- (a)氧化性染 (a)1%
+    nol, 2,2'- ylenebis- 0/           髮產品     (b)1%         nol, 2,2'- ylenebis- 0/           髮產品     (b)1%
+    meth-        4-amino- 63969-      (b)非氧化性               meth-        4-amino- 63969-      (b)非氧化性
+    ylenebis[4 phenol       46-0      染髮產品                  ylenebis[4 phenol       46-0      染髮產品
+    -            HCl                                        -            HCl
+    amino-], d                                              amino-], d
+    ihydro-                                                 ihydro-
+    chloride                                                chloride
+157 Fluores- Acid Red 18472-          (a)氧化性染 (a)2%     158 Fluores- Acid Red 18472-          (a)氧化性染 (a)2%
+    cein, 2',4', 92         87-2      髮產品     (b)0.4%       cein, 2',4', 92         87-2      髮產品     (b)0.4%
+    5',7'-tetra-                      (b)非氧化性               5',7'-tetra-                      (b)非氧化性
+    bromo-                            染髮產品                  bromo-                            染髮產品
+    4,5,6,7-                                                4,5,6,7-
+    tetra-                                                  tetra-
+    chloro-, di                                             chloro-, di
+    sodium                                                  sodium
+    salt                                                    salt
+    (CI                                                     (CI 45410)
+    45410)
+158 Mixture of Disperse 4471-41-     非氧化性染 2%     159 Mixture of Disperse 4471-41-     非氧化性染 2%
+    (1), (2) & Blue 377 4/           髮產品              (1), (2) & Blue 377 4/           髮產品
+    (3) in dis- is a mix- 67674-                      (3) in dis- is a mix- 67674-
+    persing     ture of     26-4/                     persing     ture     of 26-4/
+    agent (lig- three dyes: 67701-                    agent (lig- three dyes: 67701-
+    nosul-      (1) 1,4-    36-4                      nosul-      (1) 1,4-    36-4
+    phate):     Bis[(2-hy-                            phate):     Bis[(2-hy-
+    (1) 9,10- droxy-                                  (1) 9,10- droxy-
+    Anthra- ethyl)amin                                Anthra- ethyl)amin
+    cenedi-     o]anthra-                             cenedi-     o]anthra-
+    one-1,4- 9, 10-qui-                               one-1,4- 9, 10-qui-
+    bis[(2-Hy- none/                                  bis[(2-Hy- none/
+    droxy-      (2) 1-[(2-                            droxy-      (2) 1-[(2-
+    ethyl)amin hydroxy-                               ethyl)amin hydroxy-
+    o]          ethyl)amin                            o]          ethyl)amin
+    (2) 9,10- o]-4-[(3-                               (2) 9,10- o]-4-[(3-
+    Anthra- hydroxy-                                  Anthra- hydroxy-
+    cenedi-     pro-                                  cenedi-     pro-
+    one-1-[(2- pyl)amino                              one-1-[(2- pyl)amino
+    Hydroxy- ]anthra-                                 Hydroxy- ]anthra-
+    ethyl)amin 9,10-qui-                              ethyl)amin 9,10-qui-
+    o]-4-[(3- none/                                   o]-4-[(3- none/
+    Hydroxy- (3) 1,4-                                 Hydroxy- (3) 1,4-
+    pro-        bis[(3-hy-                            pro-        bis[(3-hy-
+    pyl)amino droxypro-                               pyl)amino droxypro-
+    ]           pyl)amino                             ]           pyl)amino
+    (3) 9,10- ]anthra-                                (3) 9,10- ]anthra-
+    anthra-     9,10-qui-                             anthra-     9,10-qui-
+    cenedi-     none                                  cenedi-     none
+    one-1,4-                                          one-1,4-
+    bis[(3-hy-                                        bis[(3-hy-
+    droxypro-                                         droxypro-
+    pyl)amino                                         pyl)amino
+159 So-         Acid Vio- 4430-18-   非氧化性染 0.5%   160 So-         Acid Vio- 4430-18-   非氧化性染 0.5%
+    dium, 4- let 43         6        髮產品              dium, 4- let 43         6        髮產品
+    [(9,10-di-                                        [(9,10-di-
+    hydro-4-                                          hydro-4-
+    hydroxy-                                          hydroxy-
+    9,10-di-                                          9,10-di-
+    oxo-1-an-                                         oxo-1-an-
+    thryl)amin                                        thryl)amin
+    o]toluene-                                        o]toluene-
+    3-sulpho-                                         3-sulpho-
+    nate                                              nate
+160 2-(4-       HC Red   24905-   非氧化性染 1%          不得與亞硝        161 2-(4-       HC Red 24905-     非氧化性染 1%          不得與亞硝
+    Amino-3- No. 7       87-1     髮產品               化劑一起使            Amino-3- No. 7     87-1       髮產品               基化劑一起
+    nitroan-                                        用;               nitroan-                                        使用;
+    ilino)etha-                                     亞硝胺限             ilino)etha-                                     亞硝胺限
+    nol                                             量:50 μg/kg       nol                                             量:50 mi-
+                                                    (ppb);                                                           crogram/kg
+                                                    應置於無亞                                                            (ppb);
+                                                    硝酸鹽之容                                                            應置於無亞
+                                                    器                                                                硝基酸鹽之
+                                                                                                                     容器
+161 Phos-      HC Blue 74578-     (a)氧化性染 (a)0.2%                162 Phos-        HC Blue 74578-   (a)氧化性染 (a)0.2%
+    phoric     No. 15    10-2     髮產品     (b)0.2%                    phoric       No. 15    10-2   髮產品     (b)0.2%
+    acid com-                     (b)非氧化性                            acid com-                     (b)非氧化性
+    pound                         染髮產品                               pound                         染髮產品
+    with 4-                                                          with      4-
+    [(2,6-di-                                                        [(2,6-di-
+    chloro-                                                          chloro-
+    phenyl)                                                          phenyl)
+    (4-imino-                                                        (4-imino-
+    3,5-dime-                                                        3,5-dime-
+    thyl-2,5-                                                        thyl-2,5-
+    cyclohex-                                                        cyclohex-
+    adien-1-                                                         adien-1-
+    yli-                                                             yli-
+    dene)me-                                                         dene)me-
+    thyl]-2,6-                                                       thyl]-2,6-
+    dimethyl-                                                        dimethyl-
+    aniline                                                          aniline
+    (1:1)                                                            (1:1)
+162 Diammo- Ammo- 7727-54-        脫色、脫染 61.3%       限由領有男        163 Diammo- Ammo- 7727-54-        脫色、脫染 61.3%       限由領有男
+    nium       nium per- 0        產品                子理髮或女            nium         nium per- 0      產品                子理髮或女
+    peroxodi- sulfate                               子美髮技術            peroxodi- sulfate                               子美髮技術
+    sulphate                                        士人員對消            sulphate                                        士人員對消
+                                                    費者使用                                                             費者使用
+163 Dipotas- Potassium 7727-21- 脫色、脫染 70%           限由領有男        164 Dipotas- Potassium 7727-21- 脫色、脫染 70%           限由領有男
+    sium      persulfate 1      產品                  子理髮或女            sium      persulfate 1      產品                  子理髮或女
+    peroxodi-                                       子美髮技術            peroxodi-                                       子美髮技術
+    sulphate                                        士人員對消            sulphate                                        士人員對消
+                                                    費者使用                                                             費者使用
+164 Disodium Sodium 7775-27- 脫色、脫染 47%              限由領有男        165 Disodium Sodium 7775-27- 脫色、脫染 47%              限由領有男
+    peroxodi- persulfate 1   產品                     子理髮或女            peroxodi- persulfate 1   產品                     子理髮或女
+    sulphate                                        子美髮技術            sulphate                                        子美髮技術
+                                                    士人員對消                                                            士人員對消
+                                                    費者使用                                                             費者使用
+165 Ammonia Ammonia/ 7664-41-              6% (以 NH3             166 Ammonia Ammonia/ 7664-41-               6% (以 NH3
+              Ammo- 7/                     計)                                   Ammo- 7/                     計)
+              nium hy- 1336-21-                                                 nium hy- 1336-21-
+              droxide  6                                                        droxide  6
+166 Hydrogen Hydrogen 7722-84-    (a)染髮、燙 (a)12% (40   (b)       167 Hydrogen Hydrogen 7722-84-     (a)染髮、燙 (a)12% (40    (b)
+    peroxide, peroxide 1          髮產品     volumes)(含   1.使 用 時 牙     peroxide, peroxide 1           髮產品     volumes)( 含   1.使 用 時 牙
+    and other                     (b)居家使用 釋出之           齦或口腔         and other                      (b)居家使用 釋 出 之          齦或口腔
+    com-                          之牙齒美白 H2O2)           若出現不         com-                           之牙齒美白 H2O2)            若出現不
+    pounds or                     劑及牙膏 (b)6%(含釋         適反應(如        pounds or                      劑及牙膏 (b)6%( 含 釋        適反應(如
+    mixtures                              出之 H2O2)      紅、腫、疼        mixtures                               出之 H2O2)       紅、腫、疼
+    that re-                                            痛等)，請        that   re-                                            痛等)，請
+    lease hy-                                           即停止使         lease hy-                                             即停止使
+    drogen                                              用，並諮詢        drogen                                                用，並諮詢
+    peroxide                                            牙醫師。         peroxide                                              牙醫師。
+                                                       2.使 用 時 如                                                          2.使 用 時 如
+                                                        有牙齒敏                                                               有牙齒敏
+                                                        感現象，請                                                              感現象，請
+                                                        暫停使用，                                                              暫停使用，
+                                                        並諮詢牙                                                               並諮詢牙
+                                                        醫師。                                                                醫師。
+                                                       3.十 二 歲 以                                                          3.十 二 歲 以
+                                                        下者、孕婦                                                              下孩童、孕
+                                                        或授乳期                                                               婦或授乳
+                                                        婦女，不建                                                              期婦女，不
+                                                        議使用。                                                               建議使用。
+                                                       4.牙 齦 組 織                                                          4.牙 齦 組 織
+                                                        或口腔有                                                               或口腔有
+                                                        病變，以及                                                              病變，以及
+                                                        對本產品                                                               對本產品
+                                                        之成分有                                                               之成分有
+                                                        過敏者，請                                                              過敏者，請
+                                                        勿使用。                                                               勿使用。
+                                                       5.避 免 不 當                                                          5.避 免 不 當
+                                                        吞食。                                                                吞食。
+                                                       6.使 用 時 避                                                          6.使 用 時 避
+                                                        免本產品                                                               免本產品
+                                                        接觸眼睛，                                                              接觸眼睛，
+                                                        若不慎觸                                                               若不慎觸
+                                                        及眼睛，請                                                              及眼睛，請
+                                                        立即用清                                                               立即用清
+                                                        水沖洗。                                                               水沖洗。
+                                                       7.使 用 牙 齒                                                          7.使 用 牙 齒
+                                                        美白劑期                                                               美白劑期
+                                                        間不宜抽                                                               間不宜抽
+                                                        煙或嚼檳                                                               煙或嚼檳
+                                                        榔。                                                                 榔。
+                                                                     8.使 用 時 儘                                                                       8.使 用 時 儘
+                                                                       量避免讓                                                                            量避免讓
+                                                                       本產品直                                                                            本產品直
+                                                                       接接觸到                                                                            接接觸到
+                                                                       牙齦。(居                                                                           牙齦。(居
+                                                                       家使用之                                                                            家使用之
+                                                                       牙齒美白                                                                            牙齒美白
+                                                                       牙膏得免                                                                            牙膏得免
+                                                                       刊載此項)                                                                           刊載此項)
+                                                                     9.使 用 超 過                                                                       9.使 用 超 過
+                                                                       十四天以                                                                            十四天以
+                                                                       上，應依照                                                                           上，應依照
+                                                                       牙醫師指                                                                            牙醫師指
+                                                                       示使用。                                                                            示使用。
+                                                                     10. 本 產 品                                                                       10. 本 產 品
+                                                                       需置於兒                                                                            需置於孩
+                                                                       童接觸不                                                                            童接觸不
+                                                                       到之地方                                                                            到之地方
+                                                                       及避免陽                                                                            及避免陽
+                                                                       光直射。                                                                            光直射。
+167 Thiogly- -           -           燙髮產品 (a)8% (以 (a)pH：6.0- 含                 168 Thiogly- -            -          燙髮產品 (a)8% (以 (a)pH：6.0- 含
+    colic acid                               thioglycolic 9.5        Thioglyco-     colic acid                               thioglycolic 9.5        Thioglyco-
+    esters                                   acid 計)      (b)pH：6.0- late。          esters                                   acid 計)      (b)pH：6.0- late。
+                                             (b)11% (以 9.5；限美                                                                (b)11% (以 9.5；限美
+                                             thioglycolic 髮專業技術                                                              thioglycolic 髮專業技術
+                                             acid 計)      人士使用                                                               acid 計)      人士使用
+168 L-Cyste- L-Cyste- 52-90-4/       (a)燙髮產品 (a)7.5% (以 (a)pH：8.0-              169 L-Cyste- L-Cyste- 52-90-4/       (a)燙髮產品 (a)7.5% (以 (a)pH：8.0-
+    ine/       ine/       3374-22-   -冷燙用    cysteine 計) 9.5；                       ine/       ine/       3374-22-   -冷燙用    cysteine 計) 9.5；
+    DL-Cyste- DL-Cyste- 9/           (b)燙髮產品 (b)5.5% (以 鹼度：每公                       DL-Cyste- DL-Cyste- 9/           (b)燙髮產品 (b)5.5% (以 鹼度：每公
+    ine/       ine/       52-89-1/   -熱燙用    cysteine 計) 撮消耗 0.1N                   ine/       ine/       52-89-1/   -熱燙用    cysteine 計) 撮消耗 0.1N
+    L-Cyste- L-Cyste- 10318-         (c)其他產品              鹽酸量 12                    L-Cyste- L-Cyste- 10318-                              鹽酸量 12
+    ine hydro- ine hydro- 18-0/                           公撮以下。                     ine hydro- ine hydro- 18-0/                           公撮以下。
+    chloride/ chloride/ 7048-04-                          (b)pH：4.0-                chloride/ chloride/ 7048-04-                          (b)pH：4.0-
+    DL-Cyste- DL-Cyste- 6/                                9.5；                      DL-Cyste- DL-Cyste- 6/                                9.5；
+    ine hydro- ine hydro- 616-91-1                        鹼度：每公                     ine hydro- ine hydro- 616-91-1                        鹼度：每公
+    chloride/ chloride/                                   撮消耗 0.1N                  chloride/ chloride/                                   撮消耗 0.1N
+    L-Cyste- L-Cyste-                                     鹽酸量 9 公                   L-Cyste- L-Cyste-                                     鹽酸量 9 公
+    ine mono- ine mono-                                   撮以下。                      ine mono- ine mono-                                   撮以下。
+    hydro-     hydro-                                                               hydro-     hydro-
+    chloride/ chloride/                                                             chloride/ chloride/
+    N-Acetyl- N-Acetyl-                                                             N-Acetyl- N-Acetyl-
+    L-Cyste- L-Cyste-                                                               L-Cyste- L-Cyste-
+    ine        ine                                                                  ine        ine
+169 Sodium Sodium 7789-38-           燙髮產品二 11.5%          pH：4.0-9.5            170 Sodium Sodium 7789-38-           燙髮產品二 11.5%          pH：4.0-9.5
+    bromate bromate 0                劑                                              bromate bromate 0                劑
+170 Aluminum Aluminum 12042-          止汗制臭產 25%(以無水                        171 Aluminum Aluminum 12042-     止汗制臭產 25%(以無水
+    chlorohy- Chlorohy- 91-0          品     物計算)                               chlorohy- Chlorohy- 91-0     品     物計算)
+    drate     drate                                                            drate     drate
+171 Aluminum -          -             止汗制臭產 20%(以無水 不得使用於                  172 Aluminum -          -        止汗制臭產 20%(以無水 不得使用於
+    zirconium                         品     物計算)    噴霧類化粧                      zirconium                    品     物計算)    噴霧類化粧
+    salts                                           品                          salts                                      品
+172 Aluminum Aluminum 7446-70-        止汗制臭產 15%(以水溶                        173 Aluminum Aluminum 7446-70-   止汗制臭產 15%(以水溶
+    chloride Chloride 0               品     液計算)                               chloride Chloride 0          品     液計算)
+
+173 Aluminum -            11089-92- 止汗制臭產 25%                         174 Aluminum -            11089-92- 止汗制臭產 25%
+    sesqui-               2         品                                     sesqui-               2         品
+    chlorohy-                                                             chlorohy-
+    drate 及其                                                              drate 及其
+    衍生物                                                                   衍生物
+174 Ammo- -               -         抗菌制臭產 10%                   不得使用於 175 Ammo- -               -         抗菌制臭產 10%                  不得使用於
+    nium sil-                       品                           皮膚有破損     nium sil-                       品                          皮膚有破損
+    ver zinc                                                    或傷口部      ver zinc                                                   或傷口部
+    aluminum                                                    位。        aluminum                                                   位。
+    silicate                                                              silicate
+175 Ascorbyl Ascorbyl -                   3.0%                        176 Ascorbyl Ascorbyl -                   3.0%
+    Tetraisopa Tetraisopa                                                 Tetraisopa Tetraisopa
+    lmitate    lmitate                                                    lmitate    lmitate
+176 Sulfur     Sulfur     -               2%                          177 Sulfur     Sulfur     -               2%
+
+177 Salicylic   Salicylic   69-72-7         2%        除洗髮產品 不得使用於 178 Salicylic Salicylic 69-72-7                  2%       除洗髮產品 不得使用於
+    acid 註
+                                                                                   註
+                acid                                  外，不得使 三歲以下兒             acid       acid                               外，不得使 三歲以下孩
+                                                      用於三歲以 童(洗髮產                                                           用於三歲以 童(洗髮產
+                                                      下兒童之產 品得免刊載                                                           下孩童之產 品得免刊載
+                                                      品。             該注意事                                                   品。             該注意事
+                                                                     項)。                                                                   項)。
+178 1-(4-Chlo- Triclocarb 101-20-2 沖洗產品     1.5%      純度標準                179 1-(4-Chlo- Triclocarb 101-20-2 立即沖洗產 1.5%     純度標準
+    rophenyl)- an                                     (Purity crite-          rophenyl)- an                  品              (Purity crite-
+    3-(3,4-di-                                        ria)：                   3-(3,4-di-                                    ria)：
+    chloro-                                           3,3',4,4'-Tet-          chloro-                                       3,3',4,4'-Tet-
+    phenyl)ure                                        rachloroazo-            phenyl)ure                                    rachloroazo-
+      註                                                                         註
+    a                                                 benzene < 1             a                                             benzene < 1
+                                                      ppm;                                                                  ppm;
+                                                      3,3',4,4'-Tet-                                                        3,3',4,4'-Tet-
+                                                      rachloro-                                                             rachloro-
+                                                      azoxyben-                                                             azoxyben-
+                                                      zene                                                                  zene
+                                                      < 1 ppm。                                                              < 1 ppm。
+179 Alkyli-    Lauryl  93-23-2    (a)沖洗產品 (a)0.5%    使用時避免 180 Alkyli-    Lauryl  93-23-2        (a)立即沖洗 (a)0.5%    使用時避免
+    soquino- isoquino-            (b)其他產品 (b)0.05%   接觸眼睛。     soquino- isoquino-                產品      (b)0.05%   接觸眼睛。
+    linium     linium                                          linium     linium                 (b)其他產品
+    bromide bromide                                            bromide bromide
+    (Lauryli-                                                  (Lauryli-
+    soquino-                                                   soquino-
+    linium                                                     linium
+    bromide)                                                   bromide)
+    (2-Do-                                                     (2-Do-
+    decyl iso-                                                 decyl iso-
+    quinolin-                                                  quinolin-
+    ium bro-                                                   ium bro-
+    mide)                                                      mide)
+180 1-(4-Chlo- Climba- 38083-              0.5%            181 1-(4-Chlo- Climba- 38083-                  0.5%
+    rophe-     zole    17-9                                    rophe-     zole    17-9
+    noxy)- 1-                                                  noxy)- 1-
+    (imidazol-                                                 (imidazol-
+    1-yl)-3,3-                                                 1-yl)-3,3-
+    dimethyl-                                                  dimethyl-
+    butan-2-                                                   butan-2-
+    one 註                                                      one 註
+
+181 Halo-    Cloflu-   369-77-7            0.3%                182 Halo-    Cloflu-   369-77-7            0.3%
+    carban   carban                                                carban   carban
+182 Homosul- ˗         138-37-4            1%                  183 Homosul- ˗         138-37-4            1%
+    famine                                                         famine
+183 Photosen- Platonin                     0.001%          184 Photosen- Platonin                         0.001%
+    sitizing  Quater-                      0.005%              sitizing  Quater-                          0.005%
+    dyes      nium-73                                          dyes      nium-73
+              Quater-                      0.005%                        Quater-                          0.005%
+              nium-51                                                    nium-51
+              Quater-                      0.004%                        Quater-                          0.004%
+              nium-45                                                    nium-45
+184 Selenium Selenium 7488-56-             0.5%      使用時避免 185 Selenium Selenium 7488-56-                 0.5%      使用時避免
+    disulfide sulfide  4                             接觸眼睛。     disulfide sulfide  4                                 接觸眼睛。
+185 Sodium                                    2%                    使用時避免 186 Sodium         2%   使用時避免
+    salt of sul-                                                    接觸眼睛。     salt of sul-        接觸眼睛。
+    phosuc-                                                                   phosuc-
+    cinic acid                                                                cinic acid
+    half ester                                                                half ester
+    of un-                                                                    of un-
+    decylenic                                                                 decylenic
+    acid mo-                                                                  acid mo-
+    noethano-                                                                 noethano-
+    lamide                                                                    lamide
+186 Ethanol, N,N’-          84041-   (a)氧化性染 (a)1%     不得與亞硝
+    2,2’-[(2- Bis(2-Hy- 77-0         髮產品     (b)1.5%   化劑一起使
+    nitro-1,4- droxy-                (b)非氧化性           用;
+    phe-         ethyl)-2-           染髮產品              亞硝胺限
+    nylene)dii Nitro-p-                                量:50 μg/kg
+    mino]bis- Phe-                                     (ppb);
+    (9CI)        nylenedia-                            應置於無亞
+                 mine                                  硝酸鹽之容
+                                                       器
+187 Diethy-     Butoxydi- 112-34-5   染髮產品之 9%          不得使用於
+    lene gly- glycol                 溶劑                噴霧類產
+    col mono-                                          品。
+    butyl ether
+    (DEGBE)
+188 Ethylene Ethylene 111-76-2   (a)氧化性染 (a)4%         不得使用於
+    glycol      glycol           髮產品之溶 (b)2%           噴霧類產
+    monobutyl monobutyl          劑                     品。
+    ether       ether            (b)非氧化性
+    (EGBE) (EGBE)                染髮產品之
+                                 溶劑
+189 1H-Indol- 6-Hydrox- 2380-86- 氧化性染髮 0.5%
+    6-ol         yindole 1       產品
+190 N-(2-Hy- HC Yel- 10442-      (a)氧化性染 (a)2.5%       不得與亞硝
+    droxy-       low No. 83-8    髮產品     (b)2.5%       化劑一起使
+    ethyl)- 2- 13                (b)非氧化性               用;
+    nitro-4-tri-                 染髮產品                  亞硝胺限
+    fluor-                                             量:50 μg/kg
+    methyl-                                            (ppb);
+    aniline                                            應置於無亞
+                                                       硝酸鹽之容
+                                                       器
+191 Phenol, 2- 2-Amino- 149861-       氧化性染髮 1%
+    Amino-5- 5-            22-3       產品
+    Ethyl-,      Ethylphe-
+    Hydro-       nol HCl
+    chloride
+192 3-[(4-       HC Blue 16517-       (a)氧化性染 (a)2%       不得與亞硝
+    amino-3- No. 17        75-2       髮產品     (b)2%       化劑一起使
+    methyl-                           (b)非氧化性             用;
+    9,10-di-                          染髮產品                亞硝胺限
+    oxo- 9,10-                                            量:50 μg/kg
+    dihydro-                                              (ppb);
+    anthracen-                                            應置於無亞
+    1-yl)                                                 硝酸鹽之容
+    amino]-                                               器
+    N,N,N -
+    trime-
+    thylpro-
+    pan-1-
+    aminium,
+    methyl-
+    sulfate salt
+193 Disodium Acid          4403-90-   非氧化性染 0.3%
+    2,2’-        Green 25 1           髮產品
+    (9,10-di-
+    oxoanthra-
+    cene-1,4-
+    diyldiimin
+    o)bis(5-
+    methyl-
+    sulpho-
+    nate)
+194 1,4-Ben- 2-Methox- 337906-        氧化性染髮 1.8%(以 free
+    zenedia- ymethyl- 36-2/           產品    base 計)
+    mine, 2- p-Phe-        337906-
+    (methox- nylenedia- 37-3
+    ymethyl)/ mine/
+    1,4-Ben- 2-Methox-
+    zenedia- ymethyl-
+    mine, 2- p-Phe-
+    (methox- nylenedia-
+    ymethyl)-, mine Sul-
+    sulfate      fate
+195 1-N-       Hydroxy- 38866-      非氧化性染 0.5%        不得與亞硝
+    Methyl- anthraqui- 20-5         髮產品               化劑一起使
+    mor-       none-ami-                              用;
+    pholini- nopropyl                                 亞硝胺限
+    umpropyl- Methyl                                  量:50 μg/kg
+    amino- 4- Mor-                                    (ppb);
+    hydroxy- pholinium                                應置於無亞
+    anthraqui- Methosul-                              硝酸鹽之容
+    none, me- fate                                    器
+    thyl sul-
+    fate
+196 Ethanol, Disperse 3179-89-      (a)氧化性染 (a)2%     不得與亞硝
+    2,2’-[[3- Red 17     3          髮產品     (b)0.2%   化劑一起使
+    methyl-4-                       (b)非氧化性           用;
+    [(E)-(4-                        染髮產品              亞硝胺限
+    nitro-                                            量:50 μg/kg
+    phenyl)az                                         (ppb);
+    o] phe-                                           應置於無亞
+    nyl]imino]                                        硝酸鹽之容
+    bis-                                              器
+197 4-Amino- Acid        1064-48-   非氧化性染 0.5%
+    5-hy-      Black 1   8          髮產品
+    droxy- 3-
+    (4-nitro-
+    phenylazo
+    )-6-(phe-
+    nylazo)-
+    2,7-naph-
+    thalenedi-
+    sulfonic
+    acid, diso
+    dium salt
+198 Disodium Pigment 5858-81-       非氧化性染 0.4%
+    3-hy-      Red 57    1          髮產品
+    droxy-4-
+    [(E)-(4-
+    methyl-2-
+    sulfona-
+    tophenyl)d
+    iazenyl]-
+    2-naph-
+    thoate
+199 2-(2-Eth- Ethoxydi- 111-90-0 (a)氧化性染 (a)7%     不得使用於
+    oxyeth-    glycol            髮產品     (b)5%     眼部與口腔
+    oxy) etha-                   (b)非氧化性 (c)10%    產品。
+    nol Dieth-                   染髮產品 (d)2.6%      原料中所含
+    ylene Gly-                   (c)其他沖洗 (e)2.6%   之不純物
+    col Mo-                      產品                (Ethylene
+    noethyl                      (d)其他非噴           glycol)應在
+    Ether                        霧類產品              0.1%以下。
+    (DEGEE)                      (e)以下噴霧
+                                 類產品：香
+                                 水、髮用噴
+                                 霧、止汗產
+                                 品及制臭產
+                                 品
+200 Di[2-[4- HC Red     1449471- 非氧化性染 0.5%        不得與亞硝
+    [(E)-2-[4- No. 17   67-3     髮產品               化劑一起使
+    [bis(2-hy-                                     用;
+    droxy-                                         亞硝胺限
+    ethyl)                                         量:50 μg/kg
+    aminophe-                                      (ppb);
+    nyl]vinyl]                                     應置於無亞
+    pyridin-1-                                     硝酸鹽之容
+    ium] buta-                                     器
+    noyl] ami-
+    noethyl]di
+    - sulfanyl
+    dichloride
+201 Di[2-[4- HC Yel- 1450801- 非氧化性染 0.5%
+    [(E)-2-     low No. 55-4  髮產品
+    [2,4,5-tri- 17
+    methoxy-
+    phenyl]vi-
+    nyl] pyri-
+    dinin-1-
+    ium] buta-
+    noyl] ami-
+    noethyl]
+    disulfanyl
+    dichloride
+202 1H-Pyra- 1-Hexyl 1361000- 氧化性染髮 1%
+    zole-4,5- 4,5- Dia- 03-4  產品
+    diamine, mino Py-
+    1-hexyl-, razole Sul-
+    sulfate     fate
+    (2:1)
+203 4-Hy-       2,5,6-Tri- 1603-02- 氧化性染髮 0.5%
+    droxy-      amino- 4- 7         產品
+    2,5,6- tri- Pyrimidi-
+    aminopy- nol Sulfate
+    rimidine
+    sulfate
+204 2-[(3-      Hydroxy- 1079221- 氧化性染髮 2%
+    Aminopy- ethoxy        49-0     產品
+    ra-         Aminopy-
+    zolo[1,5- razo
+    a]pyridin- lopyridine
+    2-          HCl
+    yl)oxy]eth
+    anol hy-
+    drochlo-
+    ride
+205 Phenol, 3- 3-Amino- 6994-64- 氧化性染髮 2%
+    amino-      2,6- Di- 5          產品
+    2,6-dime- me-
+    thyl        thylphenol
+206 2-Naph- Basic          68391-   非氧化性染 2%
+    thalena- Brown 17 32-2          髮產品
+    minium,
+    8-[(4-
+    amino-3-
+    nitro-
+    phenyl)az
+    o]-7- hy-
+    droxy-
+    N,N,N-
+    trimethyl-,
+    chloride
+207 3-Amino- Basic Blue 67846-      非氧化性染 0.5%   不得與亞硝
+    7-(dime- 124           56-4     髮產品          化劑一起使
+    thyla-                                       用;
+    mino)-2-                                     亞硝胺限
+    methoxy-                                     量:50 μg/kg
+    phenoxa-                                     (ppb);
+    zin-5-ium                                    應置於無亞
+    chloride                                     硝酸鹽之容
+                                                 器
+208 4-(3-ami- Dime-        1256553- 氧化性染髮 2%(以 free
+    nopyra- thylpiper- 33-9         產品    base 計)
+    zolo [1,5- azinium
+    A]pyridin- Aminopy-
+    2- yl)-1,1- ra-
+    dime-       zolopyridi
+    thylpiper- ne HCl
+    azin-1-
+    ium chlo-
+    ride hy-
+    drochlo-
+    ride
+209 1-(3-((4- Methylim- 220158- 氧化性染髮 2%(以 free
+    Amino- idazolium- 86-1          產品    base 計)
+    phe-        propyl p-
+    nyl)amino phe-
+    ) propyl)- nylenedia-
+    3-methyl- mine HCl
+    1H-imid-
+    azol-3-
+    ium chlo-
+    ride hy-
+    drochlo-
+    ride
+210 Di-[2-      HC Or-     1449653- 非氧化性染 0.5%        不得存在甲
+    [(E)-2-[4- ange No. 6 83-1      髮產品               磺酸鹽不純
+    [bis (2-hy-                                       物，特別是
+    droxy-                                            甲磺酸乙酯
+    ethyl)                                            (Ethyl me-
+    aminophe-                                         thanesul-
+    nyl]vinyl]                                        fonate)。
+    pyridin-1-
+    ium]-
+    ethyl]di-
+    sulphide
+    dime-
+    thanesul-
+    fonate
+211 Sodium 4- Acid Or- 633-96-5 非氧化性染 0.5%
+    [(2-hy-     ange 7              髮產品
+    droxy-1-
+    naphthyl)
+    azo]ben-
+    zene sul-
+    fonate
+212 Phenol,     Tetrabro- 4430-25-   (a)氧化性染 (a)0.2%(以
+    4,4'-       mophenol 5           髮產品     free base 計)
+    (4,5,6,7- Blue                   (b)非氧化性 (b)0.2%(以
+    tetra-                           染髮產品 free base 計)
+    bromo-
+    1,1-diox-
+    ido-3H-
+    2,1-ben-
+    zoxathiol-
+    3-yli-
+    dene)bis[2
+    ,6-di-
+    bromo-
+213 Indigofera Indigofera 84775-     非氧化性染 25%
+    tinctoria, tinctoria 63-3        髮產品
+    dried and leaf/
+    pulverised Indigofera
+    leaves of tinctoria
+    Indigofera leaf pow-
+    tinctoria L der/
+                Indigofera
+                tinctoria
+                leaf ex-
+                tract/
+                Indigofera
+                tinctoria
+                extract
+214 1,3-Dihy- Dihydrox- 96-26-4      (a)非氧化性 (a)6.25%
+    droxy-2- yacetone                染髮產品 (b)10%
+    propanone                        (b)仿曬產品
+215 1H-In-      Acid Yel- 8004-92-   非氧化性染 0.5%
+    dene-       low 3      0         髮產品
+    1,3(2H)-
+    dione, 2-
+    (2-quino-
+    linyl)-,
+    sul-
+    fonated,
+    sodium
+    salts
+    (CI
+    47005)
+216 Talc: Hy- Talc       14807-     (a)使用於三                 (a)兒童使用
+    drated               96-6       歲以下兒童                   時遠離口鼻
+    magne-                          之粉類產品
+    sium sili-                      (b)其他產品
+    cate
+217 Titanium Titanium    13463-    (a)臉部用散 (a)25%     (a)&(b)限為
+    dioxide in Dioxide   67-7/     粉類產品 (b)1.4%(一 色素
+    powder               1317-70-  (b)髮用噴霧 般消費者使 (c)不得使用
+    form con-            0/        類產品     用)；        於可能吸入
+    taining 1            1317-80-  (c)其他產品 1.1%(美髮 肺部之產
+    % or more            2                 專業技術人 品。倘為防
+    of parti-
+                                           士使用)       曬產品，限
+    cles with
+                                                      量應適用化
+    aerody-
+    namic di-                                         粧品防曬劑
+    ameter ≤                                          成分使用限
+    10 μm                                             制表之規
+                                                      定。
+218 (2E,4E,6E Retinol    11103-57- (a)非沖洗之 (a)0.05%(以           本產品含有
+    ,8E)-3,7-            4/        身體產品 Retinol 當量              維生素 A。
+    dimethyl-            68-26-8 (b)其他產品 計)                     使用前請考
+    9-(2,6,6-                              (b)0.3%(以            慮每日使用
+    trimethyl-                             Retinol 當量           總量。
+    cyclo-                                 計)
+    hexen-1-
+    yl)nona-
+    2,4,6,8-
+    tetraen-1-
+    ol
+    [(2E,4E,6 Retinyl    127-47-9
+    E,8E)-3,7- Acetate
+    dimethyl-
+    9-(2,6,6-
+    trimethyl-
+    cyclo-
+    hexen-1-
+    yl)nona-
+    2,4,6,8-
+    tetraenyl]
+    acetate
+    [(2E,4E,6 Retinyl    79-81-2
+    E,8E)-3,7- Palmitate
+    dimethyl-
+    9-(2,6,6-
+    trimethyl-
+    cyclo-
+    hexen-1-
+    yl)nona-
+    2,4,6,8-
+    tetraenyl]
+    hexadec-
+    anoate
+219 4-Hydrox- -Arbutin 84380-
+                            製品中所含  (a)非沖洗之 (a)2%
+    yphenyl-             01-8
+                            之不純物   臉部產品 (b)0.5%
+    alpha-D-                       (b)非沖洗之
+                            (Hydroqui-
+    glucopyra-              none)應在身體產品
+    noside                  20 ppm 以
+                            下。
+※ 染髮、脫色、脫染及燙髮產品之應刊載之注意事項，應依衛生福利部公告刊載之。 ※ 染髮、脫色、脫染及燙髮產品之應刊載之注意事項，應依衛生福利部公告刊載之。
+※ 染髮產品之限量標準：係指該成分依產品使用說明書混合後之最高允許使用量。 ※ 染髮產品之限量標準：係指該成分依產品使用說明書混合後之最高允許使用量。
+※ 化粧品之外包裝或容器，應明顯標示本表所列成分之注意事項。因外包裝或容器表 ※ 化粧品之外包裝或容器，應明顯標示本表所列成分之注意事項。因外包裝或容器表
+  面積過小或其他特殊情形致不能標示者，應於標籤、仿單或以其他方式刊載之。    面積過小或其他特殊情形致不能標示者，應於標籤、仿單或以其他方式刊載之。
+※ 本表所稱之口腔製劑，包含非藥用牙膏、漱口水類及美白牙齒類之化粧品。    ※ 本表所稱之口腔製劑，包含非藥用牙膏、漱口水類及美白牙齒類等化粧品。
+※ 化粧品宣稱效能者，應符合化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則 ※ 化粧品宣稱效能者，須符合化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則
+  規定。                                    規定。
+註：該成分作為防腐劑用途時，應符合化粧品防腐劑成分名稱及使用限制表之規定。 註：該成分作為防腐劑用途時，應參照化粧品防腐劑成分名稱及使用限制表之規定。
+   非防腐劑用途者，業者可自行依據產品屬性，判斷是否於產品外包裝標示其用     倘非防腐劑用途者，業者可自行依據產品屬性，判斷是否需於產品外包裝標示其
+   途。惟倘產品因未刊載其用途，致生危害消費者身體、健康時，企業經營者應自    用途。惟倘產品因未刊載其用途，致生危害消費者身體、健康時，企業經營者應
+   負相關責任。                                 自負相關責任。
+

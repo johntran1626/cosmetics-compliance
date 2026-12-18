@@ -237,6 +237,11 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Product registration and Product Information File",
       "Traditional Chinese labeling",
+      "Restricted, preservative, colorant and specific-purpose ingredient tables (not loaded yet)",
+      "Unapproved drug ingredients, including controlled drugs, which the prohibited list bars without naming them",
+      "Bovine and ovine material from BSE-affected countries (prohibited list #646): a sourcing rule, not checked by name",
+      "Residue limits for unavoidable traces (heavy metals, phthalates, dioxane, methanol and others): need test data",
+      "Exceptions in conditional entries (e.g. sodium borate for beeswax, hydrogen peroxide as an oxidizer, exosomes approved case by case): flagged, not decided",
     ],
   },
   IN_CDSCO: {

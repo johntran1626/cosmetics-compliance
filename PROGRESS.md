@@ -1,7 +1,7 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) live 2026-12-18; Phase 2 (China) live 2026-12-18; 2.3 China claims approved; Phase 3: Japan data loaded (PLANNED, awaiting review 3.1); Korea next
+- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) and Phase 2 (China) live 2026-12-18; Phase 3 Japan and Korea loaded and approved (PLANNED); Phase 4.1 Taiwan prohibited list built, awaiting review; Taiwan restricted lists next
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 
 ## Completed
@@ -105,7 +105,10 @@
   - Japan built 2026-12-18 (`scripts/build_japan_claims.py` → `data/rules/japan/claims.json`, `claims-review.md`): 9 quasi-drug efficacy cards (WARN, needs quasi-drug approval) and 4 Advertising Standards cards (FAIL: beyond the cosmetic range, guarantees, superlatives, endorsements and patents). Sources: efficacy range notice 2011 (56 efficacies), MHLW Proper Advertising Standards 2017 and notes, saved in `data/sources/japan/`. 19 golden cases; all 56 efficacies and the notes' makeup/feel examples match no card; provenance test passes. Review batch approved 2026-12-18
 
 ### Phase 4: Taiwan (TFDA) + India (CDSCO)
-- [ ] 4.1 Same pattern: golden cases → thin slice → full load 🔒 batch review
+- [ ] 4.1 Taiwan (TFDA): golden cases → thin slice → full load 🔒 batch review
+  - Sources saved 2026-12-18 in `data/sources/taiwan/`: prohibited list 化粧品禁止使用成分表 as amended by 衛授食字第1131601051號 (2024-03-21; amended entries in force 2025-01-01) `prohibited-2024.pdf` + notice; restricted list amendment 衛授食字第1141616549號 (2025-11-06, in force 2027-10-01) `restricted-2025.pdf`, comparison table and notice. No prohibited-list amendment newer than 2024-03-21 (TFDA cosmetics regulation platform, checked 2026-12-18)
+  - Prohibited list built 2026-12-18 (`scripts/taiwan_pdf_tables.py` reads the ruled PDF table; `scripts/ingest_taiwan_prohibited.py` → `data/rules/taiwan/prohibited.json`, `review.md`): 658 cards from entries 1–659 (#646 BSE-country material is a sourcing rule, not a card); 18 conditional and 109 hair-dye-only bans WARN; 18 residue-capped bans FAIL with the residue limit in the text; 80 per-entry name patterns (elements, whole plants, genera, part-limited plants); 194 entries took extra English names through the CAS bridge. 20 golden cases, provenance (every quote in the PDF text) and 21 lookalikes pass. Review batch approved 2026-12-18
+  - Next: restricted list in force today (2024-05-30 version) plus the 2025 amendment as future-dated cards; preservative, colorant and specific-purpose tables; then claims
 
 ### Cross-cutting
 - [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)
