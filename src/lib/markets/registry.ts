@@ -237,7 +237,9 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Product registration and Product Information File",
       "Traditional Chinese labeling",
-      "Restricted, preservative, colorant and specific-purpose ingredient tables (not loaded yet)",
+      "Preservative, colorant and sunscreen tables (not loaded yet; the specific-purpose table was abolished 2024-07-01)",
+      "Restricted list: conditions other than a % (pH, age limits, professional use only, no sprays), label warnings, and hair-dye limits that apply after mixing; shown as text",
+      "Restricted list: limits counted as another moiety (以 X 計, e.g. fluoride as F) and limits split by face/body or by professional use are not checked by %; shown as text (WARN)",
       "Unapproved drug ingredients, including controlled drugs, which the prohibited list bars without naming them",
       "Bovine and ovine material from BSE-affected countries (prohibited list #646): a sourcing rule, not checked by name",
       "Residue limits for unavoidable traces (heavy metals, phthalates, dioxane, methanol and others): need test data",

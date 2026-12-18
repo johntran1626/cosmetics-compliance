@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+<!-- Basic -->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<!-- Mobile Metas -->
+<meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<!-- Site Metas -->
+<title>化粧品法規諮詢服務平台</title>
+<meta name="keywords" content="">
+<meta name="description" content="">
+<meta name="author" content="">
+
+<!-- Site Icons -->
+<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+<!--<link rel="apple-touch-icon" href="images/apple-touch-icon.png">-->
+
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/font-awesome.css">
+<!-- Site CSS -->
+<link rel="stylesheet" href="style.css">
+<!-- Responsive CSS -->
+<link rel="stylesheet" href="css/responsive.css">
+<!-- Custom CSS -->
+<link rel="stylesheet" href="css/custom.css">
+<link rel="stylesheet" href="css/chat_pc.css?ti=20250813">
+<!-- Modernizer for Portfolio -->
+
+<script src="js/modernizer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.0/dist/purify.min.js" integrity="sha384-+qi1h9Ene5uYXijovnRnDpm2TZiNyVFgYjKIqjw6id8zLdWYt+tCPG9/1u6yLaNj" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+
+
+<!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]--></head>
+<body>
+
+    <!-- LOADER -->
+    <div id="preloader">
+        <div class="loader">
+			<div class="loader__bar"></div>
+			<div class="loader__bar"></div>
+			<div class="loader__bar"></div>
+			<div class="loader__bar"></div>
+			<div class="loader__bar"></div>
+			<div class="loader__ball"></div>
+		</div>
+    </div><!-- end loader -->
+    <!-- END LOADER -->
+    
+
+    <header class="header header_style_01">
+        <nav class="megamenu navbar navbar-default" >
+                        <div class="container-fluid">
+                <div class="navbar-header" style="position: relative">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar" >
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbarlogo" href="./" >
+                        化粧品法規諮詢服務平台
+                    </a>
+                </div>
+                <div id="navbar" class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="rules.php">法規查詢</a></li>
+                        <li><a href="quest.php">常見問題</a></li>
+                        <li><a href="files.php">檔案下載</a></li>
+                        <li><a href="links.php">相關連結</a></li>
+                        <li><a href="sitemap.php">網站導覽</a></li>
+                    </ul>
+                </div>
+            </div>        </nav>
+
+    </header>
+	
+	<div class="container subtop">
+        <div class="row">
+            <div class="col-md-8">
+                <div class="breadcrumbs">現在位置 <strong>：</strong> 首頁 &gt; 法規查詢 &gt; 訂定「化粧品防曬劑成分使用限制表」，並自中華民國一百十三年七月一日生效。</div>
+            </div>
+            <div class="col-md-4">
+                <div class="fontctr">
+                    字級 :
+                    <ul>
+                        <li><a class="fsize" id="fsize20"  >大</a></li>
+                        <li><a class="fsize active" id="fsize18" >中</a></li>
+                        <li><a class="fsize" id="fsize16" >小</a></li>
+                    </ul>  
+
+ 
+                </div>
+            </div>
+        </div>
+	</div>
+<div class="clearfix"></div>
+    <div id="about" class="section wb" >
+        <div class="container-fluid searchbar">
+            <div class="row">
+                    <div class="container">
+                        <form name="" action="rules.php" method="get" >
+                            <div class="form-group">
+                                <div class="col-md-3 col-sm-12 col-xs-12">
+                                    <select class="form-control" id="br_ID" name="br_ID" >
+                                        <option value="">主類別....</option>
+                                                                                <option value="1">化粧品管理</option>
+                                                                                <option value="2">成分管理</option>
+                                                                                <option value="3">標示相關</option>
+                                                                                <option value="4">其他</option>
+                                                                                <option value="7">非化粧品管理</option>
+                                                                                <option value="8">化粧品廣告</option>
+                                                                                <option value="53">產銷證明</option>
+                                                                                <option value="56">人民申請案件</option>
+                                                                            </select>
+                                </div>
+                                <div class="col-md-3 col-sm-12 col-xs-12" id="ec_area">
+                                    <select class="form-control" id="ec_ID" name="ec_ID">
+                                        <option value="">次類別....</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3 col-sm-12 col-xs-12">
+                                    <input class="form-control" value="" name="kword" placeholder="關鍵字...">
+                                </div>
+                                    <div class="col-md-3 col-sm-12 col-xs-12" align="right">
+                                            <div id="message"></div>
+
+                                                <fieldset class="row-fluid">
+                                                    <div >
+                                                        <input type="hidden" value="Search" name="act" id="act"> 
+                                                        <input name="mkk" type="hidden" id="mkk" value="8ebf2c5647cef694331d00871387a2dd">
+                                                        <button type="submit" id="submits" class="btn btn-light btn-radius ">確定送出</button>
+                                                    </div>
+                                                </fieldset>
+                                    </div>
+                                
+                            </div>
+                        </form>
+                    </div>
+            </div>
+        </div>
+        <div class="container ">
+            <div class="row newslist">
+                <div class="col-md-12 col-sm-12 col-xs-12" style="min-height: 650px;">
+
+            <table class="table">
+              <thead>
+                <tr>
+                  <th class="text-nowrap" scope="col">
+                    衛生福利部公告</th>
+                  </tr>
+              </thead>
+              <tbody>
+                <tr>
+                    <td scope="row" style="text-align: left; padding: 20px;">
+                        <p>發文日期：中華民國113年05月30日</p>
+                                                        <p>發文字號：衛授食字第1131602015號</p>
+                                                                                    <p>主旨：訂定「化粧品防曬劑成分使用限制表」，並自中華民國一百十三年七月一日生效。</p>
+                                                                                    <p>依據：化粧品衛生安全管理法第六條第三項</p>
+                                                        <p>
+                            <p>公告事項：訂定「化粧品防曬劑成分使用限制表」</p>                             </p>
+                        </p>
+                        <div style="border:1px solid #E2C18D; margin-top: 1em; margin-bottom: 2em"></div>
+                                                <h3 style="font-weight: bold; font-size: 1.8em; color:#D0CB2B">  <img src="images/download_green.png" width="32px" height="32px" alt="" style="vertical-align: inherit; margin-bottom: -2px" /> 檔案下載</h3>
+                                                <p>ㆍ衛授食字第1131602015號公告&nbsp;
+                            <a href="getfile.php?ms=ZmlsZT11cGxvYWRfZmlsZS9sYXdzL3NfZmlsZV8wMF8yNDA1MzEwODQyMDAucGRmJmZkPWxhd3M=" target="_blank"><img src="images/pdf_icon.png" width="18px" style="margin-bottom: 4px">&nbsp;</a>                                                                                                                                                                    </p>
+                                                <p>ㆍ化粧品防曬劑成分使用限制表總說明&nbsp;
+                            <a href="getfile.php?ms=ZmlsZT11cGxvYWRfZmlsZS9sYXdzL3NfZmlsZV8xMF8yNDA1MzEwODQyMDAucGRmJmZkPWxhd3M=" target="_blank"><img src="images/pdf_icon.png" width="18px" style="margin-bottom: 4px">&nbsp;</a>                                                                                                                                                                    </p>
+                                                <p>ㆍ化粧品防曬劑成分使用限制表&nbsp;
+                            <a href="getfile.php?ms=ZmlsZT11cGxvYWRfZmlsZS9sYXdzL3NfZmlsZV8yMF8yNDA1MzEwODQyMDAucGRmJmZkPWxhd3M=" target="_blank"><img src="images/pdf_icon.png" width="18px" style="margin-bottom: 4px">&nbsp;</a>                                                                                                                                                                    </p>
+                                                
+                                            </td>
+                    </tr>
+                        </tbody>
+            </table>
+            
+
+                </div>
+            </div>
+            <!-- end row -->
+            <button style="margin-top: 2em" type="button" class="btn btn-secondary btn-lg btn-block" onclick="window.history.back()">返回前頁<span class="glyphicon glyphicon-chevron-up" aria-hidden="true"></span></button>
+            <hr class="hr1"> 
+        </div><!-- end container -->
+    </div><!-- end section -->
+	
+
+
+    <!-- end section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 col-sm-12 col-xs-12">
+                    <div class="footer_text">
+                        <div align="center">
+                            <a href="mobile.php?ti=2023080101" target="_blank">
+                                <img class="floico2 visible-xs" src="images/yahoobuzz_icon2.png">
+                            </a>
+                        </div>
+                        化粧品諮詢專線:(02)2521-7350 <BR>
+                        化粧品產品資訊檔案諮詢專線:(03)573-2539 <BR>
+                        化粧品登錄諮詢專線:(02)2298-8900 <BR>
+                        服務時間:政府機關上班日(上午8:30-12:30;下午1:30-5:30) <BR>
+                    </div>
+                </div><!-- end col -->
+            </div><!-- end row -->
+        </div><!-- end container -->
+    </footer><!-- end footer -->
+
+    <div class="copyrights visible-lg">
+        <div class="container">
+            <div class="footer-distributed">
+                <div class="footer-left">
+                    <p class="footer-company-name">
+                        Copyright @2018 Food and Drug Administration All right reserved<BR>
+                        2018衛生福利部食品藥物管理署 版權所有
+                    </p>
+                </div>
+
+
+            </div>
+        </div><!-- end container -->
+    </div><!-- end copyrights -->
+
+    <a href="#" id="scroll-to-top" class="dmtop global-radius"><i class="fa fa-angle-up"></i></a>
+    <!-- ALL JS FILES -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-migrate-3.6.0.min.js"></script>
+    <script src="js/all.js?ti=20251126"></script>
+    <!-- ALL PLUGINS -->
+    <script src="js/custom.js"></script>
+    <script src="js/portfolio.js"></script>
+    <script src="js/hoverdir.js"></script>    
+    <script src="js/script.inc.js"></script>
+    <img class="floico visible-lg" src="images/yahoobuzz_icon.png" style="cursor: pointer" id="MO_chat_ele">
+    <a href="mobile.php" target="_blank"><img class="floico visible-md visible-sm" src="images/yahoobuzz_icon.png" style="cursor: pointer" ></a>
+    <script src="js/base64.js"  crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="js/base64.inc.js"  crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <div class="visible-lg">
+        <div id="chatbox">
+                     <div id="chatbox_head" ><i style="cursor: pointer" class="fa fa-times fa-2x" aria-hidden="true" id="MO_chat_ele2"></i></div>
+                        <div class="chat_line" >
+                            <div class="q_line">
+                                <div class="chat_subject">
+                                    <img src="images/yahoobuzz_icon.png"   >
+                                </div>
+                                <div class="chat_content">
+                                    你好~有甚麼可以提供協助的?<br><br>
+本服務平台已搬遷至新網址 [https://cosmeticregulation.fda.gov.tw]，請更新您的書籤。舊網址[https://cosmeticregulation.org.tw]將於 116 年 8 月 31 日正式關閉。
+                                </div>
+                                <div class="clearfix"></div>
+                                
+                            </div>
+                        </div>
+                        <div class="chat_input"  style=" position: relative;overflow-x: hidden; overflow-y: hidden; padding:0.2em; height: 60px; line-height: 45px;box-shadow: 0px -10px 10px -5px rgba(220, 220, 220, .9); " >
+                            <input type="text" id="chattxt" > <i  class="fa fa-share-square-o fa-2x" aria-hidden="true" style="cursor: pointer;position: relative; top:6px; left: 10px;"  id="MO_chat_send"></i>
+                        </div>
+        </div>
+    </div> 
+    <input type="hidden" id="chat_display_session" value="">
+    <input type="hidden" id="size_session" value="">
+    <script src="js/chat.inc.js?ti=202511001"></script>
+
+</body>
+</html>
