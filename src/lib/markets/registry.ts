@@ -237,7 +237,9 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Product registration and Product Information File",
       "Traditional Chinese labeling",
-      "Preservative, colorant and sunscreen tables (not loaded yet; the specific-purpose table was abolished 2024-07-01)",
+      "Colorant and sunscreen tables (not loaded yet; the specific-purpose table was abolished 2024-07-01)",
+      "Preservatives not in the preservative list, which Taiwan allows at the strictest EU, US or Japan limit",
+      "Preservative caps apply to preservative use; dual-use entries (footnotes 1 and 3) are shown as text, and the formaldehyde-releaser 1,000 ppm total is not checked",
       "Restricted list: conditions other than a % (pH, age limits, professional use only, no sprays), label warnings, and hair-dye limits that apply after mixing; shown as text",
       "Restricted list: limits counted as another moiety (以 X 計, e.g. fluoride as F) and limits split by face/body or by professional use are not checked by %; shown as text (WARN)",
       "Unapproved drug ingredients, including controlled drugs, which the prohibited list bars without naming them",

@@ -1,0 +1,276 @@
+                                                                   化粧品防腐劑成分名稱及使用限制表
+編號              成分名                            INCI 名                 CAS No.      產品類型/使用範圍                  限量標準            限制規定    應刊載之注意事項
+                                                             (1)
+1    Alkyl (C12-22) trimethyl        Behentrimonium chloride /      17301-53-0/                       0.1 %
+     ammonium bromide and            Cetrimonium bromide/           57-09-0/
+     chloride                        Cetrimonium chloride(1)/       112-02-7/
+                                     Laurtrimonium bromide/         1119-94-4/
+                                     Laurtrimonium chloroide/       112-00-5/
+                                     Steartrimonium bromide/        1120-02-1/
+                                     Steartrimonium chloride(1)     112-03-8
+2    Benzalkonium chloride, bro-     Benzalkonium chloride/         8001-54-5/                        0.1 % (以 benzalkonium          使用時避免接觸眼睛。
+     mide and saccharinate(1)        Benzalkonium bromide/          91080-29-4/                       chloride 計)
+                                     Benzalkonium saccharinate      61789-71-7/
+                                                                    63449-41-2/
+                                                                    68391-01-5/
+                                                                    68424-85-1/
+                                                                    68989-01-5/
+                                                                    85409-22-9
+
+3    Benzenemethanaminium,           Benzethonium chloride          121-54-0      (a) 立即沖洗產品          0.1 %
+     N,N-dimethyl-N-[2-[2-[4-(1,1                                                 (b) 非 立 即 沖 洗 產 品
+     ,3,3,-tetramethylbutyl)pheno-                                                    (口腔製劑除外)
+     xy]ethoxy] ethyl]-, chloride
+4    Salts of benzoic acid and       Ammonium benzoate/             1863-63-4/                        0.5 % (以 acid 計)
+     esters of benzoic acid          Butyl benzoate/                2090-05-3/
+                                     Calcium benzoate/              582-25-2/
+                                     Ethyl benzoate/                553-70-8/
+                                     Isobutyl benzoate/             4337-66-0/
+                                     Isopropyl benzoate/            93-58-3/
+                                     Magnesium benzoate/            93-89-0/
+                                     MEA-benzoate/                  2315-68-6/
+                                     Methyl benzoate/               136-60-7/
+                                     Phenyl benzoate/               1205-50-3/
+                                     Potassium benzoate/            939-48-0/
+                                     Propyl benzoate/               93-99-2/
+
+
+
+
+                                                                                                                                            1
+5    Benzoic acid and its sodium      Benzoic acid/                      65-85-0/      (a)立即沖洗產品(口腔   (a) 2.5 % (以 acid 計)
+     salt                             Sodium benzoate                    532-32-1         製劑除外)
+                                                                                       (b)非立即沖洗產品     (b) 0.5 % (以 acid 計)
+                                                                                       (c)口腔製劑        (c) 1.7 % (以 acid 計)
+6    Benzyl alcohol                   Benzyl alcohol                     100-51-6                     1%
+7    2-Benzyl-4-chlorophenol          Chlorophene                        120-32-1                     0.2 %
+8    Tosylchloramide sodium           Chloramine T                       127-65-1                     0.2 %
+9    N,N'-bis(4-chlorophenyl)-3,1     Chlorhexidine/                     55-56-1/                     0.3 % (以 chlorhexidine
+     2-diimino-2,4,11,13-tetraazat-   Chlorhexidine digluconate/         18472-51-0/                  計)
+     etradeca nediamidine and its     Chlorhexidine dihydrochlo-         3697-42-5
+     digluconate, diacetate and       ride/                              56-95-1/
+     dihydrochloride                  Chlorhexidine diacetate
+10   Chlorobutanol                    Chlorobutanol                      57-15-8                      0.5 %                    不得使用於噴霧類產品。   含 Chlorobutanol
+11   Chlorocresol                     p-Chloro-m-cresol                  59-50-7                      0.2 %                    不得使用於接觸黏膜部位
+                                                                                                                               產品。
+12   Chloroxylenol                    Chloroxylenol                      88-04-0/                     0.5%
+                                                                         1321-23-9
+13   1,2,3-Propanetricarboxylic       Citric acid (and) Silver citrate   -                            0.2 % ( 相 當 於 silver     不得使用於口腔與眼部產
+     acid, 2-hydroxy-, monohy-                                                                        0.0024 %)                品。
+     drate and
+     1,2,3-Propanetricarboxylic
+     acid, 2-hydroxy-, silver(1+)
+     salt, monohydrate
+14   1-(4-Chlorophenoxy)-1-(imi-      Climbazole                         38083-17-9                   0.5 %
+     dazol-1-yl)-3,3-dimethylbutan
+     -2-one
+15   3-Acetyl-6-methylpyran-2,4       Dehydroacetic acid/                520-45-6/                    0.6 % (以 acid 計)         不得使用於噴霧類產品。
+     (3H)-dione and its salts         Sodium dehydroacetate              16807-48-0/
+                                                                         4418-26-2
+16   4,4-Dimethyl-1,3-oxazolidine     Dimethyl oxazolidine               51200-87-4                   0.1 %                    pH>6
+17   2,2'-Methylenebis(6-bromo-4-     Bromochlorophene                   15435-29-7                   0.1 %
+     chlorophenol)
+
+18   3,3'-Dibromo-4,4'-hexameth-      Dibromohexamidine isethio-         93856-83-8                   0.1 %
+     ylene dioxydibenzamidine         nate
+     and its salts
+     (including isethionate)
+
+19   2,4-Dichlorobenzyl alcohol       Dichlorobenzyl alcohol             1777-82-8                    0.15 %
+
+
+
+                                                                                                                                                               2
+20   Ethyl-N-alpha-dodecanoyl-L-     Ethyl lauroyl arginate HCl    60372-77-2    (a)漱口水產品     (a) 0.15 %             (a)不得使用於 10 歲以下         (a)不得使用於 10 歲以下
+     arginate hydrochloride(1)                                                                                          孩童之產品。                  孩童。
+                                                                                 (b)其他產品      (b) 0.4 %              (b)不得使用於唇部、口腔
+                                                                                                                        ( 漱 口 水 除 外 )及 噴 霧
+                                                                                                                        類產品。
+21   5-Ethyl-3,7-dioxa-1-azabicyc-   7-Ethylbicyclooxazolidine     7747-35-5                  0.3 %                  不得使用於口腔及接觸黏
+     lo [3.3.0] octane                                                                                               膜部位產品。
+22   Formic acid and its sodium      Formic acid/                  64-18-6/                   0.5 % (以 acid 計)
+     salt                            Sodium formate                141-53-7
+23   Glutaraldehyde (Pen-            Glutaral                      111-30-8                   0.1 %                  不得使用於噴霧類產品。             倘含量超過 0.05 %時，
+     tane-1,5-dial)                                                                                                                          應刊載：含 Glutaral。
+24   Benzenecarboximidamide,         Hexamidine/                   3811-75-4/                 0.1 %
+     4,4'-(1,6-hexanediylbis         Hexamidine diisethionate/     659-40-5/
+     (oxy))bis- and its salts (in-   Hexamidine paraben            93841-83-9
+     cluding isethionate and
+     p-hydroxybenzoate)
+25   5-Pyrimidinamine, 1,3-bis       Hexetidine                    141-94-6                   0.1 %
+     (2-ethylhexyl) hexahy-
+     dro-5-methyl
+26   Inorganic sulphites and hy-     Sodium sulfite(3)/            7757-83-7/                 0.2 % (以 free SO2 計)
+     drogensulphites(1)              Sodium bisulfite/             7631-90-5/
+                                     Sodium metabisulfite/         7681-57-4/
+                                     Potassium sulfite/            10117-38-1/
+                                     Potassium metabisulfite/      16731-55-8/
+                                     Ammonium sulfite/             10196-04-0/
+                                     Ammonium bisulfite            10192-30-0/
+                                                                   7773-03-7
+27   3-Iodo-2-propynylbutylcarba-    Iodopropynyl butylcarbamate   55406-53-6    (a)立即沖洗產品    (a) 0.02 %             不得使用於口腔與唇部產             (a)不得使用於三歲以下
+     mate (2)                                                                                                        品。                      孩童。(沐浴和洗髮產品
+                                                                                                                     (a) 不 得 使 用 於 三 歲 以 下   得免刊載該注意事項)
+                                                                                                                     孩童之產品，但沐浴和洗
+                                                                                                                     髮產品除外。
+                                                                                 (b)非立即沖洗產品   (b) 0.01 %             (b)不 得使 用於身 體乳液         (b)&(c)：不得使用於三
+                                                                                                                     和身體乳霜產品。                歲以下孩童。
+                                                                                 (c)止汗劑及制臭劑   (c) 0.0075 %           (b)&(c)不得使用於三歲以
+                                                                                                                     下孩童之產品。
+28   4-Isopropyl-m-cresol            o-Cymen-5-ol                  3228-02-2                  0.1 %
+29   2-Methyl-2H-isothiazol-3-one    Methylisothiazolinone         2682-20-4     立即沖洗產品       0.0015 %
+
+
+
+
+                                                                                                                                                       3
+30   Mixture of                       Methylchloroisothiazolinone   55965-84-9,   立即沖洗產品   0.0015 %                 5-Chloro-2-methyl-isothia-
+     5-Chloro-2-methyl-isothiazol-    and Methylisothiazolinone     26172-55-4,                                     zol-3(2H)-one           及
+     3(2H)-one and                                                  2682-20-4                                       2-Methylisothiazol-3(2H)-
+     2-Methylisothiazol-3(2H)-one                                                                                   one 混合比例為 3：1
+     with magnesium chloride and
+     magnesium nitrate
+31   Biphenyl-2-ol, and its salts     o-Phenylphenol/               90-43-7/               0.2 % (以 phenol 計)
+                                      Sodium o-phenylphenate/       132-27-4/
+                                      MEA o-phenylphenate/          84145-04-0/
+                                      Potassium o-phenylphenate     13707-65-8
+32   Butyl 4-hydroxybenzoate and      Butylparaben/                 94-26-8/               (a) 0.14 % (以 acid 計)    不得使用於三歲以下孩童                  不得使用於三歲以下孩
+     its salts Propyl                 Propylparaben/                94-13-3/                     (總量)               使用於尿布部位之非立即                  童之尿布部位。(立即沖
+     4-hydroxybenzoate and its        Sodium propylparaben/         35285-69-9/            (b) 0.8 % (以 acid 計)，混   沖洗之產品。                       洗產品得免刊載該注意
+     salts(2)                         Sodium butylparaben/          36457-20-2/                合使用編號 32 及 33                                     事項)
+                                      Potassium butylparaben/       38566-94-8/                之      成     分   ，
+                                      Potassium propylparaben       84930-16-5                 惟 butylparaben 和
+                                                                                               propylparaben 及 其
+                                                                                               鹽類限量分別不得超
+                                                                                               過 0.14 %
+33   4-Hydroxybenzoic acid and        Methylparaben/                99-76-3/               (a) 0.4 % (以 acid 計)，單
+     its Methyl- and Ethyl- esters,   Ethylparaben/                 120-47-8/                  獨使用
+     and their salts                  4-Hydroxybenzoic acid/        99-96-7/               (b) 0.8 % (以 acid 計)，混
+                                      Potassium ethylparaben/       36457-19-9/                合使用
+                                      Potassium paraben/            16782-08-4/
+                                      Sodium methylparaben/         5026-62-0/
+                                      Sodium ethylparaben/          35285-68-8/
+                                      Sodium paraben/               114-63-6/
+                                      Potassium methylparaben/      26112-07-2/
+                                      Calcium paraben               69959-44-0
+34   3-(p-chlorophenoxy)-propane      Chlorphenesin                 104-29-0               0.3 %
+     -1,2-diol
+35   2-Phenoxyethanol                 Phenoxyethanol                122-99-6               1%
+36   1-Phenoxypropan-2-ol(1)          Phenoxyisopropanol            770-35-4      立即沖洗產品   1%
+
+37   Phenylmercuric salts (includ-    Phenyl mercuric acetate/      62-38-4/      眼部化粧品    0.007 % (以 Hg 計)         倘混合使用其他我國準用                  含 Phenylmercuric com-
+     ing borate)                      Phenyl mercuric benzoate      94-43-9                                         之汞化合物，其汞總殘留                  pounds。
+                                                                                                                    量為 0.007 %。
+
+
+
+
+                                                                                                                                                               4
+38   1-Hydroxy-4-methyl-6-(2,4,4     1-Hydroxy-4-methyl-6-(2,4,4-   50650-76-5/    (a)立即沖洗產品        (a) 1 %
+     -trimethylpentyl)-2 pyridon     trimethylpentyl)-2-pyridon/    68890-66-4     (b)其他產品          (b) 0.5 %
+     and its monoethanolamine        Piroctone olamine
+     salt
+39   Poly(methylene),.alpha.,.ome-   Polyaminopropyl biguanide      32289-58-0/                     0.3 %
+     ga.-bis[[[(aminoiminomethyl)                                   133029-32-0/
+     amino]iminomethyl]amino]-,                                     28757-47-3/
+     dihydrochloride                                                27083-27-8
+40   Propionic acid and its salts    Propionic acid/                79-09-4/                        2 % (以 acid 計)
+                                     Sodium propionate/             137-40-6/
+                                     Ammonium propionate/           17496-08-1/
+                                     Calcium propionate/            4075-81-4/
+                                     Magnesium propionate/          557-27-7/
+                                     Potassium propionate           327-62-8
+41   Salicylic acid and its salts    Salicylic acid(3) /            69-72-7/                        0.5 % (以 acid 計)     除洗髮產品外，不得使用                不得使用於三歲以下孩
+                                     Calcium salicylate/            824-35-1/                                            於三歲以下孩童之產品。                童。(洗髮產品得免刊載
+                                     Magnesium salicylate/          18917-89-0/                                                                     該注意事項)
+                                     MEA-salicylate/                59866-70-5/
+                                     Sodium salicylate/             54-21-7/
+                                     Potassium salicylate/          578-36-9/
+                                     TEA-salicylate                 2174-16-5
+42   Silver Chloride deposited on    Silver chloride                7783-90-6                       0.004 % (以 AgCl 計)   20 % AgCl (w/w) on TiO2;
+     titanium dioxide                                                                                                    不得使用於三歲以下孩童
+                                                                                                                         之口腔、唇部及眼部產
+                                                                                                                         品。
+43   Hexa-2,4-dienoic acid and its   Sorbic acid/                   110-44-1/                       0.6 % (以 acid 計)
+     salts                           Potassium sorbate/             24634-61-5/
+                                     Calcium sorbate/               7492-55-9/
+                                     Sodium sorbate                 7757-81-5
+44   Thiomersal                      Thimerosal                     54-64-8        眼部化粧品            0.007 % (以 Hg 計)     倘混合使用其他我國準用                含 Thiomersal。
+                                                                                                                         之汞化合物，其汞總殘留
+                                                                                                                         量為 0.007 %。
+45   5-Chloro-2- (2,4- dichloro-     Triclosan                      3380-34-5      (a)牙膏、洗手液、香皂 (a) 0.3 %
+     phenoxy) phenol                                                                  /沐浴乳、制臭劑(噴
+                                                                                      霧劑型除外)、粉餅、
+                                                                                      粉底或使用人造指甲
+                                                                                      前之清潔指甲與趾甲
+                                                                                      用之指甲產品
+                                                                                   (b)漱口水產品      (b) 0.2 %
+
+
+                                                                                                                                                                    5
+46   1-(4-Chlorophenyl)-3-(3,4-di-   Triclocarban                  101-20-2                      0.2 %              純度標準(Purity criteria)：
+     chlorophenyl) urea(3)                                                                                          3,3',4,4'-Tetrachloroazobe-
+                                                                                                                    nzene<1 ppm ;
+                                                                                                                    3,3',4,4'-Tetrachloroazoxy-
+                                                                                                                    benzene <1 ppm。
+47   Undec-10-enoic acid and its     Undecylenic acid/             112-38-9/                     0.2 % (以 acid 計)
+     salts                           Potassium undecylenate/       6159-41-7/
+                                     Calcium undecylenate/         1322-14-1/
+                                     Sodium undecylenate/          3398-33-2/
+                                     MEA-undecylenate/             56532-40-2/8
+                                     TEA-undecylenate              4471-25-0
+48   Pyrithione zinc(1)              Zinc pyrithione               13463-41-7     (a)髮用產品        (a) 1 %            限使用於立即沖洗產品
+                                                                                  (b)其他產品(口腔製劑   (b) 0.5 %
+                                                                                     除外)
+49   5-Bromo-5-nitro-1,3-dioxane     5-Bromo-5-nitro-1,3-dioxane   30007-47-7     立即沖洗產品         0.1 %              避 免 形 成 Nitrosamines;
+                                                                                                                    化粧品中使用此類成分作
+                                                                                                                    為防腐劑時，其總釋出之
+                                                                                                                    Free Formaldehyde 量，不
+                                                                                                                    得超過1,000 ppm。
+50   Bronopol                        2-Bromo-2-nitropropane-1,3-   52-51-7                       0.1 %              避 免 形 成 Nitrosamines;
+                                     diol                                                                           化粧品中使用此類成分作
+                                                                                                                    為防腐劑時，其總釋出之
+                                                                                                                    Free Formaldehyde 量，不
+                                                                                                                    得超過1,000 ppm。
+51   Methanol, (phenylmethoxy-)      Benzylhemiformal              14548-60-8     立即沖洗產品         0.15 %             化粧品中使用此類成分作
+                                                                                                                    為防腐劑時，其總釋出之
+                                                                                                                    Free Formaldehyde 量，不
+                                                                                                                    得超過 1,000 ppm。
+52   1,3-Bis (hydroxyme-             DMDM hydantoin                6440-58-0                     0.6 %              化粧品中使用此類成分作
+     thyl)-5,5-dimethylimidazolid-                                                                                  為防腐劑時，其總釋出之
+     ine-2,4-dione                                                                                                  Free Formaldehyde 量，不
+                                                                                                                    得超過 1,000 ppm。
+53   N-(Hydroxymethyl)-N- (di-       Diazolidinyl urea             78491-02-8                    0.5 %              化粧品中使用此類成分作
+     hydroxymethyl-1,3-dioxo-                                                                                       為防腐劑時，其總釋出之
+     2,5-imidazolidinyl-4)-                                                                                         Free Formaldehyde 量，不
+     N'-(hydroxymethyl) urea                                                                                        得超過 1,000 ppm。
+54   N,N''-Methylenebis[N'-[3-(      Imidazolidinyl urea           39236-46-9                    0.6 %              化粧品中使用此類成分作
+     hydroxyme-                                                                                                     為防腐劑時，其總釋出之
+     thyl)-2,5-dioxoimidazolidin-4                                                                                  Free Formaldehyde 量，不
+     -yl]urea]                                                                                                      得超過 1,000 ppm。
+
+                                                                                                                                                  6
+ 55    Methenamine                 Methenamine             100-97-0     0.15 %   化粧品中使用此類成分作
+                                                                                 為防腐劑時，其總釋出之
+                                                                                 Free Formaldehyde 量，不
+                                                                                 得超過 1,000 ppm。
+ 56    Methenamine                 Quaternium-15           4080-31-3    0.2 %    化粧品中使用此類成分作
+       3-chloroallylochloride                                                    為防腐劑時，其總釋出之
+                                                                                 Free Formaldehyde 量，不
+                                                                                 得超過 1,000 ppm。
+ 57    Sodium hydroxymethylamino   Sodium hydroxymethyl-   70161-44-3   0.5 %    化粧品中使用此類成分作
+       acetate                     glycinate                                     為防腐劑時，其總釋出之
+                                                                                 Free Formaldehyde 量，不
+                                                                                 得超過 1,000 ppm。
+(1)   該成分作為非防腐劑用途時，應參照化粧品成分使用限制表之規定。
+(2)   倘確實非涉及使用於三歲以下孩童，業者可自行依據產品屬性，判斷是否需刊載注意事項，惟倘產品因未刊載注意事項，致生危害消費者身體、健康時，企業經營者應自負相關責任。
+(3)   該成分作為非防腐劑用途時，應參照特定用途化粧品成分名稱及使用限制表之規定。
+※     未列於本表中之防腐劑成分，倘歐、美、日三國家地區政府已公告准用且有其限量管制規定者，我國亦依其限用標準准予使用。倘前述三國家地區政府管理有差異時，則採其中限量規定
+      方式最安全者。
+※     本表所稱之口腔製劑，包含非藥用牙膏、漱口水類及美白牙齒類等化粧品。
+
+
+
+
+                                                                                                         7
+

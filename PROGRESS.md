@@ -1,7 +1,7 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) and Phase 2 (China) live 2026-12-18; Phase 3 Japan and Korea loaded and approved (PLANNED); Phase 4.1 Taiwan prohibited list approved; restricted list built, awaiting review
+- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) and Phase 2 (China) live 2026-12-18; Phase 3 Japan and Korea loaded and approved (PLANNED); Phase 4.1 Taiwan prohibited list approved; restricted list approved; preservative list built, awaiting review
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 
 ## Completed
@@ -111,7 +111,9 @@
   - Prohibited list approved and committed 2026-12-18 (6eabf50)
   - Restricted list built 2026-12-18 (`scripts/ingest_taiwan_restricted.py` → `data/rules/taiwan/restricted.json`, `restricted-review.md`): 化粧品成分使用限制表 in force 2024-07-01 (衛授食字第1131602014號, entries 1–186, `restricted-2024.pdf`) and the 2025-11-06 amendment (entries 1–219, in force 2027-10-01). 227 cards: 194 with structured scope/limits, 30 kept as text (WARN), 32 scope-only where the limit is counted as another moiety (以 X 計); 4 changed and 34 new 2025 entries become cards effective 2027-10-01 (the 2024 cards they replace are superseded that day); boric acid leaves the restricted list in 2025. 16 golden cases, provenance for both PDFs, and future-dated lookalikes (talc, titanium dioxide, retinol) pass. Table reader fixed for pages with no top or bottom rule and for header words in body text. Review batch approved 2026-12-18 (boric acid stays FAIL: prohibited #6 overrides restricted #62)
   - Found on the TFDA platform: sunscreen table 化粧品防曬劑成分使用限制表 (new, in force 2024-07-01, saved `sunscreen-2024.pdf`); specific-purpose table abolished 2024-07-01; preservative table last amended 2019-12-05 (in force 2020-07-01); colorant table 2020-09-29 (in force 2021-07-01)
-  - Next: preservative, sunscreen and colorant tables; then claims
+  - Restricted list approved and committed 2026-12-18 (7f5013c)
+  - Preservative list built 2026-12-18 (`scripts/ingest_taiwan_preservatives.py` → `data/rules/taiwan/preservatives.json`, `preservatives-review.md`): 化粧品防腐劑成分名稱及使用限制表, 衛授食字第1081609206號 (2019-12-05, in force 2020-07-01), entries 1–57, saved `preservatives-2019.pdf` + notice. 64 cards: caps structured where the columns map; footnote (1)/(3) dual-use entries kept as text (WARN); caps counted as the acid checked on the free acid only (salts and esters scope only); "not in oral/lip/eye/mucosa products" conditions bar those categories. Shared fix in the restricted script: "(口腔製劑除外)" no longer bars oral products when another group of the entry allows them (restricted cards unchanged). 15 golden cases and provenance pass. Review batch approved 2026-12-18
+  - Next: sunscreen and colorant tables; then claims
 
 ### Cross-cutting
 - [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)

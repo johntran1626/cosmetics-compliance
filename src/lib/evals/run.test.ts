@@ -363,6 +363,16 @@ describe("Taiwan: provenance and lookalikes", () => {
     expect(cards.filter((c) => c.supersededOn).every((c) => c.supersededOn === "2027-10-01")).toBe(true);
   });
 
+  it("every preservative-list card quotes the saved TFDA preservative list (PDF text)", async () => {
+    const source = await pdfText(["data/sources/taiwan/preservatives-2019.pdf"]);
+    const cards = await taiwanCards("tw-preservative-");
+    // Entries 1–57; acid entries are split into acid and salt cards.
+    expect(new Set(cards.map((c) => c.citation)).size).toBe(57);
+    expect(cards.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(missing).toEqual([]);
+  });
+
   const check = (name: string) =>
     evaluateCompliance(
       {
@@ -379,7 +389,7 @@ describe("Taiwan: provenance and lookalikes", () => {
   // other parts of a part-limited plant, the stated exceptions, synthetic "human" peptides.
   it.each([
     "Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Limonene",
-    "Phenoxyethanol", "Zinc Oxide", "Sodium Hyaluronate", "Barium Sulfate",
+    "Zinc Oxide", "Sodium Hyaluronate", "Barium Sulfate",
     "Laurus Nobilis Leaf Oil", "Ficus Carica Fruit Extract", "Croton Tiglium Leaf Extract", "Human Oligopeptide-1",
     "Cannabis Sativa Seed Oil", "Lead-free", "Mercurialis Annua Extract",
   ])("%s raises no warning or failure", async (name) => {

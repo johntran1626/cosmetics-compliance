@@ -92,10 +92,11 @@ def product_scope(text: str):
         (r"^抗頭皮屑洗髮產品$", (HAIR, "RINSE_OFF", False)),
         (r"^臉部產品$", (FACE, None, False)),
         (r"^臉部及手部產品$", (FACE, None, False)),
+        (r"^眼部化粧品$", (["EYE_PRODUCT"], None, False)),
         (r"^指甲用產品$", (NAIL, None, False)),
         (r"^指甲角質劑$", (["NAIL_PRODUCT"], None, False)),
         (r"^(口腔製劑|非藥用牙膏及漱口水|非藥用牙膏|居家使用之牙齒美白劑及牙膏)$", (ORAL, None, False)),
-        (r"^(止汗制臭產品|抗菌制臭產品)$", (DEO, None, False)),
+        (r"^(止汗制臭產品|抗菌制臭產品|止汗劑及制臭劑)$", (DEO, None, False)),
         (r"^產品$", ([], None, False)),  # "立即沖洗產品": any rinse-off product
         (r"^產品\(口腔製劑除外\)$", ([], None, False)),
     ]
@@ -154,7 +155,9 @@ def structure(types: str, limits: str):
             return None
         scopes.append((sc, lim_by[lab], txt))
     out_limits, fields, any_cat = [], set(), False
-    excluded = ORAL if any("口腔製劑除外" in tight(t) for _, _, t in scopes) else []
+    # "(口腔製劑除外)" bars oral products unless another group of the entry allows them.
+    oral_allowed = any("ORAL_HYGIENE" in cats for (cats, _, _), _, _ in scopes)
+    excluded = ORAL if any("口腔製劑除外" in tight(t) for _, _, t in scopes) and not oral_allowed else []
     single = len(scopes) == 1
     for (cats, pt, other), pct, _ in scopes:
         if other or not cats:
