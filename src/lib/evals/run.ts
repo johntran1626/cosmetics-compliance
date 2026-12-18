@@ -1767,6 +1767,8 @@ const TW_PRO = "Taiwan TFDA Prohibited List";
 /** Restricted list in force since 2024-07-01, and the 2025 amendment (in force 2027-10-01). */
 const TW_RES = "Taiwan TFDA Restricted List";
 const TW_RES_2027 = "Taiwan TFDA Restricted List (2027)";
+/** Preservative list, 衛授食字第1081609206號 (2019-12-05, in force 2020-07-01). */
+const TW_PRES = "Taiwan TFDA Preservative List";
 
 export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
   {
@@ -2020,6 +2022,111 @@ export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
     input: { productName: "Powder", market: "TW_TFDA", productCategory: "MAKEUP", productType: "LEAVE_ON", ingredients: ["Ethoxydiglycol"] },
     expectedStatus: "WARN",
     expectedCitation: `${TW_RES_2027}/199`,
+  },
+  {
+    id: "tw-pres-phenoxyethanol-over",
+    description: "Phenoxyethanol: 1% (Preservative List #35); 1.5% fails",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 1.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/35`,
+  },
+  {
+    id: "tw-pres-phenoxyethanol-within",
+    description: "Phenoxyethanol 0.8% is within 1% (#35)",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 0.8 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRES}/35`,
+  },
+  {
+    id: "tw-pres-mit-leave-on",
+    description: "Methylisothiazolinone is allowed in rinse-off products only (#29)",
+    input: { productName: "Lotion", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.001 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/29`,
+  },
+  {
+    id: "tw-pres-mit-rinse-off",
+    description: "Methylisothiazolinone 0.001% in a shampoo is within 0.0015% rinse-off (#29)",
+    input: { productName: "Shampoo", market: "TW_TFDA", productCategory: "HAIR_CARE", productType: "RINSE_OFF", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.001 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRES}/29`,
+  },
+  {
+    id: "tw-pres-benzoic-leave-on-over",
+    description: "Benzoic acid: 0.5% in leave-on (#5); 1% fails",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Benzoic Acid", concentrationPct: 1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/5`,
+  },
+  {
+    id: "tw-pres-benzoic-rinse-off",
+    description: "Benzoic acid: 2.5% in rinse-off (#5); 2% is within it",
+    input: { productName: "Body Wash", market: "TW_TFDA", productCategory: "BATH", productType: "RINSE_OFF", ingredients: [{ name: "Benzoic Acid", concentrationPct: 2 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRES}/5`,
+  },
+  {
+    id: "tw-pres-benzoic-oral",
+    description: "Benzoic acid: 1.7% in oral products (#5); oral use is allowed",
+    input: { productName: "Mouthwash", market: "TW_TFDA", productCategory: "ORAL_HYGIENE", productType: "RINSE_OFF", ingredients: [{ name: "Benzoic Acid", concentrationPct: 1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRES}/5`,
+  },
+  {
+    id: "tw-pres-sodium-benzoate-scope",
+    description: "Sodium benzoate: the cap is counted as benzoic acid (#5), so the salt's own % is not checked: WARN",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Sodium Benzoate", concentrationPct: 0.55 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRES}/5`,
+  },
+  {
+    id: "tw-pres-sorbic-over",
+    description: "Sorbic acid: 0.6% (#43); 0.8% fails",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Sorbic Acid", concentrationPct: 0.8 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/43`,
+  },
+  {
+    id: "tw-pres-chlorocresol-eye",
+    description: "Chlorocresol must not be used in products for mucous membranes (#11): eye product fails",
+    input: { productName: "Mascara", market: "TW_TFDA", productCategory: "EYE_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Chlorocresol", concentrationPct: 0.1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/11`,
+  },
+  {
+    id: "tw-pres-ipbc-leave-on-over",
+    description: "Iodopropynyl butylcarbamate: 0.01% in leave-on (#27); 0.015% fails",
+    input: { productName: "Lotion", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Iodopropynyl Butylcarbamate", concentrationPct: 0.015 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/27`,
+  },
+  {
+    id: "tw-pres-ipbc-lip",
+    description: "Iodopropynyl butylcarbamate must not be used in lip products (#27)",
+    input: { productName: "Lip Balm", market: "TW_TFDA", productCategory: "LIP_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Iodopropynyl Butylcarbamate", concentrationPct: 0.005 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/27`,
+  },
+  {
+    id: "tw-pres-thimerosal-skin",
+    description: "Thimerosal is allowed in eye cosmetics only (#44)",
+    input: { productName: "Cream", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Thimerosal", concentrationPct: 0.001 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/44`,
+  },
+  {
+    id: "tw-pres-dmdm-over",
+    description: "DMDM hydantoin: 0.6% (#52); 1% fails",
+    input: { productName: "Shampoo", market: "TW_TFDA", productCategory: "HAIR_CARE", productType: "RINSE_OFF", ingredients: [{ name: "DMDM Hydantoin", concentrationPct: 1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_PRES}/52`,
+  },
+  {
+    id: "tw-pres-salicylic-footnote",
+    description: "Salicylic acid as a preservative 0.5% (#41) is footnoted for non-preservative use: WARN, not FAIL, at 1%",
+    input: { productName: "Toner", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Salicylic Acid", concentrationPct: 1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_PRES}/41`,
   },
 ];
 
