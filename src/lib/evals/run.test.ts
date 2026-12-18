@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, runEvals } from "@/lib/evals/run";
+import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASES, runEvals } from "@/lib/evals/run";
 import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
 import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
 import { evaluateCompliance } from "@/lib/ai/evaluate";
@@ -75,9 +75,81 @@ describe("China golden cases (Phase 2)", () => {
   });
 });
 
+describe("Japan golden cases (Phase 3)", () => {
+  it("passes every non-pending Japan case with the exact citation", async () => {
+    const summary = await runEvals(JAPAN_GOLDEN_CASES.filter((c) => !c.pending));
+    expect(summary.results.filter((r) => !r.passed)).toEqual([]);
+  });
+
+  it("pending cases document real gaps (they must still fail today)", async () => {
+    const summary = await runEvals(JAPAN_GOLDEN_CASES.filter((c) => c.pending));
+    // If one starts passing, remove its `pending` flag.
+    expect(summary.results.filter((r) => r.passed).map((r) => r.id)).toEqual([]);
+  });
+});
+
+describe("Japan: provenance and lookalikes", () => {
+  it("every Japan card quotes the saved MHLW Standards or the e-Gov tar color ordinance", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, " ").trim();
+    const strip = (t: string) => t.replace(/<[^>]+>/g, " ");
+    const source = [
+      "data/sources/japan/standards-ja-db-p1.html",
+      "data/sources/japan/standards-ja-db-p2.html",
+      "data/sources/japan/tar-colors-ordinance.xml",
+    ]
+      .map((f) => flat(strip(readFileSync(f, "utf8"))))
+      .join(" ");
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const japan = loadAllRuleCards().filter((c) => c.markets.includes("JP_MHLW"));
+    expect(japan).toHaveLength(219);
+    expect(japan.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = japan.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))));
+    expect(missing).toEqual([]);
+  });
+
+  const check = (ingredients: string[], extra: Record<string, string> = {}) =>
+    evaluateCompliance(
+      { productName: "Lookalike", market: "JP_MHLW", ingredients, ...extra } as never,
+      { allowPlannedMarkets: true },
+    );
+
+  it.each([
+    ["Bismuth Oxychloride", "is excepted from the bismuth compounds ban (Appendix 1/6)"],
+    ["Phenyl Salicylate", "is Appendix 2-1, not the salicylate preservative group"],
+    ["Zirconium Lake", "is a colour lake, not the aerosol zirconium entry"],
+  ])("%s %s", async (name) => {
+    const verdict = await check([name]);
+    expect(verdict.findings.map((f) => f.citation)).not.toContain("Japan Standards for Cosmetics Appendix 1/6");
+    expect(verdict.findings.map((f) => f.citation)).not.toContain("Japan Standards for Cosmetics Appendix 3-1: Salicylate");
+    expect(verdict.findings.map((f) => f.citation)).not.toContain("Japan Standards for Cosmetics Appendix 2-2: Zirconium");
+  });
+
+  it("MIT alone matches the MIT entry, not the MCI/MIT solution", async () => {
+    const verdict = await check(["Methylisothiazolinone"], { productType: "LEAVE_ON" });
+    const citations = verdict.findings.map((f) => f.citation);
+    expect(citations).toContain("Japan Standards for Cosmetics Appendix 3-2: Methyl isothiazolinone");
+    expect(citations).not.toContain(
+      "Japan Standards for Cosmetics Appendix 3-2: Methylchloro isothiazolinone and methyl isothiazolinone solution",
+    );
+  });
+
+  it("a lake the Ordinance does not list fails; a listed lake passes", async () => {
+    expect((await check(["Red 202 Aluminum Lake"])).status).toBe("FAIL");
+    const listed = await check(["Yellow 4 Aluminum Lake"]);
+    expect(listed.status).toBe("PASS");
+    expect(listed.findings.map((f) => f.citation)).toContain("Japan Tar Color Ordinance Part 1/12");
+  });
+
+  it("hair dyes may use any tar color (Ordinance Art.3 proviso)", async () => {
+    const verdict = await check(["Red 299"], { productCategory: "HAIR_DYE_NON_OXIDATIVE" });
+    expect(verdict.findings.map((f) => f.citation)).not.toContain("Japan Tar Color Ordinance: not listed");
+  });
+});
+
 describe("Launch gate", () => {
   it("no ACTIVE market has pending golden cases", () => {
-    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES].filter(
+    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES].filter(
       (c) => c.pending && marketLineage(c.input.market as MarketId).some((m) => MARKETS[m].status === "ACTIVE")
     );
     expect(blocked.map((c) => c.id)).toEqual([]);

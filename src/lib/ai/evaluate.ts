@@ -171,8 +171,24 @@ function findingFor(
         "WARNING",
         `${card.text} Selling with this ${card.kind === "CLAIM" ? "claim" : "ingredient"} requires registration as a ${card.reclassifiesAs}.`
       );
-    case "ALLOWED":
+    case "ALLOWED": {
+      // Permitted, but some permitted ingredients are limited to (or barred from) certain
+      // product categories, e.g. Japanese tar colors.
+      const category = input.productCategory;
+      if (category && card.excludedFields.includes(category)) {
+        return make("FAIL", "CRITICAL", `${card.text} Not permitted in ${categoryLabel(category)}.`);
+      }
+      if (card.fields.length > 0) {
+        const allowed = card.fields.map(categoryLabel).join(", ");
+        if (!category) {
+          return make("WARN", "WARNING", `${card.text} Only allowed in: ${allowed}. Product category not given; confirm.`);
+        }
+        if (!card.fields.includes(category)) {
+          return make("FAIL", "CRITICAL", `${card.text} Only allowed in: ${allowed}. Not permitted in ${categoryLabel(category)}.`);
+        }
+      }
       return make("PASS", "INFO", card.text);
+    }
     case "RESTRICTED": {
       if (input.productCategory && card.excludedFields.includes(input.productCategory)) {
         return make(
@@ -248,6 +264,7 @@ export function evaluateFromRules(
   for (const name of findUnlistedIngredients(input, retrieved)) {
     const list = positiveLists.find((l) => l.namePattern.test(name.trim()));
     if (!list) continue;
+    if (input.productCategory && list.exemptCategories?.includes(input.productCategory)) continue;
     scored.push({
       status: "FAIL",
       severity: "CRITICAL",

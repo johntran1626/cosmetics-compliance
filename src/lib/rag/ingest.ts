@@ -18,6 +18,8 @@ import chinaStscTable1 from "../../../data/rules/china/stsc-table-1.json";
 import chinaStscTable2 from "../../../data/rules/china/stsc-table-2.json";
 import chinaStscTables3to7 from "../../../data/rules/china/stsc-tables-3-7.json";
 import chinaClaims from "../../../data/rules/china/claims.json";
+import japanStandards from "../../../data/rules/japan/standards.json";
+import japanTarColors from "../../../data/rules/japan/tar-colors.json";
 import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
@@ -222,6 +224,8 @@ const PARSED_RULE_FILES: unknown[][] = [
   chinaStscTable2,
   chinaStscTables3to7,
   chinaClaims,
+  japanStandards,
+  japanTarColors,
 ];
 
 /**
