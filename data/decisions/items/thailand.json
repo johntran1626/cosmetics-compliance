@@ -1,0 +1,50 @@
+{
+ "batch": "thailand",
+ "title": "Thailand (Thai FDA) national rules: judgement calls",
+ "items": [
+  {
+   "id": "th-q-sunscreens-asean-ahead",
+   "market": "TH_FDA",
+   "subject": "4-Methylbenzylidene camphor and homosalate",
+   "question": "ASEAN's June 2026 annexes ban 4-methylbenzylidene camphor and cut homosalate to 7.34% in face products only. Thailand's own sunscreen list, which Thai FDA enforces and has not changed for these two, still allows 4-methylbenzylidene camphor up to 4% and homosalate up to 10% in any product. For Thailand, should the checker follow the Thai list (with a warning that ASEAN has moved on) instead of the ASEAN ban and limit?",
+   "lawSays": [
+    {
+     "quote": "4-Methylbenzylidene camphor 36861-47-9/ 38102-62-4 4%",
+     "citation": "Thailand MoPH Notification on Sunscreen Agents B.E. 2562 Annex/16",
+     "url": "https://cosmetic.fda.moph.go.th/media.php?id=497810183423139840"
+    },
+    {
+     "quote": "Homosalate 118-56-9 10%",
+     "citation": "Thailand MoPH Notification on Sunscreen Agents B.E. 2562 Annex/2",
+     "url": "https://cosmetic.fda.moph.go.th/media.php?id=497810183423139840"
+    },
+    {
+     "quote": "4-Methylbenzylidene Camphor; 3-(4'-methylbenzylidene)-camphor",
+     "citation": "ASEAN Cosmetic Directive Annex II/1723",
+     "url": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive"
+    },
+    {
+     "quote": "7.34% Face products with the exception",
+     "citation": "ASEAN Cosmetic Directive Annex VII/3",
+     "url": "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive"
+    }
+   ],
+   "suggestion": {
+    "verdict": "WARN",
+    "warnReason": "CONDITIONS_OF_USE",
+    "because": "Thai FDA checks notifications against the Thai list, which still allows both, so a product within the Thai limit can be sold today. ASEAN members are expected to adopt the new annex, so the brand should plan to reformulate.",
+    "userMessage": "Allowed in Thailand today within the Thai limit, but ASEAN has banned or tightened it and Thailand is expected to follow. Plan to reformulate."
+   },
+   "ifApproved": "In Thailand, 4-methylbenzylidene camphor up to 4% and homosalate up to 10% WARN instead of FAIL; above those limits they FAIL.",
+   "example": {
+    "product": "Sunscreen lotion with 3% 4-methylbenzylidene camphor",
+    "result": "WARN"
+   },
+   "cardIds": [
+    "th-sunscreen-2562-16",
+    "th-sunscreen-2562-2"
+   ],
+   "createdAt": "2026-12-19T04:30:00.000Z"
+  }
+ ]
+}

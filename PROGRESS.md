@@ -11,6 +11,8 @@
 - [x] Turkey (TR_TITCK, PLANNED): Annexes II-VI, 2,288 cards from the 2023 Regulation as amended 2024-03-05; 19 golden cases; 4 questions on the decisions page
 - [x] Korea, Taiwan and India Part 2b rebuilt after ASEAN/China: no verdict changes. India Part 2b now reads names from a fixed market list (Turkey's names had changed 19 targets)
 - [x] ESLint (eslint-config-next) and ruff added to `check.sh`
+- [x] Fix (all markets): group entries ("Mercury and its compounds", "Salicylic acid and its salts") now also match the substance named first (`groupBaseName` in ingest.ts; 379 names). Plain "Mercury" was a silent PASS in ASEAN, EU and Turkey. Test: `src/lib/evals/group-names.test.ts`
+- [x] Philippines (PH_FDA): official FDA Circular 2026-0001 applies the ASEAN Directive as written; no national overlay cards
 - [ ] Open: 2 India golden failures (TiO2 Part 1 vs Part 4; Rules-2020 vs BIS for hexachlorophene, mercury-eye, lead acetate): questions for the user
 
 ## Completed
