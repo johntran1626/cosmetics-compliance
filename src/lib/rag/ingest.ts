@@ -31,6 +31,11 @@ import taiwanPreservatives from "../../../data/rules/taiwan/preservatives.json";
 import taiwanSunscreens from "../../../data/rules/taiwan/sunscreens.json";
 import taiwanColorants from "../../../data/rules/taiwan/colorants.json";
 import taiwanClaims from "../../../data/rules/taiwan/claims.json";
+import euAnnexII from "../../../data/rules/eu/annex-ii.json";
+import euAnnexIII from "../../../data/rules/eu/annex-iii.json";
+import euAnnexIV from "../../../data/rules/eu/annex-iv.json";
+import euAnnexV from "../../../data/rules/eu/annex-v.json";
+import euAnnexVI from "../../../data/rules/eu/annex-vi.json";
 import indiaRules from "../../../data/rules/india/rules-2020.json";
 import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
 
@@ -171,26 +176,9 @@ export function ingestRuleCards(rawCards: unknown[]): RegulatoryRuleCard[] {
   });
 }
 
-/** Curated 5-card "One Thin Slice" covering FAIL, WARN, and PASS across US_FDA and EU_1223. */
+/** Curated seed cards (originally the 5-card "One Thin Slice"; the EU ones now come from the full annexes). */
 const RAW_SEED_CARDS: RawRuleCard[] = [
-  {
-    id: "eu-hydroquinone-ban",
-    markets: ["EU_1223"],
-    kind: "INGREDIENT",
-    target: "Hydroquinone",
-    ruleStatus: "BANNED",
-    citation: "EU 1223/2009 Annex II/1339",
-    text: "Hydroquinone is prohibited in leave-on cosmetic skin-lightening products in the EU.",
-  },
-  {
-    id: "eu-salicylic-acid-limit",
-    markets: ["EU_1223"],
-    kind: "INGREDIENT",
-    target: "Salicylic Acid",
-    ruleStatus: "RESTRICTED",
-    citation: "EU 1223/2009 Annex III/98",
-    text: "Salicylic Acid is restricted to max 2.0% in rinse-off and 0.5% in leave-on cosmetics; not for children under 3.",
-  },
+  // EU seed cards (hydroquinone II/1339, salicylic acid III/98) replaced 2026-12-18 by data/rules/eu (full annexes).
   {
     id: "fda-titanium-dioxide-limit",
     markets: ["US_FDA"],
@@ -254,6 +242,11 @@ const PARSED_RULE_FILES: unknown[][] = [
   taiwanSunscreens,
   taiwanColorants,
   taiwanClaims,
+  euAnnexII,
+  euAnnexIII,
+  euAnnexIV,
+  euAnnexV,
+  euAnnexVI,
   indiaRules,
 ];
 

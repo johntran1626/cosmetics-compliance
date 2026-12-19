@@ -416,11 +416,14 @@ describe("Verdict scope", () => {
 });
 
 describe("LLM output safety", () => {
+  // A leave-on skin cream: hydroquinone is allowed only in artificial nail systems (EU Annex III/14).
   const request = {
     productName: "Brightening Night Cream",
     market: "EU_1223",
+    productCategory: "SKIN_CARE",
+    productType: "LEAVE_ON",
     ingredients: ["Hydroquinone"],
-  };
+  } as const;
 
   it("rejects an LLM verdict citing a source that wasn't retrieved", async () => {
     await expect(

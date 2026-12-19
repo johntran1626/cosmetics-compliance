@@ -132,6 +132,17 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "CPNP notification and EU Responsible Person",
       "Cosmetic Product Safety Report and Product Information File",
       "Labeling requirements (Article 19)",
+      "Petroleum, coal, tar and natural-gas derived ingredients: benzene and benzo[a]pyrene contaminant limits, Annex II 1539–1542 (check supplier certificates)",
+      "Nanomaterial characteristics required for (nano) UV filters and colorants (Annex IV/VI conditions are shown, not checked)",
+    ],
+    positiveLists: [
+      {
+        // Article 14(1)(c): colorants not listed in Annex IV are prohibited, except in hair colouring products.
+        namePattern: /^ci ?\d{5}$/i,
+        description: "Annex IV, the list of colorants allowed in cosmetic products",
+        citation: "EU 1223/2009 Annex IV (not listed)",
+        exemptCategories: ["HAIR_DYE_OXIDATIVE", "HAIR_DYE_NON_OXIDATIVE"],
+      },
     ],
   },
   ASEAN_ACD: {
