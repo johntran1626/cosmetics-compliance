@@ -2378,6 +2378,60 @@ export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
   },
 ];
 
+const IN_RULES = "India Cosmetics Rules 2020";
+
+export const INDIA_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "in-hexachlorophene",
+    description: "Hexachlorophene is barred except in soaps up to 1% (rule 39(4)): WARN with the proviso",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Hexachlorophene", concentrationPct: 0.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${IN_RULES} Rule 39(4)`,
+  },
+  {
+    id: "in-mercury-eye-over",
+    description: "Mercury 0.01% in an eye product is over 70 ppm (rule 39(5))",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "EYE_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Mercury", concentrationPct: 0.01 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${IN_RULES} Rule 39(5)`,
+  },
+  {
+    id: "in-mercury-eye-within",
+    description: "Mercury 0.005% in an eye product is within 70 ppm (rule 39(5))",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "EYE_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Mercury", concentrationPct: 0.005 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${IN_RULES} Rule 39(5)`,
+  },
+  {
+    id: "in-mercury-skin-over",
+    description: "Mercury 0.001% in a skin cream is over the 1 ppm impurity limit (rule 39(5))",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Mercury", concentrationPct: 0.001 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${IN_RULES} Rule 39(5)`,
+  },
+  {
+    id: "in-lead-acetate-dye",
+    description: "Lead acetate as a hair colourant: lead compounds barred for colouring (rule 39(6))",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "HAIR_DYE_NON_OXIDATIVE", productType: "RINSE_OFF", ingredients: [{ name: "Lead Acetate", concentrationPct: 0.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${IN_RULES} Rule 39(6)`,
+  },
+  {
+    id: "in-ppd-hair-dye",
+    description: "p-Phenylenediamine hair dye needs the rule 37 caution legend",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "HAIR_DYE_OXIDATIVE", productType: "RINSE_OFF", ingredients: [{ name: "p-Phenylenediamine", concentrationPct: 1 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${IN_RULES} Rule 37`,
+  },
+  {
+    id: "in-fluoride-toothpaste",
+    description: "Sodium fluoride toothpaste: fluoride at most 1000 ppm, stated on the pack (rule 38)",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "ORAL_HYGIENE", productType: "RINSE_OFF", ingredients: [{ name: "Sodium Fluoride", concentrationPct: 0.2 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${IN_RULES} Rule 38`,
+  },
+];
+
 /** Run all golden eval cases and report overall accuracy. */
 export async function runEvals(
   cases: GoldenEvalCase[] = GOLDEN_CASES,

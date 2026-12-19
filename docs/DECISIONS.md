@@ -1,0 +1,153 @@
+# Decision log
+
+Every judgment call made while turning official regulations into checker rules, in plain English, by country.
+Use it to see why the checker gives a verdict, and to revisit a call later.
+
+How to read it:
+- **Rule card**: one rule the checker applies, built from one entry of an official list.
+- **FAIL / WARN / PASS**: FAIL = not allowed as listed; WARN = allowed only if a condition is met, or needs a human check; PASS = nothing found.
+- **Approved** dates are when you signed the decision off. The detailed lists behind each decision are in the `*-review.md` file named in brackets.
+- A decision is changed by editing the build script named in the review file, re-running it and the tests, and adding a dated line here.
+
+---
+
+## All markets (how the checker works everywhere)
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Statuses come from the official text; only *how a label word is matched* is our interpretation | We never invent whether something is banned. We only decide which ingredient names or claim wordings point to an official rule, and we list those choices for review. | 2026-12-18 |
+| Every rule card quotes its source, and a test checks the quote is really in the saved document | If a quote can't be found in the official PDF/page we saved, the tests fail. This stops rules drifting from their source. | 2026-12-18 |
+| Ingredients match only on an exact name, an official alias, or a narrow name pattern | "Salicylic Acid" never matches a rule for a different acid. Safer, but a misspelt ingredient is not caught. | 2026-12-18 |
+| Extra English names come from other official lists with the same CAS number ("CAS bridge") | A Taiwanese or Korean entry with no English name borrows the name from the ASEAN or China list for the same chemical. A single salt never borrows a whole group's names. | 2026-12-18 |
+| "Banned unless…" entries give WARN, not FAIL | When the law bans something except in a stated case (for example "except as an impurity below 0.1%"), the checker can't know which case applies, so it warns and shows the official wording. | 2026-12-18 |
+| A rule published but not yet in force gives WARN with its start date | You get early notice; from that date the rule applies normally. The rule it replaces stops applying that same day. | 2026-12-18 |
+| When several rules match, the strictest wins | One FAIL anywhere makes the product FAIL. | 2026-12-18 |
+| "Mucous membranes" means lip, eye and oral products | Used for Japan, Korea, Taiwan and the ASEAN colorant columns. | 2026-12-18 |
+| Softened claim wording ("helps", "may") lowers a banned claim to WARN only where the regulator says so (ASEAN); never for China, Japan, Korea, Taiwan | "Helps reduce wrinkles" is still treated as a wrinkle claim in those markets. | 2026-12-18 |
+| A market is only selectable once it is ACTIVE | PLANNED markets are refused by the app, so nobody gets a false PASS from a half-built market. | 2026-12-18 |
+| Each verdict lists what was *not* checked (registration, labeling language, evidence files, etc.) | A PASS means "no listed ingredient or claim problem found", not "cleared for sale". | 2026-12-18 |
+| Commits carry no AI co-author line; CLAUDE.md, GEMINI.md, .agents/ and .claude/ are never committed | Repository hygiene. | 2026-12-18 |
+
+---
+
+## ASEAN (10 countries) — ACTIVE
+
+Source: ASEAN Cosmetic Directive annexes v2026-1 (22 June 2026) and the ASEAN claims guideline.
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Annex II (banned): conditional bans WARN; "X and Y" entries split into separate names | 527 entries have exceptions, so they warn. Combined entries become one rule per substance so each name matches. [annex-ii-review.md] | 2026-12-18 |
+| Group entries (petroleum, coal-tar and natural-gas derivatives judged by benzene or benzo[a]pyrene content) are not matched by name | They are listed under "not covered" on every ASEAN verdict instead. | 2026-12-18 |
+| Annex IV colorants are a positive list: an unlisted "CI nnnnn" FAILs | Column 2 = not in eye products; column 3 = not in lip, eye or oral products; column 4 = rinse-off only. [annex-iv-vi-vii-review.md] | 2026-12-18 |
+| Preservative caps (Annex VI) apply whatever the stated purpose, except entries the annex marks as purpose-dependent | A label rarely says why an ingredient is there, so the cap applies unless ASEAN itself says otherwise. | 2026-12-18 |
+| Zinc oxide and titanium dioxide UV-filter caps apply only in sunscreens | Both are also colorants, so a cap in a foundation would be wrong. | 2026-12-18 |
+| Claims: softened wording WARNs; claims apply to every product type; listed synonyms added (e.g. "regrows hair", "melts fat") | Deliberately *not* flagged: "anti-aging", "prevents cavities", "reduces puffiness", "stops sweat for 48 hours", "fat-free". | 2026-12-18 |
+| Indonesia: ASEAN bans kept over older BPOM allowances; ASEAN's 7.34% homosalate cap kept | Where Indonesia's own older list is looser, the stricter ASEAN rule wins. Camphor/menthol WARN; microbeads matched by name only; halal stays "not covered". | 2026-12-18 |
+| Laos: formaldehyde only in nail hardeners up to 2.2% | National exception recorded in `member-exceptions.json`. | 2026-12-18 |
+| Malaysia: exempt from the phenacetin ban | National exception recorded in `member-exceptions.json`. | 2026-12-18 |
+| Open item: compare Indonesian hair-dye "after mixing" limits line by line | Not done yet. | — |
+
+---
+
+## China — ACTIVE
+
+Sources: Safety and Technical Standards for Cosmetics (STSC 2015, as amended), IECIC 2021 (existing ingredient inventory), NMPA classification catalogue and labeling measures.
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| China is a positive-list market: an ingredient not in IECIC 2021 is flagged | Unlike most markets, "not listed" is itself a problem in China. | 2026-12-18 |
+| Conditional bans WARN (including petrolatum, butane, isobutane) | They are banned only when impure; the checker can't see purity. [stsc-table-1-review.md] | 2026-12-18 |
+| A plant ban covers the whole plant unless a part is named | "Plant X" bans its leaf, root and seed extracts too. | 2026-12-18 |
+| Group bans match only the examples the list names | We don't guess other members of a chemical group. | 2026-12-18 |
+| Preservatives listed twice use the highest cap across uses | Avoids failing a product for a purpose it may not have. | 2026-12-18 |
+| AHA entry gets no glycolic/lactic/mandelic aliases | Decided not to add them. | 2026-12-18 |
+| Claims: whitening/brightening, sunscreen, hair dye, perm, anti-hair-loss and pregnancy claims WARN (special-cosmetic registration) | These are allowed only as registered "special cosmetics". [claims-review.md] | 2026-12-18 |
+| Claims that FAIL: acne scars, absolute words ("best", "No.1", "100%…"), anti-allergy/anti-itch, "cosmeceutical/药妆", dermatologist-recommended/approved/developed, "no irritation" | "Dermatologist tested" passes; "100% natural" is not flagged; pigment marks WARN. No softening in China. | 2026-12-18 |
+
+---
+
+## Japan — PLANNED (loaded and approved; not yet switched on)
+
+Sources: Standards for Cosmetics (MHLW), Tar Color Ordinance, efficacy range notice 2011 (56 efficacies), Proper Advertising Standards 2017 and notes.
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| "○" (no upper limit) stored as 100%; a blank cell means not allowed for that product type | Read the table literally. [japan/review.md] | 2026-12-18 |
+| Tar colors not in the Ordinance FAIL; US-style names (Red 6, Yellow 5) are read with Japanese numbering | "Red 299" fails as unlisted. | 2026-12-18 |
+| Zirconium in aerosols WARNs | The checker has no aerosol product type. | 2026-12-18 |
+| Curated English/INCI names added where the Japanese list gives none (61 of 156 confirmed in ASEAN lists) | Lets English labels match Japanese entries. | 2026-12-18 |
+| The 56 permitted efficacies, makeup effects ("makes fine lines less visible") and feel wording PASS | A test checks all 56 match no rule. [claims-review.md] | 2026-12-18 |
+| Quasi-drug efficacies (spots/whitening, acne, dandruff prevention, hair growth, deodorant, etc.) WARN | The product needs quasi-drug approval. Acne claims about washing and spots "from sunburn" are cosmetic efficacies and pass. | 2026-12-18 |
+| Wrinkle improvement beyond "fine lines from dryness" FAILs; disease, cure, anti-inflammatory, cell regeneration, fat-burning FAIL | My reading of "no effect beyond the cosmetic range"; the sources don't list these words. | 2026-12-18 |
+| Guarantees, superlatives, endorsements and patents FAIL; sales "No.1" is not flagged | As printed in the Advertising Standards notes. | 2026-12-18 |
+
+---
+
+## Korea — PLANNED (loaded and approved; not yet switched on)
+
+Sources: MFDS cosmetic safety standards Notice 2026-19 (Annex 1 banned, Annex 2 restricted), colorant Notice 2023-61, Enforcement Rule Art.2 (functional cosmetics), MFDS advertising guideline 2026.
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Banned-above-a-threshold entries WARN (asbestos in talc, oxidised limonene, secondary amines, microplastics in rinse-off) | So plain Talc and Limonene warn rather than fail. [korea/review.md] | 2026-12-18 |
+| Preservative limits apply whatever the function | Sodium Lauroyl Sarcosinate fails in leave-on; Triethanolamine capped at 2.5% in leave-on. | 2026-12-18 |
+| Annex 1 entries allowed only as hair dyes FAIL outside hair dyes | 62 entries. | 2026-12-18 |
+| Zinc oxide / titanium dioxide UV caps WARN only | Both are also colorants. | 2026-12-18 |
+| Colorants are a positive list; only names printed in Annex 1 are used (no translations) | An unlisted Korean colorant name or CI number FAILs. English tar numbers ("Red 202") pass unchecked. [colorants-review.md] | 2026-12-18 |
+| Lakes: the listed metal lakes are allowed; starred entries exclude barium, strontium and zirconium lakes | As Art.4 and the Annex 1 note say. | 2026-12-18 |
+| Functional claims (whitening, wrinkle, UV, hair dye, hair loss, acne-prone skin, etc.) WARN | The product needs MFDS functional-cosmetic review or report. [claims-review.md] | 2026-12-18 |
+| Prohibited expressions FAIL (atopy, anti-inflammatory, detox, hair growth, "medicine/drug", hospital-only, doctor-developed, etc.) | 3 kept as conditions: antibacterial (body cleansers with data), collagen increase (wrinkle functional only), MFDS-approval wording. | 2026-12-18 |
+
+---
+
+## Taiwan — ACTIVE (switched on 2026-12-18)
+
+Sources: TFDA prohibited list, restricted list (2024, and the 2025 amendment in force 2027-10-01), preservative list, sunscreen list, colorant list, and the claims criteria (law.moj.gov.tw L0030099) with its four annexes. All saved in `data/sources/taiwan/`.
+
+### Ingredients
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Bans with a residue cap FAIL; bans with a carve-out, and hair-dye-only bans, WARN | E.g. a substance banned "except as an impurity" warns. [taiwan/review.md] | 2026-12-18 |
+| Name patterns for elements, whole plants and part-limited plants | "Lead…" compounds match but "Lead-free" doesn't; a ban on a plant's root doesn't catch its leaf. | 2026-12-18 |
+| Prohibited #646 (material from BSE countries) is not a rule card | It's a sourcing rule, not an ingredient you can see on a label. | 2026-12-18 |
+| 2025 restricted-list changes start 2027-10-01 | Until then they WARN with the date; the 2024 rules they replace end that day. [restricted-review.md] | 2026-12-18 |
+| Product-type words mapped to our categories (e.g. 髮類 "hair products" = hair care, dyes and perms; 臉部 "face" = skin care and makeup) | Needed to apply "only in…" and "not in…" limits. | 2026-12-18 |
+| A limit "counted as" another substance (以 X 計) is not % checked | The label % is of the compound, the limit is of something else, so we warn with the text instead. | 2026-12-18 |
+| Boric acid stays FAIL | The prohibited list (#6) overrides the restricted list (#62). | 2026-12-18 |
+| Preservative caps apply whatever the purpose; dual-use entries are text only; acid caps are checked on the free acid, salts warn | [preservatives-review.md] | 2026-12-18 |
+| "Not in oral/lip/eye/mucosa products" conditions bar those categories | Unless another group of the same entry allows oral products. | 2026-12-18 |
+| Sunscreen caps: the headline cap is checked; lower caps for other uses stay in the text | Benzophenone-3 6% (0.5% when only protecting the product); zinc oxide 25% (10% as astringent). [sunscreens-review.md] | 2026-12-18 |
+| Zinc oxide and titanium dioxide sunscreen entries WARN without a % check | Also colorants. | 2026-12-18 |
+| Sunscreen salts of "counted as acid" filters warn; Benzophenone-5 is the sodium salt; Tris-biphenyl triazine's no-spray rule is text | UV filters not on the list are allowed if the EU, US or Japan allow them (not checked). | 2026-12-18 |
+| Colorant use categories mapped as for ASEAN; "not in hair dyes" bars both hair-dye categories | [colorants-review.md] | 2026-12-18 |
+| The 19 colorants of the colorant list's note 2 are BANNED | The list doesn't say "banned", but it closes the only route (EU/US/Japan approval) by which an unlisted colorant may be used. | 2026-12-18 |
+| CI salts ("CI 15850:1") match their colorant entry | Note 1 allows lakes and salts. Lakes named in words ("Red 7 Lake") don't match. | 2026-12-18 |
+| ppm caps, lip-only caps and nano-grade conditions on colorants are text | Carbon black's 10% applies to the nano grade only. | 2026-12-18 |
+| 16 hair-dye restricted entries that are also permitted colorants cap hair dyes only and WARN elsewhere | Fixes a real conflict: Acid Red 33 in a lipstick was failing although the colorant list allows it everywhere. | 2026-12-18 |
+
+### Claims
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Annex 1 (34 items: slimming, breast enlargement, anti-allergy, collagen synthesis, hair-loss prevention…) FAIL | False or exaggerated by law. English versions ("Slimming", "Hypoallergenic") are my reading. [claims-review.md] | 2026-12-18 |
+| Annex 4 (20 items: erasing wrinkles, scar removal, anti-inflammatory, hair growth, "medicated"…) FAIL | Medical efficacy by law. | 2026-12-18 |
+| Disease wording (treat, cure, heal, eczema, psoriasis, dermatitis, rosacea) and drug/medical-device wording FAIL | The law bans disease claims but lists no diseases; the words are my reading. | 2026-12-18 |
+| Annex 2 wording PASSes; items needing test data (anti-dandruff, anti-acne, antibacterial, dark circles) WARN | A test checks all 170 allowed items match no FAIL rule. | 2026-12-18 |
+| Oral-care claims (cavities, sensitivity, plaque/gums) WARN in toothpaste and mouthwash, FAIL elsewhere | They need the "with correct brushing habits" note and evidence. They are kept out of the disease and pain bans. | 2026-12-18 |
+| Hair removal (除毛、脫毛) FAILs as printed, even for depilatories; "medicated" (藥用) FAILs now that its transition ended in 2024 | Literal reading of Annex 4. | 2026-12-18 |
+| Not checked: images and product names read together, untrue claims beyond the listed words, whether evidence exists | Listed under "not covered". | 2026-12-18 |
+
+---
+
+## India — PLANNED (in progress)
+
+Sources: Cosmetics Rules 2020 (G.S.R. 763(E)) and the 2025 amendment (G.S.R. 513(E)), saved in `data/sources/india/`. The main ingredient lists are in the BIS standard IS 4707, which the Rules adopt "as amended from time to time".
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Use the current BIS IS 4707 (2025 edition, Parts 1–4, plus Amendment No. 1), not the free 2017 copy | The 2017 edition is out of date and could ban or allow the wrong things. BIS standards are copyrighted, so the PDFs stay in `data/sources/india/bis/` (git-ignored) and only the derived rule cards are committed. | 2026-12-18 |
+| Hexachlorophene WARNs (soaps may contain up to 1% with a warning) | The checker can't tell a soap from other products, so it shows the exception. | 2026-12-18 |
+| Mercury: FAIL over 0.007% in eye products (as a preservative) or over 0.0001% elsewhere | Straight from rule 39(5). Mercury compounds count as the metal, so their % isn't checked. | 2026-12-18 |
+| Lead and arsenic compounds WARN ("not for colouring") | The ban covers colouring use only; matched on names starting "Lead"/"Arsenic" ("Lead-free" doesn't match). | 2026-12-18 |
+| PPD hair dyes WARN with the required caution legend; toothpaste fluoride WARNs (max 1000 ppm, stated on the pack) | Fluoride matched on names ending "fluoride" or "monofluorophosphate" (my reading; the rule names no compounds). | 2026-12-18 |

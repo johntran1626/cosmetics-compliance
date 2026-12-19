@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASES, KOREA_GOLDEN_CASES, TAIWAN_GOLDEN_CASES, runEvals } from "@/lib/evals/run";
+import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASES, KOREA_GOLDEN_CASES, TAIWAN_GOLDEN_CASES, INDIA_GOLDEN_CASES, runEvals } from "@/lib/evals/run";
 import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
 import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
 import { evaluateCompliance } from "@/lib/ai/evaluate";
@@ -327,6 +327,34 @@ describe("Taiwan golden cases (Phase 4)", () => {
   });
 });
 
+describe("India golden cases (Phase 4)", () => {
+  it("passes every non-pending India case with the exact citation", async () => {
+    const summary = await runEvals(INDIA_GOLDEN_CASES.filter((c) => !c.pending));
+    expect(summary.results.filter((r) => !r.passed)).toEqual([]);
+  });
+
+  it("'Lead-free' and common ingredients raise nothing from the India rules", async () => {
+    for (const name of ["Lead-free", "Glycerin", "Zinc Oxide", "Sodium Monofluorophosphate"]) {
+      const v = await evaluateCompliance(
+        { productName: "Lookalike", market: "IN_CDSCO", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name, concentrationPct: 1 }] } as never,
+        { allowPlannedMarkets: true },
+      );
+      const hits = v.findings.filter((f) => f.severity !== "INFO" && !f.citation.endsWith("Rule 38"));
+      expect(hits).toEqual([]);
+    }
+  });
+
+  it("every India card quotes the saved Cosmetics Rules 2020", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
+    const source = flat(readFileSync("data/sources/india/cosmetics-rules-2020.txt", "utf8"));
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const cards = loadAllRuleCards().filter((c) => c.markets.includes("IN_CDSCO"));
+    expect(cards).toHaveLength(6);
+    expect(cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`))).toEqual([]);
+  });
+});
+
 describe("Taiwan: provenance and lookalikes", () => {
   const pdfText = async (files: string[]) => {
     const { execFileSync } = await import("node:child_process");
@@ -491,7 +519,7 @@ describe("Taiwan claims: provenance and Annex 2 wording", () => {
 
 describe("Launch gate", () => {
   it("no ACTIVE market has pending golden cases", () => {
-    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES, ...KOREA_GOLDEN_CASES, ...TAIWAN_GOLDEN_CASES].filter(
+    const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES, ...KOREA_GOLDEN_CASES, ...TAIWAN_GOLDEN_CASES, ...INDIA_GOLDEN_CASES].filter(
       (c) => c.pending && marketLineage(c.input.market as MarketId).some((m) => MARKETS[m].status === "ACTIVE")
     );
     expect(blocked.map((c) => c.id)).toEqual([]);

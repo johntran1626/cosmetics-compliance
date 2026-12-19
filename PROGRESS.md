@@ -22,6 +22,8 @@
 
 ## Plan: Asia + Southeast Asia expansion
 
+Decision log: every approved interpretive decision, by country, in plain English: `docs/DECISIONS.md`.
+
 ### 🔒 Decisions needed up front (one batch)
 - [ ] Market priority: default ASEAN → China → Japan/Korea → Taiwan/India
 - [ ] Budget for live-LLM eval runs and paid scraping (default: free tiers only)
@@ -117,7 +119,11 @@
   - Colorant list (化粧品色素成分使用限制表, 2021-07-01): 171 cards, entries 1–152 plus the 19 note-2 colorants (BANNED) (`data/rules/taiwan/colorants.json`, `scripts/ingest_taiwan_colorants.py`); use categories as ASEAN Annex IV; hair-dye bar; CI salts (":n") match; 9 golden cases + provenance test. Hair-dye entries of the restricted list that are also permitted colorants (16) now cap hair dyes only and WARN elsewhere (restricted ingest reads colorants.json; build colorants first). Review list `colorants-review.md` (approved)
   - Claims (化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則, law.moj.gov.tw L0030099, in force 2019-07-01): 60 cards (`data/rules/taiwan/claims.json`, `scripts/build_taiwan_claims.py`): Annex 1 (34) and Annex 4 (20) FAIL, Art.5(1) disease and Art.5(2) drug wording FAIL, Annex 2 *1 wording WARN (test data), Annex 3 oral claims WARN in oral products / FAIL elsewhere; 14 golden cases; test that none of the 170 Annex 2 items matches a FAIL card; provenance test. Review list `claims-review.md` (approved)
   - TW_TFDA switched to ACTIVE (approved 2026-12-18): live checks run without the planned-market override; launch test added
-  - Next: India (CDSCO); Japan and Korea → ACTIVE when approved
+- [ ] 4.4 India (CDSCO), in progress
+  - Sources saved (`data/sources/india/`): Cosmetics Rules 2020 (G.S.R. 763(E), 2020-12-15) and Cosmetics (Amendment) Rules 2025 (G.S.R. 513(E), 2025-07-29; no ingredient-rule changes)
+  - Rules-text cards (`data/rules/india/rules-2020.json`, `scripts/build_india_rules.py`): 6 cards: hexachlorophene (rule 39(4), soap proviso WARN), mercury (39(5): 0.007% eye, 0.0001% otherwise), lead and arsenic compounds for colouring (39(6), WARN), PPD hair-dye legend (37), toothpaste fluoride (38); 7 golden cases + provenance test (approved 2026-12-18)
+  - Blocked: IS 4707 Parts 1–4 (2025) + Amendment No. 1 from BIS (user to download into `data/sources/india/bis/`, git-ignored: copyrighted); rule 39(2)-(3) incorporate them
+  - Japan and Korea → ACTIVE when approved
 
 ### Cross-cutting
 - [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)
