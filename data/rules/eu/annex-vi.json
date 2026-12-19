@@ -59,7 +59,8 @@
   "kind": "INGREDIENT",
   "target": "Benzophenone-3",
   "aliases": [
-   "2-Hydroxy-4-methoxy-benzophenone/Oxybenzone"
+   "2-Hydroxy-4-methoxy-benzophenone/Oxybenzone",
+   "Oxybenzone"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/4",
@@ -88,7 +89,8 @@
   "target": "Phenylbenzimidazole Sulfonic Acid",
   "aliases": [
    "2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole",
-   "2-Phenylbenzimidazole-5-sulfonic acid"
+   "2-Phenylbenzimidazole-5-sulfonic acid",
+   "Ensulizole"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/6",
@@ -115,7 +117,8 @@
   "target": "Terephthalylidene Dicamphor Sulfonic Acid",
   "aliases": [
    "3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule",
-   "3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid)"
+   "3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid)",
+   "Ecamsule"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/7",
@@ -141,7 +144,8 @@
   "kind": "INGREDIENT",
   "target": "Butyl Methoxydibenzoylmethane",
   "aliases": [
-   "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone"
+   "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone",
+   "Avobenzone"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/8",
@@ -247,7 +251,8 @@
   "kind": "INGREDIENT",
   "target": "Ethylhexyl Methoxycinnamate",
   "aliases": [
-   "2-Ethylhexyl 4-methoxycinnamate/Octinoxate"
+   "2-Ethylhexyl 4-methoxycinnamate/Octinoxate",
+   "Octinoxate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/12",
@@ -299,7 +304,8 @@
   "kind": "INGREDIENT",
   "target": "Isoamyl p-Methoxycinnamate",
   "aliases": [
-   "Isopentyl-4-methoxycinnamate/Amiloxate"
+   "Isopentyl-4-methoxycinnamate/Amiloxate",
+   "Amiloxate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/14",
@@ -378,7 +384,8 @@
   "target": "Diethylhexyl Butamido Triazone",
   "aliases": [
    "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester/Iscotrizinol (USAN)",
-   "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester/Iscotrizinol"
+   "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester/Iscotrizinol",
+   "Iscotrizinol"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/17",
@@ -404,7 +411,8 @@
   "kind": "INGREDIENT",
   "target": "Ethylhexyl Salicylate",
   "aliases": [
-   "2-Ethylhexyl salicylate/Octisalate"
+   "2-Ethylhexyl salicylate/Octisalate",
+   "Octisalate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/20",
@@ -432,7 +440,8 @@
   "aliases": [
    "2-Ethylhexyl 4-(dimethylamino)benzoate/Padimate O (USAN:BAN)",
    "2-Ethylhexyl 4-(dimethylamino)benzoate/Padimate O",
-   "USAN:BAN"
+   "USAN:BAN",
+   "Padimate O"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/21",
@@ -460,7 +469,8 @@
   "aliases": [
    "Benzophenone-5",
    "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt/Sulisobenzone",
-   "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid"
+   "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid",
+   "Sulisobenzone"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/22",
@@ -486,7 +496,8 @@
   "kind": "INGREDIENT",
   "target": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol",
   "aliases": [
-   "2,2′-Methylene- bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)/Bisoctrizole"
+   "2,2′-Methylene- bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)/Bisoctrizole",
+   "Bisoctrizole"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/23",
@@ -512,7 +523,8 @@
   "kind": "INGREDIENT",
   "target": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano)",
   "aliases": [
-   "2,2′-Methylene- bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)/Bisoctrizole"
+   "2,2′-Methylene- bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)/Bisoctrizole",
+   "Bisoctrizole"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/23a",
@@ -539,7 +551,8 @@
   "target": "Disodium Phenyl Dibenzimidazole Tetrasulfonate",
   "aliases": [
    "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium (USAN",
-   "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium"
+   "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium",
+   "Bisdisulizole disodium"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/24",
@@ -565,7 +578,8 @@
   "kind": "INGREDIENT",
   "target": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
   "aliases": [
-   "2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol) / Bemotrizinol"
+   "2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol) / Bemotrizinol",
+   "Bemotrizinol"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex VI/25",
@@ -664,6 +678,36 @@
   ]
  },
  {
+  "id": "eu-vi-28-until-2027-01-01",
+  "markets": [
+   "EU_1223"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Diethylamino Hydroxy benzoyl Hexyl Benzoate",
+  "aliases": [
+   "Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-. Hexylester",
+   "Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB)",
+   "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+   "Benzoic acid, 2-[4-(diethylamino)-2- hydroxybenzoyl]-, hexyl ester"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "EU 1223/2009 Annex VI/28",
+  "text": "Diethylamino Hydroxy benzoyl Hexyl Benzoate is a UV filter allowed in the EU (Annex VI) (CAS 302776-68-7). Maximum concentration: 10 %.",
+  "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20260501",
+  "effectiveDate": "2026-05-01",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-. Hexylester",
+   "10 %"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ],
+  "supersededOn": "2027-01-01"
+ },
+ {
   "id": "eu-vi-28",
   "markets": [
    "EU_1223"
@@ -675,14 +719,15 @@
    "Benzoic acid, 2-[4-(diethylamino)-2- hydroxybenzoyl]-, hexyl ester"
   ],
   "ruleStatus": "RESTRICTED",
-  "citation": "EU 1223/2009 Annex VI/28",
-  "text": "Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB) is a UV filter allowed in the EU (Annex VI) (CAS 302776-68-7). Maximum concentration: 10 %. Other limitations: Di-n-hexyl phthalate (DnHexP) as an unavoidable trace impurity in DHHB must not exceed 10 ppm..",
+  "citation": "EU 1223/2009 Annex VI/28 (from 2027-01-01)",
+  "text": "Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB) is a UV filter allowed in the EU (Annex VI) (CAS 302776-68-7). Maximum concentration: 10 %. Other limitations: Di-n-hexyl phthalate (DnHexP) as an unavoidable trace impurity in DHHB must not exceed 10 ppm.. From 1 January 2027 cosmetic products containing ‘Benzoic acid, 2-[4-(diethylamino)-2-hydroxybenzoyl]-, hexyl ester’ and not complying with the conditions shall not be placed on the Union market.",
   "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20260518",
-  "effectiveDate": "2026-05-18",
+  "effectiveDate": "2027-01-01",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
    "Benzoic acid, 2-[4-(diethylamino)-2- hydroxybenzoyl]-, hexyl ester",
-   "10 %"
+   "10 %",
+   "From 1 January 2027 cosmetic products containing ‘Benzoic acid, 2-[4-(diethylamino)-2-hydroxybenzoyl]-, hexyl ester’ and not complying with the conditions shall not be placed on the Union market."
   ],
   "limits": [
    {

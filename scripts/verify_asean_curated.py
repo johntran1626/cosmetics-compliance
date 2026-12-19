@@ -20,6 +20,8 @@ CHECK = {
     "asean-iv-aluminium-zinc-magnesium-and-calcium-stearates": (
         ["Aluminum Stearate", "Zinc Stearate", "Magnesium Stearate"], STEARATES_CAS),
     "asean-ii-a1144": (["Diethyl Toluamide"], {"134-62-3"}),  # DEET
+    "asean-ii-1386": (["Quaternium-15"], {"51229-78-8"}),  # cis-CTAC
+    "asean-iii-12": (["Hydrogen peroxide", "Zinc peroxide"], set()),  # printed in III/12; "Carbamide peroxide" (also printed) is not a CosIng name
 }
 
 bad = 0

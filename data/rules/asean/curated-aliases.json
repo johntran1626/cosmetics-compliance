@@ -124,5 +124,15 @@
     "Diethyltoluamide",
     "N,N-diethyl-m-toluamide"
   ],
-  "_about_asean-ii-a1144": "CosIng INCI DIETHYL TOLUAMIDE, CAS 134-62-3 (same as the ASEAN entry), chemical name N,N-Diethyl-m-toluamide; checked 2026-12-18 by scripts/verify_asean_curated.py. The other two are the names the annex prints either side of '/'."
+  "_about_asean-ii-a1144": "CosIng INCI DIETHYL TOLUAMIDE, CAS 134-62-3 (same as the ASEAN entry), chemical name N,N-Diethyl-m-toluamide; checked 2026-12-18 by scripts/verify_asean_curated.py. The other two are the names the annex prints either side of '/'.",
+  "_about_asean-iii-12": "Annex III/12 prints 'Hydrogen peroxide, and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, ...' and the card had no label names, so a plain 'Hydrogen Peroxide' matched nothing. The three substances it names, split by hand (2026-12-18). Hydrogen peroxide (7722-84-1) and Zinc peroxide (1314-22-3) are exact EU CosIng INCI names, checked by scripts/verify_asean_curated.py; 'Carbamide peroxide' is not in CosIng under that name and is kept because the entry prints it.",
+  "asean-iii-12": [
+    "Hydrogen peroxide",
+    "Carbamide peroxide",
+    "Zinc peroxide"
+  ],
+  "_about_asean-ii-1386": "Annex II/1386 prints '... (cis-CTAC), quaternium-15'; the card had no label names. EU CosIng INCI QUATERNIUM-15 lists CAS 51229-78-8 (the cis-CTAC CAS); checked 2026-12-18 by scripts/verify_asean_curated.py.",
+  "asean-ii-1386": [
+    "Quaternium-15"
+  ]
 }

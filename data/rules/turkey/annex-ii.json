@@ -2953,7 +2953,9 @@
    "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine) and its salts",
    "1,1-Bis(dimethylaminomethyl)propyl benzoate",
    "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine)",
-   "amydricaine, alypine"
+   "amydricaine, alypine",
+   "amydricaine",
+   "alypine"
   ],
   "ruleStatus": "BANNED",
   "citation": "Turkey Cosmetics Regulation Annex II/143",
@@ -28663,7 +28665,9 @@
   "kind": "INGREDIENT",
   "target": "Fitonadion [INCI] / fitomenadion [INN]",
   "aliases": [
-   "Phytonadione [INCI] / phytomenadione [INN]"
+   "Phytonadione [INCI] / phytomenadione [INN]",
+   "Phytonadione",
+   "phytomenadione"
   ],
   "ruleStatus": "BANNED",
   "citation": "Turkey Cosmetics Regulation Annex II/1371",
@@ -34733,7 +34737,9 @@
   "aliases": [
    "4-[(tetrahydro-2H-pyran-2-yl)oxy]phenol (Deoxyarbutin, Tetrahydropyranyloxy Phenol)",
    "4-[(tetrahydro-2H-pyran-2-yl)oxy]phenol",
-   "Deoxyarbutin, Tetrahydropyranyloxy Phenol"
+   "Deoxyarbutin, Tetrahydropyranyloxy Phenol",
+   "Deoxyarbutin",
+   "Tetrahydropyranyloxy Phenol"
   ],
   "ruleStatus": "BANNED",
   "citation": "Turkey Cosmetics Regulation Annex II/1657",

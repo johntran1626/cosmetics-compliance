@@ -2764,7 +2764,9 @@
   "aliases": [
    "1,1-Bis(dimethylaminomethyl)propyl benzoate",
    "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine)",
-   "amydricaine, alypine"
+   "amydricaine, alypine",
+   "amydricaine",
+   "alypine"
   ],
   "ruleStatus": "BANNED",
   "citation": "EU 1223/2009 Annex II/143",
@@ -26912,7 +26914,10 @@
   ],
   "kind": "INGREDIENT",
   "target": "Phytonadione [INCI] / phytomenadione [INN]",
-  "aliases": [],
+  "aliases": [
+   "Phytonadione",
+   "phytomenadione"
+  ],
   "ruleStatus": "BANNED",
   "citation": "EU 1223/2009 Annex II/1371",
   "text": "Phytonadione [INCI] / phytomenadione [INN] must not form part of the composition of cosmetic products in the EU (CAS 84-80-0 / 81818-54-4).",
@@ -32507,7 +32512,9 @@
   "target": "4-[(tetrahydro-2H-pyran-2-yl)oxy]phenol (Deoxyarbutin, Tetrahydropyranyloxy Phenol)",
   "aliases": [
    "4-[(tetrahydro-2H-pyran-2-yl)oxy]phenol",
-   "Deoxyarbutin, Tetrahydropyranyloxy Phenol"
+   "Deoxyarbutin, Tetrahydropyranyloxy Phenol",
+   "Deoxyarbutin",
+   "Tetrahydropyranyloxy Phenol"
   ],
   "ruleStatus": "BANNED",
   "citation": "EU 1223/2009 Annex II/1657",
@@ -34686,12 +34693,13 @@
   "aliases": [],
   "ruleStatus": "BANNED",
   "citation": "EU 1223/2009 Annex II/1767",
-  "text": "Triphenyl Phosphate must not form part of the composition of cosmetic products in the EU (CAS 115-86-6).",
+  "text": "Triphenyl Phosphate must not form part of the composition of cosmetic products in the EU (CAS 115-86-6). From 1 January 2027 cosmetic products containing Triphenyl Phosphate and not complying with the restrictions shall not be placed on the Union market.",
   "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R1223-20260518",
-  "effectiveDate": "2026-05-18",
+  "effectiveDate": "2027-01-01",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Triphenyl Phosphate"
+   "Triphenyl Phosphate",
+   "From 1 January 2027 cosmetic products containing Triphenyl Phosphate and not complying with the restrictions shall not be placed on the Union market."
   ]
  }
 ]

@@ -1,5 +1,32 @@
 {
   "_about": "Curated label names keyed by card id: names only, never status or limits. Every name here must say how it was verified (e.g. EU CosIng record with matching CAS) in _about or a per-card _about_<id> key. Verify with: python3 -I scripts/verify_eu_curated.py (free public CosIng search API).",
   "_about_eu-iv-147": "Capsanthin/capsorubin: EU CosIng ingredient record with exactly this INCI name (CAPSANTHIN/CAPSORUBIN, CAS 465-42-9, EC 207-364-1). Annex IV/147 prints no CAS number; its EC numbers 207-364-1/207-425-2 include the CosIng record's EC. Annex IV prints the name as \"Capsanthin, capsorubin\".",
-  "eu-iv-147": ["Capsanthin/capsorubin"]
+  "eu-iv-147": [
+    "Capsanthin/capsorubin"
+  ],
+  "_about_eu-v-39": "Annex V/39 prints the mixture 'Methylchloroisothiazolinone (and) Methylisothiazolinone' (CAS 26172-55-4, 2682-20-4, 55965-84-9). Methylchloroisothiazolinone is allowed only in that mixture, so a label listing it matches this entry (Methylisothiazolinone alone has its own entry, V/57). EU CosIng INCI METHYLCHLOROISOTHIAZOLINONE, CAS 26172-55-4; checked 2026-12-18 by scripts/verify_eu_curated.py.",
+  "eu-v-39": [
+    "Methylchloroisothiazolinone"
+  ],
+  "_about_eu-ii-1385": "Annex II/1385 prints 'Cis-1-(3-chloroallyl)-3,5,7- triaza-1-azoniaadamantane chloride (cis-CTAC)', CAS 51229-78-8. EU CosIng INCI QUATERNIUM-15 lists CAS 51229-78-8; checked 2026-12-18 by scripts/verify_eu_curated.py.",
+  "eu-ii-1385": [
+    "Quaternium-15"
+  ],
+  "_about_eu-iii-8a": "Annex III/8a prints 'p-Phenylenediamine Sulphate' (British spelling); the INCI name is 'p-Phenylenediamine Sulfate' (EU CosIng, CAS 16245-77-5, printed in the entry). Checked 2026-12-18 by scripts/verify_eu_curated.py.",
+  "eu-iii-8a": [
+    "p-Phenylenediamine Sulfate"
+  ],
+  "_about_eu-iii-8b": "Same as eu-iii-8a (eyelash-dye row of the same entry). Checked 2026-12-18 by scripts/verify_eu_curated.py.",
+  "eu-iii-8b": [
+    "p-Phenylenediamine Sulfate"
+  ],
+  "_about_eu-iii-223": "Annex III/223 prints 'p-Methylaminophenol sulphate'; INCI 'p-Methylaminophenol Sulfate' (EU CosIng record lists CAS 150-75-4, printed in the entry). Checked 2026-12-18 by scripts/verify_eu_curated.py.",
+  "eu-iii-223": [
+    "p-Methylaminophenol Sulfate"
+  ],
+  "_about_eu-iii-280": "Annex III/280 prints the glossary names joined as 'Picramic Acid and Sodium Picramate'; a label lists each alone (EU CosIng, CAS 96-91-3 and 831-52-7, both printed in the entry). Checked 2026-12-18 by scripts/verify_eu_curated.py.",
+  "eu-iii-280": [
+    "Picramic Acid",
+    "Sodium Picramate"
+  ]
 }

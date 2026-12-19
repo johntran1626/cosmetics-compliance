@@ -8,9 +8,11 @@ export const contract: MarketContract = {
     { file: "data/rules/asean/annex-ii.json", markets: ["ASEAN_ACD"], sources: ["data/sources/asean"], citationPrefixes: ["ASEAN Cosmetic Directive Annex II"], gaps: [] },
     { file: "data/rules/asean/annex-iii.json", markets: ["ASEAN_ACD"], sources: ["data/sources/asean"], citationPrefixes: ["ASEAN Cosmetic Directive Annex III"], gaps: [] },
     { file: "data/rules/asean/annex-iv.json", markets: ["ASEAN_ACD"], sources: ["data/sources/asean"], citationPrefixes: ["ASEAN Cosmetic Directive Annex IV"],
-      // One card left: the source prints "Aluminium, zinc, magnesium and calcium stearates" with its
-      // colour cell ("White X") between the first and second line in both pdftotext reading orders.
-      gaps: ["NAMES_IN_SOURCE"],
+      gaps: [],
+      // The source prints "Aluminium, zinc, magnesium and calcium stearates" with its colour and
+      // field-of-application cells ("White X") between the name's first and second line in both
+      // pdftotext reading orders. Dropped for the name check only.
+      dropSpans: /(?<=Aluminium, zinc,)\s+White\s+X(?=\s+magnesium and)/g,
       nameForms: [
         {
           from: /^CI ?(\d{5}(?::\d)?)( \(nano\))?$/,

@@ -5,6 +5,14 @@
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 - **Decisions page live (2026-12-18):** interpretive questions now go to `npm run decisions` (http://localhost:3000/decisions) instead of review lists in chat. First batch waiting: "near the limit: ingredients that also have other rules" (ASEAN 25, China 41, Taiwan 79, Korea 57 rules)
 
+## 2026-12-18: label names, dated EU rules, CI numbers, source report
+- [x] EU INCI names: each name in a glossary cell that lists several ("Sorbic acid, calcium sorbate, ...", Annex V) and the INN after "/" in Annex VI (Avobenzone, Oxybenzone, Octinoxate, ...) now match on their own; II/143, 1371, 1657 bracket names split as for ASEAN. Curated (CosIng CAS match): Methylchloroisothiazolinone (V/39), Quaternium-15 (II/1385), p-Phenylenediamine / p-Methylaminophenol Sulfate, Picramic Acid, Sodium Picramate. Turkey and Saudi pick up the same names (rebuilt, 0 verdict-field changes). Test: `src/lib/evals/label-names.test.ts`
+- [x] ASEAN: Hydrogen peroxide / Zinc peroxide / Carbamide peroxide now match III/12 (the card had no names: silent PASS); Quaternium-15 matches II/1386. Annex IV stearates name gap closed (names-only `dropSpans`); every ASEAN rule file passes the contract. DEET alias was already done
+- [x] EU dated entries: Regulation 2026/909 entries footnoted "From 1 January 2027 ... shall not be placed on the Union market". New entries (II/1767 Triphenyl Phosphate, III/381 aluminium-containing, III/382 acetylated vetiver) start 2027-01-01 (WARN "not yet in force" until then); rewritten entries (III/24 zinc salts, III/70 citral, III/75 benzyl salicylate, VI/28 DHHB) keep the 1 May 2026 wording until then (previous consolidated text saved, `data/sources/eu/reg-1223-2009-consolidated-2026-05-01.xhtml`). Tests pin the date on both sides
+- [x] US color additives: CI numbers ("CI 16035" / "CI16035") for 49 cards, each printed with the card's name in the Taiwan TFDA colorant list or EU/ASEAN Annex IV (`CI_NUMBERS` in `scripts/ingest_us_cfr.py`; a test checks every pairing)
+- [x] `npm run sources:report`: per market and rule file, saved sources, in-force dates, last verified, cards starting/ending soon, superseded cards
+- [ ] Open: see `docs/handoff/review-list.md` ("2026-12-18 smaller items")
+
 ## 2026-12-18: rule contract, agent retrofit, Turkey, lint
 - [x] Shared rule contract written; agents retrofitted ASEAN, China, EU, India, Japan, Korea, Taiwan, US to it. Every rule file passes except one ASEAN Annex IV name (stearates, text from another column printed inside it), listed as a gap
 - [x] Engine fix: an "otherwise" limit no longer overrides a matching rinse-off/leave-on limit (`applicableLimit`)

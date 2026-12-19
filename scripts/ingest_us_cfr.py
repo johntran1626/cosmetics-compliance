@@ -369,6 +369,186 @@ CURATED_HOW = {
     "us-73-2095": "CosIng INCI BETA-CAROTENE (CAS 7235-40-7, '.beta.,.beta.-carotene') and Annex IV entry 'beta Carotene' (CAS 7235-40-7 among others).",
 }
 
+# Colour Index numbers for the color additives (labels outside the US name colours "CI 16035"). The CFR
+# prints no CI numbers, so each is taken from an official list that prints the CI number and the card's
+# name (or one of its names) in the same entry: (CI number, that entry's citation, the name it prints).
+# Only exact name matches; src/lib/evals/us.test.ts checks each against that rule card. Both label forms,
+# "CI 16035" and "CI16035", are written. A CI number shared by two colours (CI 15850: D&C Red No. 6 and
+# No. 7) matches both cards.
+CI_NUMBERS: dict[str, list[tuple[str, str, str]]] = {
+    "us-73-2030": [
+        ("CI 75120", "EU 1223/2009 Annex IV/109", "Annatto"),
+        ("CI 75120", "Taiwan TFDA Colorant List/107", "Annatto"),
+    ],
+    "us-73-2087": [
+        ("CI 75470", "Taiwan TFDA Colorant List/113", "Carmine"),
+    ],
+    "us-73-2095": [
+        ("CI 40800", "EU 1223/2009 Annex IV/55", "beta Carotene"),
+        ("CI 75130", "Taiwan TFDA Colorant List/109", "Beta-Carotene"),
+    ],
+    "us-73-2125": [
+        ("CI 75810", "Taiwan TFDA Colorant List/114", "Chlorophyllin-Copper Complex"),
+        ("CI 75810", "Taiwan TFDA Colorant List/114", "Sodium Copper Chlorophyllin"),
+    ],
+    "us-73-2162": [
+        ("CI 77163", "Taiwan TFDA Colorant List/122", "Bismuth Oxychloride"),
+    ],
+    "us-73-2250": [
+        ("CI 77489", "EU 1223/2009 Annex IV/134", "Iron oxide"),
+        ("CI 77489", "Taiwan TFDA Colorant List/133", "Iron Oxides"),
+        ("CI 77491", "Taiwan TFDA Colorant List/134", "Red Iron Oxide"),
+    ],
+    "us-73-2298": [
+        ("CI 77510", "EU 1223/2009 Annex IV/138", "Ferric Ammonium Ferrocyanide"),
+    ],
+    "us-73-2299": [
+        ("CI 77510", "Taiwan TFDA Colorant List/137", "Ferric Ferrocyanide"),
+    ],
+    "us-73-2329": [
+        ("CI 75170", "Taiwan TFDA Colorant List/111", "Guanine"),
+    ],
+    "us-73-2496": [
+        ("CI 77019", "ASEAN Cosmetic Directive Annex IV/CI 77019", "Mica"),
+        ("CI 77019", "Taiwan TFDA Colorant List/120", "Mica"),
+    ],
+    "us-73-2500": [
+        ("CI 77820", "Taiwan TFDA Colorant List/141", "Silver"),
+    ],
+    "us-73-2575": [
+        ("CI 77891", "EU 1223/2009 Annex IV/143", "Titanium dioxide"),
+        ("CI 77891", "Taiwan TFDA Colorant List/142", "Titanium dioxide"),
+    ],
+    "us-73-2645": [
+        ("CI 77000", "Taiwan TFDA Colorant List/115", "Aluminum Powder"),
+    ],
+    "us-73-2646": [
+        ("CI 77400", "Taiwan TFDA Colorant List/131", "Bronze Powder"),
+    ],
+    "us-73-2647": [
+        ("CI 77400", "Taiwan TFDA Colorant List/131", "Copper Powder"),
+    ],
+    "us-73-2725": [
+        ("CI 77007", "Taiwan TFDA Colorant List/118", "Ultramarine Blue"),
+    ],
+    "us-73-2775": [
+        ("CI 77742", "Taiwan TFDA Colorant List/139", "Manganese Violet"),
+    ],
+    "us-73-2991": [
+        ("CI 77947", "EU 1223/2009 Annex IV/144", "Zinc oxide"),
+        ("CI 77947", "Taiwan TFDA Colorant List/143", "Zinc oxide"),
+    ],
+    "us-74-2101": [
+        ("CI 42090", "Taiwan TFDA Colorant List/63", "FD&C Blue No. 1"),
+    ],
+    "us-74-2104": [
+        ("CI 42090", "Taiwan TFDA Colorant List/63", "D&C Blue No. 4"),
+    ],
+    "us-74-2203": [
+        ("CI 42053", "Taiwan TFDA Colorant List/61", "FD&C Green No. 3"),
+    ],
+    "us-74-2205": [
+        ("CI 61570", "Taiwan TFDA Colorant List/90", "D&C Green No. 5"),
+    ],
+    "us-74-2206": [
+        ("CI 61565", "Taiwan TFDA Colorant List/89", "D&C Green No. 6"),
+    ],
+    "us-74-2208": [
+        ("CI 59040", "Taiwan TFDA Colorant List/85", "D&C Green No. 8"),
+    ],
+    "us-74-2254": [
+        ("CI 15510", "Taiwan TFDA Colorant List/21", "D&C Orange No. 4"),
+    ],
+    "us-74-2255": [
+        ("CI 45370", "Taiwan TFDA Colorant List/73", "D&C Orange No. 5"),
+    ],
+    "us-74-2304": [
+        ("CI 14700", "Taiwan TFDA Colorant List/18", "FD&C Red No. 4"),
+    ],
+    "us-74-2306": [
+        ("CI 15850", "Taiwan TFDA Colorant List/27", "D&C Red No. 6"),
+    ],
+    "us-74-2307": [
+        ("CI 15850", "Taiwan TFDA Colorant List/27", "D&C Red No. 7"),
+    ],
+    "us-74-2317": [
+        ("CI 26100", "Taiwan TFDA Colorant List/51", "D&C Red No. 17"),
+    ],
+    "us-74-2321": [
+        ("CI 45380", "Taiwan TFDA Colorant List/74", "D&C Red No. 21"),
+    ],
+    "us-74-2322": [
+        ("CI 45380", "Taiwan TFDA Colorant List/74", "D&C Red No. 22"),
+    ],
+    "us-74-2327": [
+        ("CI 45410", "Taiwan TFDA Colorant List/77", "D&C Red No. 27"),
+    ],
+    "us-74-2328": [
+        ("CI 45410", "Taiwan TFDA Colorant List/77", "D&C Red No. 28"),
+    ],
+    "us-74-2330": [
+        ("CI 73360", "Taiwan TFDA Colorant List/98", "D&C Red No. 30"),
+    ],
+    "us-74-2331": [
+        ("CI 15800", "Taiwan TFDA Colorant List/26", "D&C Red No. 31"),
+    ],
+    "us-74-2333": [
+        ("CI 17200", "Taiwan TFDA Colorant List/37", "D&C Red No. 33"),
+    ],
+    "us-74-2334": [
+        ("CI 15880", "Taiwan TFDA Colorant List/29", "D&C Red No. 34"),
+    ],
+    "us-74-2336": [
+        ("CI 12085", "Taiwan TFDA Colorant List/9", "D&C Red No. 36"),
+    ],
+    "us-74-2340": [
+        ("CI 16035", "Taiwan TFDA Colorant List/32", "FD&C Red No. 40"),
+    ],
+    "us-74-2602": [
+        ("CI 60725", "Taiwan TFDA Colorant List/87", "D&C Violet No. 2"),
+    ],
+    "us-74-2602a": [
+        ("CI 60730", "Taiwan TFDA Colorant List/88", "Ext. D&C Violet No. 2"),
+    ],
+    "us-74-2705": [
+        ("CI 19140", "Taiwan TFDA Colorant List/44", "FD&C Yellow No. 5"),
+    ],
+    "us-74-2706": [
+        ("CI 15985", "Taiwan TFDA Colorant List/31", "FD&C Yellow No. 6"),
+    ],
+    "us-74-2707": [
+        ("CI 45350", "Taiwan TFDA Colorant List/72", "D&C Yellow No. 7"),
+    ],
+    "us-74-2707a": [
+        ("CI 10316", "Taiwan TFDA Colorant List/3", "Ext. D&C Yellow No. 7"),
+    ],
+    "us-74-2708": [
+        ("CI 45350", "Taiwan TFDA Colorant List/72", "D&C Yellow No. 8"),
+    ],
+    "us-74-2710": [
+        ("CI 47005", "Taiwan TFDA Colorant List/80", "D&C Yellow No. 10"),
+    ],
+    "us-74-2711": [
+        ("CI 47000", "Taiwan TFDA Colorant List/79", "D&C Yellow No. 11"),
+    ],
+}
+
+
+def ci_names(cid: str) -> list[str]:
+    out: list[str] = []
+    for ci, _, _ in CI_NUMBERS.get(cid, []):
+        for form in (ci, ci.replace(" ", "")):
+            if form not in out:
+                out.append(form)
+    return out
+
+
+def ci_how(cid: str) -> str:
+    by_ci: dict[str, list[str]] = {}
+    for ci, cite, name in CI_NUMBERS[cid]:
+        by_ci.setdefault(ci, []).append(f"{cite} ('{name}')")
+    return " ".join(f"{ci}: printed with the card's name in {'; '.join(v)}." for ci, v in by_ci.items())
+
 
 def verify_curated() -> None:
     import subprocess
@@ -412,9 +592,14 @@ def write_curated(card_ids: set[str]) -> None:
                    "whose INCI name is the card's target) whose record names the card's substance; the CFR gives no CAS "
                    "to compare. Per-card details in _about_<id>. Generated by scripts/ingest_us_cfr.py."),
     }
-    for cid, (_, names) in CURATED.items():
-        doc[f"_about_{cid}"] = CURATED_HOW[cid]
-        doc[cid] = names
+    assert set(CI_NUMBERS) <= card_ids
+    doc["_about_ci"] = ("CI numbers (Colour Index) for the color additives: the CFR prints none, so each comes from an "
+                        "official colorant list that prints the CI number and the card's name in the same entry (Taiwan "
+                        "TFDA colorant list, EU or ASEAN Annex IV). Generated from CI_NUMBERS in scripts/ingest_us_cfr.py.")
+    for cid in [*CURATED, *(c for c in CI_NUMBERS if c not in CURATED)]:
+        how = " ".join(x for x in (CURATED_HOW.get(cid), ci_how(cid) if cid in CI_NUMBERS else None) if x)
+        doc[f"_about_{cid}"] = how
+        doc[cid] = [*CURATED.get(cid, ("", []))[1], *ci_names(cid)]
     (OUT / "curated-aliases.json").write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
 
 
