@@ -290,7 +290,7 @@ export const ASEAN_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "asean-iv-colorant-within-limit",
     description: "CI 12085 at 2% is within its 3% limit: WARN",
     input: { productName: "Blush", market: "ASEAN_ACD", ingredients: [{ name: "CI 12085", concentrationPct: 2 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${ASEAN_IV}/CI 12085`,
   },
   {
@@ -1112,7 +1112,7 @@ export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "jp-preservative-phenoxyethanol-within",
     description: "Phenoxyethanol 0.5% is within its cap (Appendix 3-1): WARN to confirm",
     input: { productName: "Lotion", market: "JP_MHLW", ingredients: [{ name: "Phenoxyethanol", concentrationPct: 0.5 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${JP_STD} Appendix 3-1: Phenoxyethanol`,
   },
   {
@@ -1147,7 +1147,7 @@ export const JAPAN_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "jp-uv-ehmc-within",
     description: "Ethylhexyl methoxycinnamate 10% is within 20 g/100 g (Appendix 4-2): WARN",
     input: { productName: "Sunscreen", market: "JP_MHLW", productCategory: "SUNSCREEN", ingredients: [{ name: "Ethylhexyl Methoxycinnamate", concentrationPct: 10 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${JP_STD} Appendix 4-2: 2-Ethylhexyl p-methoxycinnamate`,
   },
   {
@@ -1444,7 +1444,7 @@ export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "kr-phenoxyethanol-korean",
     description: "The Korean name 페녹시에탄올 at 0.5%: within limit, WARN",
     input: { productName: "Lotion", market: "KR_MFDS", ingredients: [{ name: "페녹시에탄올", concentrationPct: 0.5 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${KR_STD} Annex 2 (Preservatives): 페녹시에탄올`,
   },
   {
@@ -1458,7 +1458,7 @@ export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "kr-mit-rinse-off",
     description: "Methylisothiazolinone 0.001% in a rinse-off product is within 0.0015%: WARN",
     input: { productName: "Shampoo", market: "KR_MFDS", productType: "RINSE_OFF", ingredients: [{ name: "Methylisothiazolinone", concentrationPct: 0.001 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${KR_STD} Annex 2 (Preservatives): 메칠이소치아졸리논`,
   },
   {
@@ -1500,7 +1500,7 @@ export const KOREA_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "kr-resorcinol-dye",
     description: "Resorcinol 1.5% in an oxidative hair dye is within 2.0% (Annex 2): WARN",
     input: { productName: "Hair Color", market: "KR_MFDS", productCategory: "HAIR_DYE_OXIDATIVE", ingredients: [{ name: "Resorcinol", concentrationPct: 1.5 }] },
-    expectedStatus: "WARN",
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${KR_STD} Annex 2 (Other): 레조시놀`,
   },
   {
@@ -1897,7 +1897,7 @@ export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "tw-col-ci12085-within",
     description: "CI 12085 2% is within its 3% limit (#9)",
     input: { productName: "Colour test", market: "TW_TFDA", productCategory: "LIP_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "CI 12085", concentrationPct: 2 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${TW_COL}/9`,
   },
   {
@@ -2205,7 +2205,7 @@ export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "tw-res-tranexamic-within",
     description: "Tranexamic acid: 3% (#21); 2% is within it",
     input: { productName: "Serum", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Tranexamic Acid", concentrationPct: 2 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${TW_RES}/21`,
   },
   {
@@ -2317,7 +2317,7 @@ export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "tw-pres-benzoic-oral",
     description: "Benzoic acid: 1.7% in oral products (#5); oral use is allowed",
     input: { productName: "Mouthwash", market: "TW_TFDA", productCategory: "ORAL_HYGIENE", productType: "RINSE_OFF", ingredients: [{ name: "Benzoic Acid", concentrationPct: 1 }] },
-    expectedStatus: "PASS" /* under 70% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${TW_PRES}/5`,
   },
   {
@@ -2399,7 +2399,7 @@ export const INDIA_GOLDEN_CASES: GoldenEvalCase[] = [
     id: "in-mercury-eye-within",
     description: "Mercury 0.005% in an eye product is within 70 ppm (rule 39(5))",
     input: { productName: "India test", market: "IN_CDSCO", productCategory: "EYE_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Mercury", concentrationPct: 0.005 }] },
-    expectedStatus: "WARN",
+    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
     expectedCitation: `${IN_RULES} Rule 39(5)`,
   },
   {

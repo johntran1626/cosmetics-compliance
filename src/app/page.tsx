@@ -23,22 +23,13 @@ const REGION_LABELS: Record<string, string> = {
 const STATUS_STYLES = {
   PASS: { bg: "#dcfce7", border: "#16a34a", text: "#14532d" },
   WARN: { bg: "#fef9c3", border: "#ca8a04", text: "#713f12" },
-  NEEDS_REVIEW: { bg: "#ede9fe", border: "#7c3aed", text: "#4c1d95" },
   FAIL: { bg: "#fee2e2", border: "#dc2626", text: "#7f1d1d" },
-} as const;
-
-const STATUS_LABELS = {
-  PASS: "PASS",
-  WARN: "WARN",
-  NEEDS_REVIEW: "NEEDS REVIEW",
-  FAIL: "FAIL",
 } as const;
 
 /** A finding's label: severity shown as its verdict, with the WARN reason. */
 const SEVERITY_LABELS = {
   INFO: "PASS",
   WARNING: "WARN",
-  REVIEW: "NEEDS REVIEW",
   CRITICAL: "FAIL",
 } as const;
 
@@ -275,7 +266,7 @@ export default function ComplianceCheckerPage() {
           }}
         >
           <div style={{ fontSize: 20, fontWeight: 700, marginBottom: 6 }}>
-            Verdict: {STATUS_LABELS[verdict.status]}
+            Verdict: {verdict.status}
           </div>
           <p style={{ marginTop: 0 }}>{verdict.summary}</p>
 

@@ -59,14 +59,13 @@ export const PRODUCT_CATEGORY_LABELS: Record<z.infer<typeof ProductCategorySchem
 };
 
 /**
- * Overall compliance verdict for a cosmetic product submission.
- * NEEDS_REVIEW: a rule that applies to this product has not been confirmed yet on the
- * decisions page (approved 2026-12-18). Ranked between WARN and FAIL.
+ * Overall compliance verdict for a cosmetic product submission. Users only ever see these
+ * three; a rule still under review on the decisions page shows as WARN "Not yet verified".
  */
-export const VerdictStatusSchema = z.enum(["PASS", "WARN", "NEEDS_REVIEW", "FAIL"]);
+export const VerdictStatusSchema = z.enum(["PASS", "WARN", "FAIL"]);
 
-/** Severity level for an individual compliance finding (REVIEW = NEEDS_REVIEW). */
-export const FindingSeveritySchema = z.enum(["INFO", "WARNING", "REVIEW", "CRITICAL"]);
+/** Severity level for an individual compliance finding. */
+export const FindingSeveritySchema = z.enum(["INFO", "WARNING", "CRITICAL"]);
 
 /** Why a finding is a WARN. Every rule-based WARN carries one (approved 2026-12-18). */
 export const WarnReasonSchema = z.enum([
@@ -79,6 +78,8 @@ export const WarnReasonSchema = z.enum([
   "PERCENT_MISSING",
   "NEAR_LIMIT",
   "UNLISTED",
+  /** The rule is still under review on the decisions page. */
+  "NOT_YET_VERIFIED",
 ]);
 
 /** Plain-English labels shown next to a WARN. */
@@ -92,10 +93,11 @@ export const WARN_REASON_LABELS: Record<z.infer<typeof WarnReasonSchema>, string
   PERCENT_MISSING: "% missing",
   NEAR_LIMIT: "Near limit",
   UNLISTED: "Not in rule set",
+  NOT_YET_VERIFIED: "Not yet verified",
 };
 
-/** A concentration at or above this share of its limit is "near the limit" (WARN). */
-export const NEAR_LIMIT_SHARE = 0.7;
+/** A concentration at or above this share of its limit is "near the limit" (WARN). 80% since 2026-12-18 (was 70%). */
+export const NEAR_LIMIT_SHARE = 0.8;
 
 /** One ingredient with an optional concentration (percent w/w). */
 export const IngredientSchema = z.object({

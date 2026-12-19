@@ -28,7 +28,7 @@ export async function POST(request: Request): Promise<NextResponse> {
   }
 
   try {
-    // Rules not yet confirmed on the decisions page show as NEEDS_REVIEW.
+    // Rules not yet confirmed on the decisions page show users WARN "Not yet verified".
     const verdict = await evaluateCompliance(parsed.data, { reviewOverlay: loadReviewOverlay() });
     return NextResponse.json(verdict, { status: 200 });
   } catch (error) {

@@ -3,7 +3,7 @@ import type { RegulatoryRuleCard } from "@/lib/rag/ingest";
 /**
  * Wording that means a capped ingredient has rules besides its maximum % that the checker
  * cannot verify from an ingredient list: label warnings, "not in sprays", purity limits,
- * "not for children under 3" and similar. Used by the 70% near-limit rule: below 70% of the
+ * "not for children under 3" and similar. Used by the 80% near-limit rule: below 80% of the
  * cap such an ingredient is not a plain PASS (decisions item near-limit-conditions).
  */
 const CONDITION_MARKERS: RegExp[] = [

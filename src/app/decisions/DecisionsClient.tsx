@@ -191,8 +191,8 @@ function Shell({ children }: { children: ReactNode }) {
     <main style={{ maxWidth: 900, margin: "0 auto", padding: "32px 20px 64px" }}>
       <h1 style={{ marginBottom: 4 }}>Decisions</h1>
       <p style={{ marginTop: 0, color: "#475569" }}>
-        Questions that need your call. Until you decide, the checker shows the affected results as{" "}
-        <Badge verdict="NEEDS_REVIEW" />.
+        Questions that need your call. Only you see <Badge verdict="NEEDS_REVIEW" />. Until you decide, users
+        of the checker see the affected results as <Badge verdict="WARN" reason="NOT_YET_VERIFIED" />.
       </p>
       {children}
     </main>
@@ -286,6 +286,17 @@ function ReviewCard({ s, ctx }: { s: ItemView; ctx: Ctx }) {
           {ctx.marketName(item.market)} · {item.subject}
         </strong>
       </div>
+
+      {ctx.snap.markets.find((m) => m.id === item.market)?.status === "ACTIVE" ? (
+        <div style={{ marginTop: 8, fontSize: 13, color: "#475569" }}>
+          Users currently see: <Badge verdict="WARN" reason="NOT_YET_VERIFIED" />
+          {item.scope === "CONDITIONS_BELOW_NEAR_LIMIT" ? " (only below 80% of the limit)" : ""}
+        </div>
+      ) : (
+        <div style={{ marginTop: 8, fontSize: 13, color: "#475569" }}>
+          This country isn&apos;t live yet, so users don&apos;t see anything from it.
+        </div>
+      )}
 
       {s.state === "STALE" && <WhatChanged s={s} ctx={ctx} />}
 

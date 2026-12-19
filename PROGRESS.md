@@ -130,7 +130,7 @@ Decision log: every approved interpretive decision, by country, in plain English
 - [x] 2026-12-18: Decisions page and review workflow (approved 2026-12-18)
   - `/decisions` (local only; 404 in production): tabs Needs review / Approved / Rejected / History, country filter, plain-English question cards with the law quoted, buttons Approve / Approve as… / Reject (reason required), approve-all per batch, Reopen
   - Data: questions in `data/decisions/items/<batch>.json` (written by scripts), decisions appended to `data/decisions/log.jsonl`; fingerprints make an approval go stale when its rules or question change
-  - Checker: fourth verdict NEEDS_REVIEW (severity REVIEW) for unconfirmed rules, ranked between WARN and FAIL; every WARN carries a reason; near-limit = 70% of the cap (below → PASS); 8 golden cases WARN → PASS (citations unchanged)
+  - Checker: verdicts stay PASS / WARN / FAIL; a rule still under review shows users WARN "Not yet verified" (worded by its likely outcome, likely bans listed first); every WARN carries a reason; near-limit = 80% of the cap (below → PASS); 10 golden cases WARN → PASS (citations unchanged). NEEDS REVIEW exists only on the decisions page
   - Claude's side: `npm run decisions:status` (what was decided, rejection reasons, what's waiting) and `npm run decisions:applied -- <id> "<note>"`; launch-gate test uses each ACTIVE market's `launchedAt`
   - First batch `near-limit-conditions` (scripts/decisions/near-limit-conditions.ts): pending your review
 - [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)

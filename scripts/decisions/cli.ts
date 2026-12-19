@@ -70,10 +70,16 @@ function status(): void {
     console.log();
   }
   const open = [...review, ...stale, ...waiting, ...rejected];
-  console.log("Ready to switch on (PLANNED markets with nothing open):");
+  const live = open.filter((s) => MARKETS[s.item.market as MarketId].status === "ACTIVE");
+  const liveRules = new Set(live.flatMap((s) => s.item.cardIds)).size;
+  console.log(
+    `Users see WARN "Not yet verified" on ${liveRules} rules in live markets` +
+      (live.length ? ` (${live.map((s) => s.item.id).join(", ")}): decide these first.\n` : ".\n")
+  );
+  console.log("Markets not live yet: open questions (a market also needs its rule lists finished to go live):");
   for (const m of Object.values(MARKETS).filter((x) => x.status === "PLANNED")) {
     const n = open.filter((s) => s.item.market === m.id).length;
-    console.log(`  ${m.name}: ${n === 0 ? "yes" : `no, ${n} open`}`);
+    console.log(`  ${m.name}: ${n === 0 ? "none open" : `${n} open`}`);
   }
 }
 
