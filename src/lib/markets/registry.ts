@@ -333,7 +333,15 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     region: "MIDDLE_EAST",
     status: "PLANNED",
     unlistedIngredient: "PASS",
-    notCovered: [],
+    notCovered: [
+      "Product notification and listing with SFDA before sale, and the local representative",
+      "Labeling requirements, including Arabic labeling",
+      "Halal requirements: ingredients derived from animals that are Haram (SFDA prohibited list 1752) can't be told from ingredient names (check supplier certificates)",
+      "SFDA.CO/GSO 1943 (safety requirements of cosmetics) and SFDA circulars beyond the published ingredient lists",
+      "Colorants, preservatives and UV filters that are not on SFDA's allowed lists (whether they are banned is still a decision item)",
+      "Petroleum, coal, tar and natural-gas derived ingredients: benzene, 1,3-butadiene and benzo[a]pyrene contaminant limits, prohibited list 1539-1542 (check supplier certificates)",
+      "Limits SFDA prints as a bare number with no unit (e.g. \"0.06\"): shown, not checked",
+    ],
   },
   AE_MOIAT: {
     id: "AE_MOIAT",
