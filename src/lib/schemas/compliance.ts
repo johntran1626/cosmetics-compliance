@@ -58,11 +58,44 @@ export const PRODUCT_CATEGORY_LABELS: Record<z.infer<typeof ProductCategorySchem
   OTHER: "Other",
 };
 
-/** Overall compliance verdict for a cosmetic product submission. */
-export const VerdictStatusSchema = z.enum(["PASS", "WARN", "FAIL"]);
+/**
+ * Overall compliance verdict for a cosmetic product submission.
+ * NEEDS_REVIEW: a rule that applies to this product has not been confirmed yet on the
+ * decisions page (approved 2026-12-18). Ranked between WARN and FAIL.
+ */
+export const VerdictStatusSchema = z.enum(["PASS", "WARN", "NEEDS_REVIEW", "FAIL"]);
 
-/** Severity level for an individual compliance finding. */
-export const FindingSeveritySchema = z.enum(["INFO", "WARNING", "CRITICAL"]);
+/** Severity level for an individual compliance finding (REVIEW = NEEDS_REVIEW). */
+export const FindingSeveritySchema = z.enum(["INFO", "WARNING", "REVIEW", "CRITICAL"]);
+
+/** Why a finding is a WARN. Every rule-based WARN carries one (approved 2026-12-18). */
+export const WarnReasonSchema = z.enum([
+  "UPCOMING_RULE",
+  "SOFTENED_CLAIM",
+  "BANNED_WITH_EXCEPTION",
+  "NEEDS_REGISTRATION",
+  "CATEGORY_MISSING",
+  "CONDITIONS_OF_USE",
+  "PERCENT_MISSING",
+  "NEAR_LIMIT",
+  "UNLISTED",
+]);
+
+/** Plain-English labels shown next to a WARN. */
+export const WARN_REASON_LABELS: Record<z.infer<typeof WarnReasonSchema>, string> = {
+  UPCOMING_RULE: "Upcoming rule",
+  SOFTENED_CLAIM: "Softened claim",
+  BANNED_WITH_EXCEPTION: "Banned with exception",
+  NEEDS_REGISTRATION: "Needs registration",
+  CATEGORY_MISSING: "Product category missing",
+  CONDITIONS_OF_USE: "Conditions of use",
+  PERCENT_MISSING: "% missing",
+  NEAR_LIMIT: "Near limit",
+  UNLISTED: "Not in rule set",
+};
+
+/** A concentration at or above this share of its limit is "near the limit" (WARN). */
+export const NEAR_LIMIT_SHARE = 0.7;
 
 /** One ingredient with an optional concentration (percent w/w). */
 export const IngredientSchema = z.object({
@@ -98,6 +131,8 @@ export const ComplianceCheckAnyMarketSchema = ComplianceCheckInputSchema.extend(
 /** Single compliance issue or note tied to a specific ingredient or claim. */
 export const ComplianceFindingSchema = z.object({
   severity: FindingSeveritySchema,
+  /** Set on WARN findings: which kind of warning it is. */
+  warnReason: WarnReasonSchema.optional(),
   target: z.string().trim().min(1),
   message: z.string().trim().min(1),
   citation: z.string().trim().min(1),
@@ -118,6 +153,7 @@ export type ProductCategory = z.infer<typeof ProductCategorySchema>;
 export type Ingredient = z.infer<typeof IngredientSchema>;
 export type VerdictStatus = z.infer<typeof VerdictStatusSchema>;
 export type FindingSeverity = z.infer<typeof FindingSeveritySchema>;
+export type WarnReason = z.infer<typeof WarnReasonSchema>;
 export type ComplianceCheckInput = z.infer<typeof ComplianceCheckInputSchema>;
 /** What callers may send: ingredients as strings or objects, claims optional. */
 export type ComplianceCheckRequest = z.input<typeof ComplianceCheckInputSchema>;

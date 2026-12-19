@@ -259,7 +259,20 @@ describe("Korea: provenance and lookalikes", () => {
   it("sodium lauroyl sarcosinate is rinse-off only; triethanolamine 1% in leave-on is within 2.5%", async () => {
     expect((await check("Sodium Lauroyl Sarcosinate")).status).toBe("FAIL");
     expect((await check("Sodium Lauroyl Sarcosinate", { productType: "RINSE_OFF" })).status).not.toBe("FAIL");
-    expect((await check("Triethanolamine")).status).toBe("WARN");
+    // 1% is 40% of the 2.5% cap: PASS under the 70% rule (2026-12-18); 2% is near it.
+    expect((await check("Triethanolamine")).status).toBe("PASS");
+    const near = await evaluateCompliance(
+      {
+        productName: "Lookalike",
+        market: "KR_MFDS",
+        productCategory: "SKIN_CARE",
+        productType: "LEAVE_ON",
+        ingredients: [{ name: "Triethanolamine", concentrationPct: 2 }],
+      },
+      { allowPlannedMarkets: true },
+    );
+    expect(near.status).toBe("WARN");
+    expect(near.findings.find((f) => f.target === "Triethanolamine")?.warnReason).toBe("NEAR_LIMIT");
   });
 
   it("colorants: English tar-color numbers are not matched; a listed CI number passes; a starred aluminum lake passes", async () => {

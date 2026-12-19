@@ -8,6 +8,7 @@ How to read it:
 - **FAIL / WARN / PASS**: FAIL = not allowed as listed; WARN = allowed only if a condition is met, or needs a human check; PASS = nothing found.
 - **Approved** dates are when you signed the decision off. The detailed lists behind each decision are in the `*-review.md` file named in brackets.
 - A decision is changed by editing the build script named in the review file, re-running it and the tests, and adding a dated line here.
+- **From 2026-12-18, new questions go to the decisions page** (`npm run decisions` → http://localhost:3000/decisions). Each one is approved, approved as a different verdict, or rejected with a reason there; the full history is in `data/decisions/log.jsonl`. Approved page decisions are copied into the tables below by country.
 
 ---
 
@@ -27,6 +28,13 @@ How to read it:
 | A market is only selectable once it is ACTIVE | PLANNED markets are refused by the app, so nobody gets a false PASS from a half-built market. | 2026-12-18 |
 | Each verdict lists what was *not* checked (registration, labeling language, evidence files, etc.) | A PASS means "no listed ingredient or claim problem found", not "cleared for sale". | 2026-12-18 |
 | Commits carry no AI co-author line; CLAUDE.md, GEMINI.md, .agents/ and .claude/ are never committed | Repository hygiene. | 2026-12-18 |
+| Results have four verdicts: PASS, WARN, NEEDS REVIEW, FAIL | NEEDS REVIEW means a rule that applies to the product hasn't been confirmed yet on the decisions page. It ranks between WARN and FAIL: a product with a confirmed FAIL still shows FAIL, but a product can never show a clean PASS while a rule on it is unconfirmed. | 2026-12-18 |
+| Every WARN says why (9 reasons) | Upcoming rule, softened claim, banned with exception, needs registration, product category missing, conditions of use, % missing, near limit, not in rule set. WARN stays broad, but the reason is always shown. | 2026-12-18 |
+| Near the limit = 70% of the cap or more | Under a % cap, WARN only from 70% of the cap up to the cap (e.g. phenoxyethanol 0.8% vs 1%). Below 70% the result is PASS with the share of the cap shown. Eight golden cases moved from WARN to PASS because of this; their citations didn't change. | 2026-12-18 |
+| Decisions page: only questions that need review, each with a suggested PASS / WARN / FAIL | Buttons: Approve (my suggestion), Approve as… (pick another verdict, with a reason), Reject (reason required; it goes to the Rejected tab and I come back with a fix). Approve-all per batch. Tabs: Needs review, Approved, Rejected, History. Questions are written in plain English, with the law quoted in English and the original wording one click away. | 2026-12-18 |
+| An approval covers exactly what was approved | If a rule or the question changes after you approve it, it comes back to Needs review as "stale" with what changed. A rejected question also comes back if the law changes. | 2026-12-18 |
+| A market can't go live with questions raised before its launch still undecided | Checked by a test using each market's launch time. Questions raised after launch show users NEEDS REVIEW until decided. | 2026-12-18 |
+| The decisions page only runs on your computer | In a production build the page and its API don't exist; the checker still shows NEEDS REVIEW from the saved files. | 2026-12-18 |
 
 ---
 

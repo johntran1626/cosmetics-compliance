@@ -46,6 +46,9 @@ export type Region =
  */
 export type UnlistedIngredientPolicy = "PASS" | "WARN" | "FAIL";
 
+/** US, EU and ASEAN (with its members) went live in the first commit, 44e2937. */
+const ASEAN_LAUNCHED_AT = "2026-12-18T11:14:42-08:00";
+
 export interface MarketDefinition {
   id: MarketId;
   name: string;
@@ -53,6 +56,11 @@ export interface MarketDefinition {
   /** Regional base whose rule cards this market inherits (e.g. ASEAN for member states). */
   parent?: MarketId;
   status: "ACTIVE" | "PLANNED";
+  /**
+   * When the market was switched to ACTIVE (the switching commit's time). Decision items
+   * raised before this must all be decided: a launch gate test checks it.
+   */
+  launchedAt?: string;
   unlistedIngredient: UnlistedIngredientPolicy;
   /** Citation used on findings for unlisted ingredients (WARN/FAIL policies). */
   unlistedCitation?: string;
@@ -93,6 +101,7 @@ function aseanMember(
     region: "SOUTHEAST_ASIA",
     parent: "ASEAN_ACD",
     status: "ACTIVE",
+    launchedAt: ASEAN_LAUNCHED_AT,
     unlistedIngredient: "PASS",
     notCovered: [...ASEAN_NOT_COVERED, ...extraNotCovered],
   };
@@ -104,6 +113,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     name: "United States (FDA / MoCRA)",
     region: "NORTH_AMERICA",
     status: "ACTIVE",
+    launchedAt: ASEAN_LAUNCHED_AT,
     unlistedIngredient: "PASS",
     notCovered: [
       "MoCRA facility registration and product listing",
@@ -116,6 +126,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     name: "European Union (Regulation 1223/2009)",
     region: "EUROPE",
     status: "ACTIVE",
+    launchedAt: ASEAN_LAUNCHED_AT,
     unlistedIngredient: "PASS",
     notCovered: [
       "CPNP notification and EU Responsible Person",
@@ -128,6 +139,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     name: "ASEAN Cosmetic Directive (regional base)",
     region: "SOUTHEAST_ASIA",
     status: "ACTIVE",
+    launchedAt: ASEAN_LAUNCHED_AT,
     unlistedIngredient: "PASS",
     notCovered: ASEAN_NOT_COVERED,
     positiveLists: [
@@ -156,6 +168,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     name: "China (NMPA / CSAR)",
     region: "EAST_ASIA",
     status: "ACTIVE",
+    launchedAt: "2026-12-18T12:52:06-08:00",
     unlistedIngredient: "FAIL",
     unlistedCitation:
       "Inventory of Existing Cosmetic Ingredients in China (IECIC): not listed",
@@ -233,6 +246,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     name: "Taiwan (TFDA Cosmetic Hygiene and Safety Act)",
     region: "EAST_ASIA",
     status: "ACTIVE",
+    launchedAt: "2026-12-18T16:34:26-08:00",
     unlistedIngredient: "PASS",
     notCovered: [
       "Product registration and Product Information File",
