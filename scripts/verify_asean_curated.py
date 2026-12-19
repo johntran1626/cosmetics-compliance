@@ -19,6 +19,7 @@ STEARATES_CAS = {"7047-84-9", "557-05-1", "557-04-0", "1592-23-0"}  # EU Annex I
 CHECK = {
     "asean-iv-aluminium-zinc-magnesium-and-calcium-stearates": (
         ["Aluminum Stearate", "Zinc Stearate", "Magnesium Stearate"], STEARATES_CAS),
+    "asean-ii-a1144": (["Diethyl Toluamide"], {"134-62-3"}),  # DEET
 }
 
 bad = 0

@@ -57,6 +57,16 @@ import turkeyAnnexIV from "../../../data/rules/turkey/annex-iv.json";
 import turkeyAnnexV from "../../../data/rules/turkey/annex-v.json";
 import turkeyAnnexVI from "../../../data/rules/turkey/annex-vi.json";
 import turkeyCuratedAliases from "../../../data/rules/turkey/curated-aliases.json";
+import vietnamOverlay from "../../../data/rules/vietnam/overlay.json";
+import vietnamCuratedAliases from "../../../data/rules/vietnam/curated-aliases.json";
+import thailandOverlay from "../../../data/rules/thailand/overlay.json";
+import thailandCuratedAliases from "../../../data/rules/thailand/curated-aliases.json";
+import philippinesOverlay from "../../../data/rules/philippines/overlay.json";
+import philippinesCuratedAliases from "../../../data/rules/philippines/curated-aliases.json";
+import saudiRules from "../../../data/rules/saudi/rules.json";
+import saudiCuratedAliases from "../../../data/rules/saudi/curated-aliases.json";
+import uaeRules from "../../../data/rules/uae/rules.json";
+import uaeCuratedAliases from "../../../data/rules/uae/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
 export const RuleKindSchema = z.enum(["INGREDIENT", "CLAIM"]);
@@ -184,13 +194,33 @@ export function normalizeTarget(value: string): string {
 }
 
 /** Validate and normalize any batch of raw regulatory rule cards before indexing. */
+/**
+ * The substance a group entry names first: "Mercury and its compounds" -> "Mercury",
+ * "Arsenic (ISO) and its compounds" -> "Arsenic", "Dinoseb, its salts and esters" -> "Dinoseb".
+ * Undefined unless the name is such a group phrase with balanced brackets.
+ */
+export function groupBaseName(name: string): string | undefined {
+  const m = name.match(/^(.+?)(?:\s*\((?:INN|INNM|ISO)\))?(?:,|\s+and)\s+its\s+(?:compounds|salts|esters|derivatives|isomers)\b/i);
+  if (!m) return undefined;
+  const base = (m[1] ?? "").trim();
+  const balanced = (open: string, close: string) => base.split(open).length === base.split(close).length;
+  if (base.length < 3 || !balanced("(", ")") || !balanced("[", "]") || /[;:]/.test(base)) return undefined;
+  return base;
+}
+
 export function ingestRuleCards(rawCards: unknown[]): RegulatoryRuleCard[] {
   return rawCards.map((raw) => {
     const card = RegulatoryRuleCardSchema.parse(raw);
+    const names = [card.target, ...card.aliases];
+    // A group entry also matches the substance it names (the base name is printed in the entry itself).
+    const bases =
+      card.kind === "INGREDIENT"
+        ? names.map(groupBaseName).filter((b): b is string => !!b && !names.some((n) => n.toLowerCase() === b.toLowerCase()))
+        : [];
     return {
       ...card,
       target: normalizeTarget(card.target),
-      aliases: card.aliases.map(normalizeTarget),
+      aliases: [...new Set([...card.aliases, ...bases])].map(normalizeTarget),
     };
   });
 }
@@ -271,13 +301,21 @@ const PARSED_RULE_FILES: unknown[][] = [
   turkeyAnnexIV,
   turkeyAnnexV,
   turkeyAnnexVI,
+  saudiRules,
+  uaeRules,
 ];
 
 /**
  * Hand-written national overlays: each card quotes its official source (sourceQuotes) and
  * names the inherited cards it replaces (overrides).
  */
-const OVERLAY_RULE_FILES: unknown[][] = [indonesiaOverlay, aseanMemberExceptions];
+const OVERLAY_RULE_FILES: unknown[][] = [
+  indonesiaOverlay,
+  aseanMemberExceptions,
+  vietnamOverlay,
+  thailandOverlay,
+  philippinesOverlay,
+];
 
 /** Curated label (INCI) names keyed by card id; names only, never status or limits. */
 export const CURATED_ALIAS_FILES: Record<string, unknown>[] = [
@@ -290,6 +328,11 @@ export const CURATED_ALIAS_FILES: Record<string, unknown>[] = [
   indiaCuratedAliases,
   usCuratedAliases,
   turkeyCuratedAliases,
+  vietnamCuratedAliases,
+  thailandCuratedAliases,
+  philippinesCuratedAliases,
+  saudiCuratedAliases,
+  uaeCuratedAliases,
 ];
 
 /** Add curated aliases to their cards. An id that matches no card is an error, not a silent no-op. */

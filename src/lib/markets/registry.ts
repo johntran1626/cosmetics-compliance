@@ -28,6 +28,8 @@ export const MARKET_IDS = [
   "TW_TFDA",
   "IN_CDSCO",
   "TR_TITCK",
+  "SA_SFDA",
+  "AE_MOIAT",
 ] as const;
 
 export type MarketId = (typeof MARKET_IDS)[number];
@@ -37,7 +39,8 @@ export type Region =
   | "EUROPE"
   | "SOUTHEAST_ASIA"
   | "EAST_ASIA"
-  | "SOUTH_ASIA";
+  | "SOUTH_ASIA"
+  | "MIDDLE_EAST";
 
 /**
  * What happens to an ingredient that matches no rule card in the market:
@@ -167,7 +170,11 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
   },
   SG_HSA: aseanMember("SG_HSA", "Singapore (HSA)"),
   MY_NPRA: aseanMember("MY_NPRA", "Malaysia (NPRA)"),
-  TH_FDA: aseanMember("TH_FDA", "Thailand (Thai FDA)"),
+  TH_FDA: aseanMember("TH_FDA", "Thailand (Thai FDA)", [
+    "Thai impurity tolerances in finished products (prohibited-substances list: arsenic 5 ppm, cadmium 3 ppm, mercury 1 ppm, lead 20 ppm, 1,4-dioxane 10 ppm, acrylamide 0.1/0.5 ppm, D4 0.1%): check supplier certificates",
+    "Thai rules on alcohol hand-sanitising cosmetics (MoPH notification B.E. 2563)",
+    "Plastic microbeads are only detected when listed by name, not from polymer INCI names",
+  ]),
   ID_BPOM: aseanMember("ID_BPOM", "Indonesia (BPOM)", [
     "Halal certification and labeling (BPJPH)",
   ]),
@@ -318,6 +325,26 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
         citation: "Turkey Cosmetics Regulation Annex IV (not listed)",
         exemptCategories: ["HAIR_DYE_OXIDATIVE", "HAIR_DYE_NON_OXIDATIVE"],
       },
+    ],
+  },
+  SA_SFDA: {
+    id: "SA_SFDA",
+    name: "Saudi Arabia (SFDA)",
+    region: "MIDDLE_EAST",
+    status: "PLANNED",
+    unlistedIngredient: "PASS",
+    notCovered: [],
+  },
+  AE_MOIAT: {
+    id: "AE_MOIAT",
+    name: "United Arab Emirates (MoIAT)",
+    region: "MIDDLE_EAST",
+    status: "PLANNED",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      // Blocked 2026-12-18 (data/rules/uae/review.md): the ingredient annexes are only in UAE.S GSO 1943:2024,
+      // a paid standard (not bought, by decision), and moiat.gov.ae did not load from any route we tried.
+      "Ingredient lists: not loaded. They are set by UAE.S GSO 1943:2024, which is not freely available",
     ],
   },
 };

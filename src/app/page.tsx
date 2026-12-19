@@ -18,6 +18,7 @@ const REGION_LABELS: Record<string, string> = {
   SOUTHEAST_ASIA: "Southeast Asia",
   EAST_ASIA: "East Asia",
   SOUTH_ASIA: "South Asia",
+  MIDDLE_EAST: "Middle East",
 };
 
 const STATUS_STYLES = {

@@ -21,3 +21,7 @@ __pycache__/
 
 # BIS standards are copyrighted: keep local, commit only the derived rule cards
 data/sources/india/bis/
+
+# 30 MB scanned original of the Thai 2023 prohibited-substances notification; the searchable annex
+# (prohibited-2566-annex-searchable.pdf) is committed. Re-download: see data/rules/thailand/review.md.
+data/sources/thailand/prohibited-2566.pdf
