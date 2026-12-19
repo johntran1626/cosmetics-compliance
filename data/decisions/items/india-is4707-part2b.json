@@ -1,0 +1,140 @@
+{
+  "batch": "india-is4707-part2b",
+  "title": "India IS 4707 Part 2 Annex B (restricted substances): judgement calls",
+  "items": [
+    {
+      "id": "in-is4707-p2b-q-colourant-overlap",
+      "market": "IN_CDSCO",
+      "subject": "Hair dyes that are also permitted colourants",
+      "question": "Nine substances on India's restricted list (for example Acid Red 33 and Acid Orange 7) are listed only for non-oxidative hair dyes, up to 0.5%. The same substances are also on India's permitted colourant list (IS 4707 Part 1, for example Part 1/37 for Acid Red 33) for other products. Read literally, using them outside hair dyes breaks the restricted-list entry. Should a lipstick with Acid Red 33 show WARN (check the colourant rules) instead of FAIL?",
+      "lawSays": [
+        {
+          "quote": "Hair dye substance in non-oxidative hair dye products",
+          "citation": "India IS 4707 Part 2 Annex B/189",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "Hair dye substance in non-oxidative hair dye product",
+          "citation": "India IS 4707 Part 2 Annex B/311",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "The colourant list allows these colours in other products, so a FAIL would contradict Part 1. The hair-dye limit still applies in hair dyes.",
+        "userMessage": "In India this is limited to 0.5% in non-oxidative hair dyes. In other products it is allowed only as a colourant under IS 4707 Part 1: check the colourant conditions."
+      },
+      "ifApproved": "These 9 substances show WARN (Conditions of use) outside hair dyes in India; hair dyes are still checked against the 0.5% limit.",
+      "example": {
+        "product": "Lipstick with Acid Red 33",
+        "result": "WARN · Conditions of use"
+      },
+      "cardIds": [
+        "in-is4707-p2b-184",
+        "in-is4707-p2b-186",
+        "in-is4707-p2b-188",
+        "in-is4707-p2b-189",
+        "in-is4707-p2b-190",
+        "in-is4707-p2b-242",
+        "in-is4707-p2b-259",
+        "in-is4707-p2b-260",
+        "in-is4707-p2b-311"
+      ],
+      "createdAt": "2026-12-18T20:00:00.000Z"
+    },
+    {
+      "id": "in-is4707-p2b-q-eyelash-eye-products",
+      "market": "IN_CDSCO",
+      "subject": "Hair dye substances in eyelash colouring products",
+      "question": "Nineteen hair dye substances (for example p-Phenylenediamine) are also allowed in \"products intended for colouring eyelashes\", for professional use. The checker has no category for eyelash tints, so it treats every eye product (mascara, eyeliner, eyeshadow) as possibly an eyelash tint and shows WARN instead of FAIL. Is that right, or should eye products show FAIL unless the brand confirms it is a professional eyelash tint?",
+      "lawSays": [
+        {
+          "quote": "Products intended for colouring eyelashes",
+          "citation": "India IS 4707 Part 2 Annex B/233",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 3.4 percent (calculated as sulphate)",
+          "citation": "India IS 4707 Part 2 Annex B/233",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "The checker cannot tell an eyelash tint from mascara, and a FAIL would be wrong for real eyelash tints. WARN tells the brand the use is narrow.",
+        "userMessage": "In India this is allowed in eye products only as an eyelash colouring product, mostly for professional use, within the limit after mixing. Other eye products may not use it."
+      },
+      "ifApproved": "Eye products with these 19 hair dye substances show WARN (Conditions of use) in India instead of FAIL.",
+      "example": {
+        "product": "Mascara with p-Phenylenediamine",
+        "result": "WARN · Conditions of use"
+      },
+      "cardIds": [
+        "in-is4707-p2b-8a",
+        "in-is4707-p2b-8b",
+        "in-is4707-p2b-10a",
+        "in-is4707-p2b-22",
+        "in-is4707-p2b-48",
+        "in-is4707-p2b-198",
+        "in-is4707-p2b-207",
+        "in-is4707-p2b-214",
+        "in-is4707-p2b-221",
+        "in-is4707-p2b-222",
+        "in-is4707-p2b-223",
+        "in-is4707-p2b-224",
+        "in-is4707-p2b-225",
+        "in-is4707-p2b-233",
+        "in-is4707-p2b-234",
+        "in-is4707-p2b-239",
+        "in-is4707-p2b-261",
+        "in-is4707-p2b-275",
+        "in-is4707-p2b-286"
+      ],
+      "createdAt": "2026-12-18T20:00:00.000Z"
+    },
+    {
+      "id": "in-is4707-p2b-q-preservative-footnote",
+      "market": "IN_CDSCO",
+      "subject": "Restricted substances that are also preservatives",
+      "question": "Ten entries (for example Benzyl alcohol, Phenoxyisopropanol, Ethyl Lauroyl Arginate HCl) set limits only \"for purposes other than\" preserving the product; a footnote sends preservative use to the preservatives list (Part 3). The checker cannot tell why an ingredient is in a formula, so it does not apply these entries' product types or limits and shows WARN everywhere. Should it instead apply the limits as written (FAIL outside the listed products or above the limit)?",
+      "lawSays": [
+        {
+          "quote": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product.",
+          "citation": "India IS 4707 Part 2 Annex B/202",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "For use as a preservative, see IS 4707 (Part 3), Item 56.",
+          "citation": "India IS 4707 Part 2 Annex B/202",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "The same ingredient follows different rules depending on whether it preserves the product, and an ingredient list does not say which. A FAIL could be wrong when it is used as a preservative within Part 3.",
+        "userMessage": "In India the limits here apply when this is not used as a preservative. If it preserves the product, the preservatives list (IS 4707 Part 3) applies instead."
+      },
+      "ifApproved": "These 10 ingredients keep showing WARN (Conditions of use) in India from this list; the preservatives list still checks preservative limits.",
+      "example": {
+        "product": "Shampoo with 1% Phenoxyisopropanol",
+        "result": "WARN · Conditions of use"
+      },
+      "cardIds": [
+        "in-is4707-p2b-45",
+        "in-is4707-p2b-54",
+        "in-is4707-p2b-64",
+        "in-is4707-p2b-95",
+        "in-is4707-p2b-96",
+        "in-is4707-p2b-97",
+        "in-is4707-p2b-98",
+        "in-is4707-p2b-202",
+        "in-is4707-p2b-266",
+        "in-is4707-p2b-267"
+      ],
+      "createdAt": "2026-12-18T20:00:00.000Z"
+    }
+  ]
+}

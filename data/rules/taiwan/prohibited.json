@@ -218,7 +218,6 @@
     "target": "Hydroxy-8-quinoline and its sulphate",
     "aliases": [
       "Hydroxy-8-quinoline",
-      "Hydroxy-8-quinoline and its sulfate",
       "Oxyquinoline and Oxyquinoline Sulphate",
       "Quinolin-8-ol and bis (8-hydroxyquinolium) sulphate"
     ],
@@ -341,9 +340,7 @@
     "aliases": [
       "retinoic acid",
       "retinoic acid and its salts",
-      "Tretinoin",
-      "Tretinoin (retinoic acid and its salts)",
-      "Tretinoin (retinoic acid)"
+      "Tretinoin"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/18",
@@ -603,8 +600,8 @@
     "target": "2-Ethoxyethanol and its acetate (2-Ethoxyethyl acetate)",
     "aliases": [
       "2-Ethoxyethanol",
+      "2-Ethoxyethanol [Ethylene glycol monoethyl ether (EGMEE)]",
       "2-Ethoxyethanol and its acetate",
-      "2-Ethoxyethanol; [Ethylene glycol monoethyl ether (EGMEE)]",
       "2-Ethoxyethyl acetate",
       "[Ethylene glycol monoethyl ether (EGMEE)]"
     ],
@@ -783,7 +780,6 @@
     "aliases": [
       "1-Methoxy-2,4-diaminobenzene",
       "1-Methoxy-2,4-diaminobenzene (2,4-diaminoanisole-CI 76050)",
-      "1-Methoxy-2,4-diaminobenzene and its salts",
       "2,4-Diaminoanisole",
       "4-diaminoanisole-CI 76050",
       "CI 76050"
@@ -807,7 +803,6 @@
     "aliases": [
       "1-Methoxy-2,5-diaminobenzene",
       "1-Methoxy-2,5-diaminobenzene (2,5-diaminoanisole)",
-      "1-Methoxy-2,5-diaminobenzene and its salts",
       "2,5-Diaminoanisole",
       "5-diaminoanisole"
     ],
@@ -1099,8 +1094,7 @@
     "target": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH2 groups) and their salts",
     "aliases": [
       "sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH2 groups",
-      "Sulphonamides",
-      "Sulphonamides and their salts"
+      "Sulphonamides"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/56",
@@ -2165,8 +2159,7 @@
     "kind": "INGREDIENT",
     "target": "Aldrin (ISO)",
     "aliases": [
-      "Aldrin",
-      "ISO"
+      "Aldrin"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/107",
@@ -2264,7 +2257,11 @@
       "[[1,1'-Biphenyl]-4,4'-diyl]diammonium sulphate",
       "Benzidine",
       "Benzidine acetate",
-      "Benzidine dihydrochloride"
+      "Benzidine dihydrochloride",
+      "Benzidine dihydrofluoride",
+      "Benzidine diperchlorate",
+      "Benzidine perchlorate",
+      "Benzidine sulfate"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/112",
@@ -2323,7 +2320,6 @@
       "Chloromethyl",
       "Oxybis(chloromethane),bis (Chloromethyl) ether",
       "Oxybis[chloromethane]",
-      "Oxybis[chloromethane], bis ether",
       "Oxybis[chloromethane]; bis (Chloromethyl) ether"
     ],
     "ruleStatus": "BANNED",
@@ -2543,7 +2539,17 @@
     ],
     "kind": "INGREDIENT",
     "target": "Sodium cyanide/ Potassium cyanide/ Silver cyanide/ Copper(I) cyanide/ Copper(I) potassium cyanide/ Cadmium cyanide/ Zinc cyanide/ Copper(II) cyanide/ Copper Sodium cyanide",
-    "aliases": [],
+    "aliases": [
+      "Cadmium cyanide",
+      "Copper Sodium cyanide",
+      "Copper(I) cyanide",
+      "Copper(I) potassium cyanide",
+      "Copper(II) cyanide",
+      "Potassium cyanide",
+      "Silver cyanide",
+      "Sodium cyanide",
+      "Zinc cyanide"
+    ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/127",
     "sourceUrl": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=46365",
@@ -2615,9 +2621,7 @@
     "target": "Clofenotane (INN); DDT (ISO)",
     "aliases": [
       "Clofenotane",
-      "Clofenotane; DDT",
-      "DDT",
-      "ISO"
+      "DDT"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/131",
@@ -2748,8 +2752,7 @@
     "kind": "INGREDIENT",
     "target": "Dinoseb, its salts and esters",
     "aliases": [
-      "Dinoseb",
-      "Dinoseb,its salts and esters"
+      "Dinoseb"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/138",
@@ -2861,8 +2864,8 @@
     "target": "2-Methoxyethanol and its acetate (2-Methoxyethyl acetate)",
     "aliases": [
       "2-Methoxyethanol",
+      "2-Methoxyethanol [Ethylene glycol monomethyl ether (EGMME)]",
       "2-Methoxyethanol and its acetate",
-      "2-Methoxyethanol; [Ethylene glycol monomethyl ether (EGMME)]",
       "2-Methoxyethyl acetate",
       "[Ethylene glycol monomethyl ether (EGMME)]"
     ],
@@ -2922,8 +2925,7 @@
       "Folpet",
       "Folpet(ISO)",
       "N-(Trichloromethylthio)phthalimide",
-      "N-(trichloromethylthio)phthalimide",
-      "N-(trichloromethylthio)phthalimide (Folpet)"
+      "N-(trichloromethylthio)phthalimide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/147",
@@ -3953,7 +3955,6 @@
     "aliases": [
       "3,3'-Dimethoxybenzidine",
       "3,3′-Dimethoxybenzidine",
-      "3,3′-Dimethoxybenzidine and its salts",
       "ortho-Dianisidine"
     ],
     "ruleStatus": "BANNED",
@@ -4115,8 +4116,7 @@
     "kind": "INGREDIENT",
     "target": "Hydrazine, its derivatives and their salts",
     "aliases": [
-      "Hydrazine",
-      "Hydrazine, its derivatives"
+      "Hydrazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/212",
@@ -4207,7 +4207,11 @@
     ],
     "kind": "INGREDIENT",
     "target": "o-Aminotoluene/ m-Aminotoluene/ p-Aminotoluene",
-    "aliases": [],
+    "aliases": [
+      "m-Aminotoluene",
+      "o-Aminotoluene",
+      "p-Aminotoluene"
+    ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/217",
     "sourceUrl": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=46365",
@@ -5404,9 +5408,9 @@
     "kind": "INGREDIENT",
     "target": "5-Nitro-o-toluidine/ 5-Nitro-o-toluidine hydrochloride",
     "aliases": [
-      "5-Nitro-o-toluidine 5-Nitro-o-toluidine hydrochloride",
+      "5-Nitro-o-toluidine",
       "5-Nitro-o-toluidine [1] 5-Nitro-o-toluidine hydrochloride [2]",
-      "5-Nitro-o-toluidine,5-Nitro-o-toluidine hydrochloride"
+      "5-Nitro-o-toluidine hydrochloride"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/277",
@@ -5450,7 +5454,6 @@
       "4,4'-Oxydianiline (p-aminophenyl ether)",
       "4,4'-Oxydianiline (p-aminophenyl ether) and its salts",
       "4,4′-Oxydianiline",
-      "4,4′-Oxydianiline and its salts",
       "p-Aminophenyl ether",
       "p-aminophenyl ether"
     ],
@@ -5535,9 +5538,8 @@
     "aliases": [
       "2,4,5-Trimethylaniline",
       "2,4,5-Trimethylaniline [1]; 2,4,5-trimethylaniline hydrochloride [2]",
-      "2,4,5-trimethylaniline hydrochloride",
-      "2,4,5-Trimethylaniline,2,4,5-Trimethylaniline hydrochloride",
-      "2,4,5-Trimethylaniline; 2,4,5-trimethylaniline hydrochloride"
+      "2,4,5-Trimethylaniline hydrochloride",
+      "2,4,5-trimethylaniline hydrochloride"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/283",
@@ -5678,8 +5680,7 @@
     "kind": "INGREDIENT",
     "target": "4,4'-Diaminodiphenylamine and its salts",
     "aliases": [
-      "4,4'-Diaminodiphenylamine",
-      "4,4'-Diaminodiphenylamine and its saltss"
+      "4,4'-Diaminodiphenylamine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/290",
@@ -5762,7 +5763,6 @@
       "3-[(2-nitro-4-(trifluoromethyl)phenyl)amino]propane-1,2-diol",
       "3-[(2-nitro-4-(trifluoromethyl)phenyl)amino]propane-1,2-diol (HC Yellow No 6)",
       "3-[(2-nitro-4-(trifluoromethyl)phenyl)amino]propane1,2-diol",
-      "3-[(2-nitro-4-(trifluoromethyl)phenyl)amino]propane1,2-diol and its salts",
       "HC Yellow No. 6"
     ],
     "ruleStatus": "BANNED",
@@ -5787,7 +5787,6 @@
       "2-[(4-chloro-2-nitrophenyl)amino]ethanol",
       "2-[(4-chloro-2-nitrophenyl)amino]ethanol (HC Yellow No 12)",
       "2-[(4-chloro-2-nitrophenyl)amino]ethanol (HC Yellow No 12) and its salts",
-      "2-[(4-chloro-2-nitrophenyl)amino]ethanol and its salts",
       "HC Yellow No. 12"
     ],
     "ruleStatus": "BANNED",
@@ -6141,7 +6140,6 @@
     "target": "Alocasia cucullata (Lour.) Schott",
     "aliases": [
       "Alocasia cucullata",
-      "Lour",
       "尖尾姑婆芋",
       "蔔芥"
     ],
@@ -6514,8 +6512,7 @@
     "kind": "INGREDIENT",
     "target": "Chlormethine (INN) and its salts",
     "aliases": [
-      "Chlormethine",
-      "Chlormethine and its salts"
+      "Chlormethine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/330",
@@ -6534,8 +6531,7 @@
     "kind": "INGREDIENT",
     "target": "Cyclophosphamide (INN) and its salts",
     "aliases": [
-      "Cyclophosphamide",
-      "Cyclophosphamide and its salts"
+      "Cyclophosphamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/331",
@@ -6573,7 +6569,6 @@
     "aliases": [
       "Dichloroethanes",
       "Dichloroethanes (ethylene chlorides)",
-      "Dichloroethanes e.g. 1,2-Dichloroethane",
       "ethylene chlorides"
     ],
     "ruleStatus": "BANNED",
@@ -6646,8 +6641,7 @@
     "kind": "INGREDIENT",
     "target": "Triamterene (INN) and its salts",
     "aliases": [
-      "Triamterene",
-      "Triamterene and its salts"
+      "Triamterene"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/337",
@@ -6685,8 +6679,7 @@
     "kind": "INGREDIENT",
     "target": "Trichlormethine (INN) and its salts",
     "aliases": [
-      "Trichlormethine",
-      "Trichlormethine and its salts"
+      "Trichlormethine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/339",
@@ -6706,8 +6699,7 @@
     "target": "Furocoumarines (e.g. trioxysalen (INN), 8 -methoxypsoralen, 5-methoxypsoralen) except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg",
     "aliases": [
       "5-methoxypsoralen",
-      "8-methoxypsoralen",
-      "Furocoumarines except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg"
+      "8-methoxypsoralen"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/340",
@@ -7967,9 +7959,7 @@
     "kind": "INGREDIENT",
     "target": "Cinchophen (INN), its salts, derivatives and salts of these derivatives",
     "aliases": [
-      "Cinchophen",
-      "Cinchophen , its salts, derivatives and salts of these derivatives",
-      "Cinchophen, its salts, derivatives and salts of these derivatives"
+      "Cinchophen"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/406",
@@ -7988,8 +7978,7 @@
     "kind": "INGREDIENT",
     "target": "Thyropropic acid (INN) and its salts",
     "aliases": [
-      "Thyropropic acid",
-      "Thyropropic acid and its salts"
+      "Thyropropic acid"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/407",
@@ -8046,8 +8035,7 @@
     "kind": "INGREDIENT",
     "target": "Alloclamide (INN) and its salts",
     "aliases": [
-      "Alloclamide",
-      "Alloclamide and its salts"
+      "Alloclamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/410",
@@ -8066,9 +8054,7 @@
     "kind": "INGREDIENT",
     "target": "Nalorphine (INN), its salts and ethers",
     "aliases": [
-      "Nalorphine",
-      "Nalorphine , its salts and ethers",
-      "Nalorphine, its salts and ethers"
+      "Nalorphine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/411",
@@ -8087,8 +8073,7 @@
     "kind": "INGREDIENT",
     "target": "Betoxycaine (INN) and its salts",
     "aliases": [
-      "Betoxycaine",
-      "Betoxycaine and its salts"
+      "Betoxycaine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/412",
@@ -8126,9 +8111,7 @@
     "kind": "INGREDIENT",
     "target": "Procainamide (INN), its salts and derivatives",
     "aliases": [
-      "Procainamide",
-      "Procainamide , its salts and derivatives",
-      "Procainamide, its salts and derivatives"
+      "Procainamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/414",
@@ -8146,10 +8129,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "Tuaminoheptane (INN), its isomers and salts",
-    "aliases": [
-      "Tuaminoheptane , its isomers and salts",
-      "Tuaminoheptane, its isomers and salts"
-    ],
+    "aliases": [],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/415",
     "sourceUrl": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=46365",
@@ -8172,8 +8152,7 @@
       "Isoprenaline",
       "Naphazoline",
       "Noradrenaline",
-      "Octodrine",
-      "Octodrine and its salts"
+      "Octodrine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/416",
@@ -8211,8 +8190,7 @@
     "kind": "INGREDIENT",
     "target": "Bendroflumethiazide (INN) and its derivatives",
     "aliases": [
-      "Bendroflumethiazide",
-      "Bendroflumethiazide and its derivatives"
+      "Bendroflumethiazide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/418",
@@ -8289,9 +8267,7 @@
     "target": "Brompheniramine (INN) and its salts",
     "aliases": [
       "Brompheniramine",
-      "Brompheniramine and its salts",
       "Chlorphenoxamine",
-      "Cimetidine",
       "Cyclizine",
       "Diphenhydramine",
       "Doxylamine",
@@ -8353,8 +8329,7 @@
     "kind": "INGREDIENT",
     "target": "Tetracaine (INN) and its salts",
     "aliases": [
-      "Tetracaine",
-      "Tetracaine and its salts"
+      "Tetracaine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/425",
@@ -8506,8 +8481,7 @@
     "kind": "INGREDIENT",
     "target": "Chlorprothixene (INN) and its salts",
     "aliases": [
-      "Chlorprothixene",
-      "Chlorprothixene and its salts"
+      "Chlorprothixene"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/433",
@@ -8545,8 +8519,7 @@
     "kind": "INGREDIENT",
     "target": "Mannomustine (INN) and its salts",
     "aliases": [
-      "Mannomustine",
-      "Mannomustine and its salts"
+      "Mannomustine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/435",
@@ -8565,8 +8538,7 @@
     "kind": "INGREDIENT",
     "target": "Butanilicaine (INN) and its salts",
     "aliases": [
-      "Butanilicaine",
-      "Butanilicaine and its salts"
+      "Butanilicaine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/436",
@@ -8703,8 +8675,7 @@
     "kind": "INGREDIENT",
     "target": "Cyclomenol (INN) and its salts",
     "aliases": [
-      "Cyclomenol",
-      "Cyclomenol and its salts"
+      "Cyclomenol"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/443",
@@ -8761,8 +8732,7 @@
     "kind": "INGREDIENT",
     "target": "Pipazetate (INN) and its salts",
     "aliases": [
-      "Pipazetate",
-      "Pipazetate and its salts"
+      "Pipazetate"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/446",
@@ -8861,9 +8831,7 @@
     "aliases": [
       "LSD",
       "Lysergide",
-      "Lysergide (INN) and its salts",
-      "Lysergide (LSD)",
-      "Lysergide and its salts"
+      "Lysergide (INN) and its salts"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/451",
@@ -8882,8 +8850,7 @@
     "kind": "INGREDIENT",
     "target": "Cinchocaine (INN) and its salts",
     "aliases": [
-      "Cinchocaine",
-      "Cinchocaine and its salts"
+      "Cinchocaine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/452",
@@ -8938,8 +8905,7 @@
     "kind": "INGREDIENT",
     "target": "Methyprylon (INN) and its salts",
     "aliases": [
-      "Methyprylon",
-      "Methyprylon and its salts"
+      "Methyprylon"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/455",
@@ -8958,8 +8924,7 @@
     "kind": "INGREDIENT",
     "target": "Dioxethedrin (INN) and its salts",
     "aliases": [
-      "Dioxethedrin",
-      "Dioxethedrin and its salts"
+      "Dioxethedrin"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/456",
@@ -9016,8 +8981,7 @@
     "kind": "INGREDIENT",
     "target": "Tetrabenazine (INN) and its salts",
     "aliases": [
-      "Tetrabenazine",
-      "Tetrabenazine and its salts"
+      "Tetrabenazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/459",
@@ -9055,8 +9019,7 @@
     "kind": "INGREDIENT",
     "target": "Mefeclorazine (INN) and its salts",
     "aliases": [
-      "Mefeclorazine",
-      "Mefeclorazine and its salts"
+      "Mefeclorazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/461",
@@ -9075,8 +9038,7 @@
     "kind": "INGREDIENT",
     "target": "Methapyrilene (INN) and its salts",
     "aliases": [
-      "Methapyrilene",
-      "Methapyrilene and its salts"
+      "Methapyrilene"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/462",
@@ -9095,9 +9057,7 @@
     "kind": "INGREDIENT",
     "target": "Metamfepramone (INN) and its salts",
     "aliases": [
-      "Metamfepramone",
-      "Metamfepramone and its salts",
-      "Metamfepramoneand its salts"
+      "Metamfepramone"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/463",
@@ -9116,8 +9076,7 @@
     "kind": "INGREDIENT",
     "target": "Amitriptyline (INN) and its salts",
     "aliases": [
-      "Amitriptyline",
-      "Amitriptyline and its salts"
+      "Amitriptyline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/464",
@@ -9136,8 +9095,7 @@
     "kind": "INGREDIENT",
     "target": "Metformin (INN) and its salts",
     "aliases": [
-      "Metformin",
-      "Metformin and its salts"
+      "Metformin"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/465",
@@ -9194,8 +9152,7 @@
     "kind": "INGREDIENT",
     "target": "Dimevamide (INN) and its salts",
     "aliases": [
-      "Dimevamide",
-      "Dimevamide and its salts"
+      "Dimevamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/468",
@@ -9214,8 +9171,7 @@
     "kind": "INGREDIENT",
     "target": "Diphenylpyraline (INN) and its salts",
     "aliases": [
-      "Diphenylpyraline",
-      "Diphenylpyraline and its salts"
+      "Diphenylpyraline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/469",
@@ -9291,9 +9247,7 @@
     "kind": "INGREDIENT",
     "target": "Benzatropine (INN) and its salts",
     "aliases": [
-      "Benzatropine",
-      "Benzatropine and its salts",
-      "Benzatropineand its salts"
+      "Benzatropine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/473",
@@ -9314,9 +9268,7 @@
     "aliases": [
       "Brompheniramine",
       "Chlorphenoxamine",
-      "Cimetidine",
       "Cyclizine",
-      "Cyclizine and its salts",
       "Diphenhydramine",
       "Doxylamine",
       "Hydroxyzine",
@@ -9380,7 +9332,6 @@
     "aliases": [
       "Disulfiram",
       "Disulfiram (INN); thiram (ISO)",
-      "Disulfiram; thiram",
       "thiram",
       "Thiuram disulphides"
     ],
@@ -9401,8 +9352,7 @@
     "kind": "INGREDIENT",
     "target": "Oxanamide (INN) and its derivatives",
     "aliases": [
-      "Oxanamide",
-      "Oxanamide and its derivatives"
+      "Oxanamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/478",
@@ -9444,8 +9394,7 @@
     "kind": "INGREDIENT",
     "target": "Caramiphen (INN) and its salts",
     "aliases": [
-      "Caramiphen",
-      "Caramiphen and its salts"
+      "Caramiphen"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/480",
@@ -9464,9 +9413,7 @@
     "kind": "INGREDIENT",
     "target": "Metethoheptazine (INN) and its salts",
     "aliases": [
-      "Metethoheptazine",
-      "Metethoheptazine and its salts",
-      "Metethoheptazineand its salts"
+      "Metethoheptazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/481",
@@ -9485,8 +9432,7 @@
     "kind": "INGREDIENT",
     "target": "Oxpheneridine (INN) and its salts",
     "aliases": [
-      "Oxpheneridine",
-      "Oxpheneridine and its salts"
+      "Oxpheneridine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/482",
@@ -9505,8 +9451,7 @@
     "kind": "INGREDIENT",
     "target": "Ethoheptazine (INN) and its salts",
     "aliases": [
-      "Ethoheptazine",
-      "Ethoheptazine and its salts"
+      "Ethoheptazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/483",
@@ -9525,9 +9470,7 @@
     "kind": "INGREDIENT",
     "target": "Metheptazine (INN) and its salts",
     "aliases": [
-      "Metheptazine",
-      "Metheptazine and its salts",
-      "Metheptazineand its salts"
+      "Metheptazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/484",
@@ -9546,8 +9489,7 @@
     "kind": "INGREDIENT",
     "target": "Methylphenidate (INN) and its salts",
     "aliases": [
-      "Methylphenidate",
-      "Methylphenidate and its salts"
+      "Methylphenidate"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/485",
@@ -9568,11 +9510,9 @@
     "aliases": [
       "Brompheniramine",
       "Chlorphenoxamine",
-      "Cimetidine",
       "Cyclizine",
       "Diphenhydramine",
       "Doxylamine",
-      "Doxylamine and its salts",
       "Hydroxyzine",
       "Tripelennamine"
     ],
@@ -9612,9 +9552,7 @@
     "kind": "INGREDIENT",
     "target": "Parethoxycaine (INN) and its salts",
     "aliases": [
-      "Parethoxycaine",
-      "Parethoxycaine and its salts",
-      "Parethoxycaineand its salts"
+      "Parethoxycaine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/488",
@@ -9652,8 +9590,7 @@
     "kind": "INGREDIENT",
     "target": "Glutethimide (INN) and its salts",
     "aliases": [
-      "Glutethimide",
-      "Glutethimide and its salts"
+      "Glutethimide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/490",
@@ -9672,8 +9609,7 @@
     "kind": "INGREDIENT",
     "target": "Bemegride (INN) and its salts",
     "aliases": [
-      "Bemegride",
-      "Bemegride and its salts"
+      "Bemegride"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/491",
@@ -9892,8 +9828,7 @@
     "kind": "INGREDIENT",
     "target": "Octamoxin (INN) and its salts",
     "aliases": [
-      "Octamoxin",
-      "Octamoxin and its salts"
+      "Octamoxin"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/502",
@@ -9912,8 +9847,7 @@
     "kind": "INGREDIENT",
     "target": "Warfarin (INN) and its salts",
     "aliases": [
-      "Warfarin",
-      "Warfarin and its salts"
+      "Warfarin"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/503",
@@ -9989,8 +9923,7 @@
     "kind": "INGREDIENT",
     "target": "Nitroxoline (INN) and its salts",
     "aliases": [
-      "Nitroxoline",
-      "Nitroxoline and its salts"
+      "Nitroxoline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/507",
@@ -10009,8 +9942,7 @@
     "kind": "INGREDIENT",
     "target": "Pemoline (INN) and its salts",
     "aliases": [
-      "Pemoline",
-      "Pemoline and its salts"
+      "Pemoline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/508",
@@ -10051,8 +9983,7 @@
     "kind": "INGREDIENT",
     "target": "Lobeline (INN) and its salts",
     "aliases": [
-      "Lobeline",
-      "Lobeline and its salts"
+      "Lobeline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/510",
@@ -10090,8 +10021,7 @@
     "kind": "INGREDIENT",
     "target": "Dextromethorphan (INN) and its salts",
     "aliases": [
-      "Dextromethorphan",
-      "Dextromethorphan and its salts"
+      "Dextromethorphan"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/512",
@@ -10110,8 +10040,7 @@
     "kind": "INGREDIENT",
     "target": "Isometheptene (INN) and its salts",
     "aliases": [
-      "Isometheptene",
-      "Isometheptene and its salts"
+      "Isometheptene"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/513",
@@ -10187,9 +10116,7 @@
     "kind": "INGREDIENT",
     "target": "Phenmetrazine (INN), its derivatives and salts",
     "aliases": [
-      "Phenmetrazine",
-      "Phenmetrazine , its derivatives and salts",
-      "Phenmetrazine, its derivatives and salts"
+      "Phenmetrazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/517",
@@ -10265,8 +10192,7 @@
     "kind": "INGREDIENT",
     "target": "Tefazoline (INN) and its salts",
     "aliases": [
-      "Tefazoline",
-      "Tefazoline and its salts"
+      "Tefazoline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/521",
@@ -10327,7 +10253,6 @@
       "Epinephrine",
       "Isoprenaline",
       "Naphazoline",
-      "Naphazoline and its salts",
       "Noradrenaline",
       "Octodrine"
     ],
@@ -10351,8 +10276,6 @@
       "Neostigmine",
       "Neostigmine and its salts",
       "Neostigmine and its salts (e.g. neostigmine bromide (INN))",
-      "Neostigmine and its salts (e.g. neostigmine bromide)",
-      "Neostigmine and its salts (e.g.neostigmine bromide)",
       "Neostigmine and its salts e. g. neostigmine bromide"
     ],
     "ruleStatus": "BANNED",
@@ -10410,8 +10333,7 @@
     "kind": "INGREDIENT",
     "target": "Noscapine (INN) and its salts",
     "aliases": [
-      "Noscapine",
-      "Noscapine and its salts"
+      "Noscapine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/528",
@@ -10430,8 +10352,7 @@
     "kind": "INGREDIENT",
     "target": "Guanethidine (INN) and its salts",
     "aliases": [
-      "Guanethidine",
-      "Guanethidine and its salts"
+      "Guanethidine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/529",
@@ -10507,8 +10428,7 @@
     "kind": "INGREDIENT",
     "target": "Octamylamine (INN) and its salts",
     "aliases": [
-      "Octamylamine",
-      "Octamylamine and its salts"
+      "Octamylamine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/533",
@@ -10666,8 +10586,7 @@
     "kind": "INGREDIENT",
     "target": "Thalidomide (INN) and its salts",
     "aliases": [
-      "Thalidomide",
-      "Thalidomide and its salts"
+      "Thalidomide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/541",
@@ -10691,8 +10610,7 @@
       "Levofacetoperane",
       "levofacetoperane",
       "Levophacetoperane",
-      "α-Piperidin-2-ylbenzyl acetate, laevorotatory threoform",
-      "α-Piperidin-2-ylbenzyl acetate, laevorotatory threoform and its salts"
+      "α-Piperidin-2-ylbenzyl acetate, laevorotatory threoform"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/542",
@@ -10711,8 +10629,7 @@
     "kind": "INGREDIENT",
     "target": "Pipradrol (INN) and its salts",
     "aliases": [
-      "Pipradrol",
-      "Pipradrol and its salts"
+      "Pipradrol"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/543",
@@ -10731,8 +10648,7 @@
     "kind": "INGREDIENT",
     "target": "Azacyclonol (INN) and its salts",
     "aliases": [
-      "Azacyclonol",
-      "Azacyclonol and its salts"
+      "Azacyclonol"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/544",
@@ -10770,8 +10686,7 @@
     "kind": "INGREDIENT",
     "target": "Butopiprine (INN) and its salts",
     "aliases": [
-      "Butopiprine",
-      "Butopiprine and its salts"
+      "Butopiprine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/546",
@@ -10809,9 +10724,7 @@
     "kind": "INGREDIENT",
     "target": "Sparteine (INN) and its salts",
     "aliases": [
-      "Sparteine",
-      "Sparteine and its salts",
-      "Sparteineand its salts"
+      "Sparteine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/548",
@@ -10849,8 +10762,7 @@
     "kind": "INGREDIENT",
     "target": "Xylometazoline (INN) and its salts",
     "aliases": [
-      "Xylometazoline",
-      "Xylometazoline and its salts"
+      "Xylometazoline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/550",
@@ -10888,8 +10800,7 @@
     "kind": "INGREDIENT",
     "target": "Phenothiazine (INN) and its compounds",
     "aliases": [
-      "Phenothiazine",
-      "Phenothiazine and its compounds"
+      "Phenothiazine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/552",
@@ -10908,8 +10819,7 @@
     "kind": "INGREDIENT",
     "target": "Mephenesin (INN) and its esters",
     "aliases": [
-      "Mephenesin",
-      "Mephenesin and its esters"
+      "Mephenesin"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/553",
@@ -10928,8 +10838,7 @@
     "kind": "INGREDIENT",
     "target": "Tranylcypromine (INN) and its salts",
     "aliases": [
-      "Tranylcypromine",
-      "Tranylcypromine and its salts"
+      "Tranylcypromine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/554",
@@ -10989,9 +10898,6 @@
       "Cholecalciferol",
       "cholecalciferol",
       "Ergocalciferol",
-      "Ergocalciferol and Cholecalciferol",
-      "Ergocalciferol and cholecalciferol",
-      "Ergocalciferol and Cholecalciferol (vitamins D2 and D3)",
       "vitamins D2 and D3"
     ],
     "ruleStatus": "BANNED",
@@ -11032,10 +10938,8 @@
     "aliases": [
       "Brompheniramine",
       "Chlorphenoxamine",
-      "Cimetidine",
       "Cyclizine",
       "Diphenhydramine",
-      "Diphenhydramine and its salts",
       "Doxylamine",
       "Hydroxyzine",
       "Tripelennamine"
@@ -11115,7 +11019,6 @@
     "target": "6-(Piperidinyl)-2,4-pyrimidinediamine 3-oxide (Minoxidil (INN)) and its salts",
     "aliases": [
       "6-(Piperidinyl)-2,4-pyrimidinediamine 3-oxide",
-      "6-(Piperidinyl)-2,4-pyrimidinediamine 3-oxide and its salts",
       "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide",
       "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (minoxidil)",
       "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (minoxidil) and its salts",
@@ -11160,8 +11063,6 @@
     "target": "Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A (INN))",
     "aliases": [
       "Amyl 4-dimethylaminobenzoate, mixed isomers",
-      "Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A)",
-      "Amyl 4-dimethylaminobenzoate, mixed isomers (padimate A)",
       "Padimate A",
       "padimate A"
     ],
@@ -11185,8 +11086,6 @@
       "Tetrahydrozoline",
       "Tetrahydrozoline (Tetryzoline)",
       "Tetrahydrozoline (Tetryzoline) (INN) and its salts",
-      "Tetrahydrozoline (Tetryzoline) and its salts",
-      "Tetrahydrozoline and its salts",
       "Tetrahydrozoline Tetryzoline",
       "Tetryzoline"
     ],
@@ -11247,8 +11146,9 @@
     "aliases": [
       "K-1 Phytonadione",
       "phytomenadione",
+      "phytomenadione [INN]",
       "Phytonadione (INCI), phytomenadione (INN)",
-      "Phytonadione, phytomenadione"
+      "Phytonadione [INCI]"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/569",
@@ -11425,8 +11325,7 @@
     "target": "Hydroxypyridinone and its salts",
     "aliases": [
       "Hydroxypyridinone",
-      "Hydroxypyridinone and its salts, when used as a substance in hair dye products",
-      "Hydroxypyridinoneand its salts"
+      "Hydroxypyridinone and its salts, when used as a substance in hair dye products"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/578",
@@ -11468,7 +11367,6 @@
     "aliases": [
       "2-Methoxy-4-nitrophenol",
       "2-Methoxy-4-nitrophenol (4-Nitroguaiacol)",
-      "2-Methoxy-4-nitrophenol and its salts",
       "4-Nitroguaiacol"
     ],
     "ruleStatus": "BANNED",
@@ -11513,7 +11411,6 @@
     "aliases": [
       "1,3,5-Trihydroxybenzene",
       "1,3,5-Trihydroxybenzene (Phloroglucinol)",
-      "1,3,5-Trihydroxybenzene and its salts",
       "Phloroglucinol"
     ],
     "ruleStatus": "BANNED",
@@ -11555,7 +11452,6 @@
     "target": "Ethanol, 2,2' -iminobis-, reaction products with epichlorohydrin and 2-nitro-1,4-benzenediamine (HC Blue No 5) and its salts",
     "aliases": [
       "Ethanol, 2,2' -iminobis-, reaction products with epichlorohydrin and 2-nitro-1,4-benzenediamine",
-      "Ethanol, 2,2' -iminobis-, reaction products with epichlorohydrin and 2-nitro-1,4-benzenediamine and its salts",
       "HC Blue No 5"
     ],
     "ruleStatus": "BANNED",
@@ -11577,8 +11473,7 @@
     "target": "N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine (HC Blue No 4) and its salts",
     "aliases": [
       "HC Blue No 4",
-      "N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine",
-      "N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine and its salts"
+      "N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/585",
@@ -11662,7 +11557,6 @@
     "target": "2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl) azo)phenyl)imino)bisethanol (Disperse Brown 1) and its salts",
     "aliases": [
       "2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl) azo)phenyl)imino)bisethanol",
-      "2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl) azo)phenyl)imino)bisethanol and its salts",
       "2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl)azo)phenyl)imino)bisethanol",
       "Disperse Brown 1"
     ],
@@ -11727,7 +11621,6 @@
     "target": "2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[3-oxo-N-phenylbutanamide] (Pigment Yellow 12) and its salts",
     "aliases": [
       "2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[3-oxo-N-phenylbutanamide]",
-      "2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[3-oxo-N-phenylbutanamide] and its salts",
       "Pigment Yellow 12"
     ],
     "ruleStatus": "BANNED",
@@ -11771,7 +11664,6 @@
     "aliases": [
       "2,3-Dihydro-2,2-dimethyl-6-((4-(phenylazo)-1-naphthalenyl)azo)-1H-pyrimidine",
       "2,3-Dihydro-2,2-dimethyl-6-[(4-(phenylazo)-1-naphthelenyl)azo]-1H-pyrimidine",
-      "2,3-Dihydro-2,2-dimethyl-6-[(4-(phenylazo)-1-naphthelenyl)azo]-1H-pyrimidine and its salts",
       "Solvent Black 3"
     ],
     "ruleStatus": "BANNED",
@@ -11952,7 +11844,6 @@
     "aliases": [
       "Nigrosine spirit soluble",
       "Nigrosine spirit soluble (Solvent Black 5)",
-      "Nigrosine spirit soluble and its salts",
       "Solvent Black 5"
     ],
     "ruleStatus": "BANNED",
@@ -12064,7 +11955,6 @@
       "Laccaic acid",
       "Laccaic Acid (CI Natural Red 25)",
       "Laccaic Acid (Natural Red 25 )",
-      "Laccaic acid and its salts",
       "Natural Red 25"
     ],
     "ruleStatus": "BANNED",
@@ -12110,7 +12000,6 @@
       "4-((4-Nitrophenyl)azo) aniline (Disperse Orange 3)",
       "4-[(4-Nitrophenyl)azo]aniline",
       "4-[(4-Nitrophenyl)azo]aniline (Disperse Orange 3)",
-      "4-[(4-Nitrophenyl)azo]aniline and its salts",
       "Disperse Orange 3"
     ],
     "ruleStatus": "BANNED",
@@ -12154,7 +12043,6 @@
       "1-Amino-4-(methylamino)-9,10-anthracenedione",
       "1-Amino-4-(methylamino)-9,10-anthracenedione (Disperse Violet 4)",
       "1-Amino-4-(methylamino)-9,10-anthracenedione (Disperse Violet 4) and its salts",
-      "1-Amino-4-(methylamino)-9,10-anthracenedione and its salt",
       "Disperse Violet 4"
     ],
     "ruleStatus": "BANNED",
@@ -12197,8 +12085,7 @@
     "aliases": [
       "HC Yellow No 5",
       "N1-(2-Hydroxyethyl)-4-nitro-o-phenylenediamine",
-      "N1-(2-Hydroxyethyl)-4-nitro-o-phenylenediamine (HC Yellow No 5)",
-      "N1-(2-Hydroxyethyl)-4-nitro-o-phenylenediamine and its salts"
+      "N1-(2-Hydroxyethyl)-4-nitro-o-phenylenediamine (HC Yellow No 5)"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/614",
@@ -12220,8 +12107,7 @@
     "aliases": [
       "HC Yellow No 3",
       "N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine",
-      "N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine (HC Yellow No 3)",
-      "N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine and its salts"
+      "N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine (HC Yellow No 3)"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/615",
@@ -12304,7 +12190,6 @@
     "aliases": [
       "4-Ethylamino-3-nitrobenzoic acid",
       "4-Ethylamino-3-nitrobenzoic acid (N-Ethyl-3-Nitro PABA)",
-      "4-Ethylamino-3-nitrobenzoic acid and its salts",
       "N-Ethyl-3-Nitro PABA"
     ],
     "ruleStatus": "BANNED",
@@ -12431,7 +12316,6 @@
     "aliases": [
       "4,4'-((4-Methyl-1,3-phenylene)bis(azo))bis(6-methyl-1,3-benzenediamine)",
       "4,4'-[(4-Methyl-1,3-phenylene)bis(azo)]bis[6-methyl-1,3-benzenediamine]",
-      "4,4'-[(4-Methyl-1,3-phenylene)bis(azo)]bis[6-methyl-1,3-benzenediamine] and its salts",
       "Basic Brown 4"
     ],
     "ruleStatus": "BANNED",
@@ -12529,7 +12413,6 @@
     "target": "1,4 -Diamino-2-methoxy-9,10-anthracenedione (Disperse Red 11) and its salts",
     "aliases": [
       "1,4 -Diamino-2-methoxy-9,10-anthracenedione",
-      "1,4 -Diamino-2-methoxy-9,10-anthracenedione and its salts",
       "1,4-Diamino-2-methoxy-9,10-anthracenedione",
       "1,4-Diamino-2-methoxy-9,10-anthracenedione (Disperse Red 11)",
       "1,4-Diamino-2-methoxy-9,10-anthracenedione (Disperse Red 11) and its salts",
@@ -12557,7 +12440,6 @@
       "1,4-Dihydroxy-5,8-bis((2-hydroxyethyl)amino)anthraquinone (Disperse Blue 7)",
       "1,4-Dihydroxy-5,8-bis[(2-hydroxyethyl)amino]anthraquinone",
       "1,4-Dihydroxy-5,8-bis[(2-hydroxyethyl)amino]anthraquinone (Disperse Blue 7)",
-      "1,4-Dihydroxy-5,8-bis[(2-hydroxyethyl)amino]anthraquinone and its salts",
       "Disperse Blue 7"
     ],
     "ruleStatus": "BANNED",
@@ -12578,7 +12460,6 @@
     "kind": "INGREDIENT",
     "target": "1-[(3-Aminopropyl)amino]-4-(methylamino)anthraquinone and its salts",
     "aliases": [
-      "1-((3-Aminopropyl)amino)-4-(methylamino)anthraquinoneand its salts",
       "1-[(3-Aminopropyl)amino]-4-(methylamino)anthraquinone"
     ],
     "ruleStatus": "BANNED",
@@ -12600,8 +12481,7 @@
     "target": "N-[6-[(2-Chloro-4-hydroxyphenyl)imino]-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl]acetamide (HC Yellow No 8) and its salts",
     "aliases": [
       "HC Yellow No 8",
-      "N-[6-[(2-Chloro-4-hydroxyphenyl)imino]-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl]acetamide",
-      "N-[6-[(2-Chloro-4-hydroxyphenyl)imino]-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl]acetamide and its salts"
+      "N-[6-[(2-Chloro-4-hydroxyphenyl)imino]-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl]acetamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/633",
@@ -12622,7 +12502,6 @@
     "target": "[6-[[3-Chloro-4-(methylamino)phenyl]imino]-4-methyl-3-oxocyclohexa-1,4-dien-1-yl]urea (HC Red No 9) and its salts",
     "aliases": [
       "[6-[[3-Chloro-4-(methylamino)phenyl]imino]-4-methyl-3-oxocyclohexa-1,4-dien-1-yl]urea",
-      "[6-[[3-Chloro-4-(methylamino)phenyl]imino]-4-methyl-3-oxocyclohexa-1,4-dien-1-yl]urea and its salts",
       "HC Red No 9"
     ],
     "ruleStatus": "BANNED",
@@ -12963,7 +12842,6 @@
     "aliases": [
       "Aminocaproic acid",
       "Aminocaproic acid (INN) and its salts",
-      "Aminocaproic acid and its salts",
       "Aminocaproic acid(INN)"
     ],
     "ruleStatus": "BANNED",
@@ -13127,9 +13005,7 @@
     "kind": "INGREDIENT",
     "target": "Perfluorononan-1-oic acid [1] and its sodium [2] and ammonium [3] salts",
     "aliases": [
-      "Perfluorononan-1-oic acid",
-      "Perfluorononan-1-oic acid and its sodium",
-      "Perfluorononan-1-oic acid and its sodium and ammonium salts"
+      "Perfluorononan-1-oic acid"
     ],
     "ruleStatus": "BANNED",
     "citation": "Taiwan TFDA Prohibited List/659",

@@ -1,0 +1,218 @@
+{
+  "_about": "Curated label (INCI) names for Japan Standards for Cosmetics cards, keyed by card id: names only, never status or limits. Written by scripts/ingest_japan_standards.py: a curated name that the saved Japan sources (data/sources/japan) do not print goes here instead of inline. The Japanese sources give no CAS numbers, so each name was verified as an exact INCI name of an EU CosIng record (public CosIng search API) by scripts/verify_japan_curated.py on 2026-12-18; names CosIng does not list were dropped (see data/rules/japan/review.md).",
+  "jp-std-1-3": [
+    "Progesterone",
+    "Testosterone"
+  ],
+  "jp-std-1-11": [
+    "Pregnenolone Acetate"
+  ],
+  "jp-std-1-13": [
+    "Phenylmercuric Acetate",
+    "Thimerosal"
+  ],
+  "jp-std-1-16": [
+    "Selenium Sulfide"
+  ],
+  "jp-std-1-17": [
+    "Furazolidone",
+    "Nitrofurantoin",
+    "Nitrofurazone"
+  ],
+  "jp-std-1-18": [
+    "Monobenzone"
+  ],
+  "jp-std-1-19": [
+    "Tribromsalan"
+  ],
+  "jp-std-1-24": [
+    "Ammonium Fluoride",
+    "Potassium Fluoride",
+    "Sodium Fluoride",
+    "Sodium Monofluorophosphate",
+    "Stannous Fluoride"
+  ],
+  "jp-std-1-26": [
+    "Benzocaine",
+    "Lidocaine",
+    "Lidocaine HCl",
+    "Tetracaine"
+  ],
+  "jp-std-1-27": [
+    "Hexachlorophene"
+  ],
+  "jp-std-1-29": [
+    "Formaldehyde"
+  ],
+  "jp-std-1-30": [
+    "Methanol"
+  ],
+  "jp-std-2-1-1": [
+    "Alcloxa"
+  ],
+  "jp-std-2-1-4": [
+    "Laureth-10",
+    "Laureth-8",
+    "Laureth-9"
+  ],
+  "jp-std-3-1-2": [
+    "Ammonium Benzoate",
+    "Calcium Benzoate",
+    "Magnesium Benzoate",
+    "Potassium Benzoate",
+    "Sodium Benzoate"
+  ],
+  "jp-std-3-1-4": [
+    "Quaternium-45",
+    "Quaternium-51",
+    "Quaternium-73"
+  ],
+  "jp-std-3-1-5": [
+    "Chlorocresol",
+    "p-Chloro-m-Cresol"
+  ],
+  "jp-std-3-1-8": [
+    "Calcium Salicylate",
+    "Magnesium Salicylate",
+    "MEA-Salicylate",
+    "Potassium Salicylate",
+    "Sodium Salicylate",
+    "TEA-Salicylate"
+  ],
+  "jp-std-3-1-9": [
+    "Calcium Sorbate",
+    "Potassium Sorbate",
+    "Sodium Sorbate"
+  ],
+  "jp-std-3-1-10": [
+    "Sodium Dehydroacetate"
+  ],
+  "jp-std-3-1-12": [
+    "Benzylparaben",
+    "Butylparaben",
+    "Ethylparaben",
+    "Isobutylparaben",
+    "Isopropylparaben",
+    "Methylparaben",
+    "Propylparaben",
+    "Sodium Butylparaben",
+    "Sodium Ethylparaben",
+    "Sodium Isobutylparaben",
+    "Sodium Methylparaben",
+    "Sodium Propylparaben"
+  ],
+  "jp-std-3-1-16": [
+    "Resorcinol"
+  ],
+  "jp-std-4-1-1": [
+    "Homosalate"
+  ],
+  "jp-std-4-1-3": [
+    "Glyceryl Ethylhexanoate Dimethoxycinnamate"
+  ],
+  "jp-std-4-1-5": [
+    "Ethyl PABA",
+    "Glyceryl PABA",
+    "PABA"
+  ],
+  "jp-std-4-1-6": [
+    "Avobenzone",
+    "Butyl Methoxydibenzoylmethane"
+  ],
+  "jp-std-2-3-3": [
+    "Ubiquinone"
+  ],
+  "jp-std-3-2-3": [
+    "o-Cymen-5-ol"
+  ],
+  "jp-std-3-2-7": [
+    "Chlorhexidine Dihydrochloride"
+  ],
+  "jp-std-3-2-11": [
+    "Chlorhexidine Digluconate"
+  ],
+  "jp-std-3-2-14": [
+    "Chloroxylenol"
+  ],
+  "jp-std-3-2-17": [
+    "DMDM Hydantoin"
+  ],
+  "jp-std-3-2-21": [
+    "Triclocarban"
+  ],
+  "jp-std-3-2-22": [
+    "p-Chlorophenol"
+  ],
+  "jp-std-3-2-23": [
+    "Cloflucarban"
+  ],
+  "jp-std-3-2-31": [
+    "Imidazolidinyl Urea"
+  ],
+  "jp-std-4-2-2": [
+    "Ethylhexyl Salicylate",
+    "Octisalate"
+  ],
+  "jp-std-4-2-4": [
+    "Diethylamino Hydroxybenzoyl Hexyl Benzoate"
+  ],
+  "jp-std-4-2-6": [
+    "Benzophenone-6"
+  ],
+  "jp-std-4-2-7": [
+    "Benzophenone-9"
+  ],
+  "jp-std-4-2-9": [
+    "Polysilicone-15"
+  ],
+  "jp-std-4-2-11": [
+    "Ethylhexyl Dimethoxybenzylidene Dioxoimidazolidine Propionate"
+  ],
+  "jp-std-4-2-12": [
+    "Benzophenone-2"
+  ],
+  "jp-std-4-2-14": [
+    "Ethylhexyl Triazone"
+  ],
+  "jp-std-4-2-18": [
+    "Ethylhexyl Dimethyl PABA"
+  ],
+  "jp-std-4-2-20": [
+    "Ethylhexyl Methoxycinnamate",
+    "Octinoxate"
+  ],
+  "jp-std-4-2-21": [
+    "Bemotrizinol",
+    "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine"
+  ],
+  "jp-std-4-2-22": [
+    "Benzophenone-3",
+    "Oxybenzone"
+  ],
+  "jp-std-4-2-23": [
+    "Benzophenone-4",
+    "Sulisobenzone"
+  ],
+  "jp-std-4-2-25": [
+    "Ensulizole"
+  ],
+  "jp-std-4-2-27": [
+    "Bisoctrizole",
+    "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol"
+  ],
+  "jp-std-2-2-3": [
+    "Undecylenamide MEA"
+  ],
+  "jp-std-2-2-4": [
+    "Zinc Phenolsulfonate"
+  ],
+  "jp-std-2-2-7": [
+    "Cysteamine HCl"
+  ],
+  "jp-std-2-2-9": [
+    "Diphenhydramine HCl"
+  ],
+  "jp-std-2-2-11": [
+    "Sodium Borate"
+  ]
+}

@@ -10,22 +10,21 @@
 - Cards with structured limits: 163
 - Restricted with no structured limit (WARN with full conditions): 49
 - Parse notes: T6#157: field columns []
+- Quotes: every printed line of the row's cells that pdftotext prints the same way (else its longest leading part); dual-listed caps also quote the partner row; revisions and new dyes quote their notice attachment, including the cell stating each limit.
+- Name forms (contract): Table 5 #25 and Table 6 #119 Chinese names break across PDF pages (128-129, 145-146), so only the part before the page break is matched.
 
-## Names not found in IECIC (29): check spelling or add curated aliases
+## Names not found in IECIC (26): check spelling or add curated aliases
 
-- China STSC 2015 Table 3/1 Alkyl(C -C ) 12 22 trimonium chloride
 - China STSC 2015 Table 3/2 Benzalkonium chloride, bromide and saccharinate
-- China STSC 2015 Table 3/3 Boric acid, borates and tetraborates with the exception of substances in table of prohibited substances Tetraborates
+- China STSC 2015 Table 3/3 Boric acid, borates and tetraborates with the exception of substances in table of prohibited substances
 - China STSC 2015 Table 3/4 Benzoic acid Sodium benzoate
 - China STSC 2015 Table 3/5 Oxyquinoline, oxyquinoline sulfate
-- China STSC 2015 Table 3/27 Alkali sulfides Alkaline earth sulfides
-- China STSC 2015 Table 3/29 Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cl and the aluminium z zirconium chloride hydroxide glycine complexes
 - China STSC 2015 Table 3/32 Potassium hydroxide, sodium hydroxide
 - China STSC 2015 Table 3/33 Nitromethane
 - China STSC 2015 Table 3/35 Talc: hydrated magnesium silicate
 - China STSC 2015 Table 3/37 α-Hydroxy acids and their salts, esters
 - China STSC 2015 Table 3/41 Dichloromethane
-- China STSC 2015 Table 4/4 Alkyl(C -C ) trimethyl 12 22 ammonium, bromide and chloride
+- China STSC 2015 Table 4/4 Alkyl(C12-C22) trimethyl ammonium, bromide and chloride
 - China STSC 2015 Table 4/5 Benzalkonium chloride, bromide and saccharinate
 - China STSC 2015 Table 4/11 Chlorhexidine and its digluconate, diacetate and dihydrochloride
 - China STSC 2015 Table 4/23 Formaldehyde and paraformaldehyde
@@ -45,9 +44,9 @@
 
 ## Every card
 
-- China STSC 2015 Table 3/1: Alkyl(C -C ) 12 22 trimonium chloride |    
+- China STSC 2015 Table 3/1: Alkyl(C12-C22) trimonium chloride |    
 - China STSC 2015 Table 3/2: Benzalkonium chloride, bromide and saccharinate |    
-- China STSC 2015 Table 3/3: Boric acid, borates and tetraborates with the exception of substances in table of prohibited substances Tetraborates |    
+- China STSC 2015 Table 3/3: Boric acid, borates and tetraborates with the exception of substances in table of prohibited substances |    
 - China STSC 2015 Table 3/4: Benzoic acid Sodium benzoate | [{'appliesTo': 'LEAVE_ON', 'maxPct': 0.5}, {'appliesTo': 'RINSE_OFF', 'maxPct': 2.5}]   
 - China STSC 2015 Table 3/5: Oxyquinoline, oxyquinoline sulfate |    
 - China STSC 2015 Table 3/6: Phenoxyisopropanol | [{'appliesTo': 'RINSE_OFF', 'maxPct': 2.0}] ['RINSE_OFF']  
@@ -71,9 +70,9 @@
 - China STSC 2015 Table 3/24: Lithium hydroxide |    
 - China STSC 2015 Table 3/25: Thioglycollic acid and its salts |    
 - China STSC 2015 Table 3/26: Silver nitrate |    
-- China STSC 2015 Table 3/27: Alkali sulfides Alkaline earth sulfides |    
+- China STSC 2015 Table 3/27: Alkali sulfides |    
 - China STSC 2015 Table 3/28: Strontium hydroxide |    
-- China STSC 2015 Table 3/29: Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cl and the aluminium z zirconium chloride hydroxide glycine complexes |    
+- China STSC 2015 Table 3/29: Aluminium zirconium chloride hydroxide complexes;AlxZr(OH)yClzand the aluminium zirconium chloride hydroxide glycine complexes |    
 - China STSC 2015 Table 3/30: Zinc phenolsulfonate |    
 - China STSC 2015 Table 3/31: Formaldehyde |    
 - China STSC 2015 Table 3/32: Potassium hydroxide, sodium hydroxide |    
@@ -95,7 +94,7 @@
 - China STSC 2015 Table 4/1: 2-Bromo-2-nitropropane-1,3-diol | [{'maxPct': 0.1}]   
 - China STSC 2015 Table 4/2: 5-Bromo-5-nitro-1,3-dioxane | [{'maxPct': 0.1}]   
 - China STSC 2015 Table 4/3: 7-Ethylbicyclooxazolidine | [{'maxPct': 0.3}]   
-- China STSC 2015 Table 4/4: Alkyl(C -C ) trimethyl 12 22 ammonium, bromide and chloride |    
+- China STSC 2015 Table 4/4: Alkyl(C12-C22) trimethyl ammonium, bromide and chloride |    
 - China STSC 2015 Table 4/5: Benzalkonium chloride, bromide and saccharinate |    
 - China STSC 2015 Table 4/6: Benzethonium chloride | [{'maxPct': 0.1}]   
 - China STSC 2015 Table 4/7: Benzoic acid, its salts and esters | [{'appliesTo': 'LEAVE_ON', 'maxPct': 0.5}, {'appliesTo': 'RINSE_OFF', 'maxPct': 2.5}]   

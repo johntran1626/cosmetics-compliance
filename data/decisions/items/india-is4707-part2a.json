@@ -1,0 +1,67 @@
+{
+  "batch": "india-is4707-part2a",
+  "title": "India IS 4707 Part 2 Annex A (banned substances): footnotes",
+  "items": [
+    {
+      "id": "in-is4707-p2a-q-human-origin",
+      "market": "IN_CDSCO",
+      "subject": "Cells, tissues or products of human origin",
+      "question": "India's banned list includes \"cells, tissues or products of human origin\", but a footnote says the licensing authority may allow them case by case if the brand has safety data. Should an ingredient like \"Human Placenta Extract\" show FAIL, or WARN because an approval is possible? The checker treats any ingredient name starting with \"Human\" as this entry, except synthetic peptides such as \"Human Oligopeptide-1\".",
+      "lawSays": [
+        {
+          "quote": "Cells, tissues or products of human origin",
+          "citation": "India IS 4707 Part 2 Annex A/410",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "Products of human origin in cosmetic products may be permitted in case to case basis by Central Licensing Authority based on supporting safety data",
+          "citation": "India IS 4707 Part 2 Annex A/410",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "BANNED_WITH_EXCEPTION",
+        "because": "The standard itself allows a case-by-case approval, so a flat FAIL would overstate it. WARN tells the brand it needs that approval first.",
+        "userMessage": "Banned unless an exception applies: products of human origin need case-by-case approval from India's Central Licensing Authority, backed by safety data."
+      },
+      "ifApproved": "Ingredients of human origin show WARN (Banned with exception) in India instead of FAIL.",
+      "example": {
+        "product": "Face serum with Human Placenta Extract",
+        "result": "WARN · Banned with exception"
+      },
+      "cardIds": ["in-is4707-p2a-410"],
+      "createdAt": "2026-12-19T02:51:59.000Z"
+    },
+    {
+      "id": "in-is4707-p2a-q-perborate",
+      "market": "IN_CDSCO",
+      "subject": "Sodium perborate in powder hair dyes",
+      "question": "Sodium perborate is on India's banned list. A footnote let powder hair dyes use it (under 3% as boric acid) only until the last day of August 2025. That date has passed. Should it now show FAIL in every product, including powder hair dyes?",
+      "lawSays": [
+        {
+          "quote": "Perboric acid, sodium salt [1] Perboric acid, sodium salt, monohydrate [2] Perboric acid (HBO(O2)),",
+          "citation": "India IS 4707 Part 2 Annex A/1403",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "Can be used with a maximum limit of < 3 percent (as boric acid) in ready to use powder hair dyes after dilution as instructed by manufacturer till",
+          "citation": "India IS 4707 Part 2 Annex A/1403",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "FAIL",
+        "because": "The footnote's allowance had an end date (31 August 2025), and Amendment No. 1 (October 2026) did not extend it, so only the ban is left.",
+        "userMessage": "Sodium perborate is banned in cosmetics in India. The temporary allowance for powder hair dyes ended on 31 August 2025."
+      },
+      "ifApproved": "Sodium perborate and its monohydrate show FAIL in India in every product, including powder hair dyes.",
+      "example": {
+        "product": "Powder hair dye with sodium perborate monohydrate",
+        "result": "FAIL"
+      },
+      "cardIds": ["in-is4707-p2a-1403"],
+      "createdAt": "2026-12-19T02:51:59.000Z"
+    }
+  ]
+}

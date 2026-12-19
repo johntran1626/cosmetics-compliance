@@ -36,5 +36,7 @@
   "_about_annex_ii": "Annex II entries whose parenthesis lists synonyms separated by commas; split by hand because chemical index names also use commas (e.g. 'Citric acid, nickel salt'). Added 2026-12-18.",
   "asean-ii-143": ["Amydricaine", "Alypine"],
   "asean-ii-1371": ["Phytonadione", "Phytomenadione"],
-  "asean-ii-1657": ["Deoxyarbutin", "Tetrahydropyranyloxy Phenol"]
+  "asean-ii-1657": ["Deoxyarbutin", "Tetrahydropyranyloxy Phenol"],
+  "_about_asean-iv-aluminium-zinc-magnesium-and-calcium-stearates": "Annex IV prints 'Aluminium, zinc, magnesium and calcium stearates' (no CAS). The single-salt INCI names were moved here from the card on 2026-12-18 (rule contract: names not printed in the source) and verified by scripts/verify_asean_curated.py: each is an exact INCI name in EU CosIng (ALUMINUM STEARATE 7047-84-9, ZINC STEARATE 557-05-1, MAGNESIUM STEARATE 557-04-0; the CAS numbers match the EU Annex IV entry for the same stearates). 'Aluminium stearate' (British spelling) is not a CosIng INCI name and was dropped.",
+  "asean-iv-aluminium-zinc-magnesium-and-calcium-stearates": ["Aluminum Stearate", "Zinc Stearate", "Magnesium Stearate"]
 }

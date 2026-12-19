@@ -83,7 +83,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "4,4-디메칠-1,3-옥사졸리딘(디메칠옥사졸리딘)",
-      "0.05%"
+      "0.05%",
+      "(다만, 제품의 pH는 6을 넘어야 함)"
     ]
   },
   {
@@ -124,9 +125,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "디아졸리디닐우레아",
-    "aliases": [
-      "Diazolidinyl Urea"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Preservatives): 디아졸리디닐우레아",
     "text": "디아졸리디닐우레아: 0.5% (Korea MFDS Safety Standards Annex 2, preservatives).",
@@ -238,7 +237,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "메칠이소치아졸리논",
-      "사용 후 씻어내는 제품에 0.0015%"
+      "사용 후 씻어내는 제품에 0.0015%",
+      "(단, 메칠클로로이소치아졸리논과 메칠이소치아졸리논 혼합물과 병행 사용 금지)"
     ],
     "limits": [
       {
@@ -258,7 +258,6 @@
     "kind": "INGREDIENT",
     "target": "메칠클로로이소치아졸리논과 메칠이소치아졸리논 혼합물(염화마그네슘과 질산마그네슘 포함)",
     "aliases": [
-      "Methylchloroisothiazolinone",
       "메칠클로로이소치아졸리논과 메칠이소치아졸리논 혼합물"
     ],
     "ruleStatus": "RESTRICTED",
@@ -269,7 +268,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "메칠클로로이소치아졸리논과 메칠이소치아졸리논 혼합물(염화마그네슘과 질산마그네슘 포함)",
-      "사용 후 씻어내는 제품에 0.0015%"
+      "사용 후 씻어내는 제품에 0.0015%",
+      "(메칠클로로이소치아졸리논:메칠이소치아졸리논=(3:1)혼합물로서)"
     ],
     "limits": [
       {
@@ -291,8 +291,8 @@
     "aliases": [
       "Hexamethylenetetramine",
       "Hexamethylenetetramine (methenamine)",
-      "methenamine",
       "Methenamine",
+      "methenamine",
       "메텐아민",
       "헥사메칠렌테트라아민"
     ],
@@ -320,12 +320,6 @@
     "kind": "INGREDIENT",
     "target": "무기설파이트 및 하이드로젠설파이트류",
     "aliases": [
-      "Ammonium Bisulfite",
-      "Potassium Metabisulfite",
-      "Potassium Sulfite",
-      "Sodium Bisulfite",
-      "Sodium Metabisulfite",
-      "Sodium Sulfite",
       "소듐디설파이트",
       "소듐메타바이설파이트",
       "소듐바이설파이트",
@@ -360,13 +354,11 @@
       "Benzalkonium Chloride",
       "Benzalkonium chloride",
       "Benzalkonium chloride, bromide and saccharinate",
-      "Benzalkonium chloride, bromide and saccharinate Benzalkonium chloride",
       "Benzalkonium saccharinate",
       "Coco alkyl dimethyl benzyl ammonium chloride",
       "벤잘코늄브로마이드",
       "벤잘코늄사카리네이트",
-      "벤잘코늄클로라이드",
-      "벤잘코늄클로라이드 ()"
+      "벤잘코늄클로라이드"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Preservatives): 벤잘코늄클로라이드, 브로마이드 및 사카리네이트",
@@ -376,7 +368,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "벤잘코늄클로라이드, 브로마이드 및 사카리네이트",
-      "사용 후 씻어내는 제품에 벤잘코늄클로라이드로서 0.1%"
+      "사용 후 씻어내는 제품에 벤잘코늄클로라이드로서 0.1%",
+      "기타 제품에 벤잘코늄클로라이드로서 0.05%"
     ],
     "limits": [
       {
@@ -452,7 +445,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "벤조익애씨드, 그 염류 및 에스텔류",
-      "산으로서 0.5%"
+      "산으로서 0.5%",
+      "(다만, 벤조익애씨드 및 그 소듐염은 사용 후 씻어내는 제품에는 산으로서 2.5%)"
     ]
   },
   {
@@ -463,8 +457,8 @@
     "kind": "INGREDIENT",
     "target": "벤질알코올",
     "aliases": [
-      "Benzyl alcohol",
-      "Benzyl Alcohol"
+      "Benzyl Alcohol",
+      "Benzyl alcohol"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Preservatives): 벤질알코올",
@@ -474,7 +468,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "벤질알코올",
-      "1.0%"
+      "1.0%",
+      "(다만, 두발 염색용 제품류에 용제로 사용할 경우에는 10%)"
     ]
   },
   {
@@ -528,7 +523,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "보레이트류(소듐보레이트, 테트라보레이트)",
-      "밀납, 백납의 유화의 목적으로 사용 시 0.76%"
+      "밀납, 백납의 유화의 목적으로 사용 시 0.76%",
+      "(이 경우, 밀납.백납 배합량의 1/2을 초과할 수 없다)"
     ]
   },
   {
@@ -549,7 +545,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "5-브로모-5-나이트로-1,3-디옥산",
-      "사용 후 씻어내는 제품에 0.1%"
+      "사용 후 씻어내는 제품에 0.1%",
+      "(다만, 아민류나 아마이드류를 함유하고 있는 제품에는 사용금지)"
     ]
   },
   {
@@ -689,7 +686,6 @@
     "kind": "INGREDIENT",
     "target": "세틸피리디늄클로라이드",
     "aliases": [
-      "Cetylpyridinium Chloride",
       "세틸피리디늄클로라이드 모노하이드레이트"
     ],
     "ruleStatus": "RESTRICTED",
@@ -715,9 +711,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "소듐라우로일사코시네이트",
-    "aliases": [
-      "Sodium Lauroyl Sarcosinate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Preservatives): 소듐라우로일사코시네이트",
     "text": "소듐라우로일사코시네이트: 사용 후 씻어내는 제품에 허용; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, preservatives).",
@@ -799,13 +793,9 @@
     "target": "소르빅애씨드(헥사-2,4-디에노익 애씨드) 및 그 염류",
     "aliases": [
       "Calcium sorbate",
-      "Calcium Sorbate",
       "hexa-2,4-dienoic acid",
-      "Potassium Sorbate",
       "Potassium sorbate",
       "Sodium sorbate",
-      "Sodium Sorbate",
-      "Sorbic Acid",
       "Sorbic acid",
       "Sorbic acid (hexa-2,4-dienoic acid)",
       "Sorbic acid (hexa-2,4-dienoic acid) and its salts",
@@ -856,7 +846,9 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "아이오도프로피닐부틸카바메이트(아이피비씨)",
-      "사용 후 씻어내는 제품에 0.02%"
+      "사용 후 씻어내는 제품에 0.02%",
+      "사용 후 씻어내지 않는 제품에 0.01%",
+      "다만, 데오드란트에 배합할 경우에는 0.0075%"
     ]
   },
   {
@@ -866,9 +858,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "알킬이소퀴놀리늄브로마이드",
-    "aliases": [
-      "Lauryl Isoquinolinium Bromide"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Preservatives): 알킬이소퀴놀리늄브로마이드",
     "text": "알킬이소퀴놀리늄브로마이드: 사용 후 씻어내지 않는 제품에 0.05% (Korea MFDS Safety Standards Annex 2, preservatives).",
@@ -898,29 +888,29 @@
     "kind": "INGREDIENT",
     "target": "알킬(C12-C22)트리메칠암모늄 브로마이드 및 클로라이드(브롬화세트리모늄 포함)",
     "aliases": [
-      "Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride",
+      "Alkyl (C12-22) trimethyl ammonium bromide and chloride",
       "Behentrimonium chloride",
       "C16-alkyltrimethylammonium chloride",
       "C18-alkyltrimethylammonium chloride",
       "C22-alkyltrimethylammonium chloride",
       "cetrimonium bromide",
-      "cetrimonium chloride",
       "Cetrimonium chloride",
+      "cetrimonium chloride",
       "laurtrimonium bromide",
       "laurtrimonium chloride",
       "steartrimonium bromide",
       "Steartrimonium chloride",
       "steartrimonium chloride",
-      "라우트라이모늄브로마이드 ()",
-      "라우트라이모늄클로라이드 ()",
-      "미르트라이모늄브로마이드 ()",
-      "베헨트라이모늄클로라이드 ()",
-      "세테아트라이모늄클로라이드 (-)",
-      "세트리모늄브로마이드 ()",
-      "세트리모늄클로라이드 ()",
-      "소이트라이모늄클로라이드 (-)",
-      "스테아트라이모늄브로마이드 ()",
-      "스테아트라이모늄클로라이드 ()",
+      "라우트라이모늄브로마이드",
+      "라우트라이모늄클로라이드",
+      "미르트라이모늄브로마이드",
+      "베헨트라이모늄클로라이드",
+      "세테아트라이모늄클로라이드",
+      "세트리모늄브로마이드",
+      "세트리모늄클로라이드",
+      "소이트라이모늄클로라이드",
+      "스테아트라이모늄브로마이드",
+      "스테아트라이모늄클로라이드",
       "알킬",
       "코코트라이모늄클로라이드",
       "탈로우트라이모늄클로라이드",
@@ -975,9 +965,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "엠디엠하이단토인",
-    "aliases": [
-      "MDM Hydantoin"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Preservatives): 엠디엠하이단토인",
     "text": "엠디엠하이단토인: 0.2% (Korea MFDS Safety Standards Annex 2, preservatives).",
@@ -1031,7 +1019,6 @@
     "aliases": [
       "MEA-운데실레네이트",
       "TEA-운데실레네이트",
-      "Undecylenic Acid",
       "소듐운데실레네이트",
       "운데실레닉애씨드",
       "칼슘운데실레네이트",
@@ -1125,7 +1112,6 @@
     "aliases": [
       "Pyrithione Zinc",
       "Pyrithione zinc",
-      "Zinc Pyrithione",
       "Zinc pyrithione"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1347,7 +1333,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "클로헥시딘, 그 디글루코네이트, 디아세테이트 및 디하이드로클로라이드",
-      "점막에 사용하지 않고 씻어내는 제품에 클로헥시딘으로서 0.1%,"
+      "점막에 사용하지 않고 씻어내는 제품에 클로헥시딘으로서 0.1%,",
+      "기타 제품에 클로헥시딘으로서 0.05%"
     ]
   },
   {
@@ -1454,7 +1441,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "트리클로카반(트리클로카바닐리드)",
-      "0.2%"
+      "0.2%",
+      "(다만, 원료 중 3,3',4,4'-테트라클로로아조벤젠 1ppm 미만, 3,3',4,4'-테트라클로로아족시벤젠 1ppm 미만 함유하여야 함)"
     ]
   },
   {
@@ -1465,8 +1453,7 @@
     "kind": "INGREDIENT",
     "target": "페녹시에탄올",
     "aliases": [
-      "2-Phenoxyethanol",
-      "Phenoxyethanol"
+      "2-Phenoxyethanol"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Preservatives): 페녹시에탄올",
@@ -1553,8 +1540,6 @@
     "kind": "INGREDIENT",
     "target": "폴리(1-헥사메칠렌바이구아니드)에이치씨엘",
     "aliases": [
-      "Polyaminopropyl Biguanide",
-      "Polyhexamethylene Biguanide Hydrochloride",
       "폴리아미노프로필바이구아나이드"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1619,7 +1604,6 @@
     "target": "피록톤올아민(1-하이드록시-4-메칠-6(2,4,4-트리메칠펜틸)2-피리돈 및 그 모노에탄올아민염)",
     "aliases": [
       "1-하이드록시-4-메칠-6(2,4,4-트리메칠펜틸)2-피리돈 및 그 모노에탄올아민염",
-      "Piroctone Olamine",
       "피록톤올아민"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1675,7 +1659,6 @@
       "ethylparaben",
       "Isobutyl 4-hydroxybenzoate",
       "Isobutylparaben",
-      "Isopropyl 4-hydroxybenzoate Sodium salt or Salts of Isopropylparaben",
       "Isopropylparaben",
       "Methylparaben",
       "p-하이드록시벤조익애씨드",
@@ -1722,7 +1705,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "p-하이드록시벤조익애씨드, 그 염류 및 에스텔류 (다만, 에스텔류 중 페닐은 제외)",
-      "단일성분일 경우 0.4%(산으로서)"
+      "단일성분일 경우 0.4%(산으로서)",
+      "혼합사용의 경우 0.8%(산으로서)"
     ]
   },
   {
@@ -1824,9 +1808,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "드로메트리졸",
-    "aliases": [
-      "Drometrizole"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 드로메트리졸",
     "text": "드로메트리졸: 1.0% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -1850,9 +1832,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "디갈로일트리올리에이트",
-    "aliases": [
-      "Digalloyl Trioleate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 디갈로일트리올리에이트",
     "text": "디갈로일트리올리에이트: 5% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -1876,9 +1856,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "디소듐페닐디벤즈이미다졸테트라설포네이트",
-    "aliases": [
-      "Disodium Phenyl Dibenzimidazole Tetrasulfonate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 디소듐페닐디벤즈이미다졸테트라설포네이트",
     "text": "디소듐페닐디벤즈이미다졸테트라설포네이트: 산으로서 10% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -1902,9 +1880,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "디에칠헥실부타미도트리아존",
-    "aliases": [
-      "Diethylhexyl Butamido Triazone"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 디에칠헥실부타미도트리아존",
     "text": "디에칠헥실부타미도트리아존: 10% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2038,9 +2014,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "멘틸안트라닐레이트",
-    "aliases": [
-      "Menthyl Anthranilate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 멘틸안트라닐레이트",
     "text": "멘틸안트라닐레이트: 5% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2080,7 +2054,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "벤조페논-3(옥시벤존)",
-      "2.4%"
+      "2.4%",
+      "(다만, 얼굴, 손 및 입술에 사용되는 제품에는 5%)"
     ]
   },
   {
@@ -2090,9 +2065,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "벤조페논-4",
-    "aliases": [
-      "Benzophenone-4"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 벤조페논-4",
     "text": "벤조페논-4: 5% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2117,7 +2090,6 @@
     "kind": "INGREDIENT",
     "target": "벤조페논-8(디옥시벤존)",
     "aliases": [
-      "Benzophenone-8",
       "디옥시벤존",
       "벤조페논-8"
     ],
@@ -2171,9 +2143,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "비스에칠헥실옥시페놀메톡시페닐트리아진",
-    "aliases": [
-      "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 비스에칠헥실옥시페놀메톡시페닐트리아진",
     "text": "비스에칠헥실옥시페놀메톡시페닐트리아진: 10% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2197,9 +2167,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "시녹세이트",
-    "aliases": [
-      "Cinoxate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 시녹세이트",
     "text": "시녹세이트: 5% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2223,9 +2191,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "에칠디하이드록시프로필파바",
-    "aliases": [
-      "Ethyl Dihydroxypropyl PABA"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 에칠디하이드록시프로필파바",
     "text": "에칠디하이드록시프로필파바: 5% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2306,8 +2272,6 @@
     "kind": "INGREDIENT",
     "target": "에칠헥실메톡시신나메이트",
     "aliases": [
-      "Ethylhexyl Methoxycinnamate",
-      "Octinoxate",
       "Octyl methoxycinnamate"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2547,9 +2511,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "티이에이-살리실레이트",
-    "aliases": [
-      "TEA-Salicylate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 티이에이-살리실레이트",
     "text": "티이에이-살리실레이트: 12% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2573,9 +2535,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "티타늄디옥사이드",
-    "aliases": [
-      "Titanium Dioxide"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (UV filters): 티타늄디옥사이드",
     "text": "티타늄디옥사이드: 25% (Korea MFDS Safety Standards Annex 2, uv filters).",
@@ -2809,7 +2769,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "5-아미노-6-클로로-o-크레솔",
-      "산화염모제에 1.0%"
+      "산화염모제에 1.0%",
+      "비산화염모제에 0.5%"
     ],
     "limits": [
       {
@@ -2833,9 +2794,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "m-아미노페놀",
-    "aliases": [
-      "m-Aminophenol"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): m-아미노페놀",
     "text": "m-아미노페놀: 산화염모제에 2.0 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -2894,9 +2853,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "염산 2,4-디아미노페녹시에탄올",
-    "aliases": [
-      "2,4-Diaminophenoxyethanol HCl"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 염산 2,4-디아미노페녹시에탄올",
     "text": "염산 2,4-디아미노페녹시에탄올: 산화염모제에 0.5 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -2952,9 +2909,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "염산 p-페닐렌디아민",
-    "aliases": [
-      "p-Phenylenediamine HCl"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 염산 p-페닐렌디아민",
     "text": "염산 p-페닐렌디아민: 산화염모제에 3.3 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -2983,7 +2938,6 @@
     "kind": "INGREDIENT",
     "target": "염산 히드록시프로필비스(N-히드록시에칠-p-페닐렌디아민)",
     "aliases": [
-      "Hydroxypropyl Bis(N-Hydroxyethyl-p-Phenylenediamine) HCl",
       "N-히드록시에칠-p-페닐렌디아민",
       "염산 히드록시프로필비스"
     ],
@@ -3014,9 +2968,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "톨루엔-2,5-디아민",
-    "aliases": [
-      "Toluene-2,5-Diamine"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 톨루엔-2,5-디아민",
     "text": "톨루엔-2,5-디아민: 산화염모제에 2.0 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3044,9 +2996,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "p-페닐렌디아민",
-    "aliases": [
-      "p-Phenylenediamine"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): p-페닐렌디아민",
     "text": "p-페닐렌디아민: 산화염모제에 2.0 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3075,7 +3025,6 @@
     "kind": "INGREDIENT",
     "target": "N-페닐-p-페닐렌디아민 및 그 염류",
     "aliases": [
-      "N-Phenyl-p-Phenylenediamine",
       "N-페닐-p-페닐렌디아민",
       "N-페닐-p-페닐렌디아민 설페이트",
       "N-페닐-p-페닐렌디아민 하이드로클로라이드"
@@ -3107,9 +3056,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "피크라민산",
-    "aliases": [
-      "Picramic Acid"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 피크라민산",
     "text": "피크라민산: 산화염모제에 0.6 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3165,9 +3112,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 p-메칠아미노페놀",
-    "aliases": [
-      "p-Methylaminophenol Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 황산 p-메칠아미노페놀",
     "text": "황산 p-메칠아미노페놀: 산화염모제에 0.68%; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3223,9 +3168,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 m-아미노페놀",
-    "aliases": [
-      "m-Aminophenol Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 황산 m-아미노페놀",
     "text": "황산 m-아미노페놀: 산화염모제에 2.0 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3253,9 +3196,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 p-아미노페놀",
-    "aliases": [
-      "p-Aminophenol Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 황산 p-아미노페놀",
     "text": "황산 p-아미노페놀: 산화염모제에 1.3 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3283,9 +3224,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 톨루엔-2,5-디아민",
-    "aliases": [
-      "Toluene-2,5-Diamine Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 황산 톨루엔-2,5-디아민",
     "text": "황산 톨루엔-2,5-디아민: 산화염모제에 3.6 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3313,9 +3252,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 p-페닐렌디아민",
-    "aliases": [
-      "p-Phenylenediamine Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 황산 p-페닐렌디아민",
     "text": "황산 p-페닐렌디아민: 산화염모제에 3.8 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3463,9 +3400,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "피크라민산 나트륨",
-    "aliases": [
-      "Sodium Picramate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 피크라민산 나트륨",
     "text": "피크라민산 나트륨: 산화염모제에 0.6 %; 기타 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3679,9 +3614,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "몰식자산",
-    "aliases": [
-      "Gallic Acid"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 몰식자산",
     "text": "몰식자산: 산화염모제에 4.0 % (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -3826,7 +3759,6 @@
     "kind": "INGREDIENT",
     "target": "과산화수소수",
     "aliases": [
-      "Hydrogen Peroxide",
       "과탄산나트륨"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3858,7 +3790,6 @@
     "kind": "INGREDIENT",
     "target": "과황산나트륨",
     "aliases": [
-      "Sodium Persulfate",
       "과황산암모늄",
       "과황산칼륨"
     ],
@@ -3941,9 +3872,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산은",
-    "aliases": [
-      "Silver Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 황산은",
     "text": "황산은: 비산화염모제에 0.4%; 산화 염모제에 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -4324,7 +4253,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "6-메톡시-N2-메칠-2,3-피리딘디아민 하이드로클로라이드 및 디하이드로클로라이드염",
-      "0.68%"
+      "0.68%",
+      "디하이드로클로라이드염으로서 1.0 %"
     ]
   },
   {
@@ -4346,7 +4276,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "4-니트로페닐아미노에칠우레아",
-      "산화염모제에 0.25%"
+      "산화염모제에 0.25%",
+      "비산화염모제에 0.5%"
     ],
     "limits": [
       {
@@ -4384,7 +4315,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "1-아미노-2-니트로-4-(2',3'-디하이드록시프로필)아미노-5-클로로벤젠과 1,4-비스-(2',3'-디하이드록시프로필)아미노-2-니트로-5-클로로벤젠 및 그 염류",
-      "산화염모제에 1.0 %"
+      "산화염모제에 1.0 %",
+      "비산화염모제에 2.0%"
     ],
     "limits": [
       {
@@ -4419,7 +4351,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "4-아미노-3-니트로페놀",
-      "산화염모제에 1.5 %"
+      "산화염모제에 1.5 %",
+      "비산화염모제에 1.0%"
     ],
     "limits": [
       {
@@ -4457,7 +4390,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "2,2'-[(4-아미노-3-니트로페닐)이미노]비스에탄올 하이드로클로라이드 및 그 염류",
-      "산화염모제에 하이드로 클로라이드염으로서 1.5 %"
+      "산화염모제에 하이드로 클로라이드염으로서 1.5 %",
+      "비산화염모제에 하이드로클로라이드염으로서 1.0 %"
     ],
     "limits": [
       {
@@ -4530,7 +4464,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "2-[(4-아미노-2-메칠-5-니트로페닐)아미노]에탄올 및 그 염류",
-      "산화염모제에 0.25%"
+      "산화염모제에 0.25%",
+      "비산화염모제에 0.28%"
     ],
     "limits": [
       {
@@ -4665,7 +4600,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "2-클로로-6-에칠아미노-4-니트로페놀 및 그 염류",
-      "산화염모제에 1.5 %"
+      "산화염모제에 1.5 %",
+      "비산화염모제에 3.0%"
     ],
     "limits": [
       {
@@ -4767,7 +4703,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "2-하이드록시에칠피크라믹애씨드",
-      "산화염모제에 1.5%"
+      "산화염모제에 1.5%",
+      "비산화염모제에 2.0%"
     ],
     "limits": [
       {
@@ -4835,7 +4772,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "3-니트로-p-하이드록시에칠아미노페놀",
-      "산화염모제에 3.0%"
+      "산화염모제에 3.0%",
+      "비산화염모제에 1.85%"
     ],
     "limits": [
       {
@@ -4958,9 +4896,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "헨나(Lawsonia Inermis)엽가루",
-    "aliases": [
-      "Henna"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Hair dyes): 헨나(Lawsonia Inermis)엽가루",
     "text": "헨나(Lawsonia Inermis)엽가루: -; 기타제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, hair dyes).",
@@ -4968,8 +4904,7 @@
     "effectiveDate": "2026-03-18",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "헨나(Lawsonia Inermis)엽가루",
-      "-"
+      "헨나(Lawsonia Inermis)엽가루"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -5069,7 +5004,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "과산화수소 및 과산화수소 생성물질",
-      "두발용 제품류에 과산화수소로서 3%"
+      "두발용 제품류에 과산화수소로서 3%",
+      "손톱경화용 제품에 과산화수소로서 2%"
     ]
   },
   {
@@ -5105,9 +5041,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "노녹시놀-9",
-    "aliases": [
-      "Nonoxynol-9"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 노녹시놀-9",
     "text": "노녹시놀-9: 17.2% (Korea MFDS Safety Standards Annex 2, other).",
@@ -5204,15 +5138,15 @@
       "Arachis Hypogaea Oil",
       "Arachis Hypogaea Seedcoat Extract",
       "Arachis Hypogaea Sprout Extract",
-      "Hydrogenated peanut oil",
       "Hydrogenated Peanut Oil",
-      "Peanut acid",
+      "Hydrogenated peanut oil",
       "Peanut Acid",
+      "Peanut acid",
       "Peanut Glycerides",
       "Peanut glycerides",
       "Peanut oil extracts and derivatives",
-      "Peanut oil peg-6 esters",
       "Peanut Oil PEG-6 Esters",
+      "Peanut oil peg-6 esters",
       "Peanutamide MEA",
       "Peanutamide MIPA",
       "Potassium Peanutate",
@@ -5220,8 +5154,8 @@
       "Sodium Peanutamphoacetate",
       "Sodium Peanutate",
       "Sodium peanutate",
-      "Sulfated peanut oil",
-      "Sulfated Peanut Oil"
+      "Sulfated Peanut Oil",
+      "Sulfated peanut oil"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 땅콩오일, 추출물 및 유도체",
@@ -5281,7 +5215,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "레조시놀",
-      "산화염모제에 용법·용량에 따른 혼합물의 염모성분으로서 2.0%"
+      "산화염모제에 용법·용량에 따른 혼합물의 염모성분으로서 2.0%",
+      "기타제품에 0.1%"
     ],
     "limits": [
       {
@@ -5504,7 +5439,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "리튬하이드록사이드",
-      "헤어스트레이트너 제품에 4.5%"
+      "헤어스트레이트너 제품에 4.5%",
+      "제모제에서 pH조정 목적으로 사용되는 경우 최종 제품의 pH는 12.7이하"
     ]
   },
   {
@@ -5525,7 +5461,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "만수국꽃 추출물 또는 오일",
-      "사용 후 씻어내는 제품에 0.1%"
+      "사용 후 씻어내는 제품에 0.1%",
+      "사용 후 씻어내지 않는 제품에 0.01%"
     ],
     "limits": [
       {
@@ -5556,7 +5493,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "만수국아재비꽃 추출물 또는 오일",
-      "사용 후 씻어내는 제품에 0.1%"
+      "사용 후 씻어내는 제품에 0.1%",
+      "사용 후 씻어내지 않는 제품에 0.01%"
     ],
     "limits": [
       {
@@ -5588,7 +5526,10 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "머스크자일렌",
-      "향수류"
+      "향수류",
+      "향료원액을 8% 초과하여 함유하는 제품에 1.0%,",
+      "향료원액을 8% 이하로 함유하는 제품에 0.4%",
+      "기타 제품에 0.03%"
     ]
   },
   {
@@ -5609,7 +5550,10 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "머스크케톤",
-      "향수류"
+      "향수류",
+      "향료원액을 8% 초과하여 함유하는 제품 1.4%,",
+      "향료원액을 8% 이하로 함유하는 제품 0.56%",
+      "기타 제품에 0.042%"
     ]
   },
   {
@@ -5644,7 +5588,6 @@
     "kind": "INGREDIENT",
     "target": "메칠 2-옥티노에이트(메칠헵틴카보네이트)",
     "aliases": [
-      "Methyl 2-Octynoate",
       "메칠 2-옥티노에이트",
       "메칠헵틴카보네이트"
     ],
@@ -5656,7 +5599,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "메칠 2-옥티노에이트(메칠헵틴카보네이트)",
-      "0.01%"
+      "0.01%",
+      "(메칠옥틴카보네이트와 병용 시 최종제품에서 두 성분의 합은 0.01%, 메칠옥틴카보네이트는 0.002%)"
     ],
     "limits": [
       {
@@ -5672,7 +5616,6 @@
     "kind": "INGREDIENT",
     "target": "메칠옥틴카보네이트(메칠논-2-이노에이트)",
     "aliases": [
-      "Methyl Octine Carbonate",
       "메칠논-2-이노에이트",
       "메칠옥틴카보네이트"
     ],
@@ -5684,7 +5627,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "메칠옥틴카보네이트(메칠논-2-이노에이트)",
-      "0.002%"
+      "0.002%",
+      "(메칠 2-옥티노에이트와 병용 시 최종제품에서 두 성분의 합이 0.01%)"
     ],
     "limits": [
       {
@@ -5772,12 +5716,6 @@
     "kind": "INGREDIENT",
     "target": "무기설파이트 및 하이드로젠설파이트류",
     "aliases": [
-      "Ammonium Bisulfite",
-      "Potassium Metabisulfite",
-      "Potassium Sulfite",
-      "Sodium Bisulfite",
-      "Sodium Metabisulfite",
-      "Sodium Sulfite",
       "소듐메타바이설파이트",
       "소듐바이설파이트",
       "소듐설파이트",
@@ -5817,7 +5755,9 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "베헨트리모늄 클로라이드",
-      "(단일성분 또는 세트리모늄 클로라이드, 스테아트리모늄클로라이드와 혼합사용의 합으로서)"
+      "(단일성분 또는 세트리모늄 클로라이드, 스테아트리모늄클로라이드와 혼합사용의 합으로서)",
+      "사용 후 씻어내는 두발용 제품류 및 두발 염색용 제품류에 5.0%",
+      "사용 후 씻어내지 않는 두발용 제품류 및 두발 염색용 제품류에 3.0%"
     ]
   },
   {
@@ -5891,7 +5831,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "1,3-비스(하이드록시메칠)이미다졸리딘-2-치온",
-      "두발용 제품류 및 손발톱용 제품류에 2%"
+      "두발용 제품류 및 손발톱용 제품류에 2%",
+      "(다만, 에어로졸(스프레이에 한함) 제품에는 사용금지)"
     ]
   },
   {
@@ -5962,9 +5903,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "사이클로펜타실록세인",
-    "aliases": [
-      "Cyclopentasiloxane"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 사이클로펜타실록세인",
     "text": "사이클로펜타실록세인: 19.7% (Korea MFDS Safety Standards Annex 2, other).",
@@ -6014,7 +5953,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "살리실릭애씨드 및 그 염류",
-      "인체세정용 제품류에 살리실릭애씨드로서 2%"
+      "인체세정용 제품류에 살리실릭애씨드로서 2%",
+      "사용 후 씻어내는 두발용 제품류에 살리실릭애씨드로서 3%"
     ]
   },
   {
@@ -6040,7 +5980,9 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "세트리모늄 클로라이드, 스테아트리모늄 클로라이드",
-      "(단일성분 또는 혼합사용의 합으로서)"
+      "(단일성분 또는 혼합사용의 합으로서)",
+      "사용 후 씻어내는 두발용 제품류 및 두발용 염색용 제품류에 2.5%",
+      "사용 후 씻어내지 않는 두발용 제품류 및 두발 염색용 제품류에 1.0%"
     ]
   },
   {
@@ -6168,8 +6110,6 @@
     "kind": "INGREDIENT",
     "target": "시스테인, 아세틸시스테인 및 그 염류",
     "aliases": [
-      "Acetyl Cysteine",
-      "Cysteine",
       "DL-시스테인",
       "L-시스테인",
       "시스테인, 아세틸시스테인",
@@ -6184,7 +6124,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "시스테인, 아세틸시스테인 및 그 염류",
-      "퍼머넌트웨이브용 제품에 시스테인으로서 3.0~7.5%"
+      "퍼머넌트웨이브용 제품에 시스테인으로서 3.0~7.5%",
+      "(다만, 가온2욕식 퍼머넌트웨이브용 제품의 경우에는 시스테인으로서 1.5~5.5%, 안정제로서 치오글라이콜릭애씨드 1.0%를 배합할 수 있으며, 첨가하는 치오글라이콜릭애씨드의 양을 최대한 1.0%로 했을 때 주성분인 시스테인의 양은 6.5%를 초과할 수 없다)"
     ]
   },
   {
@@ -6239,9 +6180,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "아밀시클로펜테논",
-    "aliases": [
-      "Amylcyclopentenone"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 아밀시클로펜테논",
     "text": "아밀시클로펜테논: 0.1% (Korea MFDS Safety Standards Annex 2, other).",
@@ -6265,9 +6204,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "아세틸헥사메칠인단",
-    "aliases": [
-      "Acetyl Hexamethyl Indan"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 아세틸헥사메칠인단",
     "text": "아세틸헥사메칠인단: 사용 후 씻어내지 않는 제품에 2% (Korea MFDS Safety Standards Annex 2, other).",
@@ -6296,9 +6233,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "아세틸헥사메칠테트라린",
-    "aliases": [
-      "Acetyl Hexamethyl Tetralin"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 아세틸헥사메칠테트라린",
     "text": "아세틸헥사메칠테트라린: .사용 후 씻어내지 않는 제품 0.1% (다만, 하이드로알콜성 제품에 배합할 경우 1%, 순수향료 제품에 배합할 경우 2.5%, 방향크림에 배합할 경우 0.5%) .사용 후 씻어내는 제품 0.2% (Korea MFDS Safety Standards Annex 2, other).",
@@ -6307,7 +6242,9 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "아세틸헥사메칠테트라린",
-      "사용 후 씻어내지 않는 제품 0.1%"
+      "사용 후 씻어내지 않는 제품 0.1%",
+      "(다만, 하이드로알콜성 제품에 배합할 경우 1%, 순수향료 제품에 배합할 경우 2.5%, 방향크림에 배합할 경우 0.5%)",
+      "사용 후 씻어내는 제품 0.2%"
     ]
   },
   {
@@ -6318,7 +6255,6 @@
     "kind": "INGREDIENT",
     "target": "알에이치(또는 에스에이치) 올리고펩타이드-1(상피세포성장인자)",
     "aliases": [
-      "rh-Oligopeptide-1",
       "또는 에스에이치",
       "상피세포성장인자",
       "알에이치",
@@ -6348,7 +6284,6 @@
     "kind": "INGREDIENT",
     "target": "알란토인클로로하이드록시알루미늄(알클록사)",
     "aliases": [
-      "Alcloxa",
       "알란토인클로로하이드록시알루미늄",
       "알클록사"
     ],
@@ -6375,9 +6310,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "알릴헵틴카보네이트",
-    "aliases": [
-      "Allyl Heptine Carbonate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 알릴헵틴카보네이트",
     "text": "알릴헵틴카보네이트: 0.002%; 2-알키노익애씨드 에스텔(예 : 메칠헵틴카보네이트)을 함유하고 있는 제품에는 사용금지 (Korea MFDS Safety Standards Annex 2, other).",
@@ -6518,7 +6451,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "에티드로닉애씨드 및 그 염류(1-하이드록시에칠리덴-디-포스포닉애씨드 및 그 염류)",
-      "두발용 제품류 및 두발염색용 제품류에 산으로서 1.5%"
+      "두발용 제품류 및 두발염색용 제품류에 산으로서 1.5%",
+      "인체 세정용 제품류에 산으로서 0.2%"
     ]
   },
   {
@@ -6597,9 +6531,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "우레아",
-    "aliases": [
-      "Urea"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 우레아",
     "text": "우레아: 10% (Korea MFDS Safety Standards Annex 2, other).",
@@ -6647,9 +6579,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "이소사이클로제라니올",
-    "aliases": [
-      "Isocyclogeraniol"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 이소사이클로제라니올",
     "text": "이소사이클로제라니올: 0.5% (Korea MFDS Safety Standards Annex 2, other).",
@@ -6708,7 +6638,6 @@
     "aliases": [
       "Pyrithione Zinc",
       "Pyrithione zinc",
-      "Zinc Pyrithione",
       "Zinc pyrithione"
     ],
     "ruleStatus": "RESTRICTED",
@@ -6751,7 +6680,11 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "치오글라이콜릭애씨드, 그 염류 및 에스텔류",
-      "퍼머넌트웨이브용 및 헤어스트레이트너 제품에 치오글라이콜릭애씨드로서 11%"
+      "퍼머넌트웨이브용 및 헤어스트레이트너 제품에 치오글라이콜릭애씨드로서 11%",
+      "(다만, 가온2욕식 헤어스트레이트너 제품의 경우에는 치오글라이콜릭애씨드로서 5%, 치오글라이콜릭애씨드 및 그 염류를 주성분으로 하고 제1제 사용 시 조제하는 발열 2욕식 퍼머넌트웨이브용 제품의 경우 치오글라이콜릭애씨드로서 19%에 해당하는 양)",
+      "제모용 제품에 치오글라이콜릭애씨드로서 5%",
+      "염모제에 치오글라이콜릭애씨드로서 1%",
+      "사용 후 씻어내는 두발용 제품류에 2%"
     ]
   },
   {
@@ -6772,7 +6705,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "칼슘하이드록사이드",
-      "헤어스트레이트너 제품에 7%"
+      "헤어스트레이트너 제품에 7%",
+      "제모제에서 pH조정 목적으로 사용되는 경우 최종 제품의 pH는 12.7이하"
     ]
   },
   {
@@ -6853,7 +6787,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "퀴닌 및 그 염류",
-      "샴푸에 퀴닌염으로서 0.5%"
+      "샴푸에 퀴닌염으로서 0.5%",
+      "헤어로션에 퀴닌염로서 0.2%"
     ]
   },
   {
@@ -6928,8 +6863,6 @@
     "kind": "INGREDIENT",
     "target": "트리알킬아민, 트리알칸올아민 및 그 염류",
     "aliases": [
-      "Triethanolamine",
-      "Triisopropanolamine",
       "트리알킬아민, 트리알칸올아민"
     ],
     "ruleStatus": "RESTRICTED",
@@ -7025,9 +6958,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "페릴알데하이드",
-    "aliases": [
-      "Perillaldehyde"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 페릴알데하이드",
     "text": "페릴알데하이드: 0.1% (Korea MFDS Safety Standards Annex 2, other).",
@@ -7099,7 +7030,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "포타슘하이드록사이드 또는 소듐하이드록사이드",
-      "손톱표피 용해 목적일 경우 5%, pH 조정 목적으로 사용되고 최종 제품이 제5조제5항에 pH기준이 정하여 있지 아니한 경우에도 최종 제품의 pH는 11이하"
+      "손톱표피 용해 목적일 경우 5%, pH 조정 목적으로 사용되고 최종 제품이 제5조제5항에 pH기준이 정하여 있지 아니한 경우에도 최종 제품의 pH는 11이하",
+      "제모제에서 pH조정 목적으로 사용되는 경우 최종 제품의 pH는 12.7이하"
     ]
   },
   {
@@ -7109,9 +7041,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "폴리아크릴아마이드류",
-    "aliases": [
-      "Polyacrylamide"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 폴리아크릴아마이드류",
     "text": "폴리아크릴아마이드류: .사용 후 씻어내지 않는 바디화장품에 잔류 아크릴아마이드로서 0.00001% .기타 제품에 잔류 아크릴아마이드로서 0.00005% (Korea MFDS Safety Standards Annex 2, other).",
@@ -7120,7 +7050,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "폴리아크릴아마이드류",
-      "사용 후 씻어내지 않는 바디화장품에 잔류 아크릴아마이드로서 0.00001%"
+      "사용 후 씻어내지 않는 바디화장품에 잔류 아크릴아마이드로서 0.00001%",
+      "기타 제품에 잔류 아크릴아마이드로서 0.00005%"
     ]
   },
   {
@@ -7206,9 +7137,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "트랜스-2-헥세날",
-    "aliases": [
-      "trans-2-Hexenal"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 트랜스-2-헥세날",
     "text": "트랜스-2-헥세날: 0.002% (Korea MFDS Safety Standards Annex 2, other).",
@@ -7232,9 +7161,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "2-헥실리덴사이클로펜타논",
-    "aliases": [
-      "2-Hexylidene Cyclopentanone"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 2 (Other): 2-헥실리덴사이클로펜타논",
     "text": "2-헥실리덴사이클로펜타논: 0.06% (Korea MFDS Safety Standards Annex 2, other).",

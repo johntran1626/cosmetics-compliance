@@ -214,7 +214,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-[(2-Chloro-4-nitrophenyl)azo]-2-naphthol and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+   "1-[(2-Chloro-4-nitrophenyl)azo]-2-naphthol and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+   "3 %"
   ],
   "limits": [
    {
@@ -576,7 +577,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+   "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+   "3 %"
   ],
   "limits": [
    {
@@ -1537,7 +1539,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-[(4-Amino-m-tolyl)(4-imino-3-methylcyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine monohydrochloride"
+   "4-[(4-Amino-m-tolyl)(4-imino-3-methylcyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine monohydrochloride",
+   "5ppm"
   ],
   "productTypes": [
    "RINSE_OFF"
@@ -1706,7 +1709,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium 2-(3-oxo-6-oxidoxanthen-9-yl)benzoate"
+   "Disodium 2-(3-oxo-6-oxidoxanthen-9-yl)benzoate",
+   "6 %"
   ],
   "limits": [
    {
@@ -1774,7 +1778,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3',6'-Dihydroxy-4',5'-dinitrospiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one"
+   "3',6'-Dihydroxy-4',5'-dinitrospiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one",
+   "1 %, when used in lip products"
   ]
  },
  {
@@ -2881,7 +2886,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Carbon black"
+   "Carbon black",
+   "10 %"
   ],
   "limits": [
    {
@@ -3222,7 +3228,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Silver (powder) [100 nm < particle diameter < 1 mm]"
+   "Silver (powder) [100 nm < particle diameter < 1 mm]",
+   "For (a) and (b): 0,2 %"
   ]
  },
  {
@@ -3314,7 +3321,6 @@
   "target": "Capsanthin",
   "aliases": [
    "capsorubin",
-   "Capsanthin/capsorubin",
    "Paprika extract, Capsanthin, capsorubin"
   ],
   "ruleStatus": "RESTRICTED",

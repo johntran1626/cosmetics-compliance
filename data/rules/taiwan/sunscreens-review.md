@@ -26,3 +26,11 @@ Source: Taiwan TFDA Sunscreen List (化粧品防曬劑成分使用限制表, 衛
 - Oxybenzone Benzophenone-3
 - Terephthalylidene
 - Tris-biphenyl triazine Tris-biphenyl triazine (nano)
+
+## Provenance (rule contract)
+
+Each card quotes its name cell and, for every % limit, the limit cell, verbatim from the list's PDF.
+Limits with no quotable cell: 0
+
+Aliases must be printed in the saved sources: this list, or for names taken over by the CAS bridge the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and China STSC 2015 (data/sources/china/stsc-2015.pdf). Names rejoined from line breaks that the PDF prints only broken, or derived by the bridged cards, are dropped:
+Dropped: 0

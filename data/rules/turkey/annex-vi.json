@@ -1,0 +1,991 @@
+[
+ {
+  "id": "tr-vi-2",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Camphor",
+  "aliases": [
+   "Benzalkonium",
+   "Methosulfate",
+   "sülfat",
+   "N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate",
+   "Camphor Benzalkonium Methosulfate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/2",
+  "text": "Camphor is a UV filter allowed in Turkey (Annex VI) (CAS 52793-97-2). Maximum concentration: % 6. Read as EU 1223/2009 Annex VI/2, the same entry. Turkey Cosmetics Regulation Annex VI/2.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Camphor",
+   "% 6",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 6.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-3",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Homosalate",
+  "aliases": [
+   "Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/Homosalat",
+   "Benzoic acid, 2- hydroxy-, 3,3,5- trimethylcyclohexyl ester/Homosalate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/3",
+  "text": "Homosalate is a UV filter allowed in Turkey (Annex VI) (CAS 118-56-9). Field of application: İtici sprey ürünleri hariç yüz ürünleri. Maximum concentration: % 7,34. Read as EU 1223/2009 Annex VI/3, the same entry. Turkey Cosmetics Regulation Annex VI/3.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Homosalate",
+   "% 7,34",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 7.34
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-4",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzophenone-3",
+  "aliases": [
+   "2-Hidroksi-4- metoksibenzofenon/ Oksibenzon",
+   "2-Hydroxy-4-methoxy-benzophenone/Oxybenzone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/4",
+  "text": "Benzophenone-3 is a UV filter allowed in Turkey (Annex VI) (CAS 131-57-7). Field of application: (a)İtici ve pompalı sprey ürünler hariç yüz, el ve dudak ürünleri (b) İtici ve pompalı spreyler dahil vücut ürünleri (c) Diğer ürünler. Maximum concentration: (a)% 6 (b) % 2,2 (c) % 0,5. Other limitations: (a) ve (b) için; Ürün formülasyonunu korumak amacıyla kullanıldığında %0,5’ten fazla olmamalıdır. (a) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa UV filtresi seviyesi %5,5’i geçmemelidir. b) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa, UV filtresi seviyesi %1,7’ yi geçmemelidir. Label warnings: (a) ve (b) için Benzofenon-3 içerir.(1). Read as EU 1223/2009 Annex VI/4, the same entry. Turkey Cosmetics Regulation Annex VI/4.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzophenone-3",
+   "(a)% 6",
+   "(b) % 2,2 (c) % 0,5",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 6.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-6",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Phenylbenzimidazole Sulfonic Acid",
+  "aliases": [
+   "Phenylbenzimidaz ole Sulfonic Acid",
+   "2-Fenilbenzimidazol- 5-sülfonik asit ve onun potasyum, sodyum ve trietanolamin tuzları/ Ensulizol",
+   "2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium and triethanolamine salts/Ensulizole",
+   "2-Phenylbenzimidazole-5-sulfonic acid"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/6",
+  "text": "Phenylbenzimidazole Sulfonic Acid is a UV filter allowed in Turkey (Annex VI) (CAS 27503-81-7). Maximum concentration: %8 (asit olarak). Read as EU 1223/2009 Annex VI/6, the same entry. Turkey Cosmetics Regulation Annex VI/6.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Phenylbenzimidaz ole Sulfonic Acid",
+   "%8 (asit olarak)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 8.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-7",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Terephthalylidene Dicamphor Sulfonic Acid",
+  "aliases": [
+   "Terephthalyli dene Dicamphor Sulfonic Acid",
+   "3,3'-(1,4-Fenilendimetilen) bis(7, 7- dimetil-2-oksobisiklo- [2.2.1]hept-1-il- metansülfonik asit) ve tuzları/Ekamsül",
+   "3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule",
+   "3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/7",
+  "text": "Terephthalylidene Dicamphor Sulfonic Acid is a UV filter allowed in Turkey (Annex VI) (CAS 90457-82-2 / 92761-26-7). Maximum concentration: %10 (asit olarak). Read as EU 1223/2009 Annex VI/7, the same entry. Turkey Cosmetics Regulation Annex VI/7.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Terephthalyli dene Dicamphor Sulfonic Acid",
+   "%10 (asit olarak)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-8",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Butyl Methoxydibenzoylmethane",
+  "aliases": [
+   "1-(4-tert-Butilfenil)- 3-(4- metoksifenil)propan-1,3-dion/ Avobenzon",
+   "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/8",
+  "text": "Butyl Methoxydibenzoylmethane is a UV filter allowed in Turkey (Annex VI) (CAS 70356-09-1). Maximum concentration: %5. Read as EU 1223/2009 Annex VI/8, the same entry. Turkey Cosmetics Regulation Annex VI/8.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Butyl Methoxydibenzoylmethane",
+   "%5",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 5.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-9",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzylidene Camphor Sulfonic Acid",
+  "aliases": [
+   "alfa-(2-Oksoborn-3-iliden)- toluen-4- sülfonik asit ve tuzları",
+   "alpha-(2-Oxoborn-3-ylidene)-toluene-4-sulphonic acid and its salts",
+   "alpha-(2-Oxoborn-3-ylidene)-toluene-4-sulphonic acid"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/9",
+  "text": "Benzylidene Camphor Sulfonic Acid is a UV filter allowed in Turkey (Annex VI) (CAS 56039-58-8). Maximum concentration: % 6 (asit olarak). Read as EU 1223/2009 Annex VI/9, the same entry. Turkey Cosmetics Regulation Annex VI/9.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzylidene Camphor Sulfonic Acid",
+   "% 6 (asit olarak)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 6.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-10",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Octocrylene",
+  "aliases": [
+   "2-Siyano-3,3-difenil akrilic asit, 2- etilhekzil ester/Oktokrilen",
+   "2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octocrylene"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/10",
+  "text": "Octocrylene is a UV filter allowed in Turkey (Annex VI) (CAS 6197-30-4). Field of application: İtici sprey ürünleri Diğer ürünler. Maximum concentration: a) % 9 b) % 10. Read as EU 1223/2009 Annex VI/10, the same entry. Turkey Cosmetics Regulation Annex VI/10.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Octocrylene",
+   "a) % 9 b) % 10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-11",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Polyacrylamidomethyl Benzylidene Camphor",
+  "aliases": [
+   "Polyacrylamidome thyl Benzylidene Camphor",
+   "N-{(2 ve 4)-[(2-oksoborn-3- iliden)metil]benzil} akrilamid’in polimeri",
+   "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl} acrylamide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/11",
+  "text": "Polyacrylamidomethyl Benzylidene Camphor is a UV filter allowed in Turkey (Annex VI) (CAS 113783-61-2). Maximum concentration: %6. Read as EU 1223/2009 Annex VI/11, the same entry. Turkey Cosmetics Regulation Annex VI/11.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Polyacrylamidome thyl Benzylidene Camphor",
+   "%6",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 6.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-12",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Ethylhexyl Methoxycinnamate",
+  "aliases": [
+   "2-Etilhekzil 4- metoksisinnamat/ Oktinoksat",
+   "2-Ethylhexyl 4-methoxycinnamate/Octinoxate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/12",
+  "text": "Ethylhexyl Methoxycinnamate is a UV filter allowed in Turkey (Annex VI) (CAS 5466-77-3). Maximum concentration: %10. Read as EU 1223/2009 Annex VI/12, the same entry. Turkey Cosmetics Regulation Annex VI/12.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Ethylhexyl Methoxycinnamate",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-13",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "PEG-25 PABA",
+  "aliases": [
+   "Etoksillenmiş etil-4- aminobenzoat",
+   "Ethoxylated ethyl-4-aminobenzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/13",
+  "text": "PEG-25 PABA is a UV filter allowed in Turkey (Annex VI) (CAS 116242-27-4). Maximum concentration: %10. Read as EU 1223/2009 Annex VI/13, the same entry. Turkey Cosmetics Regulation Annex VI/13.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "PEG-25 PABA",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-14",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Isoamyl p-Methoxycinnamate",
+  "aliases": [
+   "Isoamyl p- Methoxycinnamate",
+   "İzopentil-4- metoksisinnamat/Amiloksat",
+   "Isopentyl-4-methoxycinnamate/Amiloxate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/14",
+  "text": "Isoamyl p-Methoxycinnamate is a UV filter allowed in Turkey (Annex VI) (CAS 71617-10-2). Maximum concentration: %10. Read as EU 1223/2009 Annex VI/14, the same entry. Turkey Cosmetics Regulation Annex VI/14.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Isoamyl p- Methoxycinnamate",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-15",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Ethylhexyl Triazone",
+  "aliases": [
+   "2,4,6-Trianilino-(p- karbo-2'- etilhekzil-1'- oksi)-1,3,5-triazin",
+   "2,4,6-Trianilino-(p-carbo-2'-ethylhexyl-1'-oxy)-1,3,5-triazine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/15",
+  "text": "Ethylhexyl Triazone is a UV filter allowed in Turkey (Annex VI) (CAS 88122-99-0). Maximum concentration: %5. Read as EU 1223/2009 Annex VI/15, the same entry. Turkey Cosmetics Regulation Annex VI/15.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Ethylhexyl Triazone",
+   "%5",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 5.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-16",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Drometrizole Trisiloxane",
+  "aliases": [
+   "Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl)",
+   "Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/16",
+  "text": "Drometrizole Trisiloxane is a UV filter allowed in Turkey (Annex VI) (CAS 155633-54-8). Maximum concentration: %15. Read as EU 1223/2009 Annex VI/16, the same entry. Turkey Cosmetics Regulation Annex VI/16.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Drometrizole Trisiloxane",
+   "%15",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 15.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-17",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Diethylhexyl Butamido Triazone",
+  "aliases": [
+   "Benzoik asit, 4,4-((6- ((4-(((1,1- dimetiletil)amino)karbonil)fenil)a mino)- 1,3,5-triazin-2,4- diil)diimino)bis-, bis (2- etilhekzil) ester/Iskotrizinol (USAN)",
+   "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester/Iscotrizinol (USAN)",
+   "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl)phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester/Iscotrizinol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/17",
+  "text": "Diethylhexyl Butamido Triazone is a UV filter allowed in Turkey (Annex VI) (CAS 154702-15-5). Maximum concentration: %10. Read as EU 1223/2009 Annex VI/17, the same entry. Turkey Cosmetics Regulation Annex VI/17.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Diethylhexyl Butamido Triazone",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-18",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-Methylbenzylidene Camphor",
+  "aliases": [
+   "4- Methylbenzylide ne Camphor",
+   "3-(4-Metilbenzilidene)- d1kafur/Enzacamene",
+   "3-(4'-methylbenzylidene)-camphor (12);",
+   "3-(4'-methylbenzylidene)-camphor (12)",
+   "3-(4'-methylbenzylidene)-camphor",
+   "[INCI: 4-Methylbenzylidene Camphor]"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/18",
+  "text": "4-Methylbenzylidene Camphor is a UV filter allowed in Turkey (Annex VI) (CAS 36861-47-9 / 38102-62-4). Maximum concentration: %4. Not read from the EU (no current EU entry with this number): the maximum % is applied; other conditions are shown, not checked. Turkey Cosmetics Regulation Annex VI/18.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "4- Methylbenzylide ne Camphor",
+   "%4",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 4.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-20",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Ethylhexyl Salicylate",
+  "aliases": [
+   "2-Etilhekzil salisilat/ Oktisalat",
+   "2-Ethylhexyl salicylate/Octisalate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/20",
+  "text": "Ethylhexyl Salicylate is a UV filter allowed in Turkey (Annex VI) (CAS 118-60-5). Maximum concentration: %5. Read as EU 1223/2009 Annex VI/20, the same entry. Turkey Cosmetics Regulation Annex VI/20.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Ethylhexyl Salicylate",
+   "%5",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 5.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-21",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Ethylhexyl Dimethyl PABA",
+  "aliases": [
+   "2-Etilhekzil 4- (dimetilamino)benzoat/Padima t O (USAN:BAN)",
+   "2-Ethylhexyl 4-(dimethylamino)benzoate/Padimate O (USAN:BAN)",
+   "2-Ethylhexyl 4-(dimethylamino)benzoate/Padimate O",
+   "USAN:BAN"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/21",
+  "text": "Ethylhexyl Dimethyl PABA is a UV filter allowed in Turkey (Annex VI) (CAS 21245-02-3). Maximum concentration: %8. Read as EU 1223/2009 Annex VI/21, the same entry. Turkey Cosmetics Regulation Annex VI/21.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Ethylhexyl Dimethyl PABA",
+   "%8",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 8.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-22",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzophenone-4",
+  "aliases": [
+   "Benzophenone-5",
+   "2-Hidroksi-4-metoksibenzofenon-5- sülfonik asit ve onun sodyum tuzu/Sulizobenzon",
+   "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt/Sulisobenzone",
+   "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/22",
+  "text": "Benzophenone-4 is a UV filter allowed in Turkey (Annex VI) (CAS 4065-45-6 / 6628-37-1). Maximum concentration: % 5 (asit olarak). Read as EU 1223/2009 Annex VI/22, the same entry. Turkey Cosmetics Regulation Annex VI/22.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzophenone-4, Benzophenone-5",
+   "% 5 (asit olarak)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 5.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-23",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol",
+  "aliases": [
+   "Methylene Bis- Benzotriazolyl Tetramethylbutyl- Phenol",
+   "2,2′-Metilen- bis(6- (2H-benzotriazol- 2-il)-4-(1,1,3,3- tetrametilbutil)fenol)/Bizoktrizol",
+   "2,2′-Methylene- bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)/Bisoctrizole"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/23",
+  "text": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol is a UV filter allowed in Turkey (Annex VI) (CAS 103597-45-1). Maximum concentration: %10 (5). Read as EU 1223/2009 Annex VI/23, the same entry. Turkey Cosmetics Regulation Annex VI/23.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Methylene Bis- Benzotriazolyl Tetramethylbutyl- Phenol",
+   "%10 (5)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-23a",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano)",
+  "aliases": [
+   "Methylene Bis- Benzotriazolyl Tetramethylbutyl- phenol (nano)",
+   "2,2′-Metilen- bis(6- (2H-benzotriazol- 2-il)-4-(1,1,3,3- tetrametilbutil)fenol)/Bisoktrizol",
+   "2,2′-Methylene- bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)/Bisoctrizole"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/23a",
+  "text": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano) is a UV filter allowed in Turkey (Annex VI) (CAS 103597-45-1). Maximum concentration: % 10 (5). Other limitations: Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: Saflık ≥ 98.5 olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; Kaplamasız olmalıdır; -Medyan partikül boyutu D50 (bu çapın altındaki sayının % 50'si) ≥ 120 nm kütle dağılımı ve / veya ≥ 60 nm sayı boyutu dağılımı olmalıdır. Read as EU 1223/2009 Annex VI/23a, the same entry. Turkey Cosmetics Regulation Annex VI/23a.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Methylene Bis- Benzotriazolyl Tetramethylbutyl- phenol (nano)",
+   "% 10 (5)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-24",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Disodium Phenyl Dibenzimidazole Tetrasulfonate",
+  "aliases": [
+   "2,2'- bis(1,4-fenilen)-1H- benzimidazol-4,6- disülfonik asit’in sodyum tuzu / Bisdisulizol disodyum (USAN)",
+   "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium (USAN)",
+   "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium (USAN",
+   "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid) / Bisdisulizole disodium"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/24",
+  "text": "Disodium Phenyl Dibenzimidazole Tetrasulfonate is a UV filter allowed in Turkey (Annex VI) (CAS 180898-37-7). Maximum concentration: % 10 (asit olarak). Read as EU 1223/2009 Annex VI/24, the same entry. Turkey Cosmetics Regulation Annex VI/24.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodium Phenyl Dibenzimidazole Tetrasulfonate",
+   "% 10 (asit olarak)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-25",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+  "aliases": [
+   "Bis- Ethylhexyloxyphe nol Methoxyphenyl Triazine",
+   "2,2'-(6-(4-Metoksifenil)-1,3,5- triazin- 2,4-diyl)bis(5-((2- etilhekzil)oksi)fenol) / Bemotrizinol",
+   "2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol) / Bemotrizinol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/25",
+  "text": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine is a UV filter allowed in Turkey (Annex VI) (CAS 187393-00-6). Maximum concentration: %10. Read as EU 1223/2009 Annex VI/25, the same entry. Turkey Cosmetics Regulation Annex VI/25.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Bis- Ethylhexyloxyphe nol Methoxyphenyl Triazine",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-26",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Polysilicone-15",
+  "aliases": [
+   "Dimetikodietilbenzalmalonat",
+   "Dimethicodiethylbenzalmalonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/26",
+  "text": "Polysilicone-15 is a UV filter allowed in Turkey (Annex VI) (CAS 207574-74-1). Maximum concentration: %10. Read as EU 1223/2009 Annex VI/26, the same entry. Turkey Cosmetics Regulation Annex VI/26.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Polysilicone-15",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-27",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Titanium Dioxide",
+  "aliases": [
+   "Titanyum dioksit",
+   "Titanium dioxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/27",
+  "text": "Titanium Dioxide is a UV filter allowed in Turkey (Annex VI) (CAS 1317-70-0 / 1317-80-2 / 13463-67-7). Maximum concentration: % 25 (4). Other limitations: Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir. Read as EU 1223/2009 Annex VI/27, the same entry. Turkey Cosmetics Regulation Annex VI/27.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Titanium Dioxide",
+   "% 25 (4)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 25.0,
+    "whenCategory": "SUNSCREEN"
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-27a",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Titanium Dioxide (Nano)",
+  "aliases": [
+   "Titanyum dioksit",
+   "Titanium dioxide",
+   "Titanium Dioxide (nano)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/27a",
+  "text": "Titanium Dioxide (Nano) is a UV filter allowed in Turkey (Annex VI) (CAS 1317-70-0 / 1317-80-2 / 13463-67-7). Maximum concentration: % 25 (4). Other limitations: Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: saflık ≥ % 99 rutil form veya küresel, iğne veya mızrak şeklinde kümeler halinde kristal yapıya ve fiziksel görünüme sahip, % 5'e kadar anataz içeren rutil form, Sayı boyutu dağılımına dayalı medyan partikül boyutu ≥ 30 nm, En boy oranı 1'den 4,5'e ve hacim spesifik yüzey alanı ≤ 460 m2 / cm3, Silika, Hidrate Silika, Alümina, Alüminyum Hidroksit, Alüminyum Stearat, Stearik Asit, Trimetoksikaprililsilan, Gliserin, Dimetikon, Hidrojen Dimetikon, Simetikon ile kaplanmış veya aşağıdaki kombinasyonlardan biri ile kaplanmış: Maksimum % 16 konsantrasyonda silika ve maksimum % 6 konsantrasyonda Setil Fosfat, Maksimum % 7 konsantrasyonda alümina ve maksimum % 0,7 konsantrasyonda Manganez Dioksit (dudak ürünlerinde kullanılmamalıdır), Maksimum % 3 konsantrasyonda alümina ve maksimum % 9 konsantrasyonda Trietoksikaprililsilan, -Kendisine eş kaplanmamış veya katkısız referansıyla kıyaslandığında fotokatalitik aktivitesi ≤ % 10 nanopartiküller nihai formülasyonda fotostabil olmalı. Label warnings: Alümina ve Manganez Dioksit kombinasyo- nu ile kaplanmış Titanyum Dioksit (nano) içeren yüz ürünleri için: Dudaklarda kullanılmama lıdır. Read as EU 1223/2009 Annex VI/27a, the same entry. Turkey Cosmetics Regulation Annex VI/27a.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Titanium Dioxide (Nano)",
+   "% 25 (4)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 25.0,
+    "whenCategory": "SUNSCREEN"
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-28",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+  "aliases": [
+   "Diethylamino Hydroxy benzoyl Hexyl Benzoate",
+   "Benzoik asit, 2-[-4- (dietilamino)-2- hidroksibenzoil]-. Hekzilester",
+   "Benzoic acid, 2-[4-(diethylamino)-2- hydroxybenzoyl]-, hexyl ester",
+   "Diethylamino Hydroxybenzoyl Hexyl Benzoate (DHHB)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/28",
+  "text": "Diethylamino Hydroxybenzoyl Hexyl Benzoate is a UV filter allowed in Turkey (Annex VI) (CAS 302776-68-7). Maximum concentration: %10. Not read from the EU (the EU changed this entry after Turkey's 2024 update): the maximum % is applied; other conditions are shown, not checked. Turkey Cosmetics Regulation Annex VI/28.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Diethylamino Hydroxy benzoyl Hexyl Benzoate",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-29",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Tris-biphenyl triazine Tris-biphenyl triazine (nano)",
+  "aliases": [
+   "1,3,5-Triazin, 2,4,6- tris[1,1'-bifenil]-4-il-, nanomateryal olarak içeren",
+   "1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-, including as nanomaterial",
+   "Tris-biphenyl triazine",
+   "Tris-biphenyl triazine (nano)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/29",
+  "text": "Tris-biphenyl triazine Tris-biphenyl triazine (nano) is a UV filter allowed in Turkey (Annex VI) (CAS 31274-51-8). Maximum concentration: %10. Other limitations: Spreylerde kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: Ortalama (medyan) primer partikül büyüklüğü > 80 nm; Saflık ≥ % 98; Kaplanmamış. Read as EU 1223/2009 Annex VI/29, the same entry. Turkey Cosmetics Regulation Annex VI/29.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Tris-biphenyl triazine Tris-biphenyl triazine (nano)",
+   "%10",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-30",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Zinc Oxide",
+  "aliases": [
+   "Çinko oksit",
+   "Zinc oxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/30",
+  "text": "Zinc Oxide is a UV filter allowed in Turkey (Annex VI) (CAS 1314-13-2). Maximum concentration: % 25 (3). Other limitations: Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Read as EU 1223/2009 Annex VI/30, the same entry. Turkey Cosmetics Regulation Annex VI/30.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Zinc Oxide",
+   "% 25 (3)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 25.0,
+    "whenCategory": "SUNSCREEN"
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-30a",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Zinc Oxide (Nano)",
+  "aliases": [
+   "Çinko oksit",
+   "Zinc oxide",
+   "Zinc Oxide (nano)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/30a",
+  "text": "Zinc Oxide (Nano) is a UV filter allowed in Turkey (Annex VI) (CAS 1314-13-2). Maximum concentration: % 25 (3). Other limitations: Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Saflığı ≥% 96 olmalı, vurtzit kristal yapılı ve çubuk benzeri, yıldız benzeri ve / veya izometrik şekillerde kümeler halinde fiziksel görünümü olmalı, sadece karbondioksit ve sudan oluşan safsızlıklar ile diğer safsızlıklar toplamda % 1'den az olmalı, Partikül sayı boyut dağılımının medyan çapı D50 (bu çapın altındaki sayının % 50'si)> 30 nm ve D1 (bu boyutun altındaki %1)> 20 nm olmalı, Suda çözünürlük <50 mg / L olmalı, -Kaplanmamış veya trietoksikaprililsilan, dimetikon, dimetoksidifenilsilantrietoksikaprililsilan cross-polimer veya oktil trietoksisilan. Read as EU 1223/2009 Annex VI/30a, the same entry. Turkey Cosmetics Regulation Annex VI/30a.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Zinc Oxide (Nano)",
+   "% 25 (3)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 25.0,
+    "whenCategory": "SUNSCREEN"
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-31",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Phenylene Bis-Diphenyltriazine",
+  "aliases": [
+   "Phenylene Bis- Diphenyltriazine",
+   "3,3’-(1,4-Fenilen)bis(5,6-difenil- 1,2,4- triazin)",
+   "3,3′-(1,4-Phenylene)bis(5,6-diphenyl-1,2,4-triazine)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/31",
+  "text": "Phenylene Bis-Diphenyltriazine is a UV filter allowed in Turkey (Annex VI) (CAS 55514-22-2). Maximum concentration: %5. Other limitations: Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Read as EU 1223/2009 Annex VI/31, the same entry. Turkey Cosmetics Regulation Annex VI/31.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Phenylene Bis- Diphenyltriazine",
+   "%5",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 5.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-32",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate",
+  "aliases": [
+   "Methoxypropylami no Cyclohexenylidene Ethoxyethylcyanoac etate",
+   "2-etoksietil (2Z)-2-siyano-2-[3-(3- metoksipropilamino)siklohekz-2-en- 1-iliden]asetat",
+   "2-ethoxyethyl (2Z)-2-cyano-2-[3-(3-methoxypropylamino) cyclohex-2-en-1-ylidene]acetate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/32",
+  "text": "Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate is a UV filter allowed in Turkey (Annex VI) (CAS 1419401-88-9). Maximum concentration: %3. Other limitations: -Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. -Nitrozlaştırıcı ajanlarla kullanılmamalıdır. Maksimum nitrözamin içeriği:50 μg / kg. Read as EU 1223/2009 Annex VI/32, the same entry. Turkey Cosmetics Regulation Annex VI/32.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Methoxypropylami no Cyclohexenylidene Ethoxyethylcyanoac etate",
+   "%3",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 3.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-33",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine",
+  "aliases": [
+   "Bis-(Diethylaminohy droxybenzoyl Benzoyl) Piperazine",
+   "1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/33",
+  "text": "Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine is a UV filter allowed in Turkey (Annex VI) (CAS 919803-06-8). Maximum concentration: 10 % (9). Read as EU 1223/2009 Annex VI/33, the same entry. Turkey Cosmetics Regulation Annex VI/33.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Bis-(Diethylaminohy droxybenzoyl Benzoyl) Piperazine",
+   "10 % (9)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-vi-34",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano)",
+  "aliases": [
+   "Bis-(Diethylaminohy droxybenzoyl Benzoyl) Piperazine (nano)",
+   "1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex VI/34",
+  "text": "Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano) is a UV filter allowed in Turkey (Annex VI) (CAS 919803-06-8). Maximum concentration: 10 % (9). Other limitations: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — Saflık ≥ 97 % — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Read as EU 1223/2009 Annex VI/34, the same entry. Turkey Cosmetics Regulation Annex VI/34.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Bis-(Diethylaminohy droxybenzoyl Benzoyl) Piperazine (nano)",
+   "10 % (9)",
+   "Ek VI’da listelenenler dışında kalan UV filtreleri"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ }
+]

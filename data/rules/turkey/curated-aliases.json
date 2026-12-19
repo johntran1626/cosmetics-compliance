@@ -1,0 +1,3 @@
+{
+  "_about": "Curated label names keyed by card id: names only, never status or limits. Every name here must say how it was verified (e.g. EU CosIng record with matching CAS) in _about or a per-card _about_<id> key."
+}

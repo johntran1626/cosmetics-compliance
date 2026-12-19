@@ -17,7 +17,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzoic acid and its sodium salt"
+   "Benzoic acid and its sodium salt",
+   "2,5 % (acid)",
+   "1,7 % (acid)",
+   "0,5 % (acid)"
   ],
   "limits": [
    {
@@ -42,7 +45,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid"
+   "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid",
+   "0,5 % (acid)"
   ],
   "limits": [
    {
@@ -68,7 +72,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Propionic acid and its salts"
+   "Propionic acid and its salts",
+   "2 % (acid)"
   ],
   "limits": [
    {
@@ -95,7 +100,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Salicylic acid (1) and its salts"
+   "Salicylic acid (1) and its salts",
+   "0,5 % (acid)"
   ]
  },
  {
@@ -116,7 +122,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hexa-2,4-dienoic acid and its salts"
+   "Hexa-2,4-dienoic acid and its salts",
+   "0,6 % (acid)"
   ],
   "limits": [
    {
@@ -145,7 +152,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl"
+   "Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl",
+   "(a) 0,2 % (as phenol",
+   "(b) 0,15 % (as phenol)"
   ]
  },
  {
@@ -165,7 +174,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Inorganic sulphites and hydrogen- sulphites"
+   "Inorganic sulphites and hydrogen- sulphites",
+   "0,2 % (as free SO2)"
   ]
  },
  {
@@ -183,7 +193,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Chlorobutanol"
+   "Chlorobutanol",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -217,7 +228,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-Hydroxybenzoic acid and its Methyl- and Ethyl-esters, and their salts"
+   "4-Hydroxybenzoic acid and its Methyl- and Ethyl-esters, and their salts",
+   "0,4 % (as acid) for single ester",
+   "0,8 % (as acid) for mixtures of esters"
   ]
  },
  {
@@ -245,7 +258,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Butyl 4-hydroxybenzoate and its salts"
+   "Butyl 4-hydroxybenzoate and its salts",
+   "0,14 % (as acid) for the sum of the individual concentrations",
+   "0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %"
   ]
  },
  {
@@ -266,7 +281,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts"
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
+   "0,6 % (as acid)"
   ],
   "limits": [
    {
@@ -292,7 +308,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Formic acid and its sodium salt"
+   "Formic acid and its sodium salt",
+   "0,5 % (as acid)"
   ],
   "limits": [
    {
@@ -320,7 +337,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine and its salts (including isethionate)"
+   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine and its salts (including isethionate)",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -345,7 +363,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Thiomersal"
+   "Thiomersal",
+   "0,007 % (of Hg)",
+   "If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %"
   ]
  },
  {
@@ -368,7 +388,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Phenylmercuric salts (including borate)"
+   "Phenylmercuric salts (including borate)",
+   "0,007 % (of Hg)",
+   "If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %"
   ]
  },
  {
@@ -389,7 +411,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Undec-10-enoic acid and its salts"
+   "Undec-10-enoic acid and its salts",
+   "0,2 % (as acid)"
   ],
   "limits": [
    {
@@ -412,7 +435,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "5- Pyrimidinamine, 1,3-bis (2-ethylhexyl) hexahydro-5-methyl-"
+   "5- Pyrimidinamine, 1,3-bis (2-ethylhexyl) hexahydro-5-methyl-",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -435,7 +459,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "5-Bromo-5-nitro-1,3-dioxane"
+   "5-Bromo-5-nitro-1,3-dioxane",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -461,7 +486,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Bronopol"
+   "Bronopol",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -486,7 +512,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,4-Dichlorobenzyl alcohol"
+   "2,4-Dichlorobenzyl alcohol",
+   "0,15 %"
   ],
   "limits": [
    {
@@ -511,7 +538,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea"
+   "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea",
+   "0,2 %"
   ]
  },
  {
@@ -531,7 +559,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Chlorocresol"
+   "Chlorocresol",
+   "0,2 %"
   ],
   "limits": [
    {
@@ -556,7 +585,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "5-Chloro-2- (2,4- dichlorophenoxy) phenol"
+   "5-Chloro-2- (2,4- dichlorophenoxy) phenol",
+   "0,3 %"
   ],
   "limits": [
    {
@@ -581,7 +611,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Chloro-xylenol"
+   "Chloro-xylenol",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -606,7 +637,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "N,N″-methylenebis[N′-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea]"
+   "N,N″-methylenebis[N′-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea]",
+   "0,6 %"
   ],
   "limits": [
    {
@@ -631,7 +663,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Polyhexamethylene biguanide hydrochloride"
+   "Polyhexamethylene biguanide hydrochloride",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -656,7 +689,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Phenoxyethanol"
+   "2-Phenoxyethanol",
+   "1,0 %"
   ],
   "limits": [
    {
@@ -679,7 +713,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methenamine"
+   "Methenamine",
+   "0,15 %"
   ],
   "limits": [
    {
@@ -704,7 +739,11 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one"
+   "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one",
+   "(a) 0,2 % (21)",
+   "(b) 0,2 % (21)",
+   "(c) 0,2 % (21)",
+   "(d) 0,5 % (21)"
   ]
  },
  {
@@ -724,7 +763,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,3-Bis (hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione"
+   "1,3-Bis (hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione",
+   "0,6 %"
   ],
   "limits": [
    {
@@ -749,7 +789,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzyl alcohol"
+   "Benzyl alcohol",
+   "1,0 %"
   ]
  },
  {
@@ -770,7 +811,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl) 2-pyridon and its monoethanolamine salt"
+   "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl) 2-pyridon and its monoethanolamine salt",
+   "1,0 %",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -795,7 +838,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,2'-methylenebis(6-bromo-4-chlorophenol)"
+   "2,2'-methylenebis(6-bromo-4-chlorophenol)",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -820,7 +864,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-Isopropyl-m-cresol"
+   "4-Isopropyl-m-cresol",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -845,7 +890,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one"
+   "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one",
+   "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
   ]
  },
  {
@@ -869,7 +915,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "N,N″-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine and its digluconate, diacetate and dihydrochloride"
+   "N,N″-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine and its digluconate, diacetate and dihydrochloride",
+   "0,3 % (as chlorhexidine)"
   ],
   "limits": [
    {
@@ -894,7 +941,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Phenoxypropan-2-ol"
+   "1-Phenoxypropan-2-ol",
+   "1,0 %"
   ]
  },
  {
@@ -920,7 +968,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Alkyl (C12-22) trimethyl ammonium bromide and chloride"
+   "Alkyl (C12-22) trimethyl ammonium bromide and chloride",
+   "0,1 %"
   ]
  },
  {
@@ -940,7 +989,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4,4-Dimethyl-1,3-oxazolidine"
+   "4,4-Dimethyl-1,3-oxazolidine",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -965,7 +1015,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea"
+   "N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -994,7 +1045,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts (including isethionate and p-hydroxybenzoate)"
+   "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts (including isethionate and p-hydroxybenzoate)",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -1021,7 +1073,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Glutaraldehyde (Pentane-1,5-dial)"
+   "Glutaraldehyde (Pentane-1,5-dial)",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -1046,7 +1099,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane"
+   "5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane",
+   "0,3 %"
   ],
   "limits": [
    {
@@ -1071,7 +1125,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-(p-Chlorophenoxy)-propane-1,2 diol"
+   "3-(p-Chlorophenoxy)-propane-1,2 diol",
+   "0,3 %"
   ],
   "limits": [
    {
@@ -1096,7 +1151,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Sodium N-(hydroxymethyl) glycinate"
+   "Sodium N-(hydroxymethyl) glycinate",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -1121,7 +1177,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Silver chloride deposited on titanium dioxide"
+   "Silver chloride deposited on titanium dioxide",
+   "0,004 % (as AgCl)"
   ],
   "limits": [
    {
@@ -1146,7 +1203,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1,3,3,-tetramethylbutyl)phenoxy]ethoxy] ethyl]-, chloride"
+   "Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1,3,3,-tetramethylbutyl)phenoxy]ethoxy] ethyl]-, chloride",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -1171,7 +1229,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzalkonium chloride, bromide and saccharinate"
+   "Benzalkonium chloride, bromide and saccharinate",
+   "0,1 % (as benzalkonium chloride)"
   ]
  },
  {
@@ -1192,7 +1251,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methanol, (phenylmethoxy-)"
+   "Methanol, (phenylmethoxy-)",
+   "0,15 %"
   ],
   "limits": [
    {
@@ -1218,7 +1278,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-Iodo-2-propynylbutylcarbamate"
+   "3-Iodo-2-propynylbutylcarbamate",
+   "(a) 0,02 %",
+   "(b) 0,01 %,",
+   "(c) 0,0075 %"
   ]
  },
  {
@@ -1238,7 +1301,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Methyl-2H-isothiazol-3-one"
+   "2-Methyl-2H-isothiazol-3-one",
+   "0,0015 %"
   ],
   "limits": [
    {
@@ -1264,7 +1328,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride"
+   "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride",
+   "(a) 0,15 %",
+   "(b) 0,4 %"
   ]
  },
  {
@@ -1284,7 +1350,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate"
+   "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate",
+   "0,2 %, corresponding to 0,0024 % of silver"
   ]
  },
  {
@@ -1304,7 +1371,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one"
+   "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one",
+   "0,7 %"
   ],
   "limits": [
    {
@@ -1329,7 +1397,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Silver zinc zeolite"
+   "Silver zinc zeolite",
+   "1 %"
   ]
  }
 ]

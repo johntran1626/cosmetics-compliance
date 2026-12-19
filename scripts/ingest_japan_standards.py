@@ -26,6 +26,7 @@ import html
 import json
 import pathlib
 import re
+import subprocess
 import unicodedata
 import xml.etree.ElementTree as ET
 
@@ -39,6 +40,8 @@ STD_URL2 = "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2
 TAR_URL = "https://laws.e-gov.go.jp/law/341M50000100030"
 VERIFIED = "2026-12-18"
 MUCOSA = ["LIP_PRODUCT", "EYE_PRODUCT", "ORAL_HYGIENE"]
+# Column header of Appendix 2-3, 3 and 4: the amount cells are grams per 100 g.
+HEADER_G = "100g中の最大配合量(g)"
 HAIR_NAIL = [
     "HAIR_CARE",
     "HAIR_DYE_OXIDATIVE",
@@ -57,6 +60,68 @@ def nfkc(s: str) -> str:
 def loose(s: str) -> str:
     """Comparison key for English names: line wraps drop spaces and hyphens."""
     return re.sub(r"[\s\-]", "", nfkc(s))
+
+
+def contract_norm(s: str) -> str:
+    """Same normalisation as the rule contract (src/lib/evals/contract/source-text.ts norm())."""
+    s = unicodedata.normalize("NFKC", s).lower()
+    s = re.sub(r"[‘’ʼ′]", "'", s)
+    s = re.sub(r"[“”″]", '"', s)
+    s = re.sub(r"[-‐‑‒–—―−]", "", s)
+    s = re.sub(r"[\u0000-\u001f\u007f­​-‍﻿]", "", s)
+    return re.sub(r"\s+", "", s)
+
+
+_SOURCE_KEY = None
+
+
+def in_source(name: str) -> bool:
+    """Is the name printed in the saved Japan sources (read as the contract's NAMES_IN_SOURCE reads them)?"""
+    global _SOURCE_KEY
+    if _SOURCE_KEY is None:
+        parts = []
+        for f in sorted(SRC.iterdir()):
+            if f.suffix in (".txt", ".md"):
+                parts.append(f.read_text(encoding="utf-8"))
+            elif f.suffix in (".html", ".htm", ".xml"):
+                parts.append(html.unescape(re.sub(r"<[^>]+>", " ", f.read_text(encoding="utf-8"))))
+            elif f.suffix == ".pdf":
+                for mode in ("-layout", "-raw"):
+                    t = subprocess.run(["pdftotext", mode, str(f), "-"], capture_output=True, text=True, check=True).stdout
+                    parts.append(t.replace("\uf061", "α").replace("\uf062", "β"))
+        _SOURCE_KEY = "\u0001".join(contract_norm(p) for p in parts)
+    return contract_norm(name) in _SOURCE_KEY
+
+
+# Curated label names (not printed in the saved sources) go to curated-aliases.json, keyed by
+# card id. Each was checked against EU CosIng by scripts/verify_japan_curated.py.
+CURATED: dict = {}
+# Curated names that are neither printed in the saved sources nor an exact INCI (or INN) name in EU
+# CosIng (scripts/verify_japan_curated.py, 2026-12-18): dropped under the rule contract.
+NOT_IN_COSING = {
+    "Dimethoxane", "Cortisone", "Dexamethasone", "Hydrocortisone", "Prednisolone", "Dichloromethane",
+    "Phenylmercuric Borate", "Phenylmercuric Nitrate", "3,3',4',5-Tetrachlorosalicylanilide", "Dibromsalan",
+    "Metabromsalan", "Pilocarpine", "Dibucaine", "Procaine HCl", "ホルムアルデヒド",
+    "Sodium Lauryldiaminoethylglycinate", "Zizyphus Jujuba Fruit Extract", "Coenzyme Q10",
+    "Laurylisoquinolinium Bromide", "Methylchloroisothiazolinone/Methylisothiazolinone",
+    "Methyl Diisopropyl Cinnamate", "Amyl Dimethyl PABA", "Padimate O", "Octyl Methoxycinnamate", "Borax",
+}
+DROPPED: dict = {}
+TARGET_SWAPS: dict = {}
+# Curated names that verify_japan_curated.py matched as the INN CosIng gives for the record, not as an INCI name.
+INN_MATCHED = {
+    "Phenylmercuric Acetate", "Furazolidone", "Nitrofurantoin", "Monobenzone", "Tribromsalan", "Benzocaine",
+    "Tetracaine", "Avobenzone", "Octisalate", "Octinoxate", "Bemotrizinol", "Oxybenzone", "Sulisobenzone",
+    "Ensulizole", "Bisoctrizole",
+}
+CURATED_ABOUT = (
+    "Curated label (INCI) names for Japan Standards for Cosmetics cards, keyed by card id: names only, "
+    "never status or limits. Written by scripts/ingest_japan_standards.py: a curated name that the saved "
+    "Japan sources (data/sources/japan) do not print goes here instead of inline. The Japanese sources give "
+    "no CAS numbers, so each name was verified as an exact INCI name of an EU CosIng record (public CosIng "
+    "search API) by scripts/verify_japan_curated.py on 2026-12-18; names CosIng does not list were dropped "
+    "(see data/rules/japan/review.md)."
+)
 
 
 # ---------------------------------------------------------------------------
@@ -275,17 +340,28 @@ def amount(cell: str):
     return float(m.group(1)) if m else None
 
 
-def card(cid, target, ja, aliases, status, citation, text, url, **extra):
+def card(cid, target, ja, aliases, status, citation, text, url, split_curated=False, **extra):
+    """split_curated: names not printed in the saved sources go to CURATED[cid], not inline."""
+    names = sorted(
+        # Official Japanese names use "―" where labels use a hyphen: keep both spellings.
+        {x for a in [ja, *aliases] if a for x in (a, a.replace("―", "-")) if x.lower() != target.lower()},
+        key=str.lower,
+    )
+    if split_curated:
+        assert in_source(target), (cid, target)
+        curated = [n for n in names if not in_source(n) and n not in NOT_IN_COSING]
+        dropped = [n for n in names if not in_source(n) and n in NOT_IN_COSING]
+        if curated:
+            CURATED[cid] = curated
+        if dropped:
+            DROPPED[cid] = dropped
+        names = [n for n in names if in_source(n)]
     c = {
         "id": cid,
         "markets": ["JP_MHLW"],
         "kind": "INGREDIENT",
         "target": target,
-        # Official Japanese names use "―" where labels use a hyphen: keep both spellings.
-        "aliases": sorted(
-            {x for a in [ja, *aliases] if a for x in (a, a.replace("―", "-")) if x.lower() != target.lower()},
-            key=str.lower,
-        ),
+        "aliases": names,
         "ruleStatus": status,
         "citation": citation,
         "text": text,
@@ -339,11 +415,18 @@ def build_standards():
 
     # Appendix 1 (numbered in the source).
     for n, spec in APP1.items():
-        m = re.search(rf"(?:^| ){n} (.+?)(?= {n + 1} | 別表第2)", ja_text[ja_text.index("別表第1") :])
+        # Start at the Appendix 1 heading, not at the first mention of 別表第1 in section 2
+        # (that read section headings 3-5 as entries 3-5).
+        m = re.search(rf"(?:^| ){n} (.+?)(?= {n + 1} | 別表第2)", ja_text[ja_text.index("別表第1 (") :])
         ja = m.group(1).strip()
         en = spec["en"]
         assert loose(en) in en_key, en
-        target = spec["aliases"][0] if spec["aliases"] and n in (1, 5, 11, 12, 18, 22, 27, 29, 30) else en
+        # The label name is the target when the saved sources print it; otherwise the printed
+        # English name is, and the label name becomes a curated alias.
+        lead = spec["aliases"][0] if spec["aliases"] and n in (1, 5, 11, 12, 18, 22, 27, 29, 30) else None
+        target = lead if lead and in_source(lead) else en
+        if lead and target != lead:
+            TARGET_SWAPS[f"jp-std-1-{n}"] = f"{lead} -> {en}"
         text = (
             f"{en} must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #{n}; "
             f"Japanese: {ja})."
@@ -359,13 +442,21 @@ def build_standards():
             f"{STD} Appendix 1/{n}",
             text,
             STD_URL,
+            split_curated=True,
             namePatterns=spec.get("patterns", []),
         )
         cards.append(c)
         if spec["aliases"] or spec.get("patterns"):
-            review.append(("1", f"#{n} {en}", ", ".join(spec["aliases"]) + (f" + patterns {spec['patterns']}" if spec.get("patterns") else "")))
+            label = f"#{n} {en}" + (f" (+ patterns {spec['patterns']})" if spec.get("patterns") else "")
+            review.append(("1", label, f"jp-std-1-{n}", [x for x in spec["aliases"] if x not in DROPPED.get(f"jp-std-1-{n}", [])]))
 
-    def single(rows, specs, part):
+    def quotes_for(row, header):
+        """The name cell, the whole table row (name and amount cells, as printed), and the
+        column header when the amount cells carry no unit of their own."""
+        q = [ja_name(row[0]), " ".join(x for x in row if x.strip())]
+        return q + ([header] if header else [])
+
+    def single(rows, specs, part, header=None):
         assert len(rows) == len(specs), (part, len(rows), len(specs))
         for i, (row, (en, inci)) in enumerate(zip(rows, specs), start=1):
             ja = ja_name(row[0])
@@ -382,13 +473,15 @@ def build_standards():
                     f"{STD} Appendix {part}: {en}",
                     f"{en} is limited to {v:g} g per 100 g {total}in all cosmetics in Japan (Standards for Cosmetics, Appendix {part}; Japanese: {ja}).",
                     STD_URL2 if part.startswith("4") else STD_URL,
+                    split_curated=True,
                     limits=[{"maxPct": v}],
                 )
             )
+            cards[-1]["sourceQuotes"] = quotes_for(row, header)
             if inci:
-                review.append((part, en, ", ".join(inci)))
+                review.append((part, en, f"jp-std-{part}-{i}", [x for x in inci if x not in DROPPED.get(f"jp-std-{part}-{i}", [])]))
 
-    def triple(rows, specs, part, notes):
+    def triple(rows, specs, part, notes, header=HEADER_G):
         assert len(rows) == len(specs), (part, len(rows), len(specs))
         for i, (row, (en, inci)) in enumerate(zip(rows, specs), start=1):
             ja = ja_name(row[0])
@@ -408,17 +501,22 @@ def build_standards():
                     f"{STD} Appendix {part}: {en}",
                     text,
                     STD_URL2 if part.startswith("4") else STD_URL,
+                    split_curated=True,
                     limits=limits,
                     productTypes=types,
                     excludedFields=excluded,
                 )
             )
+            cards[-1]["sourceQuotes"] = quotes_for(row, header)
             if inci:
-                review.append((part, en, ", ".join(inci)))
+                review.append((part, en, f"jp-std-{part}-{i}", [x for x in inci if x not in DROPPED.get(f"jp-std-{part}-{i}", [])]))
 
+    # Appendix 2-1 cells print the unit ("1.0g"); 3-1 and 4-1 give it in the column header.
+    assert tables[0][1][1] == "100g中の最大配合量" and all(r[1].endswith("g") for r in t21)
+    assert all(tables[i][1][1] == HEADER_G for i in (2, 3, 4, 5, 6))
     single(t21, APP2_1, "2-1")
-    single(t31, APP3_1, "3-1")
-    single(t41, APP4_1, "4-1")
+    single(t31, APP3_1, "3-1", HEADER_G)
+    single(t41, APP4_1, "4-1", HEADER_G)
     triple(t23, APP2_3, "2-3", {"Jujube Extract": "Means extract of Japanese Pharmacopoeia jujube with 30% ethanol."})
     triple(
         t32,
@@ -434,19 +532,35 @@ def build_standards():
 
     # Appendix 2-2: conditions by product type or purpose, written per row of the official table.
     ja22 = {ja_name(r[0]): r for r in t22}
+    # Rows with an empty amount cell are the product-type headings the following rows fall under.
+    under22, heading = [], None
+    for r in t22:
+        if r[1].strip() == "":
+            heading = r[0]
+        else:
+            under22.append((heading, r))
 
     def q(ja):
         assert ja in ja22, ja
         return ja
+
+    def quotes22(ja):
+        """The name cell, then for each row of this ingredient its heading and its row as printed."""
+        out = [ja]
+        for h, r in under22:
+            if ja_name(r[0]) == ja:
+                out += [h, " ".join(x for x in r if x.strip())]
+        return out
 
     def c22(i, en, inci, text, **extra):
         cid = f"jp-std-2-2-{i}"
         ja = extra.pop("ja")
         status = extra.pop("status", "RESTRICTED")
         assert loose(en) in en_key, en
-        cards.append(card(cid, en, ja, inci, status, f"{STD} Appendix 2-2: {en}", text + f" (Standards for Cosmetics, Appendix 2-2; Japanese: {ja}).", STD_URL, **extra))
+        cards.append(card(cid, en, ja, inci, status, f"{STD} Appendix 2-2: {en}", text + f" (Standards for Cosmetics, Appendix 2-2; Japanese: {ja}).", STD_URL, split_curated=True, **extra))
+        cards[-1]["sourceQuotes"] = quotes22(ja)
         if inci:
-            review.append(("2-2", en, ", ".join(inci)))
+            review.append(("2-2", en, cid, [x for x in inci if x not in DROPPED.get(cid, [])]))
 
     c22(1, "Zirconium", [], "Zirconium must not be used in aerosol products in Japan", ja=q("ジルコニウム"), status="BANNED",
         condition="Aerosols (エアゾール剤): zirconium - prohibited (配合不可)", namePatterns=[r"^(aluminum )?zirconium\b(?!.*lake)"])
@@ -547,7 +661,6 @@ def build_tar():
             for ref in refs:
                 hue, cnum, sub = colors[ref]
                 for base in color_names(hue, cnum, sub):
-                    sep = "" if re.search(r"[぀-ヿ一-鿿)]$", base) and not base[0].isascii() else " "
                     names.append(base + (lake if not base[0].isascii() else " " + LAKE_JA[lake]))
             en_lake = LAKE_JA[lake]
             text = f"{en_lake}s of the listed colors are permitted tar colors in Japan (Tar Color Ordinance Art.3, Part {part_no} item {num}: {body})."
@@ -556,7 +669,8 @@ def build_tar():
                 text += " Part 3 colors may be used only in cosmetics not used on mucosa."
                 extra["excludedFields"] = list(MUCOSA)
             extra["sourceQuotes"] = [body]
-            cards.append(card(f"jp-tar-{part_no}-{num}", f"Part {part_no} {en_lake}s", None, names,
+            # Target: the item as printed (the Ordinance names lakes only by item number).
+            cards.append(card(f"jp-tar-{part_no}-{num}", body, None, names,
                               "ALLOWED", f"{TAR} Part {part_no}/{num}", text, TAR_URL, **extra))
     return cards
 
@@ -582,6 +696,8 @@ def main():
     tar = build_tar()
     (OUT / "standards.json").write_text(json.dumps(std, ensure_ascii=False, indent=2) + "\n")
     (OUT / "tar-colors.json").write_text(json.dumps(tar, ensure_ascii=False, indent=2) + "\n")
+    curated = {"_about": CURATED_ABOUT, **CURATED}
+    (OUT / "curated-aliases.json").write_text(json.dumps(curated, ensure_ascii=False, indent=2) + "\n")
     lines = [
         "# Japan rule cards: review list (step 3.1)",
         "",
@@ -593,27 +709,36 @@ def main():
         "- Tar colors not in the Ordinance (names like \"Red 299\" or \"赤色299号\") FAIL; US-style names (Red 6, Red 7, Red 27, Yellow 5) are read with Japanese numbering.",
         "- Zirconium in aerosols: WARN (the checker has no aerosol product type).",
         "",
-        "Curated names (INCI and examples) per entry:",
+        "Rule contract (2026-12-18):",
         "",
-        "| Appendix | Entry | Names added |",
-        "|---|---|---|",
+        "- Quotes: each Standards card quotes the Japanese name cell and its table row as printed in the MHLW database text (name and amount cells), plus the column header \"100g中の最大配合量(g)\" where the amount cells carry no unit (Appendix 2-3, 3, 4). Appendix 2-2 cards also quote the product-type heading each row falls under.",
+        "- Names: a curated label name printed in the saved sources stays inline; any other goes to curated-aliases.json, verified by scripts/verify_japan_curated.py as an exact EU CosIng INCI name (no CAS: the Japanese tables give none). Names marked INN are the INN CosIng gives for the record instead (e.g. Monobenzone on EU Annex II/178). Names in neither were dropped (listed below).",
+        "- Tar colors: US-style names (\"Red 202\", \"Red No. 104 (1)\"), short display names (赤202) and lake names pass the contract through the nameForms in src/lib/evals/contract/markets/japan.ts (approved reading, 2026-12-18).",
+        "- LIMIT_IN_QUOTE is still open for standards.json: in Appendix 2-3, 3 and 4 the unit is only in the column header; the amount cells are bare numbers (e.g. row \"安息香酸 0.2\" under header \"100g中の最大配合量(g)\").",
+        "",
+        "Data corrections from the quotes (2026-12-18): Appendix 1 #3, #4 and #5 had been given the section 3-5 text of the Standards as their Japanese name (the parser started at the first mention of 別表第1). Fixed; status and citations unchanged:",
+        "",
+        "- jp-std-1-3: Japanese name -> エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体",
+        "- jp-std-1-4: Japanese name -> 塩化ビニルモノマー",
+        "- jp-std-1-5: Japanese name -> 塩化メチレン",
+        "",
+        "Targets that were curated names not printed in the sources now use the printed English name; the label name is a curated alias: "
+        + ", ".join(f"{k} {v}" for k, v in TARGET_SWAPS.items()) + ". Lake cards (jp-tar-1-12, 2-48 to 2-50, 3-26, 3-27) now use the printed item as target.",
+        "",
+        "Dropped (not printed in the sources, not an exact CosIng INCI or INN name): "
+        + "; ".join(f"{k}: {', '.join(v)}" for k, v in DROPPED.items()) + ".",
+        "",
+        "Curated names per entry (inline = printed in the saved sources; curated = curated-aliases.json):",
+        "",
+        "| Appendix | Entry | Inline | Curated (CosIng) |",
+        "|---|---|---|---|",
     ]
-    # Cross-check curated names against official ASEAN annex names (target or alias).
-    asean = set()
-    for f in ("annex-ii", "annex-iii", "annex-vi", "annex-vii"):
-        for c in json.loads((ROOT / f"data/rules/asean/{f}.json").read_text()):
-            asean |= {n.lower() for n in [c["target"], *c.get("aliases", [])]}
-    confirmed = total = 0
+    by_id = {c["id"]: c for c in std}
     rows = []
-    for a, e, n in review:
-        marked = []
-        for name in [x.strip() for x in n.split(" + patterns")[0].split(",") if x.strip()]:
-            total += 1
-            hit = name.lower() in asean
-            confirmed += hit
-            marked.append(f"{name} ✓" if hit else name)
-        rows.append(f"| {a} | {e} | {', '.join(marked)} |")
-    lines.insert(-4, f"- ✓ = name also appears in the ASEAN annexes ({confirmed} of {total} curated names); unmarked names are curated from INCI knowledge.")
+    for a, e, cid, names in review:
+        inline = [n for n in names if n in by_id[cid]["aliases"] or n == by_id[cid]["target"]]
+        cur = [n + (" (INN)" if n in INN_MATCHED else "") for n in CURATED.get(cid, []) if n in names]
+        rows.append(f"| {a} | {e} | {', '.join(inline)} | {', '.join(cur)} |")
     lines += rows
     (OUT / "review.md").write_text("\n".join(lines) + "\n")
     print(f"standards: {len(std)} cards; tar colors: {len(tar)} cards; review rows: {len(review)}")

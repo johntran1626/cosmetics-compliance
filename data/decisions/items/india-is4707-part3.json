@@ -1,0 +1,210 @@
+{
+  "batch": "india-is4707-part3",
+  "title": "India IS 4707 Part 3: preservatives",
+  "items": [
+    {
+      "id": "in-is4707-p3-q-positive-list",
+      "market": "IN_CDSCO",
+      "subject": "Preservatives not on IS 4707 Part 3",
+      "question": "IS 4707 Part 3 lists 54 preservatives that India allows with limits. Does that mean a preservative that is not on the list may not be used at all (a \"positive list\", like the EU's)? The standard calls itself a list of preservatives \"allowed\", but never says in words that others are banned, and it says other ingredients that also help preserve a product (essential oils, some alcohols) are simply not included. The checker also can't tell from an ingredient list which ingredient is there as a preservative.",
+      "lawSays": [
+        {
+          "quote": "List of Preservatives Allowed in Cosmetics with Restriction",
+          "citation": "India IS 4707 Part 3 (title; clause 1 Scope)",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "NOT_CHECKED",
+        "because": "The standard does not say in words that unlisted preservatives are banned, and the checker can't tell which ingredient is the preservative. Flagging every unlisted ingredient would be wrong far more often than right.",
+        "userMessage": "Not checked for India: whether a preservative that is not on IS 4707 Part 3 may be used."
+      },
+      "ifApproved": "India's \"Not checked\" list gets a line saying unlisted preservatives are not checked. The 64 Part 3 rules themselves don't change.",
+      "example": {
+        "product": "Cream preserved with an ingredient that is not on IS 4707 Part 3",
+        "result": "No finding for it; the verdict lists it under \"Not checked for this market\""
+      },
+      "cardIds": [
+        "in-is4707-p3-i",
+        "in-is4707-p3-i-salts",
+        "in-is4707-p3-ii",
+        "in-is4707-p3-iii",
+        "in-is4707-p3-iii-salts",
+        "in-is4707-p3-salicylic-acid",
+        "in-is4707-p3-iv",
+        "in-is4707-p3-iv-salts",
+        "in-is4707-p3-v",
+        "in-is4707-p3-vi",
+        "in-is4707-p3-vii",
+        "in-is4707-p3-viii",
+        "in-is4707-p3-ix-a",
+        "in-is4707-p3-ix-a-esters",
+        "in-is4707-p3-ix-b",
+        "in-is4707-p3-x",
+        "in-is4707-p3-x-salts",
+        "in-is4707-p3-xi",
+        "in-is4707-p3-xi-salts",
+        "in-is4707-p3-xii",
+        "in-is4707-p3-xiii",
+        "in-is4707-p3-xiv",
+        "in-is4707-p3-xv",
+        "in-is4707-p3-xv-salts",
+        "in-is4707-p3-xvi",
+        "in-is4707-p3-xvii",
+        "in-is4707-p3-xviii",
+        "in-is4707-p3-xix",
+        "in-is4707-p3-xx",
+        "in-is4707-p3-xxi",
+        "in-is4707-p3-xxii",
+        "in-is4707-p3-xxiii",
+        "in-is4707-p3-xxiv",
+        "in-is4707-p3-xxv",
+        "in-is4707-p3-xxvi",
+        "in-is4707-p3-xxvii",
+        "in-is4707-p3-xxviii",
+        "in-is4707-p3-xxix",
+        "in-is4707-p3-xxx",
+        "in-is4707-p3-xxxi",
+        "in-is4707-p3-xxxii",
+        "in-is4707-p3-xxxiii",
+        "in-is4707-p3-xxxiv",
+        "in-is4707-p3-xxxv",
+        "in-is4707-p3-xxxv-salts",
+        "in-is4707-p3-xxxvi",
+        "in-is4707-p3-xxxvii",
+        "in-is4707-p3-xxxvii-star",
+        "in-is4707-p3-xxxviii",
+        "in-is4707-p3-xxxix",
+        "in-is4707-p3-xl",
+        "in-is4707-p3-xli",
+        "in-is4707-p3-xlii",
+        "in-is4707-p3-xliii",
+        "in-is4707-p3-xliv",
+        "in-is4707-p3-xlv",
+        "in-is4707-p3-xlvi",
+        "in-is4707-p3-xlvii",
+        "in-is4707-p3-xlviii",
+        "in-is4707-p3-xlix",
+        "in-is4707-p3-l",
+        "in-is4707-p3-li",
+        "in-is4707-p3-lii",
+        "in-is4707-p3-liii"
+      ],
+      "createdAt": "2026-12-19T02:48:28.000Z"
+    },
+    {
+      "id": "in-is4707-p3-q-dual-use",
+      "market": "IN_CDSCO",
+      "subject": "Preservatives marked (*) that have other uses",
+      "question": "Ten entries are marked (*), for example salicylic acid, zinc pyrithione, benzyl alcohol and phenoxyisopropanol. The standard says these may also be used above the preservative limit when they are there for another purpose (such as anti-dandruff in a shampoo). The checker can't see why an ingredient is in a product. Should going over the preservative limit be a WARN rather than a FAIL for these?",
+      "lawSays": [
+        {
+          "quote": "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products",
+          "citation": "India IS 4707 Part 3, clause 3.1 note 1",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "A FAIL would be wrong for a legal anti-dandruff shampoo or a scented product. WARN shows the preservative limit so the brand can check it. Taiwan's preservative list was handled the same way.",
+        "userMessage": "This ingredient has a preservative limit, but it may be used at other levels for another purpose (for example anti-dandruff). Check which applies."
+      },
+      "ifApproved": "These 10 rules always show WARN with the limit and conditions, and never FAIL on the %.",
+      "example": {
+        "product": "Leave-on cream with 1.5% phenoxyisopropanol (preservative limit 1.0%, rinse-off only)",
+        "result": "WARN · Conditions of use"
+      },
+      "cardIds": [
+        "in-is4707-p3-salicylic-acid",
+        "in-is4707-p3-vi",
+        "in-is4707-p3-vii",
+        "in-is4707-p3-xx",
+        "in-is4707-p3-xxviii",
+        "in-is4707-p3-xxx",
+        "in-is4707-p3-xxxvi",
+        "in-is4707-p3-xxxvii-star",
+        "in-is4707-p3-xlvii",
+        "in-is4707-p3-li"
+      ],
+      "createdAt": "2026-12-19T02:48:28.000Z"
+    },
+    {
+      "id": "in-is4707-p3-q-counted-as",
+      "market": "IN_CDSCO",
+      "subject": "Limits counted as the acid (salts, esters, parabens, mercury)",
+      "question": "Many limits are counted as something else: \"0.5 percent (acid)\" for benzoic acid and its salts, \"as acid\" for the parabens, \"of Hg\" for the mercury preservatives, \"as chlorhexidine\" for its salts. A salt's own % is not the same number (0.5% sodium benzoate is about 0.42% benzoic acid), and the paraben limits are also totals across several parabens. Should the checker compare % only for the free acid itself, and give a WARN with the limit for the salts and esters (sodium benzoate, potassium sorbate, methylparaben, propylparaben and so on)?",
+      "lawSays": [
+        {
+          "quote": "a) 0.4 percent (as acid) for single ester, 0.8 percent (as acid) for mixtures of esters",
+          "citation": "India IS 4707 Part 3/ix",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "Comparing a salt's own % with an acid limit gives the wrong answer near the limit, and paraben totals can't be checked one ingredient at a time. WARN shows the limit and how it is counted. Taiwan's preservative and sunscreen lists were handled the same way.",
+        "userMessage": "The limit for this ingredient is counted as the acid (or mercury, or chlorhexidine), not as the ingredient itself. Check the converted amount against the limit."
+      },
+      "ifApproved": "12 rules for salts, esters and mercury compounds keep showing WARN with the limit; the free acids (benzoic, sorbic, propionic, formic, dehydroacetic, undecylenic, 4-hydroxybenzoic acid) and chlorhexidine are checked by %. Thiomersal and phenylmercuric salts still FAIL outside eye products.",
+      "example": {
+        "product": "Toner with 0.4% sodium benzoate (leave-on limit 0.5% as benzoic acid)",
+        "result": "WARN · Conditions of use"
+      },
+      "cardIds": [
+        "in-is4707-p3-i-salts",
+        "in-is4707-p3-ii",
+        "in-is4707-p3-iii-salts",
+        "in-is4707-p3-iv-salts",
+        "in-is4707-p3-ix-a-esters",
+        "in-is4707-p3-ix-b",
+        "in-is4707-p3-x-salts",
+        "in-is4707-p3-xi-salts",
+        "in-is4707-p3-xiii",
+        "in-is4707-p3-xiv",
+        "in-is4707-p3-xv-salts",
+        "in-is4707-p3-xxxv-salts"
+      ],
+      "createdAt": "2026-12-19T02:48:28.000Z"
+    },
+    {
+      "id": "in-is4707-p3-q-categories",
+      "market": "IN_CDSCO",
+      "subject": "Product words read as product categories",
+      "question": "Some entries bar a preservative from kinds of product, and the checker turns those words into its own categories. \"Mucous membranes\" is read as eye, lip and oral products (chlorocresol, 7-ethylbicyclooxazolidine); \"oral products\" as toothpaste and mouthwash (benzoic acid's 1.7% oral limit; silver chloride, IPBC, citric acid/silver citrate barred); \"Deodorants/Anti-perspirants\" get IPBC's 0.0075% limit. The label name \"Methylchloroisothiazolinone\" on its own is matched to the MCI/MIT mixture entry and its 0.0015% rinse-off limit. Are these readings right?",
+      "lawSays": [
+        {
+          "quote": "Not to be used in products applied on mucous membranes",
+          "citation": "India IS 4707 Part 3/xxi",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "Not to be used in oral and lip products",
+          "citation": "India IS 4707 Part 3/xlix",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "FAIL",
+        "because": "These are the plain meanings of the words, and the same reading of \"mucous membranes\" was approved for Japan and Taiwan. A product in a barred category, or over its category's limit, breaks the rule.",
+        "userMessage": "Not allowed in this kind of product (or over the limit for it)."
+      },
+      "ifApproved": "These 7 rules FAIL a product in a barred category or over its category's limit, as they do now.",
+      "example": {
+        "product": "Lipstick with 0.1% chlorocresol",
+        "result": "FAIL"
+      },
+      "cardIds": [
+        "in-is4707-p3-i",
+        "in-is4707-p3-xxi",
+        "in-is4707-p3-xxxiv",
+        "in-is4707-p3-xlii",
+        "in-is4707-p3-xlv",
+        "in-is4707-p3-xlix",
+        "in-is4707-p3-lii"
+      ],
+      "createdAt": "2026-12-19T02:48:28.000Z"
+    }
+  ]
+}

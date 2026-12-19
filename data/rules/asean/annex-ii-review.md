@@ -103,6 +103,238 @@
 
 None.
 
+## Name corrections (rule contract, 2026-12-18)
+
+Targets now match the source as printed (each checked against the PDF on every run):
+
+- 33: printed as 'Xylidines, their isomers, salts and halogenated and sulphonated derivatives'
+- 451: printed as 'Methyleugenol (CAS No 93-15-2) except for normal content in the natural essences used and provided that the concentration does not exceed: (a) 0.01 % in fine fragrance (b) 0.004 % in eau de toilette (c) 0.002 % in fragrance cream (d) 0.001 % in rinse-off products (e) 0.0002 % in other leave-on products and oral hygiene products'
+- 665: printed as '2-Methoxyethanol [Ethylene glycol monomethyl ether (EGMME)]'
+- 666: printed as '2-Ethoxyethanol [Ethylene glycol monoethyl ether (EGMEE)]'
+- 1333: printed as '4',5'-Dibromo-3',6'-dihydroxyspiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one; 4',5'-Dibromofluorescein; (Solvent Red 72) and its sodium salt (CI 45370) when used as a substance in hair dye products'
+- 1412: printed as '"Reaction mass of: dimethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate; diethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate; methyl ethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate"'
+- 1457: printed as 'Nickel diarsenide [1] Nickel arsenide [2]'
+- 1461: printed as 'Nickel(II) sulfite [1] Nickel tellurium trioxide [2] Nickel tellurium tetraoxide [3] Molybdenum nickel hydroxide oxide phosphate [4]'
+- 1463: printed as 'Dialuminium nickel tetraoxide [1] Nickel titanium trioxide [2] Nickel titanium oxide [3] Nickel divanadium hexaoxide [4] Cobalt dimolybdenum nickel octaoxide [5] Nickel zirkonium trioxide [6] Molybdenum nickel tetraoxide [7] Nickel tungsten tetraoxide [8] Olivine, nickel green [9] Lithium nickel dioxide [10] Molybdenum nickel oxide [11]'
+- 1507: printed as '"Diaminotoluene, methyl-phenylenediamine, technical product-reaction mass of [4-methyl-m-phenylenediamine and 2-methyl-m-phenylenediamine] Methyl-phenylene diamine; diaminotoluene"'
+- 1603: printed as '9,10-anthraquinone Anthraquinone'
+- 1708: printed as '6-[(C10-C13)-alkyl-(branched, unsaturated)-2,5-dioxopyrrolidin-1-yl]hexanoic acid'
+- 1711: printed as 'Fluopicolide (ISO); 2,6-dichloro-N-[3-chloro- 5-(trifluoromethyl)-2-pyridylmethyl]benzamide'
+- 1713: printed as 'N-(5-chloro-2-isopropylbenzyl)-N-cyclopropyl- 3-(difluoromethyl)-5-fluoro-1-methyl-1H-pyrazole- 4-carboxamide; isoflucypram'
+- 1714: printed as 'Reaction mass of 3-(difluoromethyl)-1-methyl-N-[(1RS,4SR,9RS)-1,2,3,4-tetrahydro- 9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole- 4-carboxamide and 3-(difluoromethyl)-1-methyl-N- [(1RS,4SR,9SR)-1,2,3,4-tetrahydro-9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole- 4-carboxamide [≥ 78 % syn isomers ≤ 15 % anti isomers relative content]; isopyrazam'
+- 1720: printed as 'Bentazone (ISO); 3-isopropyl-2,1,3-benzothiadiazine- 4-one-2,2-dioxide'
+- 217: the PDF's Symbol-font alpha (U+F061) is written as 'α'
+- 1375: cell runs across a page break or interleaves with the CAS column; target is its first name, the whole cell stays in the text
+- 1460: cell runs across a page break or interleaves with the CAS column; target is its first name, the whole cell stays in the text
+- 1462: cell runs across a page break or interleaves with the CAS column; target is its first name, the whole cell stays in the text
+- 1626: cell runs across a page break or interleaves with the CAS column; target is its first name, the whole cell stays in the text
+- 1460: names lost at a page break added as aliases: Nickel(II) neoundecanoate
+- 1626: names lost at a page break added as aliases: Phenol, 4-dodecyl-, branched
+
+## Names not printed in the source as parsed (0)
+
+None.
+
+## Derived aliases dropped: not printed in the source (197)
+
+- 7: Aminocaproic acid and its salts
+- 8: Cinchophen, its salts, derivatives and salts of these derivatives
+- 9: Thyropropic acid and its salts
+- 19: Alloclamide and its salts
+- 20: Nalorphine, its salts and ethers
+- 23: Betoxycaine and its salts
+- 25: Procainamide, its salts and derivatives
+- 27: Tuaminoheptane, its isomers and salts
+- 28: Octodrine and its salts
+- 53: Bendroflumethiazide and its derivatives
+- 59: Brompheniramine and its salts
+- 63: Tetracaine and its salts
+- 80: Diphenoxylate hydrochloride
+- 84: Chlorprothixene and its salts
+- 87: Chlormethine and its salts
+- 88: Cyclophosphamide and its salts
+- 89: Mannomustine and its salts
+- 90: Butanilicaine and its salts
+- 113: Cyclomenol and its salts
+- 118: Pipazetate and its salts
+- 123: Clofenotane; DDT
+- 127: Lysergide and its salts
+- 129: Cinchocaine and its salts
+- 133: Methyprylon and its salts
+- 136: Dioxethedrin and its salts
+- 139: Tetrabenazine and its salts
+- 141: Mefeclorazine and its salts
+- 144: Methapyrilene and its salts
+- 145: Metamfepramone and its salts
+- 146: Amitriptyline and its salts
+- 147: Metformin and its salts
+- 153: Dimevamide and its salts
+- 154: Diphenylpyraline and its salts
+- 158: Benzatropine and its salts
+- 159: Cyclizine and its salts
+- 162: Disulfiram; thiram
+- 165: Oxanamide and its derivatives
+- 169: Caramiphen and its salts
+- 171: Metethoheptazine and its salts
+- 172: Oxpheneridine and its salts
+- 173: Ethoheptazine and its salts
+- 174: Metheptazine and its salts
+- 175: Methylphenidate and its salts
+- 176: Doxylamine and its salts
+- 179: Parethoxycaine and its salts
+- 181: Glutethimide and its salts
+- 183: Bemegride and its salts
+- 202: Octamoxin and its salts
+- 203: Warfarin and its salts
+- 209: Nitroxoline and its salts
+- 212: Pemoline and its salts
+- 219: Lobeline and its salts
+- 226: Dextromethorphan and its salts
+- 228: Isometheptene and its salts
+- 232: Phenmetrazine, its derivatives and salts
+- 237: Tefazoline and its salts
+- 244: Naphazoline and its salts
+- 245: Neostigmine and its salts (e.g. neostigmine bromide)
+- 258: Noscapine and its salts
+- 259: Guanethidine and its salts
+- 267: Octamylamine and its salts
+- 275: Triamterene and its salts
+- 280: Thalidomide and its salts
+- 285: Pipradrol and its salts
+- 286: Azacyclonol and its salts
+- 288: Butopiprine and its salts
+- 299: Sparteine and its salts
+- 313: Xylometazoline and its salts
+- 320: Phenothiazine and its compounds
+- 322: Mephenesin and its esters
+- 324: Tranylcypromine and its salts
+- 327: Trichlormethine and its salts
+- 335: Ergocalciferol and Cholecalciferol
+- 335: Ergocalciferol and Cholecalciferol (vitamins D2 and D3)
+- 339: Diphenhydramine and its salts
+- 358: Furocoumarines (e.g. trioxysalen, 8-methoxypsoralen, 5-methoxypsoralen)
+- 375: Tretinoin (retinoic acid and its salts)
+- 381: Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A)
+- 394: Tetrahydrozoline (Tetryzoline) and its salts
+- 1151: 1,2-Benzenedicarboxylic acid, dipentylester, branched and linear; n-Pentyl-isopentylphthalate; di-n-Pentyl phthalate; Diisopentylphthalate
+- 1158: 2,4,5-Trimethylaniline; 2,4,5-trimethylaniline hydrochloride
+- 1188: Malachite green hydrochloride Malachite green oxalate
+- 1195: 5-Nitro-o-toluidine 5-Nitro-o-toluidine hydrochloride
+- 1333: 4',5'-Dibromo-3',6'-dihydroxyspiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one; 4',5'-Dibromofluorescein; (Solvent Red 72) 596-03-2/4372-and its sodium salt (CI 45370)
+- 1333: Solvent Red 72) 596-03-2/4372-and its sodium salt (CI 45370
+- 1371: Phytonadione, phytomenadione
+- 1397: Sodium perborate; Sodium peroxometaborate; sodium peroxoborate
+- 1398: Perboric acid (H3BO2(O2)), monosodium salt trihydrate; Perboric acid, sodium salt, tetrahydrate; Perboric acid (HBO(O2)), sodium salt, tetrahydrate sodium peroxoborate hexahydrate
+- 1399: Perboric acid, sodium salt; Perboric acid, sodium salt, monohydrate; Perboric acid (HBO(O2)), sodium salt, monohydrate
+- 1402: Mancozeb; manganese ethylenebis(dithiocarbamate) (polymeric) complex with zinc salt
+- 1403: Maneb; manganese ethylenebis(dithiocarbamate) (polymeric)
+- 1404: Benfuracarb; ethyl N-[2,3-dihydro-2,2-dimethylbenzofuran-7-yloxycarbonyl(methyl)aminothio]-N-isopropyl- ß-alaninate
+- 1406: Chlorpropham; isopropyl 3-chlorocarbanilate
+- 1410: Phoxim; a-(diethoxy-phosphinothioylimino) phenylacetonitrile
+- 1411: Glufosinate ammonium; ammonium 2-amino-4-(hydroxymethylphosphinyl)butyrate
+- 1420: Nickel dinitrate; Nitric acid, nickel salt
+- 1425: Nickel dipotassium bis(sulfate); Diammonium nickel bis(sulfate)
+- 1428: Nickel diformate; Formic acid, nickel salt; Formic acid, copper nickel salt
+- 1429: Nickel di(acetate); Nickel acetate
+- 1435: Nickel difluoride; Nickel dibromide; Nickel diiodide; Nickel potassium fluoride
+- 1438: Nickel hydrogen phosphate; Nickel bis(dihydrogen phosphate); Trinickel bis(orthophosphate); Dinickel diphosphate; Nickel bis(phosphinate); Nickel phosphinate; Phosphoric acid, calcium nickel salt; Diphosphoric acid, nickel(II) salt
+- 1442: Nickel(II) silicate; Dinickel orthosilicate; Nickel silicate (3:4); Silicic acid, nickel salt; Trihydrogen hydroxybis[orthosilicato(4-)]trinickelate(3-)
+- 1445: Nickel oxalate; Oxalic acid, nickel salt
+- 1449: Cobalt nickel gray periclase; C.I. Pigment Black 25; C.I. 77332; Cobalt nickel dioxide; Cobalt nickel oxide; Nickel arsenide
+- 1457: Nickel diarsenide Nickel arsenide
+- 1457: Nickel diarsenide; Nickel arsenide
+- 1459: Nickel dichlorate; Nickel dibromate; Ethyl hydrogen sulfate, nickel(II) salt
+- 1460: Nickel(II) trifluoroacetate; Nickel(II) propionate; Nickel bis(benzenesulfonate); Nickel(II) hydrogen citrate; Citric acid, ammonium nickel salt; Citric acid, nickel salt; Nickel bis(2-ethylhexanoate); 2-Ethylhexanoic acid, Nickel salt; Dimethylhexanoic acid, nickel salt; Nickel(II) isooctanoate; Nickel isooctanoate; Nickel bis(isononanoate); Nickel(II) neononanoate; Nickel(II) isodecanoate; Nickel(II) neodecanoate; Neodecanoic acid, nickel salt; Bis(D-gluconato-O1,O2)nickel; Nickel 3,5-bis(tert-butyl)-4-hydroxybenzoate (1:2); Nickel(II) palmitate; (2-Ethylhexanoato-O)(Isononanoato-O)nickel; (Isononanoato-O)(Isooctanoato-O)nickel; (Isooctanoato-O)(neodecanoato-O)nickel; (2-Ethylhexanoato-O)(Isodecanoato-O)nickel; (2-Ethylhexanoato-O)(Neodecanoato-O)nickel; (Isodecanoato-O)(isooctanoato-O)nickel; (Isodecanoato-O)(isononanoato-O)nickel; (Isononanoato-O)(Neodecanoato-O)nickel; fatty acids, C6-19-branched, nickel salts; fatty acids, C8-18 and C18-unsaturated, nickel salts; 2,7-Naphthalenedisulfonic acid, nickel(II) salt
+- 1461: Nickel(II) sulfite Nickel tellurium trioxide Nickel tellurium tetraoxide Molybdenum nickel hydroxide oxide phosphate
+- 1461: Nickel(II) sulfite; Nickel tellurium trioxide; Nickel tellurium tetraoxide; Molybdenum nickel hydroxide oxide phosphate
+- 1462: Nickel boride (NiB); Dinickel boride; Trinickel boride; Nickel boride; Dinickel silicide; Nickel disilicide; Dinickel phosphide; Nickel boron phosphide
+- 1463: Dialuminium nickel tetraoxide Nickel titanium trioxide Nickel titanium oxide Nickel divanadium hexaoxide Cobalt dimolybdenum nickel octaoxide Nickel zirkonium trioxide Molybdenum nickel tetraoxide Nickel tungsten tetraoxide Olivine, nickel green Lithium nickel dioxide Molybdenum nickel oxide
+- 1463: Dialuminium nickel tetraoxide; Nickel titanium trioxide; Nickel titanium oxide; Nickel divanadium hexaoxide; Cobalt dimolybdenum nickel octaoxide; Nickel zirkonium trioxide; Molybdenum nickel tetraoxide; Nickel tungsten tetraoxide; Olivine, nickel green; Lithium nickel dioxide; Molybdenum nickel oxide
+- 1480: Profoxydim; 2-{(EZ)-1-[(2RS)-2-(4-chlorophenoxy)propoxyimino]butyl}-3-hydroxy-5-(thian-3-yl)cyclohex-2-en-1-one
+- 1481: Tepraloxydim; (RS)-(EZ)-2-{1-[(2E)-3-chloroallyloxyimino]propyl}-3-hydroxy-5-perhydropyran-4-ylcyclohex-2-en-1-one
+- 1493: Perfluorooctane sulfonic acid; heptadecafluorooctane-1-sulfonic acid; Potassium perfluorooctanesulfonate; potassium heptadecafluorooctane-1-sulfonate; Diethanolamine perfluorooctane sulfonate; Ammonium perfluorooctane sulfonate; ammonium heptadecafluorooctanesulfonate; Lithium perfluorooctane sulfonate; lithium heptadecafluorooctanesulfonate
+- 1498: Trifluralin; a,a,a-trifluoro-2,6-dinitro-N,N-dipropyl-p-toluidine; 2,6-dinitro-N,N-dipropyl-4-trifluoromethylaniline; N,N-dipropyl-2,6-dinitro-4-trifluoromethylaniline
+- 1506: Hydroxylammonium chloride; hydroxylamine hydrochloride; Bis(hydroxylammonium) sulfate; hydroxylamine sulfate (2:1)
+- 1509: Hydroxylammonium hydrogensulfate; hydroxylamine sulfate(1:1); Hydroxylamine phosphate; Hydroxylamine dihydrogenphosphate; Hydroxylamine 4-methylbenzenesulfonate
+- 1512: Piperazine hydrochloride; Piperazine dihydrochloride; Piperazine phosphate
+- 1525: Forchlorfenuron; 1-(2-chloro-4-pyridyl)-3-phenylurea
+- 1529: Metconazole; (1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol
+- 1533: 4,4'-Methylenediphenyl diisocyanate; diphenylmethane-4,4'-diisocyanate; 2,2'-Methylenediphenyl diisocyanate; diphenylmethane-2,2'-diisocyanate; o-(p-Isocyanatobenzyl)phenyl isocyanate; diphenylmethane-2,4'-diisocyanate; Methylenediphenyl diisocyanate
+- 1534: Cinidon ethyl; ethyl (Z)-2-chloro-3-[2-chloro-5-(cyclohex-1-ene-1,2-dicarboximido)phenyl]acrylate
+- 1536: Dimoxystrobin; (E)-2-(methoxyimino)-N-methyl-2-[a-(2,5-xylyloxy)-o-tolyl]acetamide
+- 1546: Hexabromocyclododecane; 1,2,5,6,9,10-Hexabromocyclododecane
+- 1548: Abamectin (combination of avermectin B1a and avermectin B1b); Avermectin B1a
+- 1551: Fuberidazole; 2-(2-furyl)-1H-benzimidazole
+- 1552: Metazachlor; 2-chloro-N-(2,6-dimethylphenyl)-N-(1H-pyrazol-1-ylmethyl)acetamide
+- 1557: Sulcotrione; 2-[2-chloro-4-(methylsulfonyl)benzoyl]cyclohexane-1,3-dione
+- 1558: Bifenthrin; (2-methylbiphenyl-3-yl)methyl rel-(1R,3R)-3-[(1Z)-2-chloro-3,3,3-trifluoroprop-1-en-1-yl]-2,2-dimethylcyclopropanecarboxylate
+- 1563: Proquinazid; 6-iodo-2-propoxy-3-propylquinazolin-4(3H)-one
+- 1566: Aclonifen; 2-chloro-6-nitro-3-phenoxyaniline
+- 1570: Tralkoxydim; 2-(N-ethoxypropanimidoyl)-3-hydroxy-5-mesitylcyclohex-2-en-1-one
+- 1571: Cycloxydim; 2-(N-ethoxybutanimidoyl)-3-hydroxy-5-(tetrahydro-2H-thiopyran-3-yl)cyclohex-2-en-1-one
+- 1572: Fluazinam; 3-chloro-N-[3-chloro-2,6-dinitro-4-(trifluoromethyl)phenyl]-5-(trifluoromethyl)pyridin-2-amine
+- 1573: Penconazole; 1-[2-(2,4-dichlorophenyl)pentyl]-1H-1,2,4-triazole
+- 1574: Fenoxycarb; ethyl [2-(4-phenoxyphenoxy)ethyl]carbamate
+- 1580: Cymoxanil; 2-cyano-N-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide
+- 1582: Tembotrione; 2-{2-chloro-4-(methylsulfonyl)-3-[(2,2,2-trifluoroethoxy)methyl]benzoyl}cyclohexane-1,3-dione
+- 1584: Spirotetramat; (5s,8s)-3-(2,5-dimethylphenyl)-8-methoxy-2-oxo-1-azaspiro[4,5]dec-3-en-4-yl ethyl carbonate
+- 1587: Imazalil; 1-[2-(allyloxy)-2-(2,4-dichlorophenyl)ethyl]-1H-imidazole
+- 1588: Dodemorph; 4-cyclododecyl-2,6-dimethylmorpholine
+- 1590: Lenacil; 3-cyclohexyl-6,7-dihydro-1H-cyclopenta[d]pyrimidine-2,4(3H,5H)-dione
+- 1591: Metosulam; N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidine-2-sulfonamide
+- 1594: Spiroxamine; 8-tert-butyl-1,4-dioxaspirol[4.5]decan-2-ylmethyl(ethyl)(propyl)amine
+- 1596: Cyproconazole; (2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3-cyclopropyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
+- 1604: Nonadecafluorodecanoic acid; Ammonium nonadecafluorodecanoate; Sodium nonadecafluorodecanoate
+- 1609: Triadimenol; (1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol; a-tert-butyl-ß-(4-chlorophenoxy)-1H-1,2,4-triazole-1-ethanol
+- 1610: Thiacloprid; (Z)-3-(6-chloro-3-pyridyl-methyl)-1-3-thiazolidin-2-ylidenecyanamide; {(2Z)-3-[(6-chloropyridin-3-yl)methyl]-1,3-thiazolidin-2-ylidene}cyanamide
+- 1611: Carbetamide; (R)-1-(ethylcarbamoyl) ethyl-carbanilate; (2R)-1-(ethylamino) -1-oxopro-pan-2-yl-phenylcarbamate
+- 1612: Phosmet; S-[(1,3-dioxo-1,3-dihydro-2H- isoindol-2-yl)methyl]-O,O-dimethyl phosphorodithioate; O,O-dimethyl-S-phthalimidomethyl phosphorodithioate
+- 1615: Quizalofop-p-tefuryl; (+/–) tetrahydrofurfuryl (R)-2-[4-(6-chloroquinoxalin-2-yloxy)phenyloxy]propionate
+- 1616: Propiconazole; (2RS,4RS;2RS,4SR)-1-{[2-(2,4-dichlorophenyl)-4-propyl-1,3- dioxolan-2-yl]methyl}-1H- 1,2,4-triazole
+- 1617: Pinoxaden; 8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydro-7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2-dimethylpropanoate
+- 1620: Spirodiclofen; 3-(2,4-dichlorophenyl)-2-oxo- 1-oxaspiro[4.5]dec-3-en-4-yl 2,2-dimethylbutyrate
+- 1623: Amisulbrom3-(3-bromo-6-fluoro-2-methylindol-1-ylsulfonyl)-N,N-dimethyl-1H-1,2,4-triazole-1-sulfonamide
+- 1624: Pirimicarb; 2-(dimethylamino)-5,6-dimethylpyrimidin-4-yl dimethylcarbamate
+- 1626: Phenol, dodecyl-, branched; Phenol, 2-dodecyl-, branched; Phenol, 3-dodecyl-, branched; Phenol, (tetrapropenyl) derivatives
+- 1627: Coumatetralyl; 4- hydroxy-3-(1,2,3,4-tetrahydro-1-naphthyl) coumarin
+- 1628: Difenacoum; 3-(3- biphenyl-4-yl-1,2,3,4- tetrahydro- 1-naphthyl)- 4-hydroxycoumarin
+- 1629: Brodifacoum; 4-hydroxy-3-(3-(4′-bromo-4-biphenylyl)-1,2,3,4-tetrahydro-1-naphthyl)coumarin
+- 1631: Acetochlor; 2- chloro-N-(ethoxymethyl)-N-(2-ethyl-6-methylphenyl)acetamide
+- 1634: Bromadiolone; 3- [3-(4′-bromobiphenyl- 4-yl)-3-hydroxy-1-phenylpropyl]-4-hydroxy- 2H-chromen-2-one
+- 1635: Difethialone; 3-[3-(4′-bromobiphenyl-4-yl)-1,2,3,4-tetrahydronaphthalen-1-yl]- 4-hydroxy-2H-1-benzothiopyran-2-one
+- 1636: Perfluorononan-1-oic acid and its sodium
+- 1636: Perfluorononan-1-oic acid and its sodium and ammonium salts
+- 1639: Bupirimate; 5-butyl-2-ethylamino-6- methylpyrimidin-4-yl dimethylsulfamate
+- 1640: Triflumizole; (1E)-N-[4-chloro-2-(trifluoromethyl) phenyl]-1- (1H-imidazol-1-yl)-2- propoxyethanimine
+- 1646: Metaldehyde; 2,4,6,8-tetramethyl- 1,3,5,7-tetraoxacyclooctane
+- 1651: Cyflumetofen; 2-methoxyethyl (RS)-2- (4-tert-butylphenyl)-2-cyano-3-oxo-3-(α,α,α-trifluoro- o-tolyl)propionate
+- 1653: halosulfuron-methyl; methyl 3-chloro-5-{[(4,6-dimethoxypyrimidin-2-yl) carbamoyl] sulfamoyl}-1- methyl-1H-pyrazole-4- carboxylate
+- 1655: Metaflumizone; (EZ)-2'-[2-(4-cyanophenyl)-1-(α,α,α -trifluoro-m- tolyl)ethylidene]-[4-(trifluoromethoxy)phenyl] carbanilohydrazide [E-isomer ≥ 90 %, Z-isomer ≤ 10 % relative content]; (E)-2'-[2-(4-cyanophenyl)- 1-(α,α,α -trifluoro-m-tolyl) ethylidene]-[4-(trifluoromethoxy)phenyl] carbanilohydrazide
+- 1660: Dioctyltin dilaurate; stannane, dioctyl-, bis (coco acyloxy) derivs.
+- 1662: Ipconazole; (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-chlorobenzyl)-5-isopropyl-1- (1H-1,2,4-triazol-1-ylmethyl)cyclopentanol
+- 1664: Paclobutrazol; (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl- 2-(1H-1,2,4-triazol-1- yl)pentan-3-ol
+- 1671: Flurochloridone; 3-chloro-4-(chloromethyl)-1-[3-(trifluoromethyl)phenyl]pyrrolidin-2-one
+- 1675: Iprovalicarb; isopropyl [(2S)-3- methyl-1-{[1-(4-methylphenyl)ethyl] amino}-1-oxobutan-2- yl]carbamate
+- 1677: Mesotrione; 2-[4-(methylsulfonyl)- 2-nitrobenzoyl]-1,3-cyclohexanedione
+- 1678: Hymexazol; 3-hydroxy-5-methylisoxazole
+- 1685: Azamethiphos; S-[(6-chloro-2-oxooxazolo[4,5-b]pyridin-3(2H)-yl)methyl] O,O-dimethyl thiophosphate
+- 1690: Dimethomorph; (E,Z)-4-(3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)acryloyl)morpholine
+- 1691: Imazamox; (RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)-5-methoxymethylnicotinic acid
+- 1692: Thiamethoxam; 3-(2-chloro-thiazol-5-ylmethyl)-5-methyl[1,3,5]oxadiazinan-4-ylidene-N-nitroamine
+- 1693: Triticonazole; (RS)-(E)-5-(4-chlorobenzylidene)-2,2-dimethyl-1-(1H-1,2,4-triazol-1-methyl)cyclopentanol
+- 1694: Desmedipham; ethyl 3-phenylcarbamoyloxyphenylcarbamate
+- 1704: Quinoclamine; 2-amino- 3-chloro-1,4-naphthoquinone
+- 1711: 2,6-dichloro-N-[3-chloro- 5-(trifluoromethyl)-607-285-6 2-pyridylmethyl]benzamide
+- 1711: Fluopicolide; 2,6-dichloro-N-[3-chloro- 5-(trifluoromethyl)-2-pyridylmethyl]benzamide
+- 1711: Fluopicolide; 2,6-dichloro-N-[3-chloro- 5-(trifluoromethyl)-607-285-6 2-pyridylmethyl]benzamide
+- 1713: 1255734-28-1 isoflucypram
+- 1719: Pendimethalin; N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidene
+- 1720: 3-isopropyl-2,1,3-benzothiadiazine- 4-one-2,2-25057-89-0 dioxide
+- 1720: Bentazone; 3-isopropyl-2,1,3-benzothiadiazine- 4-one-2,2-25057-89-0 dioxide
+- 1720: Bentazone; 3-isopropyl-2,1,3-benzothiadiazine- 4-one-2,2-dioxide
+- 1718: Acetamiprid; (1E)-N-[(6-chloropyridin-3-yl) methyl]-N’-cyano-N-methylethanimidamide; (E)-N1-[(6-chloro-3-pyridyl) methyl]-N2-cyano-N1-methylacetamidine
+- 1724: Miconazole; Miconazole Nitrate
+
 ## Conditional entries
 
 - A1140 (p2): Diethylene glycol (except if it is present as unavoidable trace limit of 0.1% in finished product)

@@ -1,0 +1,1692 @@
+[
+  {
+    "id": "in-is4707-p3-i",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzoic acid",
+    "aliases": [
+      "Benzoic acid and its sodium salts"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/i",
+    "text": "Benzoic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 2.5 percent (acid); b) 1.7 percent (acid); c) 0.5 percent (acid). Product type: a) Rinse-off products except oral products; b) Oral products; and c) Leave on products. (India IS 4707 Part 3/i)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzoic acid and its sodium salts",
+      "a) 2.5 percent (acid);",
+      "b) 1.7 percent (acid); and",
+      "a) Rinse-off products except oral products;",
+      "c) 0.5 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.5,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 1.7,
+        "whenCategory": "ORAL_HYGIENE"
+      },
+      {
+        "maxPct": 0.5,
+        "appliesTo": "LEAVE_ON"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-i-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium Benzoate",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/i",
+    "text": "Sodium Benzoate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 2.5 percent (acid); b) 1.7 percent (acid); c) 0.5 percent (acid). Product type: a) Rinse-off products except oral products; b) Oral products; and c) Leave on products. The cap is counted as the acid: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/i)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzoic acid and its sodium salts",
+      "Sodium Benzoate"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-ii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Potassium benzoate",
+    "aliases": [
+      "Ammonium benzoate",
+      "Butyl benzoate",
+      "Calcium benzoate",
+      "Ethyl benzoate",
+      "Isobutyl benzoate",
+      "Isopropyl benzoate",
+      "Magnesium benzoate",
+      "MEA-benzoate",
+      "Methyl benzoate",
+      "Phenyl benzoate",
+      "Propyl benzoate",
+      "Salts of benzoic acid other than listed under reference No.1 and esters of benzoic acid"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/ii",
+    "text": "Potassium benzoate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.5 percent (acid). The cap is counted as the acid: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/ii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Salts of benzoic acid other than listed under reference No.1 and esters of benzoic acid"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-iii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Propionic acid",
+    "aliases": [
+      "Propionic acid and its salts"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/iii",
+    "text": "Propionic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 2 percent (acid). (India IS 4707 Part 3/iii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Propionic acid and its salts",
+      "2 percent (acid)"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-iii-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium propionate",
+    "aliases": [
+      "Ammonium propionate",
+      "Calcium propionate",
+      "Magnesium propionate",
+      "Potassium propionate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/iii",
+    "text": "Sodium propionate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 2 percent (acid). The cap is counted as the acid: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/iii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Propionic acid and its salts",
+      "Sodium propionate"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-salicylic-acid",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Salicylic acid",
+    "aliases": [
+      "Calcium salicylate",
+      "Magnesium salicylate",
+      "MEA-salicylate",
+      "Potassium salicylate",
+      "Salicylic acid and its salts",
+      "Sodium salicylate",
+      "TEA-salicylate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/unnumbered (Salicylic acid)",
+    "text": "Salicylic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) Salicylic acid: 0.5 percent (acid); b) Salicylic acid salts: 0.5 percent (acid). Other limitations: a) Salicylic acid: Not to be used in products for children under 3 years of age. Not to be used in oral products. Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. b) Salicylic acid salts: Not to be used in products for children under 3 years of age, except for shampoos. Label warnings: Salicylic acid: Not to be used for children under 3 years of age (solely for products which might be used for children under 3 years of age). Salicylic acid salts: Not to be used for children under 3 years of age (solely for such products which remain in prolonged contact with the skin). Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. This row has no Sl No in the standard; it is printed between iii and iv. (India IS 4707 Part 3/unnumbered (Salicylic acid))",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Salicylic acid and its salts (*)",
+      "a) Salicylic acid: 0.5 percent (acid); and",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-iv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sorbic acid",
+    "aliases": [
+      "Hexa-2,4-dienoic acid and its salts"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/iv",
+    "text": "Sorbic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.6 percent (acid). (India IS 4707 Part 3/iv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hexa-2,4-dienoic acid and its salts",
+      "0.6 percent (acid)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-iv-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Potassium sorbate",
+    "aliases": [
+      "Calcium sorbate",
+      "Sodium sorbate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/iv",
+    "text": "Potassium sorbate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.6 percent (acid). The cap is counted as the acid: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/iv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hexa-2,4-dienoic acid and its salts",
+      "Potassium sorbate"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-v",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "o-Phenylphenol",
+    "aliases": [
+      "Biphenyl-2-ol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/v",
+    "text": "o-Phenylphenol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 0.2 percent (as phenol); b) 0.15 percent (as phenol). Product type: a) Rinse-off products; and b) Leave-on products. Label warnings: Avoid contact with eyes. (India IS 4707 Part 3/v)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Biphenyl-2-ol,",
+      "o-Phenylphenol",
+      "a) 0.2 percent (as phenol); and",
+      "b) 0.15 percent (as phenol)."
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 0.15,
+        "appliesTo": "LEAVE_ON"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-vi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zinc pyrithione",
+    "aliases": [
+      "Pyrithione zinc"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/vi",
+    "text": "Zinc pyrithione is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 1.0 percent; b) 0.5 percent. Product type: a) Hair products; and b) Other products. Other limitations: Only in rinse-off products. Not to be used in oral products. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/vi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Pyrithione zinc (*)",
+      "Zinc pyrithione",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-vii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium sulfite",
+    "aliases": [
+      "Ammonium bisulfite",
+      "Ammonium sulfite",
+      "Inorganic sulphites and hydrogen-sulphites",
+      "Potassium hydrogen sulfite",
+      "Potassium metabisulfite",
+      "Potassium sulfite",
+      "Sodium bisulfite",
+      "Sodium metabisulfite"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/vii",
+    "text": "Sodium sulfite is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.2 percent (as free SO2). Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/vii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Inorganic sulphites and hydrogen-sulphites (*)",
+      "0.2 percent (as free SO2)",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-viii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorobutanol",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/viii",
+    "text": "Chlorobutanol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.5 percent. Other limitations: Not to be used in aerosol dispensers (sprays). Label warnings: Contains Chlorobutanol. (India IS 4707 Part 3/viii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chlorobutanol",
+      "Not to be used in aerosol dispensers (sprays).",
+      "0.5 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-ix-a",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "4-Hydroxybenzoic acid",
+    "aliases": [
+      "4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/ix",
+    "text": "4-Hydroxybenzoic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 0.4 percent (as acid) for single ester, 0.8 percent (as acid) for mixtures of esters. (India IS 4707 Part 3/ix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "a) 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts",
+      "a) 0.4 percent (as acid) for single ester, 0.8 percent (as acid) for mixtures of esters"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.4
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-ix-a-esters",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methylparaben",
+    "aliases": [
+      "Calcium paraben",
+      "Ethylparaben",
+      "Potassium ethylparaben",
+      "Potassium methylparaben",
+      "Potassium paraben",
+      "Sodium ethylparaben",
+      "Sodium methylparaben",
+      "Sodium paraben"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/ix",
+    "text": "Methylparaben is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 0.4 percent (as acid) for single ester, 0.8 percent (as acid) for mixtures of esters. The cap is counted as the acid (and 0.8 percent for a mixture of esters): this salt or ester's own % is not checked against it. (India IS 4707 Part 3/ix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "a) 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts",
+      "Methylparaben"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-ix-b",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Propylparaben",
+    "aliases": [
+      "Butyl 4-hydroxybenzoate and its salts",
+      "Butylparaben",
+      "Potassium butylparaben",
+      "Potassium propylparaben",
+      "Propyl 4-hydroxybenzoate and its salts",
+      "Sodium butylparaben",
+      "Sodium propylparaben"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/ix",
+    "text": "Propylparaben is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: b) 0.14 percent (as acid) for sum of the individual concentration, 0.8 percent (as acid) for mixtures of substances mentioned in entry 11a and b, where the sum of the individual concentrations of butyl and propyl paraben and their salts does not exceed 0.14 percent. Other limitations: Not to be used in leave-on products designed for application on the nappy area of children under three years of age. Label warnings: For leave-on products designed for children under three years of age: \"Do not use on the nappy area.\". The cap is counted as the acid, summed over butyl- and propylparaben and their salts: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/ix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "b) Butyl 4-hydroxybenzoate and its salts, Propyl 4-hydroxybenzoate and its salts",
+      "b) 0.14 percent (as acid) for sum of the individual concentration"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-x",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dehydroacetic acid",
+    "aliases": [
+      "3-Acetyl-6-methylpyran-2,4(3H)-dione and its salts"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/x",
+    "text": "Dehydroacetic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.6 percent (as acid). Other limitations: Not to be used in aerosol dispensers (sprays). (India IS 4707 Part 3/x)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
+      "Dehydroacetic acid",
+      "0.6 percent (as acid)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-x-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium dehydroacetate",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/x",
+    "text": "Sodium dehydroacetate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.6 percent (as acid). Other limitations: Not to be used in aerosol dispensers (sprays). The cap is counted as the acid: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/x)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
+      "Sodium dehydroacetate"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Formic acid",
+    "aliases": [
+      "Formic acid and its sodium salt"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xi",
+    "text": "Formic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.5 percent (as acid). (India IS 4707 Part 3/xi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Formic acid and its sodium salt",
+      "0.5 percent (as acid)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xi-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium formate",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xi",
+    "text": "Sodium formate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.5 percent (as acid). The cap is counted as the acid: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/xi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Formic acid and its sodium salt",
+      "Sodium formate"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dibromohexamidine Isethionate",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xii",
+    "text": "Dibromohexamidine Isethionate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. (India IS 4707 Part 3/xii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3,3'-Dibromo-4,4' hexamethy- lenedioxydibenzamidine and its salts (including isethionate)",
+      "Dibromohexamidine Isethionate",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xiii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Thiomersal",
+    "aliases": [
+      "Thimerosal"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xiii",
+    "text": "Thiomersal is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.007 percent (of Hg). If mixed with other mercurial compounds authorised by this Standard, the maximum concentration of Hg remains fixed at 0.007 percent. Product type: Eye products. Label warnings: Contains thiomersal. The cap is counted as the mercury (Hg): this salt or ester's own % is not checked against it. (India IS 4707 Part 3/xiii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Thiomersal",
+      "Thimerosal",
+      "0.007 percent (of Hg)"
+    ],
+    "fields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xiv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenyl Mercuric Acetate",
+    "aliases": [
+      "Phenyl Mercuric Benzoate",
+      "Phenylmercuric salts (including borate)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xiv",
+    "text": "Phenyl Mercuric Acetate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.007 percent (of Hg). If mixed with other mercurial compounds authorised by this Standard, the maximum concentration of Hg remains fixed at 0.007 percent. Product type: Eye products. Label warnings: Contains phenylmercuric compounds. The cap is counted as the mercury (Hg): this salt or ester's own % is not checked against it. (India IS 4707 Part 3/xiv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Phenylmercuric salts (including borate)",
+      "Phenyl Mercuric Acetate",
+      "Phenyl Mercuric Benzoate"
+    ],
+    "fields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Undecylenic acid",
+    "aliases": [
+      "Undec-10-enoic acid and its salts"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xv",
+    "text": "Undecylenic acid is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.2 percent (as acid). (India IS 4707 Part 3/xv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Undec-10-enoic acid and its salts",
+      "Undecylenic acid",
+      "0.2 percent (as acid)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xv-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium undecylenate",
+    "aliases": [
+      "Calcium undecylenate",
+      "MEA-undecylenate",
+      "Potassium undecylenate",
+      "TEA-undecylenate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xv",
+    "text": "Sodium undecylenate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.2 percent (as acid). The cap is counted as the acid: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/xv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Undec-10-enoic acid and its salts",
+      "sodium undecylenate"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xvi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hexetidine",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xvi",
+    "text": "Hexetidine is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. (India IS 4707 Part 3/xvi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hexetidine",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xvii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "5-Bromo-5-nitro-1,3-dioxane",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xvii",
+    "text": "5-Bromo-5-nitro-1,3-dioxane is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. Product type: Rinse-off products. Other limitations: Avoid formation of nitrosamines. (India IS 4707 Part 3/xvii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "5-Bromo-5-nitro-1,3-dioxane",
+      "Rinse-off products avoid formation of nitrosamines",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xviii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bronopol",
+    "aliases": [
+      "2-Bromo-2-nitropropane-1,3-diol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xviii",
+    "text": "Bronopol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. Other limitations: Avoid formation of nitrosamines. (India IS 4707 Part 3/xviii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Bronopol",
+      "2-Bromo-2-nitropropane-1,3-diol",
+      "Avoid formation of nitrosamines",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xix",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dichlorobenzyl Alcohol",
+    "aliases": [
+      "2,4-Dichlorobenzyl alcohol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xix",
+    "text": "Dichlorobenzyl Alcohol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.15 percent. (India IS 4707 Part 3/xix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,4-Dichlorobenzyl alcohol",
+      "Dichlorobenzyl Alcohol",
+      "0.15 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.15
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xx",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Triclocarban",
+    "aliases": [
+      "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl) urea"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xx",
+    "text": "Triclocarban is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.2 percent. Other limitations: Purity criteria: 3,3',4,4'-Tetrachloroazobenzene < 1 ppm; 3,3',4,4'-Tetrachloroazoxybenzene < 1 ppm. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/xx)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl) urea (*)",
+      "Triclocarban",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorocresol",
+    "aliases": [
+      "p-Chloro-m-Cresol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxi",
+    "text": "Chlorocresol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.2 percent. Other limitations: Not to be used in products applied on mucous membranes. The CAS number is printed as 59-50-60. (India IS 4707 Part 3/xxi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chlorocresol",
+      "p-Chloro-m-Cresol",
+      "Not to be used in products applied on mucous membranes",
+      "0.2 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Triclosan",
+    "aliases": [
+      "5-Chloro-2-(2,4-dichlorophenoxy) phenol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxii",
+    "text": "Triclosan is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 0.3 percent; b) 0.2 percent. Other limitations: Only in: a) toothpastes, hand soaps, body soaps/shower gels, deodorants (non-spray), face powders and blemish concealers, nail products for cleaning the fingernails and toenails before the application of artificial nail systems (0.3 percent); b) mouthwashes (0.2 percent). (India IS 4707 Part 3/xxii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Triclosan",
+      "(a) 0.3 percent",
+      "(b) 0.2 percent",
+      "b) Mouthwashes."
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxiii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chloroxylenol",
+    "aliases": [
+      "Chloro-xylenol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxiii",
+    "text": "Chloroxylenol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.5 percent. (India IS 4707 Part 3/xxiii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chloro-xylenol",
+      "Chloroxylenol",
+      "0.5 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxiv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Imidazolidinyl urea",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxiv",
+    "text": "Imidazolidinyl urea is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.6 percent. (India IS 4707 Part 3/xxiv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Imidazolidinyl urea",
+      "0.6 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Polyaminopropyl biguanide",
+    "aliases": [
+      "Poly hexamethylenebiguanide hydrochloride"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxv",
+    "text": "Polyaminopropyl biguanide is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. Other limitations: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. (India IS 4707 Part 3/xxv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Poly hexamethylenebiguanide hydrochloride",
+      "Polyaminopropyl biguanide",
+      "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxvi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenoxyethanol",
+    "aliases": [
+      "2-Phenoxyethanol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxvi",
+    "text": "Phenoxyethanol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 1.0 percent. (India IS 4707 Part 3/xxvi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Phenoxyethanol",
+      "Phenoxyethanol",
+      "1.0 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxvii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methenamine",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxvii",
+    "text": "Methenamine is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.15 percent. (India IS 4707 Part 3/xxvii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Methenamine",
+      "0.15 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.15
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxviii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Climbazole",
+    "aliases": [
+      "1-(4-Chlorophenoxy)-1(imidazol-1-yl)-3,3-dimethylbutan-2-one"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxviii",
+    "text": "Climbazole is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 0.2 percent; b) 0.2 percent; c) 0.2 percent; d) 0.5 percent. Product type: a) Hair lotions; b) Face creams; c) Foot care products; d) Rinse-off shampoo. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/xxviii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Climbazole (*)",
+      "a) Hair lotions;",
+      "b) Face creams;",
+      "c) Foot care products; and",
+      "d) Rinse-off shampoo",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxix",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "DMDM Hydantoin",
+    "aliases": [
+      "1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxix",
+    "text": "DMDM Hydantoin is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.6 percent. (India IS 4707 Part 3/xxix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "DMDM Hydantoin",
+      "0.6 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxx",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzyl alcohol",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxx",
+    "text": "Benzyl alcohol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 1.0 percent. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/xxx)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzyl alcohol (*)",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Piroctone Olamine",
+    "aliases": [
+      "1-Hydroxy-4-methyl-6(2,4,4-trimethylpentyl)2-pyridon"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxi",
+    "text": "Piroctone Olamine is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 1.0 percent; b) 0.5 percent. Product type: a) Rinse-off products; b) others products. (India IS 4707 Part 3/xxxi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Piroctone Olamine",
+      "a) Rinse-off products; and",
+      "b) others products.",
+      "a) 1.0 percent",
+      "b) 0.5 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 0.5,
+        "appliesTo": "LEAVE_ON"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bromochlorophene",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxii",
+    "text": "Bromochlorophene is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. (India IS 4707 Part 3/xxxii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Bromochlorophene",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxiii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "o-Cymen-5-ol",
+    "aliases": [
+      "4-Isopropyl-m-cresol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxiii",
+    "text": "o-Cymen-5-ol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. (India IS 4707 Part 3/xxxiii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4-Isopropyl-m-cresol",
+      "o-Cymen-5-ol",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxiv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methylchloroisothiazolinone and Methylisothiazolinone",
+    "aliases": [
+      "Methylchloroisothiazolinone",
+      "Methylchloroisothiazolinone (and) Methylisothiazolinone"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxiv",
+    "text": "Methylchloroisothiazolinone and Methylisothiazolinone is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.0015 percent (of a mixture in the ratio 3 : 1 of 5-chloro-2-methylisothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one). Product type: Rinse-off products. Other limitations: Methylisothiazolinone alone (entry l) and the mixture Methylchloroisothiazolinone (and) Methylisothiazolinone (entry xxxiv) are mutually exclusive: they may not both be used in the same product. (India IS 4707 Part 3/xxxiv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Methylchloroisothiazolinone and Methylisothiazolinone",
+      "0.0015 percent (of a mixture in the ratio 3 : 1"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.0015,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorhexidine",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxv",
+    "text": "Chlorhexidine is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.3 percent (as chlorhexidine). (India IS 4707 Part 3/xxxv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chlorhexidine",
+      "0.3 percent (as chlorhexidine)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxv-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorhexidine Digluconate",
+    "aliases": [
+      "Chlorhexidine Diacetate",
+      "Chlorhexidine Dihydrochloride"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxv",
+    "text": "Chlorhexidine Digluconate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.3 percent (as chlorhexidine). The cap is counted as the chlorhexidine: this salt or ester's own % is not checked against it. (India IS 4707 Part 3/xxxv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chlorhexidine Digluconate",
+      "0.3 percent (as chlorhexidine)"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxvi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenoxyisopropanol",
+    "aliases": [
+      "1-Phenoxypropan-2-ol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxvi",
+    "text": "Phenoxyisopropanol is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 1.0 percent. Product type: Only for rinse-off products. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/xxxvi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1-Phenoxypropan-2-ol (*)",
+      "Phenoxyisopropanol",
+      "Only for rinse-off products",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxvii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cetrimonium bromide",
+    "aliases": [
+      "Alkyl (C12-22) trimethyl ammonium bromide and chloride",
+      "Laurtrimonium bromide",
+      "Laurtrimonium chloride",
+      "Steartrimonium bromide"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxvii",
+    "text": "Cetrimonium bromide is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. (India IS 4707 Part 3/xxxvii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Alkyl (C 12-22) trimethyl ammonium bromide and chloride",
+      "Cetrimonium bromide",
+      "Laurtrimonium chloride",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxvii-star",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Cetrimonium chloride",
+    "aliases": [
+      "Behentrimonium Chloride",
+      "Steartrimonium chloride"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxvii",
+    "text": "Cetrimonium chloride is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/xxxvii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Behentrimonium Chloride (*)",
+      "Cetrimonium chloride (*)",
+      "Steartrimonium chloride (*)",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxviii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dimethyl Oxazolidine",
+    "aliases": [
+      "4,4-Dimethyl-1,3-oxazolidine"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxviii",
+    "text": "Dimethyl Oxazolidine is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. Other limitations: pH > 6. (India IS 4707 Part 3/xxxviii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4,4-Dimethyl-1,3-oxazolidine",
+      "Dimethyl Oxazolidine",
+      "0.1 percent pH > 6"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xxxix",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Diazolidinyl Urea",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xxxix",
+    "text": "Diazolidinyl Urea is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.5 percent. (India IS 4707 Part 3/xxxix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Diazolidinyl Urea",
+      "0.5 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xl",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hexamidine",
+    "aliases": [
+      "Hexamidine diisethionate",
+      "Hexamidine diparaben",
+      "Hexamidine paraben"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xl",
+    "text": "Hexamidine is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. (India IS 4707 Part 3/xl)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "(including isethionate and p-hydroxybenzoate)",
+      "Hexamidine diisethionate",
+      "Hexamidine paraben/ Hexamidine diparaben",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xli",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Glutaral",
+    "aliases": [
+      "Glutaraldehyde",
+      "Glutaraldehyde (Pentane-1,5-dial)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xli",
+    "text": "Glutaral is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. Other limitations: Not to be used in aerosols (sprays). Label warnings: Contains glutaral (only if the concentration exceeds 0.05 percent). (India IS 4707 Part 3/xli)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Glutaraldehyde (Pentane-1,5-dial)",
+      "Glutaral",
+      "Not to be used in aerosols (sprays).",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xlii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "7-Ethylbicyclooxazolidine",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xlii",
+    "text": "7-Ethylbicyclooxazolidine is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.3 percent. Other limitations: Not to be used in oral products and in products applied on mucous membranes. (India IS 4707 Part 3/xlii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "7-Ethylbicyclooxazolidine",
+      "Not to be used in oral products and in products applied on mucous membranes",
+      "0.3 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xliii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorphenesin",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xliii",
+    "text": "Chlorphenesin is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.3 percent. (India IS 4707 Part 3/xliii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chlorphenesin",
+      "0.3 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xliv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Sodium Hydroxymethylglycinate",
+    "aliases": [
+      "Sodium hydroxymethylamino acetate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xliv",
+    "text": "Sodium Hydroxymethylglycinate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.5 percent. Other limitations: Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0.1 % w/w. (India IS 4707 Part 3/xliv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Sodium hydroxymethylamino acetate",
+      "Sodium Hydroxymethylglycinate",
+      "Not to be used unless it can be shown that the maximum theore-tical concentration of releasable formaldehyde",
+      "0.5 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xlv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Silver chloride",
+    "aliases": [
+      "Silver chloride deposited on titanium dioxide"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xlv",
+    "text": "Silver chloride is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.004 percent (as AgCl). Other limitations: 20 percent AgCl (w/w) on TiO2. Not to be used in products for children under 3 years of age, in oral products and in eye and lip products. (India IS 4707 Part 3/xlv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Silver chloride deposited on titanium dioxide",
+      "0.004 percent (as AgCl)",
+      "Not to be used in products for children under 3 years of age, in oral products and in eye and lip products"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.004
+      }
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xlvi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzethonium Chloride",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xlvi",
+    "text": "Benzethonium Chloride is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent. Product type: (a) Rinse-off products; (b) Leave-on products other than oral products. Other limitations: Leave-on oral products are not allowed. (India IS 4707 Part 3/xlvi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzethonium Chloride",
+      "(b) Leave-on products other than oral products",
+      "0.1 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xlvii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzalkonium chloride",
+    "aliases": [
+      "Benzalkonium bromide",
+      "Benzalkonium saccharinate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xlvii",
+    "text": "Benzalkonium chloride is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.1 percent (as Benzalkonium chloride). Label warnings: Avoid contact with eyes. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/xlvii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzalkonium chloride, bromide and saccharinate (*)",
+      "0.1 percent (as Benzalkonium chloride)",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xlviii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzylhemiformal",
+    "aliases": [
+      "Methanol, (phenylmethoxy-)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xlviii",
+    "text": "Benzylhemiformal is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.15 percent. Product type: Rinse-off products. (India IS 4707 Part 3/xlviii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Methanol, (phenylmethoxy-)",
+      "Benzylhemiformal",
+      "0.15 percent Rinse-off products"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.15,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-xlix",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Iodopropynyl butylcarbamate",
+    "aliases": [
+      "3-Iodo-2-propynylbutylcarbamate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/xlix",
+    "text": "Iodopropynyl butylcarbamate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 0.02 percent; b) 0.01 percent; c) 0.0075 percent. Product type: a) Rinse-off products; b) Leave-on products; c) Deodorants/Anti-perspirants. Other limitations: Not to be used in oral and lip products. a) Rinse-off products: not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo. b) Leave-on products: not to be used in body lotion and body cream (any products aimed to be applied on a large part of the body). b) and c) Not to be used in products for children under 3 years of age. Label warnings: a) Not to be used for children under 3 years of age (products other than bath products/shower gels and shampoo which might be used for children under 3). b) and c) Not to be used in products for children under 3 years of age. (India IS 4707 Part 3/xlix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Iodopropynyl butylcarbamate",
+      "a) 0.02 percent;",
+      "b) 0.01 percent; and",
+      "c) 0.0075 percent.",
+      "Not to be used in oral and lip products",
+      "c) Deodorants/Anti-perspirants."
+    ],
+    "limits": [
+      {
+        "maxPct": 0.02,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 0.01,
+        "appliesTo": "LEAVE_ON"
+      },
+      {
+        "maxPct": 0.0075,
+        "whenCategory": "DEODORANT_ANTIPERSPIRANT"
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-l",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methylisothiazolinone",
+    "aliases": [
+      "2-Methyl-2H-isothiazol-3-one"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/l",
+    "text": "Methylisothiazolinone is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.0015 percent. Product type: Rinse-off products. Other limitations: Methylisothiazolinone alone (entry l) and the mixture Methylchloroisothiazolinone (and) Methylisothiazolinone (entry xxxiv) are mutually exclusive: they may not both be used in the same product. (India IS 4707 Part 3/l)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Methyl-2H-isothiazol-3-one",
+      "Methylisothiazolinone7)",
+      "0.0015 percent Rinse-off products"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.0015,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p3-li",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ethyl Lauroyl Arginate HCl",
+    "aliases": [
+      "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/li",
+    "text": "Ethyl Lauroyl Arginate HCl is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: a) 0.15 percent; b) 0.4 percent. Product type: a) Mouthwashes; b) Other products. Other limitations: a) Mouthwashes: not to be used in preparations for children under 10 years of age. b) Other products: not to be used in lip products, oral products (other than mouth washes), and spray products. Label warnings: a) Not to be used in preparations for children under 10 years of age. Marked (*): it may also be used at other concentrations for other purposes apparent from the product (for example anti-dandruff in shampoos), so the cap is not checked here. (India IS 4707 Part 3/li)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride (*)",
+      "Ethyl Lauroyl Arginate HCl",
+      "The substances marked with the symbol (*) may also be added to cosmetic products in concentration other than those laid down in this Annex for other specific purposes apparent from the presentation of the products"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-lii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Citric acid (and) Silver citrate",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/lii",
+    "text": "Citric acid (and) Silver citrate is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.2 percent, corresponding to 0.0024 percent of silver. Other limitations: Not to be used in oral products and eye products. (India IS 4707 Part 3/lii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Citric acid (and) Silver citrate",
+      "Not to be used in oral products and eye products",
+      "0.2 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "in-is4707-p3-liii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hydroxyethoxyphenyl Butanone",
+    "aliases": [
+      "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 3/liii",
+    "text": "Hydroxyethoxyphenyl Butanone is a preservative allowed in cosmetics in India only within the limits of IS 4707 Part 3, List of Preservatives Allowed in Cosmetics with Restriction. Maximum authorised concentration: 0.7 percent. (India IS 4707 Part 3/liii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2025-08-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hydroxyethoxy- phenyl Butanone",
+      "0.7 percent"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.7
+      }
+    ]
+  }
+]

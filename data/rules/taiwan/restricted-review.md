@@ -138,3 +138,13 @@ Product types mapped to app categories: 氧化性染髮 → oxidative hair dye; 
 ## Not in the 2025 list (2024 card ends 2027-10-01): 1
 
 - 2024 #62: Boric acid
+
+## Provenance (rule contract)
+
+Each card quotes its name cell and, for every % limit, the limit cell (with the product-type cell beside it where the PDF text keeps them together), verbatim from the list's PDF.
+Limits with no quotable cell: 0
+
+Aliases must be printed in the saved sources: this list, or for names taken over by the CAS bridge the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and China STSC 2015 (data/sources/china/stsc-2015.pdf). Names the PDF reader or the bridged cards derived (rejoined line breaks, several names run together, spelling variants) are dropped:
+Dropped: 2
+- tw-restricted-2025-218: (2E,4E,6E,8E)-3,7- dime-thyl-9-(2,6,6- trimethylcy-clohexen-1-yl)nona-2,4,6,8-tetraen-1-ol [(2E,4E,6E,8E)-3,7- dime-thyl-9-(2,6,6- trimethylcy-clohexen-1-yl)nona-2,4,6,8-tetraenyl] acetate [(2E,4E,6E,8E)-3,7- dime-thyl-9-(2,6,6- trimethylcy-clohexen-1-yl)nona-2,4,6,8-tetraenyl] hexadec-anoate
+- tw-restricted-2025-218: (2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraen-1-ol [(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenyl] acetate [(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenyl] hexadecanoate

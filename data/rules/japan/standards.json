@@ -5,9 +5,8 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Dimethoxane",
+    "target": "6-Acetoxy-2,4-dimethyl-m-dioxane",
     "aliases": [
-      "6-Acetoxy-2,4-dimethyl-m-dioxane",
       "6-アセトキシ-2,4-ジメチル-m-ジオキサン",
       "6―アセトキシ―2,4―ジメチル―m―ジオキサン"
     ],
@@ -47,21 +46,15 @@
     "kind": "INGREDIENT",
     "target": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol",
     "aliases": [
-      "Cortisone",
-      "Dexamethasone",
-      "Hydrocortisone",
-      "Prednisolone",
-      "Progesterone",
-      "Testosterone",
-      "防腐剤、紫外線吸収剤及びタール色素以外の成分の配合の制限 化粧品は、別表第2の成分名の欄に掲げる物を配合する場合は、同表の100g中の最大配合量の欄に掲げる範囲内でなければならない。"
+      "エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体"
     ],
     "ruleStatus": "BANNED",
     "citation": "Japan Standards for Cosmetics Appendix 1/3",
-    "text": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #3; Japanese: 防腐剤、紫外線吸収剤及びタール色素以外の成分の配合の制限 化粧品は、別表第2の成分名の欄に掲げる物を配合する場合は、同表の100g中の最大配合量の欄に掲げる範囲内でなければならない。).",
+    "text": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #3; Japanese: エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体).",
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "防腐剤、紫外線吸収剤及びタール色素以外の成分の配合の制限 化粧品は、別表第2の成分名の欄に掲げる物を配合する場合は、同表の100g中の最大配合量の欄に掲げる範囲内でなければならない。"
+      "エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体"
     ]
   },
   {
@@ -73,15 +66,15 @@
     "target": "Vinyl chloride monomer",
     "aliases": [
       "Vinyl Chloride",
-      "防腐剤、紫外線吸収剤及びタール色素の配合の制限 化粧品に配合される防腐剤(化粧品中の微生物の発育を抑制することを目的として化粧品に配合される物をいう。)は、別表第3に掲げる物でなければならない。 化粧品に配合される紫外線吸収剤(紫外線を特異的に吸収する物であって、紫外線による有害な影響から皮膚又は毛髪を保護することを目的として化粧品に配合されるものをいう。)は、別表第4に掲げる物でなければならない。 化粧品に配合されるタール色素については、医薬品等に使用することができるタール色素を定める省令(昭和41年厚生省令第30号)第3条の規定を準用する。ただし、赤色219号及び黄色204号については、毛髪及び爪のみに使用される化粧品に限り、配合することができる。"
+      "塩化ビニルモノマー"
     ],
     "ruleStatus": "BANNED",
     "citation": "Japan Standards for Cosmetics Appendix 1/4",
-    "text": "Vinyl chloride monomer must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #4; Japanese: 防腐剤、紫外線吸収剤及びタール色素の配合の制限 化粧品に配合される防腐剤(化粧品中の微生物の発育を抑制することを目的として化粧品に配合される物をいう。)は、別表第3に掲げる物でなければならない。 化粧品に配合される紫外線吸収剤(紫外線を特異的に吸収する物であって、紫外線による有害な影響から皮膚又は毛髪を保護することを目的として化粧品に配合されるものをいう。)は、別表第4に掲げる物でなければならない。 化粧品に配合されるタール色素については、医薬品等に使用することができるタール色素を定める省令(昭和41年厚生省令第30号)第3条の規定を準用する。ただし、赤色219号及び黄色204号については、毛髪及び爪のみに使用される化粧品に限り、配合することができる。).",
+    "text": "Vinyl chloride monomer must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #4; Japanese: 塩化ビニルモノマー).",
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "防腐剤、紫外線吸収剤及びタール色素の配合の制限 化粧品に配合される防腐剤(化粧品中の微生物の発育を抑制することを目的として化粧品に配合される物をいう。)は、別表第3に掲げる物でなければならない。 化粧品に配合される紫外線吸収剤(紫外線を特異的に吸収する物であって、紫外線による有害な影響から皮膚又は毛髪を保護することを目的として化粧品に配合されるものをいう。)は、別表第4に掲げる物でなければならない。 化粧品に配合されるタール色素については、医薬品等に使用することができるタール色素を定める省令(昭和41年厚生省令第30号)第3条の規定を準用する。ただし、赤色219号及び黄色204号については、毛髪及び爪のみに使用される化粧品に限り、配合することができる。"
+      "塩化ビニルモノマー"
     ]
   },
   {
@@ -90,19 +83,17 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Dichloromethane",
+    "target": "Methylene chloride",
     "aliases": [
-      "Methylene chloride",
-      "化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6-アセトキシ-2,4-ジメチル-m-ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン",
-      "化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6―アセトキシ―2,4―ジメチル―m―ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン"
+      "塩化メチレン"
     ],
     "ruleStatus": "BANNED",
     "citation": "Japan Standards for Cosmetics Appendix 1/5",
-    "text": "Methylene chloride must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #5; Japanese: 化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6―アセトキシ―2,4―ジメチル―m―ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン).",
+    "text": "Methylene chloride must not be used in cosmetics in Japan (Standards for Cosmetics, Appendix 1 #5; Japanese: 塩化メチレン).",
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "化粧品に配合されるグリセリンは、当該成分100g中ジエチレングリコール0.1g以下のものでなければならない。 (平16厚労告158・平16厚労告370・平18厚労告371・平20厚労告33・一部改正) 改正文 (平成一五年六月三〇日厚生労働省告示第二四〇号) 抄 平成十五年七月一日から適用する。 改正文 (平成一八年五月二四日厚生労働省告示第三七一号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成十八年十月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 改正文 (平成二〇年二月二一日厚生労働省告示第三三号) 抄 この告示の適用の際現に同法第十四条第一項の規定による承認を受け、若しくは同法第十四条の九第一項の規定による届出が行われた化粧品又は同法第十九条の二第一項の規定による承認を受けている化粧品であって、平成二十一年三月三十一日までに製造され、又は輸入されるものについては、なお従前の例によることができる。 別表第1 (平14厚労告389・平15厚労告240・平16厚労告158・一部改正) 1 6―アセトキシ―2,4―ジメチル―m―ジオキサン 2 アミノエーテル型の抗ヒスタミン剤(ジフェンヒドラミン等)以外の抗ヒスタミン 3 エストラジオール、エストロン又はエチニルエストラジオール以外のホルモン及びその誘導体 4 塩化ビニルモノマー 5 塩化メチレン"
+      "塩化メチレン"
     ]
   },
   {
@@ -212,9 +203,8 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Pregnenolone Acetate",
+    "target": "Progrenolone acetate",
     "aliases": [
-      "Progrenolone acetate",
       "酢酸プログレノロン"
     ],
     "ruleStatus": "BANNED",
@@ -255,10 +245,6 @@
     "target": "Mercury and its compounds",
     "aliases": [
       "Mercury",
-      "Phenylmercuric Acetate",
-      "Phenylmercuric Borate",
-      "Phenylmercuric Nitrate",
-      "Thimerosal",
       "水銀及びその化合物"
     ],
     "ruleStatus": "BANNED",
@@ -323,7 +309,6 @@
     "kind": "INGREDIENT",
     "target": "Selenium compounds",
     "aliases": [
-      "Selenium Sulfide",
       "セレン化合物"
     ],
     "ruleStatus": "BANNED",
@@ -346,9 +331,6 @@
     "kind": "INGREDIENT",
     "target": "Nitrofuran type compounds",
     "aliases": [
-      "Furazolidone",
-      "Nitrofurantoin",
-      "Nitrofurazone",
       "ニトロフラン系化合物"
     ],
     "ruleStatus": "BANNED",
@@ -366,10 +348,9 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Monobenzone",
+    "target": "Hydroquinone monobenzylether",
     "aliases": [
       "Hydroquinone Monobenzyl Ether",
-      "Hydroquinone monobenzylether",
       "ハイドロキノンモノベンジルエーテル"
     ],
     "ruleStatus": "BANNED",
@@ -389,10 +370,6 @@
     "kind": "INGREDIENT",
     "target": "Halogenated salicylanilide",
     "aliases": [
-      "3,3',4',5-Tetrachlorosalicylanilide",
-      "Dibromsalan",
-      "Metabromsalan",
-      "Tribromsalan",
       "ハロゲン化サリチルアニリド"
     ],
     "ruleStatus": "BANNED",
@@ -450,9 +427,8 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Pilocarpine",
+    "target": "Pilocalpine",
     "aliases": [
-      "Pilocalpine",
       "ピロカルピン"
     ],
     "ruleStatus": "BANNED",
@@ -494,11 +470,6 @@
     "kind": "INGREDIENT",
     "target": "Inorganic fluorine compounds",
     "aliases": [
-      "Ammonium Fluoride",
-      "Potassium Fluoride",
-      "Sodium Fluoride",
-      "Sodium Monofluorophosphate",
-      "Stannous Fluoride",
       "フッ素化合物のうち無機化合物"
     ],
     "ruleStatus": "BANNED",
@@ -537,13 +508,7 @@
     "kind": "INGREDIENT",
     "target": "Local anesthetics such as procaine",
     "aliases": [
-      "Benzocaine",
-      "Dibucaine",
-      "Lidocaine",
-      "Lidocaine HCl",
       "Procaine",
-      "Procaine HCl",
-      "Tetracaine",
       "プロカイン等の局所麻酔剤"
     ],
     "ruleStatus": "BANNED",
@@ -561,9 +526,8 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Hexachlorophene",
+    "target": "Hexachlorophen",
     "aliases": [
-      "Hexachlorophen",
       "ヘキサクロロフェン"
     ],
     "ruleStatus": "BANNED",
@@ -600,11 +564,9 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Formaldehyde",
+    "target": "Formalin",
     "aliases": [
-      "Formalin",
-      "ホルマリン",
-      "ホルムアルデヒド"
+      "ホルマリン"
     ],
     "ruleStatus": "BANNED",
     "citation": "Japan Standards for Cosmetics Appendix 1/29",
@@ -621,9 +583,8 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Methanol",
+    "target": "Methyl alcohol",
     "aliases": [
-      "Methyl alcohol",
       "メタノール",
       "メチルアルコール"
     ],
@@ -644,7 +605,6 @@
     "kind": "INGREDIENT",
     "target": "Aluminum chlorhydroxy allantoinate",
     "aliases": [
-      "Alcloxa",
       "アラントインクロルヒドロキシアルミニウム"
     ],
     "ruleStatus": "RESTRICTED",
@@ -653,7 +613,8 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "アラントインクロルヒドロキシアルミニウム"
+      "アラントインクロルヒドロキシアルミニウム",
+      "アラントインクロルヒドロキシアルミニウム 1.0g"
     ],
     "limits": [
       {
@@ -680,7 +641,8 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "カンタリスチンキ、ショウキョウチンキ又はトウガラシチンキ"
+      "カンタリスチンキ、ショウキョウチンキ又はトウガラシチンキ",
+      "カンタリスチンキ、ショウキョウチンキ又はトウガラシチンキ 合計量として1.0g"
     ],
     "limits": [
       {
@@ -704,7 +666,8 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "サリチル酸フェニル"
+      "サリチル酸フェニル",
+      "サリチル酸フェニル 1.0g"
     ],
     "limits": [
       {
@@ -720,9 +683,6 @@
     "kind": "INGREDIENT",
     "target": "Polyoxyethylene laurylether (8-10E.O.)",
     "aliases": [
-      "Laureth-10",
-      "Laureth-8",
-      "Laureth-9",
       "ポリオキシエチレンラウリルエーテル(8~10E.O.)"
     ],
     "ruleStatus": "RESTRICTED",
@@ -731,7 +691,8 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ポリオキシエチレンラウリルエーテル(8~10E.O.)"
+      "ポリオキシエチレンラウリルエーテル(8~10E.O.)",
+      "ポリオキシエチレンラウリルエーテル(8~10E.O.) 2.0g"
     ],
     "limits": [
       {
@@ -755,7 +716,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "安息香酸"
+      "安息香酸",
+      "安息香酸 0.2",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -771,11 +734,6 @@
     "kind": "INGREDIENT",
     "target": "Benzoate",
     "aliases": [
-      "Ammonium Benzoate",
-      "Calcium Benzoate",
-      "Magnesium Benzoate",
-      "Potassium Benzoate",
-      "Sodium Benzoate",
       "安息香酸塩類"
     ],
     "ruleStatus": "RESTRICTED",
@@ -784,7 +742,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "安息香酸塩類"
+      "安息香酸塩類",
+      "安息香酸塩類 合計量として1.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -808,7 +768,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "塩酸アルキルジアミノエチルグリシン"
+      "塩酸アルキルジアミノエチルグリシン",
+      "塩酸アルキルジアミノエチルグリシン 0.20",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -824,9 +786,6 @@
     "kind": "INGREDIENT",
     "target": "Photosensitizing dyes",
     "aliases": [
-      "Quaternium-45",
-      "Quaternium-51",
-      "Quaternium-73",
       "感光素"
     ],
     "ruleStatus": "RESTRICTED",
@@ -835,7 +794,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "感光素"
+      "感光素",
+      "感光素 合計量として0.0020",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -851,8 +812,6 @@
     "kind": "INGREDIENT",
     "target": "Chlorcresol",
     "aliases": [
-      "Chlorocresol",
-      "p-Chloro-m-Cresol",
       "クロルクレゾール"
     ],
     "ruleStatus": "RESTRICTED",
@@ -861,7 +820,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "クロルクレゾール"
+      "クロルクレゾール",
+      "クロルクレゾール 0.50",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -885,7 +846,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "クロロブタノール"
+      "クロロブタノール",
+      "クロロブタノール 0.10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -909,7 +872,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "サリチル酸"
+      "サリチル酸",
+      "サリチル酸 0.20",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -925,12 +890,6 @@
     "kind": "INGREDIENT",
     "target": "Salicylate",
     "aliases": [
-      "Calcium Salicylate",
-      "Magnesium Salicylate",
-      "MEA-Salicylate",
-      "Potassium Salicylate",
-      "Sodium Salicylate",
-      "TEA-Salicylate",
       "サリチル酸塩類"
     ],
     "ruleStatus": "RESTRICTED",
@@ -939,7 +898,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "サリチル酸塩類"
+      "サリチル酸塩類",
+      "サリチル酸塩類 合計量として1.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -955,9 +916,6 @@
     "kind": "INGREDIENT",
     "target": "Sorbic acid and sorbate",
     "aliases": [
-      "Calcium Sorbate",
-      "Potassium Sorbate",
-      "Sodium Sorbate",
       "Sorbic Acid",
       "ソルビン酸及びその塩類"
     ],
@@ -967,7 +925,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ソルビン酸及びその塩類"
+      "ソルビン酸及びその塩類",
+      "ソルビン酸及びその塩類 合計量として0.50",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -984,7 +944,6 @@
     "target": "Dehydroacetic acid and dehydroacetate",
     "aliases": [
       "Dehydroacetic Acid",
-      "Sodium Dehydroacetate",
       "デヒドロ酢酸及びその塩類"
     ],
     "ruleStatus": "RESTRICTED",
@@ -993,7 +952,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "デヒドロ酢酸及びその塩類"
+      "デヒドロ酢酸及びその塩類",
+      "デヒドロ酢酸及びその塩類 合計量として0.50",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1018,7 +979,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "トリクロロヒドロキシジフェニルエーテル(別名トリクロサン)"
+      "トリクロロヒドロキシジフェニルエーテル(別名トリクロサン)",
+      "トリクロロヒドロキシジフェニルエーテル(別名トリクロサン) 0.10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1034,18 +997,6 @@
     "kind": "INGREDIENT",
     "target": "p-Oxybenzoic acid esters and their sodium salts",
     "aliases": [
-      "Benzylparaben",
-      "Butylparaben",
-      "Ethylparaben",
-      "Isobutylparaben",
-      "Isopropylparaben",
-      "Methylparaben",
-      "Propylparaben",
-      "Sodium Butylparaben",
-      "Sodium Ethylparaben",
-      "Sodium Isobutylparaben",
-      "Sodium Methylparaben",
-      "Sodium Propylparaben",
       "パラオキシ安息香酸エステル及びそのナトリウム塩"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1054,7 +1005,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラオキシ安息香酸エステル及びそのナトリウム塩"
+      "パラオキシ安息香酸エステル及びそのナトリウム塩",
+      "パラオキシ安息香酸エステル及びそのナトリウム塩 合計量として1.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1078,7 +1031,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "フェノキシエタノール"
+      "フェノキシエタノール",
+      "フェノキシエタノール 1.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1102,7 +1057,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "フェノール"
+      "フェノール",
+      "フェノール 0.10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1118,7 +1075,6 @@
     "kind": "INGREDIENT",
     "target": "Sodium lauryldiaminoethylglycine",
     "aliases": [
-      "Sodium Lauryldiaminoethylglycinate",
       "ラウリルジアミノエチルグリシンナトリウム"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1127,7 +1083,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ラウリルジアミノエチルグリシンナトリウム"
+      "ラウリルジアミノエチルグリシンナトリウム",
+      "ラウリルジアミノエチルグリシンナトリウム 0.030",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1143,7 +1101,6 @@
     "kind": "INGREDIENT",
     "target": "Resorcin",
     "aliases": [
-      "Resorcinol",
       "レゾルシン"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1152,7 +1109,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "レゾルシン"
+      "レゾルシン",
+      "レゾルシン 0.10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1168,7 +1127,6 @@
     "kind": "INGREDIENT",
     "target": "Homomenthyl salicylate",
     "aliases": [
-      "Homosalate",
       "サリチル酸ホモメンチル"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1177,7 +1135,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "サリチル酸ホモメンチル"
+      "サリチル酸ホモメンチル",
+      "サリチル酸ホモメンチル 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1203,7 +1163,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2―シアノ―3,3―ジフェニルプロパ―2―エン酸2―エチルヘキシルエステル(別名オクトクリレン)"
+      "2―シアノ―3,3―ジフェニルプロパ―2―エン酸2―エチルヘキシルエステル(別名オクトクリレン)",
+      "2―シアノ―3,3―ジフェニルプロパ―2―エン酸2―エチルヘキシルエステル(別名オクトクリレン) 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1219,7 +1181,6 @@
     "kind": "INGREDIENT",
     "target": "Glyceryl mono-2-ethylhexanoate di-p-methoxycinnamate",
     "aliases": [
-      "Glyceryl Ethylhexanoate Dimethoxycinnamate",
       "ジパラメトキシケイ皮酸モノ-2-エチルヘキサン酸グリセリル",
       "ジパラメトキシケイ皮酸モノ―2―エチルヘキサン酸グリセリル"
     ],
@@ -1229,7 +1190,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジパラメトキシケイ皮酸モノ―2―エチルヘキサン酸グリセリル"
+      "ジパラメトキシケイ皮酸モノ―2―エチルヘキサン酸グリセリル",
+      "ジパラメトキシケイ皮酸モノ―2―エチルヘキサン酸グリセリル 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1253,7 +1216,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "トリスビフェニルトリアジン"
+      "トリスビフェニルトリアジン",
+      "トリスビフェニルトリアジン 10.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1269,9 +1234,6 @@
     "kind": "INGREDIENT",
     "target": "p-Aminobenzoic acid and its esters",
     "aliases": [
-      "Ethyl PABA",
-      "Glyceryl PABA",
-      "PABA",
       "パラアミノ安息香酸及びそのエステル"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1280,7 +1242,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラアミノ安息香酸及びそのエステル"
+      "パラアミノ安息香酸及びそのエステル",
+      "パラアミノ安息香酸及びそのエステル 合計量として4.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1297,9 +1261,7 @@
     "target": "4-tert-Butyl-4’-methoxy dibenzoylmethane",
     "aliases": [
       "4-tert-ブチル-4’-メトキシジベンゾイルメタン",
-      "4―tert―ブチル―4’―メトキシジベンゾイルメタン",
-      "Avobenzone",
-      "Butyl Methoxydibenzoylmethane"
+      "4―tert―ブチル―4’―メトキシジベンゾイルメタン"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 4-1: 4-tert-Butyl-4’-methoxy dibenzoylmethane",
@@ -1307,7 +1269,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4―tert―ブチル―4’―メトキシジベンゾイルメタン"
+      "4―tert―ブチル―4’―メトキシジベンゾイルメタン",
+      "4―tert―ブチル―4’―メトキシジベンゾイルメタン 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1323,7 +1287,6 @@
     "kind": "INGREDIENT",
     "target": "Jujube Extract",
     "aliases": [
-      "Zizyphus Jujuba Fruit Extract",
       "タイソウエキス"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1332,7 +1295,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "タイソウエキス"
+      "タイソウエキス",
+      "タイソウエキス(注2) ○ ○ 5.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1373,7 +1338,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "チオクト酸"
+      "チオクト酸",
+      "チオクト酸 0.01 0.01",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1399,8 +1366,6 @@
     "kind": "INGREDIENT",
     "target": "Ubidecarenone",
     "aliases": [
-      "Coenzyme Q10",
-      "Ubiquinone",
       "ユビデカレノン"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1409,7 +1374,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ユビデカレノン"
+      "ユビデカレノン",
+      "ユビデカレノン 0.03 0.03",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1443,7 +1410,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "亜鉛・アンモニア・銀複合置換型ゼオライト"
+      "亜鉛・アンモニア・銀複合置換型ゼオライト",
+      "亜鉛・アンモニア・銀複合置換型ゼオライト(注4) 1.0 1.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1477,7 +1446,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "安息香酸パントテニルエチルエーテル"
+      "安息香酸パントテニルエチルエーテル",
+      "安息香酸パントテニルエチルエーテル ○ 0.30 0.30",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1510,7 +1481,6 @@
     "kind": "INGREDIENT",
     "target": "Isopropylmethylphenol",
     "aliases": [
-      "o-Cymen-5-ol",
       "イソプロピルメチルフェノール"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1519,7 +1489,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "イソプロピルメチルフェノール"
+      "イソプロピルメチルフェノール",
+      "イソプロピルメチルフェノール ○ 0.10 0.10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1560,7 +1532,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "塩化セチルピリジニウム"
+      "塩化セチルピリジニウム",
+      "塩化セチルピリジニウム 5.0 1.0 0.010",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1601,7 +1575,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "塩化ベンザルコニウム"
+      "塩化ベンザルコニウム",
+      "塩化ベンザルコニウム ○ 0.050 0.050",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1642,7 +1618,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "塩化ベンゼトニウム"
+      "塩化ベンゼトニウム",
+      "塩化ベンゼトニウム 0.50 0.20",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1668,7 +1646,6 @@
     "kind": "INGREDIENT",
     "target": "Chlorhexidine hydrochloride",
     "aliases": [
-      "Chlorhexidine Dihydrochloride",
       "塩酸クロルヘキシジン"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1677,7 +1654,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "塩酸クロルヘキシジン"
+      "塩酸クロルヘキシジン",
+      "塩酸クロルヘキシジン 0.10 0.10 0.0010",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1719,7 +1698,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "オルトフェニルフェノール"
+      "オルトフェニルフェノール",
+      "オルトフェニルフェノール ○ 0.30 0.30",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1760,7 +1741,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "オルトフェニルフェノールナトリウム"
+      "オルトフェニルフェノールナトリウム",
+      "オルトフェニルフェノールナトリウム 0.15 0.15",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1795,7 +1778,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "銀―銅ゼオライト"
+      "銀―銅ゼオライト",
+      "銀―銅ゼオライト(注5) 0.5 0.5",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1821,7 +1806,6 @@
     "kind": "INGREDIENT",
     "target": "Chlorhexidine gluconate",
     "aliases": [
-      "Chlorhexidine Digluconate",
       "グルコン酸クロルヘキシジン"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1830,7 +1814,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "グルコン酸クロルヘキシジン"
+      "グルコン酸クロルヘキシジン",
+      "グルコン酸クロルヘキシジン ○ 0.050 0.050",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1871,7 +1857,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "クレゾール"
+      "クレゾール",
+      "クレゾール 0.010 0.010",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1905,7 +1893,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "クロラミンT"
+      "クロラミンT",
+      "クロラミンT 0.30 0.10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1931,7 +1921,6 @@
     "kind": "INGREDIENT",
     "target": "Chlorxylenol",
     "aliases": [
-      "Chloroxylenol",
       "クロルキシレノール"
     ],
     "ruleStatus": "RESTRICTED",
@@ -1940,7 +1929,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "クロルキシレノール"
+      "クロルキシレノール",
+      "クロルキシレノール 0.30 0.20 0.20",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -1981,7 +1972,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "クロルフェネシン"
+      "クロルフェネシン",
+      "クロルフェネシン 0.30 0.30",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2015,7 +2008,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "クロルヘキシジン"
+      "クロルヘキシジン",
+      "クロルヘキシジン 0.10 0.050 0.050",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2049,8 +2044,7 @@
     "target": "1,3-Dimethylol-5, 5-dimethylhydantoin",
     "aliases": [
       "1,3-ジメチロール-5,5-ジメチルヒダントイン",
-      "1,3―ジメチロール―5,5―ジメチルヒダントイン",
-      "DMDM Hydantoin"
+      "1,3―ジメチロール―5,5―ジメチルヒダントイン"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 3-2: 1,3-Dimethylol-5, 5-dimethylhydantoin",
@@ -2058,7 +2052,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,3―ジメチロール―5,5―ジメチルヒダントイン"
+      "1,3―ジメチロール―5,5―ジメチルヒダントイン",
+      "1,3―ジメチロール―5,5―ジメチルヒダントイン 0.30",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2083,7 +2079,6 @@
     "kind": "INGREDIENT",
     "target": "Alkylisoquinolinium bromide",
     "aliases": [
-      "Laurylisoquinolinium Bromide",
       "臭化アルキルイソキノリニウム"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2092,7 +2087,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "臭化アルキルイソキノリニウム"
+      "臭化アルキルイソキノリニウム",
+      "臭化アルキルイソキノリニウム ○ 0.050 0.050",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2133,7 +2130,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "チアントール"
+      "チアントール",
+      "チアントール 0.80 0.80",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2167,7 +2166,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "チモール"
+      "チモール",
+      "チモール 0.050 0.050 ○(注2)",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2188,7 +2189,6 @@
     "kind": "INGREDIENT",
     "target": "Trichlorocarbanilide",
     "aliases": [
-      "Triclocarban",
       "トリクロロカルバニリド"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2197,7 +2197,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "トリクロロカルバニリド"
+      "トリクロロカルバニリド",
+      "トリクロロカルバニリド ○ 0.30 0.30",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2230,7 +2232,6 @@
     "kind": "INGREDIENT",
     "target": "p-Chlorphenol",
     "aliases": [
-      "p-Chlorophenol",
       "パラクロルフェノール"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2239,7 +2240,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラクロルフェノール"
+      "パラクロルフェノール",
+      "パラクロルフェノール 0.25 0.25",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2265,7 +2268,6 @@
     "kind": "INGREDIENT",
     "target": "Halocarban",
     "aliases": [
-      "Cloflucarban",
       "ハロカルバン"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2274,7 +2276,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ハロカルバン"
+      "ハロカルバン",
+      "ハロカルバン ○ 0.30 0.30",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2315,7 +2319,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ヒノキチオール"
+      "ヒノキチオール",
+      "ヒノキチオール ○ 0.10 0.050",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2356,7 +2362,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ピリチオン亜鉛"
+      "ピリチオン亜鉛",
+      "ピリチオン亜鉛 0.10 0.010 0.010",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2397,7 +2405,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ピロクトンオラミン"
+      "ピロクトンオラミン",
+      "ピロクトンオラミン 0.05 0.05",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2431,7 +2441,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ブチルカルバミン酸ヨウ化プロピニル"
+      "ブチルカルバミン酸ヨウ化プロピニル",
+      "ブチルカルバミン酸ヨウ化プロピニル(注6) 0.02 0.02 0.02",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2472,7 +2484,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ポリアミノプロピルビグアナイド"
+      "ポリアミノプロピルビグアナイド",
+      "ポリアミノプロピルビグアナイド 0.1 0.1 0.1",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2514,7 +2528,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "メチルイソチアゾリノン"
+      "メチルイソチアゾリノン",
+      "メチルイソチアゾリノン 0.01 0.01",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2541,7 +2557,6 @@
     "target": "Methylchloro isothiazolinone and methyl isothiazolinone solution",
     "aliases": [
       "Methylchloroisothiazolinone",
-      "Methylchloroisothiazolinone/Methylisothiazolinone",
       "メチルクロロイソチアゾリノン・メチルイソチアゾリノン液"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2550,7 +2565,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "メチルクロロイソチアゾリノン・メチルイソチアゾリノン液"
+      "メチルクロロイソチアゾリノン・メチルイソチアゾリノン液",
+      "メチルクロロイソチアゾリノン・メチルイソチアゾリノン液(注3) 0.10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2575,7 +2592,6 @@
     "kind": "INGREDIENT",
     "target": "N,N”-Methylenebis[N’-(3-hydroxymethyl-2,5-dioxo-4-imidazolidinyl)urea]",
     "aliases": [
-      "Imidazolidinyl Urea",
       "N,N”-メチレンビス[N’-(3-ヒドロキシメチル-2,5-ジオキソ-4-イミダゾリジニル)ウレア]",
       "N,N”―メチレンビス[N’―(3―ヒドロキシメチル―2,5―ジオキソ―4―イミダゾリジニル)ウレア]"
     ],
@@ -2585,7 +2601,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "N,N”―メチレンビス[N’―(3―ヒドロキシメチル―2,5―ジオキソ―4―イミダゾリジニル)ウレア]"
+      "N,N”―メチレンビス[N’―(3―ヒドロキシメチル―2,5―ジオキソ―4―イミダゾリジニル)ウレア]",
+      "N,N”―メチレンビス[N’―(3―ヒドロキシメチル―2,5―ジオキソ―4―イミダゾリジニル)ウレア] 0.30",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2618,7 +2636,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ヨウ化パラジメチルアミノスチリルヘプチルメチルチアゾリウム"
+      "ヨウ化パラジメチルアミノスチリルヘプチルメチルチアゾリウム",
+      "ヨウ化パラジメチルアミノスチリルヘプチルメチルチアゾリウム 0.0015 0.0015",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2653,7 +2673,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4―(2―β―グルコピラノシロキシ)プロポキシ―2―ヒドロキシベンゾフェノン"
+      "4―(2―β―グルコピラノシロキシ)プロポキシ―2―ヒドロキシベンゾフェノン",
+      "4―(2―β―グルコピラノシロキシ)プロポキシ―2―ヒドロキシベンゾフェノン 5.0 5.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2679,8 +2701,6 @@
     "kind": "INGREDIENT",
     "target": "Octyl salicylate",
     "aliases": [
-      "Ethylhexyl Salicylate",
-      "Octisalate",
       "サリチル酸オクチル"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2689,7 +2709,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "サリチル酸オクチル"
+      "サリチル酸オクチル",
+      "サリチル酸オクチル 10 10 5.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2723,8 +2745,7 @@
     "target": "Methyl-2, 5-diisopropylcinnamate",
     "aliases": [
       "2,5-ジイソプロピルケイ皮酸メチル",
-      "2,5―ジイソプロピルケイ皮酸メチル",
-      "Methyl Diisopropyl Cinnamate"
+      "2,5―ジイソプロピルケイ皮酸メチル"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 4-2: Methyl-2, 5-diisopropylcinnamate",
@@ -2732,7 +2753,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,5―ジイソプロピルケイ皮酸メチル"
+      "2,5―ジイソプロピルケイ皮酸メチル",
+      "2,5―ジイソプロピルケイ皮酸メチル 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2759,8 +2782,7 @@
     "target": "2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester",
     "aliases": [
       "2-[4-(ジエチルアミノ)-2-ヒドロキシベンゾイル]安息香酸ヘキシルエステル",
-      "2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル",
-      "Diethylamino Hydroxybenzoyl Hexyl Benzoate"
+      "2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 4-2: 2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester",
@@ -2768,7 +2790,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル"
+      "2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル",
+      "2―[4―(ジエチルアミノ)―2―ヒドロキシベンゾイル]安息香酸ヘキシルエステル 10.0 10.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2802,7 +2826,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "シノキサート"
+      "シノキサート",
+      "シノキサート ○ 5.0 5.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2835,7 +2861,6 @@
     "kind": "INGREDIENT",
     "target": "Dihydroxydimethoxybenzophenone",
     "aliases": [
-      "Benzophenone-6",
       "ジヒドロキシジメトキシベンゾフェノン"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2844,7 +2869,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジヒドロキシジメトキシベンゾフェノン"
+      "ジヒドロキシジメトキシベンゾフェノン",
+      "ジヒドロキシジメトキシベンゾフェノン 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2870,7 +2897,6 @@
     "kind": "INGREDIENT",
     "target": "Sodium dihydroxydimethoxybenzophenone disulfonate",
     "aliases": [
-      "Benzophenone-9",
       "ジヒドロキシジメトキシベンゾフェノンジスルホン酸ナトリウム"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2879,7 +2905,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジヒドロキシジメトキシベンゾフェノンジスルホン酸ナトリウム"
+      "ジヒドロキシジメトキシベンゾフェノンジスルホン酸ナトリウム",
+      "ジヒドロキシジメトキシベンゾフェノンジスルホン酸ナトリウム 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2914,7 +2942,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジヒドロキシベンゾフェノン"
+      "ジヒドロキシベンゾフェノン",
+      "ジヒドロキシベンゾフェノン 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2940,7 +2970,6 @@
     "kind": "INGREDIENT",
     "target": "Dimethicodiethyl-benzal malonate",
     "aliases": [
-      "Polysilicone-15",
       "ジメチコジエチルベンザルマロネート"
     ],
     "ruleStatus": "RESTRICTED",
@@ -2949,7 +2978,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジメチコジエチルベンザルマロネート"
+      "ジメチコジエチルベンザルマロネート",
+      "ジメチコジエチルベンザルマロネート 10.0 10.0 10.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -2991,7 +3022,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1―(3,4―ジメトキシフェニル)―4,4―ジメチル―1,3―ペンタンジオン"
+      "1―(3,4―ジメトキシフェニル)―4,4―ジメチル―1,3―ペンタンジオン",
+      "1―(3,4―ジメトキシフェニル)―4,4―ジメチル―1,3―ペンタンジオン 7.0 7.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3017,7 +3050,6 @@
     "kind": "INGREDIENT",
     "target": "Dimethoxybenzylidenedioxo-imidazolidine 2-ethylhexyl propionate",
     "aliases": [
-      "Ethylhexyl Dimethoxybenzylidene Dioxoimidazolidine Propionate",
       "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2-エチルヘキシル",
       "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2―エチルヘキシル"
     ],
@@ -3027,7 +3059,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2―エチルヘキシル"
+      "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2―エチルヘキシル",
+      "ジメトキシベンジリデンジオキソイミダゾリジンプロピオン酸2―エチルヘキシル 3.0 3.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3053,7 +3087,6 @@
     "kind": "INGREDIENT",
     "target": "Tetrahydroxybenzophenone",
     "aliases": [
-      "Benzophenone-2",
       "テトラヒドロキシベンゾフェノン"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3062,7 +3095,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "テトラヒドロキシベンゾフェノン"
+      "テトラヒドロキシベンゾフェノン",
+      "テトラヒドロキシベンゾフェノン 10 10 0.050",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3103,7 +3138,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "テレフタリリデンジカンフルスルホン酸"
+      "テレフタリリデンジカンフルスルホン酸",
+      "テレフタリリデンジカンフルスルホン酸 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3130,8 +3167,7 @@
     "target": "2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine",
     "aliases": [
       "2,4,6-トリス[4-(2-エチルヘキシルオキシカルボニル)アニリノ]-1,3,5-トリアジン",
-      "2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン",
-      "Ethylhexyl Triazone"
+      "2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 4-2: 2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine",
@@ -3139,7 +3175,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン"
+      "2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン",
+      "2,4,6―トリス[4―(2―エチルヘキシルオキシカルボニル)アニリノ]―1,3,5―トリアジン 5.0 5.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3173,7 +3211,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "トリメトキシケイ皮酸メチルビス(トリメチルシロキシ)シリルイソペンチル"
+      "トリメトキシケイ皮酸メチルビス(トリメチルシロキシ)シリルイソペンチル",
+      "トリメトキシケイ皮酸メチルビス(トリメチルシロキシ)シリルイソペンチル 7.5 7.5 2.5",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3214,7 +3254,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ドロメトリゾールトリシロキサン"
+      "ドロメトリゾールトリシロキサン",
+      "ドロメトリゾールトリシロキサン 15.0 15.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3240,7 +3282,6 @@
     "kind": "INGREDIENT",
     "target": "Amyl p-dimethylaminobenzoate",
     "aliases": [
-      "Amyl Dimethyl PABA",
       "パラジメチルアミノ安息香酸アミル"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3249,7 +3290,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラジメチルアミノ安息香酸アミル"
+      "パラジメチルアミノ安息香酸アミル",
+      "パラジメチルアミノ安息香酸アミル 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3275,8 +3318,6 @@
     "kind": "INGREDIENT",
     "target": "2-Ethylhexyl p-dimethylaminobenzoate",
     "aliases": [
-      "Ethylhexyl Dimethyl PABA",
-      "Padimate O",
       "パラジメチルアミノ安息香酸2-エチルヘキシル",
       "パラジメチルアミノ安息香酸2―エチルヘキシル"
     ],
@@ -3286,7 +3327,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラジメチルアミノ安息香酸2―エチルヘキシル"
+      "パラジメチルアミノ安息香酸2―エチルヘキシル",
+      "パラジメチルアミノ安息香酸2―エチルヘキシル 10 10 7.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3327,7 +3370,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラメトキシケイ皮酸イソプロピル・ジイソプロピルケイ皮酸エステル混合物"
+      "パラメトキシケイ皮酸イソプロピル・ジイソプロピルケイ皮酸エステル混合物",
+      "パラメトキシケイ皮酸イソプロピル・ジイソプロピルケイ皮酸エステル混合物(注2) 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3353,9 +3398,6 @@
     "kind": "INGREDIENT",
     "target": "2-Ethylhexyl p-methoxycinnamate",
     "aliases": [
-      "Ethylhexyl Methoxycinnamate",
-      "Octinoxate",
-      "Octyl Methoxycinnamate",
       "パラメトキシケイ皮酸2-エチルヘキシル",
       "パラメトキシケイ皮酸2―エチルヘキシル"
     ],
@@ -3365,7 +3407,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラメトキシケイ皮酸2―エチルヘキシル"
+      "パラメトキシケイ皮酸2―エチルヘキシル",
+      "パラメトキシケイ皮酸2―エチルヘキシル 20 20 8.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3399,9 +3443,7 @@
     "target": "2,4-Bis-[{4-(2-ethylhexyloxy)-2-hydroxy}-phenyl]-6-(4-methoxyphenyl)-1,3,5-triazine",
     "aliases": [
       "2,4-ビス-[{4-(2-エチルヘキシルオキシ)-2-ヒドロキシ}-フェニル]-6-(4-メトキシフェニル)-1,3,5-トリアジン",
-      "2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン",
-      "Bemotrizinol",
-      "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine"
+      "2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 4-2: 2,4-Bis-[{4-(2-ethylhexyloxy)-2-hydroxy}-phenyl]-6-(4-methoxyphenyl)-1,3,5-triazine",
@@ -3409,7 +3451,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン"
+      "2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン",
+      "2,4―ビス―[{4―(2―エチルヘキシルオキシ)―2―ヒドロキシ}―フェニル]―6―(4―メトキシフェニル)―1,3,5―トリアジン 3.0 3.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3436,9 +3480,7 @@
     "target": "2-Hydroxy-4-methoxybenzophenone",
     "aliases": [
       "2-ヒドロキシ-4-メトキシベンゾフェノン",
-      "2―ヒドロキシ―4―メトキシベンゾフェノン",
-      "Benzophenone-3",
-      "Oxybenzone"
+      "2―ヒドロキシ―4―メトキシベンゾフェノン"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 4-2: 2-Hydroxy-4-methoxybenzophenone",
@@ -3446,7 +3488,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2―ヒドロキシ―4―メトキシベンゾフェノン"
+      "2―ヒドロキシ―4―メトキシベンゾフェノン",
+      "2―ヒドロキシ―4―メトキシベンゾフェノン ○ 5.0 5.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3479,8 +3523,6 @@
     "kind": "INGREDIENT",
     "target": "Hydroxymethoxybenzophenone sulfonate and its trihydrate",
     "aliases": [
-      "Benzophenone-4",
-      "Sulisobenzone",
       "ヒドロキシメトキシベンゾフェノンスルホン酸及びその三水塩"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3489,7 +3531,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ヒドロキシメトキシベンゾフェノンスルホン酸及びその三水塩"
+      "ヒドロキシメトキシベンゾフェノンスルホン酸及びその三水塩",
+      "ヒドロキシメトキシベンゾフェノンスルホン酸及びその三水塩 10(注3) 10(注3) 0.10(注3)",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3531,7 +3575,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム"
+      "ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム",
+      "ヒドロキシメトキシベンゾフェノンスルホン酸ナトリウム 10 10 1.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3564,7 +3610,6 @@
     "kind": "INGREDIENT",
     "target": "Phenylbenzimidazole sulfonic acid",
     "aliases": [
-      "Ensulizole",
       "フェニルベンズイミダゾールスルホン酸"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3573,7 +3618,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "フェニルベンズイミダゾールスルホン酸"
+      "フェニルベンズイミダゾールスルホン酸",
+      "フェニルベンズイミダゾールスルホン酸 3.0 3.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3607,7 +3654,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "フェルラ酸"
+      "フェルラ酸",
+      "フェルラ酸 10 10",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3634,9 +3683,7 @@
     "target": "2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol",
     "aliases": [
       "2,2’-メチレンビス(6-(2H-ベンゾトリアゾール-2-イル)-4-(1,1,3,3-テトラメチルブチル)フェノール)",
-      "2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール)",
-      "Bisoctrizole",
-      "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol"
+      "2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール)"
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Japan Standards for Cosmetics Appendix 4-2: 2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol",
@@ -3644,7 +3691,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール)"
+      "2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール)",
+      "2,2’―メチレンビス(6―(2H―ベンゾトリアゾール―2―イル)―4―(1,1,3,3―テトラメチルブチル)フェノール) 10.0 10.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3679,7 +3728,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=2",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4―メトキシケイ皮酸 2―メチルフェニル"
+      "4―メトキシケイ皮酸 2―メチルフェニル",
+      "4―メトキシケイ皮酸 2―メチルフェニル 10.0 10.0",
+      "100g中の最大配合量(g)"
     ],
     "limits": [
       {
@@ -3713,7 +3764,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジルコニウム"
+      "ジルコニウム",
+      "エアゾール剤",
+      "ジルコニウム 配合不可"
     ],
     "condition": "Aerosols (エアゾール剤): zirconium - prohibited (配合不可)",
     "namePatterns": [
@@ -3736,7 +3789,11 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "チラム"
+      "チラム",
+      "石けん、シャンプー等の直ちに洗い流す化粧品",
+      "チラム 0.50g",
+      "石けん、シャンプー等の直ちに洗い流す化粧品以外の化粧品",
+      "チラム 0.30g"
     ],
     "limits": [
       {
@@ -3757,7 +3814,6 @@
     "kind": "INGREDIENT",
     "target": "Undecylenic acid monoethanolamide",
     "aliases": [
-      "Undecylenamide MEA",
       "ウンデシレン酸モノエタノールアミド"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3766,7 +3822,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ウンデシレン酸モノエタノールアミド"
+      "ウンデシレン酸モノエタノールアミド",
+      "石けん、シャンプー等の直ちに洗い流す化粧品以外の化粧品",
+      "ウンデシレン酸モノエタノールアミド 配合不可"
     ],
     "productTypes": [
       "RINSE_OFF"
@@ -3780,7 +3838,6 @@
     "kind": "INGREDIENT",
     "target": "Zinc p-phenolsulfonate",
     "aliases": [
-      "Zinc Phenolsulfonate",
       "パラフェノールスルホン酸亜鉛"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3789,7 +3846,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "パラフェノールスルホン酸亜鉛"
+      "パラフェノールスルホン酸亜鉛",
+      "石けん、シャンプー等の直ちに洗い流す化粧品以外の化粧品",
+      "パラフェノールスルホン酸亜鉛 2.0g"
     ],
     "limits": [
       {
@@ -3820,7 +3879,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2―(2―ヒドロキシ―5―メチルフェニル)ベンゾトリアゾール"
+      "2―(2―ヒドロキシ―5―メチルフェニル)ベンゾトリアゾール",
+      "石けん、シャンプー等の直ちに洗い流す化粧品以外の化粧品",
+      "2―(2―ヒドロキシ―5―メチルフェニル)ベンゾトリアゾール 7.0g"
     ],
     "limits": [
       {
@@ -3849,7 +3910,11 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ラウロイルサルコシンナトリウム"
+      "ラウロイルサルコシンナトリウム",
+      "石けん、シャンプー等の直ちに洗い流す化粧品以外の化粧品",
+      "ラウロイルサルコシンナトリウム 配合不可",
+      "歯磨",
+      "ラウロイルサルコシンナトリウム 0.50g"
     ],
     "productTypes": [
       "RINSE_OFF"
@@ -3869,7 +3934,6 @@
     "kind": "INGREDIENT",
     "target": "Cysteamine Hydrochloride",
     "aliases": [
-      "Cysteamine HCl",
       "システアミン塩酸塩"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3878,7 +3942,11 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "システアミン塩酸塩"
+      "システアミン塩酸塩",
+      "頭髪のみに使用され、洗い流すヘアセット料",
+      "システアミン塩酸塩 8.63g",
+      "頭髪のみに使用され、洗い流すヘアセット料以外の化粧品",
+      "システアミン塩酸塩 配合不可"
     ],
     "productTypes": [
       "RINSE_OFF"
@@ -3911,7 +3979,11 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "エストラジオール、エストロン又はエチニルエストラジオール"
+      "エストラジオール、エストロン又はエチニルエストラジオール",
+      "頭部、粘膜部又は口腔内に使用される化粧品及びその他の部位に使用される化粧品で脂肪族低級一価アルコール類を含有する化粧品(当該化粧品に配合された成分の溶解のみを目的として当該アルコール類を含有するものを除く。)",
+      "エストラジオール、エストロン又はエチニルエストラジオール 合計量として20000国際単位",
+      "頭部、粘膜部又は口腔内に使用される化粧品以外の化粧品で脂肪族低級一価アルコール類を含有しない化粧品(当該化粧品に配合された成分の溶解のみを目的として当該アルコール類を含有するものを含む。)",
+      "エストラジオール、エストロン又はエチニルエストラジオール 合計量として50000国際単位"
     ]
   },
   {
@@ -3923,7 +3995,6 @@
     "target": "Aminoether type antihistamines",
     "aliases": [
       "Diphenhydramine",
-      "Diphenhydramine HCl",
       "アミノエーテル型の抗ヒスタミン剤"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3932,7 +4003,11 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "アミノエーテル型の抗ヒスタミン剤"
+      "アミノエーテル型の抗ヒスタミン剤",
+      "頭部のみに使用される化粧品",
+      "アミノエーテル型の抗ヒスタミン剤 0.010g",
+      "頭部のみに使用される化粧品以外の化粧品",
+      "アミノエーテル型の抗ヒスタミン剤 配合不可"
     ],
     "fields": [
       "HAIR_CARE"
@@ -3959,7 +4034,9 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ジエチレングリコール"
+      "ジエチレングリコール",
+      "歯磨",
+      "ジエチレングリコール 配合不可"
     ],
     "excludedFields": [
       "ORAL_HYGIENE"
@@ -3973,8 +4050,6 @@
     "kind": "INGREDIENT",
     "target": "Sodium pyroborate",
     "aliases": [
-      "Borax",
-      "Sodium Borate",
       "ホウ砂"
     ],
     "ruleStatus": "RESTRICTED",
@@ -3983,7 +4058,11 @@
     "sourceUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=81aa1263&dataType=0&pageNo=1",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "ホウ砂"
+      "ホウ砂",
+      "ミツロウ及びサラシミツロウを乳化させる目的で使用するもの",
+      "ホウ砂 0.76g(ミツロウ及びサラシミツロウの1/2以下の配合量である場合に限る。)",
+      "ミツロウ及びサラシミツロウを乳化させる目的以外で使用するもの",
+      "ホウ砂 配合不可"
     ],
     "limits": [
       {

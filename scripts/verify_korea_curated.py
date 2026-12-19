@@ -6,11 +6,16 @@ entry or the CosIng record gives no CAS, when CosIng has that exact INCI name.
 Uses the public CosIng search API (no key of ours, free). Exits 1 if any name fails.
 Run: python3 -I scripts/verify_korea_curated.py
 """
-import json, sys, time, urllib.parse, urllib.request, pathlib
+import json
+import sys
+import time
+import urllib.parse
+import urllib.request
+import pathlib
 ROOT = pathlib.Path("/Users/johntran/claude code/cosmetics-compliance-v2")
 sys.path.insert(0, str(ROOT / "scripts"))
-import ingest_korea_standards as k
-from korea_hwpx_tables import blocks
+import ingest_korea_standards as k  # noqa: E402 (needs sys.path above)
+from korea_hwpx_tables import blocks  # noqa: E402
 
 cas_of = {}
 t1 = [v for kk, v in blocks(str(k.SRC / "annex1.hwpx")) if kk == "table"][0]

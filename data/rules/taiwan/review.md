@@ -1,7 +1,7 @@
 # Taiwan prohibited list: review notes
 
 Source: Taiwan TFDA Prohibited List (化粧品禁止使用成分表, 衛授食字第1131601051號, 2024-03-21). 658 cards from entries 1–659.
-Cards that took extra English names through the CAS bridge: 194.
+Cards that took extra English names through the CAS bridge: 176.
 
 Not a card: #646 sourcing rule (bovine/ovine material from BSE countries), no ingredient name.
 
@@ -133,3 +133,115 @@ Entries: #246, #247, #250, #251, #253, #255, #259, #260, #261, #262, #263, #264,
 - #647 Alanroot oil(Inula helenium L.): `^inula helenium\b.*\boil\b`
 - #648 Rauwolfia serpentina L., alkaloids and their salts: `^rauwolfia serpentina\b`
 - #650 Tripterygium wilfordii Hook.f.: `^tripterygium wilfordii\b`
+
+## Names not printed in the saved sources (dropped)
+
+Every alias must be printed in the saved sources (rule contract, NAMES_IN_SOURCE): this list, or for names taken over by the CAS bridge, the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and China STSC 2015 (data/sources/china/stsc-2015.pdf) the bridged cards are built from. Names the script derived (an entry with '(INN)', '(ISO)' or a bracketed synonym removed, '[n]' markers joined, 'and its salts' variants) or bridged names that the ASEAN/China cards derived themselves are not printed, and are dropped. Each listed entry keeps its printed names (e.g. the base name).
+
+Dropped: 105
+
+- tw-prohibited-40: 1-Methoxy-2,4-diaminobenzene and its salts
+- tw-prohibited-41: 1-Methoxy-2,5-diaminobenzene and its salts
+- tw-prohibited-56: Sulphonamides and their salts
+- tw-prohibited-115: Oxybis[chloromethane], bis ether
+- tw-prohibited-203: 3,3′-Dimethoxybenzidine and its salts
+- tw-prohibited-279: 4,4′-Oxydianiline and its salts
+- tw-prohibited-294: 3-[(2-nitro-4-(trifluoromethyl)phenyl)amino]propane1,2-diol and its salts
+- tw-prohibited-295: 2-[(4-chloro-2-nitrophenyl)amino]ethanol and its salts
+- tw-prohibited-330: Chlormethine and its salts
+- tw-prohibited-331: Cyclophosphamide and its salts
+- tw-prohibited-333: Dichloroethanes e.g. 1,2-Dichloroethane
+- tw-prohibited-337: Triamterene and its salts
+- tw-prohibited-339: Trichlormethine and its salts
+- tw-prohibited-340: Furocoumarines except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg
+- tw-prohibited-406: Cinchophen , its salts, derivatives and salts of these derivatives
+- tw-prohibited-407: Thyropropic acid and its salts
+- tw-prohibited-410: Alloclamide and its salts
+- tw-prohibited-411: Nalorphine , its salts and ethers
+- tw-prohibited-412: Betoxycaine and its salts
+- tw-prohibited-414: Procainamide , its salts and derivatives
+- tw-prohibited-415: Tuaminoheptane , its isomers and salts
+- tw-prohibited-416: Octodrine and its salts
+- tw-prohibited-418: Bendroflumethiazide and its derivatives
+- tw-prohibited-422: Brompheniramine and its salts
+- tw-prohibited-422: Cimetidine
+- tw-prohibited-425: Tetracaine and its salts
+- tw-prohibited-433: Chlorprothixene and its salts
+- tw-prohibited-435: Mannomustine and its salts
+- tw-prohibited-436: Butanilicaine and its salts
+- tw-prohibited-443: Cyclomenol and its salts
+- tw-prohibited-446: Pipazetate and its salts
+- tw-prohibited-451: Lysergide and its salts
+- tw-prohibited-452: Cinchocaine and its salts
+- tw-prohibited-455: Methyprylon and its salts
+- tw-prohibited-456: Dioxethedrin and its salts
+- tw-prohibited-459: Tetrabenazine and its salts
+- tw-prohibited-461: Mefeclorazine and its salts
+- tw-prohibited-462: Methapyrilene and its salts
+- tw-prohibited-463: Metamfepramone and its salts
+- tw-prohibited-464: Amitriptyline and its salts
+- tw-prohibited-465: Metformin and its salts
+- tw-prohibited-468: Dimevamide and its salts
+- tw-prohibited-469: Diphenylpyraline and its salts
+- tw-prohibited-473: Benzatropine and its salts
+- tw-prohibited-474: Cimetidine
+- tw-prohibited-474: Cyclizine and its salts
+- tw-prohibited-478: Oxanamide and its derivatives
+- tw-prohibited-480: Caramiphen and its salts
+- tw-prohibited-481: Metethoheptazine and its salts
+- tw-prohibited-482: Oxpheneridine and its salts
+- tw-prohibited-483: Ethoheptazine and its salts
+- tw-prohibited-484: Metheptazine and its salts
+- tw-prohibited-485: Methylphenidate and its salts
+- tw-prohibited-486: Cimetidine
+- tw-prohibited-486: Doxylamine and its salts
+- tw-prohibited-488: Parethoxycaine and its salts
+- tw-prohibited-490: Glutethimide and its salts
+- tw-prohibited-491: Bemegride and its salts
+- tw-prohibited-502: Octamoxin and its salts
+- tw-prohibited-503: Warfarin and its salts
+- tw-prohibited-507: Nitroxoline and its salts
+- tw-prohibited-508: Pemoline and its salts
+- tw-prohibited-510: Lobeline and its salts
+- tw-prohibited-512: Dextromethorphan and its salts
+- tw-prohibited-513: Isometheptene and its salts
+- tw-prohibited-517: Phenmetrazine , its derivatives and salts
+- tw-prohibited-521: Tefazoline and its salts
+- tw-prohibited-524: Naphazoline and its salts
+- tw-prohibited-528: Noscapine and its salts
+- tw-prohibited-529: Guanethidine and its salts
+- tw-prohibited-533: Octamylamine and its salts
+- tw-prohibited-541: Thalidomide and its salts
+- tw-prohibited-542: α-Piperidin-2-ylbenzyl acetate, laevorotatory threoform and its salts
+- tw-prohibited-543: Pipradrol and its salts
+- tw-prohibited-544: Azacyclonol and its salts
+- tw-prohibited-546: Butopiprine and its salts
+- tw-prohibited-548: Sparteine and its salts
+- tw-prohibited-550: Xylometazoline and its salts
+- tw-prohibited-552: Phenothiazine and its compounds
+- tw-prohibited-553: Mephenesin and its esters
+- tw-prohibited-554: Tranylcypromine and its salts
+- tw-prohibited-557: Ergocalciferol and cholecalciferol
+- tw-prohibited-559: Cimetidine
+- tw-prohibited-559: Diphenhydramine and its salts
+- tw-prohibited-563: 6-(Piperidinyl)-2,4-pyrimidinediamine 3-oxide and its salts
+- tw-prohibited-566: Tetrahydrozoline and its salts
+- tw-prohibited-580: 2-Methoxy-4-nitrophenol and its salts
+- tw-prohibited-582: 1,3,5-Trihydroxybenzene and its salts
+- tw-prohibited-584: Ethanol, 2,2' -iminobis-, reaction products with epichlorohydrin and 2-nitro-1,4-benzenediamine and its salts
+- tw-prohibited-585: N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine and its salts
+- tw-prohibited-589: 2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl) azo)phenyl)imino)bisethanol and its salts
+- tw-prohibited-592: 2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[3-oxo-N-phenylbutanamide] and its salts
+- tw-prohibited-594: 2,3-Dihydro-2,2-dimethyl-6-[(4-(phenylazo)-1-naphthelenyl)azo]-1H-pyrimidine and its salts
+- tw-prohibited-603: Nigrosine spirit soluble and its salts
+- tw-prohibited-608: Laccaic acid and its salts
+- tw-prohibited-610: 4-[(4-Nitrophenyl)azo]aniline and its salts
+- tw-prohibited-612: 1-Amino-4-(methylamino)-9,10-anthracenedione and its salt
+- tw-prohibited-614: N1-(2-Hydroxyethyl)-4-nitro-o-phenylenediamine and its salts
+- tw-prohibited-615: N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine and its salts
+- tw-prohibited-619: 4-Ethylamino-3-nitrobenzoic acid and its salts
+- tw-prohibited-625: 4,4'-[(4-Methyl-1,3-phenylene)bis(azo)]bis[6-methyl-1,3-benzenediamine] and its salts
+- tw-prohibited-630: 1,4 -Diamino-2-methoxy-9,10-anthracenedione and its salts
+- tw-prohibited-631: 1,4-Dihydroxy-5,8-bis[(2-hydroxyethyl)amino]anthraquinone and its salts
+- tw-prohibited-633: N-[6-[(2-Chloro-4-hydroxyphenyl)imino]-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl]acetamide and its salts
+- tw-prohibited-634: [6-[[3-Chloro-4-(methylamino)phenyl]imino]-4-methyl-3-oxocyclohexa-1,4-dien-1-yl]urea and its salts

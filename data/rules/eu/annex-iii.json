@@ -16,7 +16,12 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Thioglycolic acid and its salts"
+   "Thioglycolic acid and its salts",
+   "(i) 8 %",
+   "(ii) 11 %",
+   "(b) 5 %",
+   "(c) 2 %",
+   "(d) 11 %"
   ]
  },
  {
@@ -34,7 +39,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Thioglycolic acid esters"
+   "Thioglycolic acid esters",
+   "(a) 8 %",
+   "(b) 11 %"
   ],
   "fields": [
    "HAIR_WAVING_STRAIGHTENING"
@@ -57,7 +64,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Oxalic acid, its esters and alkaline salts"
+   "Oxalic acid, its esters and alkaline salts",
+   "5 %"
   ],
   "fields": [
    "HAIR_CARE"
@@ -78,7 +86,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ammonia"
+   "Ammonia",
+   "6 % (as NH3)"
   ],
   "limits": [
    {
@@ -103,7 +112,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Tosylchloramide sodium (INN)"
+   "Tosylchloramide sodium (INN)",
+   "0,2 %"
   ],
   "limits": [
    {
@@ -129,7 +139,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Chlorates of alkali metals"
+   "Chlorates of alkali metals",
+   "(a) 5 %",
+   "(b) 3 %"
   ]
  },
  {
@@ -220,7 +232,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethanol, 2,2′-[(2-nitro-1,4-phenylene)diimino]bis-(9CI)"
+   "Ethanol, 2,2′-[(2-nitro-1,4-phenylene)diimino]bis-(9CI)",
+   "(b) As from 3 September 2017: 1,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -308,7 +321,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Dichlorophen"
+   "Dichlorophen",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -334,7 +348,13 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, with the exception of the following substances in Annex II:"
+   "Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, with the exception of the following substances in Annex II:",
+   "(a) 12 % of H2O2 (40 volumes), present or released",
+   "(b) 4 % of H2O2, present or released",
+   "(c) 2 % of H2O2, present or released",
+   "(d) ≤ 0,1 % of H2O2, present or released",
+   "(e) > 0,1 % ≤ 6 % of H2O2, present or released",
+   "(f) 2 % of H2O2, present or released"
   ]
  },
  {
@@ -352,7 +372,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hydroquinone"
+   "Hydroquinone",
+   "0,02 % (after mixing for use)"
   ],
   "fields": [
    "ARTIFICIAL_NAIL_SYSTEM"
@@ -375,7 +396,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Potassium or sodium hydroxide"
+   "Potassium or sodium hydroxide",
+   "(a) 5 % (4)",
+   "2 % (4)",
+   "4,5 % (4)"
   ]
  },
  {
@@ -393,7 +417,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Lithium hydroxide"
+   "Lithium hydroxide",
+   "2 % (5)",
+   "4,5 % (5)"
   ]
  },
  {
@@ -411,7 +437,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Calcium hydroxide"
+   "Calcium hydroxide",
+   "(a) 7 % (as calcium hydroxide)"
   ]
  },
  {
@@ -429,7 +456,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Potassium hydroxide"
+   "Potassium hydroxide",
+   "1,5 % (4)"
   ]
  },
  {
@@ -470,7 +498,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Sodium nitrite"
+   "Sodium nitrite",
+   "0,2 %"
   ]
  },
  {
@@ -488,7 +517,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Nitromethane"
+   "Nitromethane",
+   "0,3 %"
   ]
  },
  {
@@ -509,7 +539,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Cinchonan-9-ol, 6'-methoxy-, (8.alpha., 9R)- and its salts"
+   "Cinchonan-9-ol, 6'-methoxy-, (8.alpha., 9R)- and its salts",
+   "(a) 0,5 % (as quinine base)",
+   "(b) 0,2 % (as quinine base)"
   ],
   "limits": [
    {
@@ -539,7 +571,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,3-benzenediol"
+   "1,3-benzenediol",
+   "(c) 0,5 %"
   ]
  },
  {
@@ -559,7 +592,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "(a) Alkali sulphides"
+   "(a) Alkali sulphides",
+   "(a) 2 % (as sulphur)",
+   "(b) 6 % (as sulphur)"
   ],
   "fields": [
    "DEPILATORY"
@@ -588,7 +623,11 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)"
+   "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)",
+   "(a) 1 % (as zinc)",
+   "(b) 0,72 % (as zinc)",
+   "(c) 0,1 % (as zinc)",
+   "(d) 1 % (as zinc)"
   ]
  },
  {
@@ -608,7 +647,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Zinc 4-hydroxybenzene sulphonate"
+   "Zinc 4-hydroxybenzene sulphonate",
+   "6 % (as % anhydrous substance)"
   ],
   "fields": [
    "DEODORANT_ANTIPERSPIRANT"
@@ -631,7 +671,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ammonium monofluorophosphate"
+   "Ammonium monofluorophosphate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -654,7 +696,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium fluorophosphate"
+   "Disodium fluorophosphate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -677,7 +721,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Dipotassium fluorophosphate"
+   "Dipotassium fluorophosphate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -700,7 +746,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Calcium fluorophosphate"
+   "Calcium fluorophosphate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -723,7 +771,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Calcium fluoride"
+   "Calcium fluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -746,7 +796,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Sodium fluoride"
+   "Sodium fluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -769,7 +821,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Potassium fluoride"
+   "Potassium fluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -792,7 +846,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ammonium fluoride"
+   "Ammonium fluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -815,7 +871,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Aluminium fluoride"
+   "Aluminium fluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -838,7 +896,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Tin difluoride"
+   "Tin difluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -861,7 +921,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hexadecyl ammonium fluoride"
+   "Hexadecyl ammonium fluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -882,7 +944,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-(N-Hexadecyl-N-2-hydroxyethylammonio)propylbis(2-hydroxyethyl) ammonium difluoride"
+   "3-(N-Hexadecyl-N-2-hydroxyethylammonio)propylbis(2-hydroxyethyl) ammonium difluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -903,7 +967,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "N,N′,N′-Tris(polyoxyethylene)-N-hexadecylpropylenediamine dihydrofluoride"
+   "N,N′,N′-Tris(polyoxyethylene)-N-hexadecylpropylenediamine dihydrofluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -926,7 +992,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "9-Octadecen-1-amine hydrofluoride"
+   "9-Octadecen-1-amine hydrofluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -949,7 +1017,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium hexafluorosilicate"
+   "Disodium hexafluorosilicate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -972,7 +1042,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Dipotassium hexafluorosilicate"
+   "Dipotassium hexafluorosilicate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -995,7 +1067,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ammonium hexafluorosilicate"
+   "Ammonium hexafluorosilicate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -1018,7 +1092,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Magnesium hexafluorosilicate"
+   "Magnesium hexafluorosilicate",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -1041,7 +1117,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,3-Bis (hydroxymethyl)imidazolidine-2-thione"
+   "1,3-Bis (hydroxymethyl)imidazolidine-2-thione",
+   "(a) 2 %",
+   "(b) 2 %"
   ]
  },
  {
@@ -1081,7 +1159,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "6-Methylcoumarin"
+   "6-Methylcoumarin",
+   "0,003 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -1104,7 +1183,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-Pyridinemethanol hydrofluoride"
+   "3-Pyridinemethanol hydrofluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -1125,7 +1206,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Silver nitrate"
+   "Silver nitrate",
+   "4 %"
   ]
  },
  {
@@ -1145,7 +1227,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Selenium sulfide"
+   "Selenium sulfide",
+   "1 %"
   ]
  },
  {
@@ -1165,7 +1248,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Aluminium zirconium chloride hydroxide complexes"
+   "Aluminium zirconium chloride hydroxide complexes",
+   "20 % (as anhydrous aluminium zirconium chloride hydroxide)",
+   "5,4 % (as zirconium)"
   ],
   "fields": [
    "DEODORANT_ANTIPERSPIRANT"
@@ -1188,7 +1273,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Bis(8-hydroxyquinolinium) sulphate"
+   "Bis(8-hydroxyquinolinium) sulphate",
+   "(0,3 % as base)",
+   "(0,03 % as base)"
   ]
  },
  {
@@ -1208,7 +1295,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methanol"
+   "Methanol",
+   "5 % (as a % ethanol and isopropyl alcohol)"
   ]
  },
  {
@@ -1229,7 +1317,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "(1-Hydroxyethylidene-diphosphonic acid) and its salts"
+   "(1-Hydroxyethylidene-diphosphonic acid) and its salts",
+   "1,5 % (as etidronic acid)",
+   "0,2 % (as etidronic acid)"
   ]
  },
  {
@@ -1249,7 +1339,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Phenoxypropan-2-ol"
+   "1-Phenoxypropan-2-ol",
+   "2 %"
   ]
  },
  {
@@ -1269,7 +1360,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Magnesium fluoride"
+   "Magnesium fluoride",
+   "0,15 % calculated as F.",
+   "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -1292,7 +1385,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Strontium chloride hexahydrate"
+   "Strontium chloride hexahydrate",
+   "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %",
+   "2,1 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 2,1 %"
   ]
  },
  {
@@ -1312,7 +1407,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Strontium acetate hemihydrate"
+   "Strontium acetate hemihydrate",
+   "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -1353,7 +1449,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Fatty acid dialkylamides and dialkanolamides"
+   "Fatty acid dialkylamides and dialkanolamides",
+   "Maximum secondary amine content: 0,5 %"
   ]
  },
  {
@@ -1371,7 +1468,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Monoalkylamines, monoalkanolamines and their salts"
+   "Monoalkylamines, monoalkanolamines and their salts",
+   "Maximum secondary amine content: 0,5 %"
   ]
  },
  {
@@ -1389,7 +1487,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Trialkylamines, trialkanolamines and their salts"
+   "Trialkylamines, trialkanolamines and their salts",
+   "(a) 2,5 %"
   ]
  },
  {
@@ -1407,7 +1506,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Strontium hydroxide"
+   "Strontium hydroxide",
+   "3,5 % (as strontium)"
   ]
  },
  {
@@ -1425,7 +1525,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Strontium peroxide"
+   "Strontium peroxide",
+   "4,5 % (as strontium)"
   ],
   "limits": [
    {
@@ -1453,7 +1554,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzalkonium chloride, bromide and saccharinate"
+   "Benzalkonium chloride, bromide and saccharinate",
+   "3 % (as benzalkonium chloride)"
   ]
  },
  {
@@ -1533,7 +1635,16 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3,7-Dimethyl-2,6-octadienal"
+   "3,7-Dimethyl-2,6-octadienal",
+   "(a) 0,11 %",
+   "(b) 0,032 %",
+   "(c) 0,65 %",
+   "(d) 0,6 %",
+   "(e) 0,15 %",
+   "(f) 0,35 %",
+   "(g) 1,2 %",
+   "(h) 1,2 %",
+   "(i) 0,063 %"
   ]
  },
  {
@@ -1574,7 +1685,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "7-Hydroxycitronellal"
+   "7-Hydroxycitronellal",
+   "(b) 1,0 %"
   ]
  },
  {
@@ -1601,7 +1713,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Phenol, 2-methoxy-4-(1-propenyl)"
+   "Phenol, 2-methoxy-4-(1-propenyl)",
+   "(b) 0,02 %"
   ]
  },
  {
@@ -1641,7 +1754,16 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-hydroxybenzoic acid phenylmethyl ester"
+   "2-hydroxybenzoic acid phenylmethyl ester",
+   "(a) 4 %",
+   "(b) 0,5 %",
+   "(c) 1,3 %",
+   "(d) 0,5 %",
+   "(e) 0,5 %",
+   "(f) 0,7 %",
+   "(g) 0,2 %",
+   "(h) 0,004 %",
+   "(i) 0,91 %"
   ]
  },
  {
@@ -1894,7 +2016,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methyl Oct-2-ynoate; Methyl heptine carbonate"
+   "Methyl Oct-2-ynoate; Methyl heptine carbonate",
+   "(b) 0,01 % when used alone",
+   "When present in combination with methyl octine carbonate, the combined level in the finished product shall not exceed 0,01 % (of which methyl octine carbonate shall not be more than 0,002 %)"
   ]
  },
  {
@@ -1974,7 +2098,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,4-Pyrimidinediamine, 3-oxide"
+   "2,4-Pyrimidinediamine, 3-oxide",
+   "1,5 %"
   ],
   "fields": [
    "HAIR_CARE"
@@ -1997,7 +2122,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Dibenzoyl peroxide"
+   "Dibenzoyl peroxide",
+   "0,7 % (after mixing for use)"
   ],
   "fields": [
    "ARTIFICIAL_NAIL_SYSTEM"
@@ -2020,7 +2146,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hydroquinone methylether/Mequinol"
+   "Hydroquinone methylether/Mequinol",
+   "0,02 % (after mixing for use)"
   ],
   "fields": [
    "ARTIFICIAL_NAIL_SYSTEM"
@@ -2043,7 +2170,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "5-tert-Butyl-2,4,6-trinitro-m-xylene"
+   "5-tert-Butyl-2,4,6-trinitro-m-xylene",
+   "(a) 1,0 % in fine fragrance",
+   "(b) 0,4 % in eau de toilette",
+   "(c) 0,03 % in other products"
   ]
  },
  {
@@ -2063,7 +2193,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4'-tert-Butyl-2',6'-dimethyl-3',5'-dinitroacetophenone"
+   "4'-tert-Butyl-2',6'-dimethyl-3',5'-dinitroacetophenone",
+   "(a) 1,4 % in fine fragrance",
+   "(b) 0,56 % in eau de toilette",
+   "(c) 0,042 % in other products"
   ]
  },
  {
@@ -2083,7 +2216,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzoic acid, 2-hydroxy-"
+   "Benzoic acid, 2-hydroxy-",
+   "(a) 3,0 %",
+   "(b) 2,0 %",
+   "(c) 0,5 %"
   ]
  },
  {
@@ -2101,7 +2237,11 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Inorganic sulfites and bisulfites"
+   "Inorganic sulfites and bisulfites",
+   "(a) 0,67 % (as free SO2)",
+   "(b) 6,7 % (as free SO2)",
+   "(c) 0,45 % (as free SO2)",
+   "(d) 0,40 % (as free SO2)"
   ]
  },
  {
@@ -2121,7 +2261,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea"
+   "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea",
+   "1,5 %"
   ],
   "limits": [
    {
@@ -2147,7 +2288,12 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,2-Dimethoxy-4-(2-propenyl)-benzene"
+   "1,2-Dimethoxy-4-(2-propenyl)-benzene",
+   "0,01 %",
+   "0,004 %",
+   "0,002 %",
+   "0,0002 %",
+   "0,001 %"
   ]
  },
  {
@@ -2767,7 +2913,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,1,2,3,3,6-Hexamethylindan-5-yl methyl ketone"
+   "1,1,2,3,3,6-Hexamethylindan-5-yl methyl ketone",
+   "(a) 2 %"
   ]
  },
  {
@@ -3133,7 +3280,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Allyl heptine carbonate (allyl oct-2-ynoate)"
+   "Allyl heptine carbonate (allyl oct-2-ynoate)",
+   "0,002 %"
   ],
   "limits": [
    {
@@ -3158,7 +3306,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Amylcyclopentenone; 2-Pentylcyclopent-2-en-1-one"
+   "Amylcyclopentenone; 2-Pentylcyclopent-2-en-1-one",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -3191,7 +3340,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Myroxylon balsamum var. pereirae; extracts and distillates; Balsam Peru oil, absolute and anhydrol (Balsam Oil Peru)"
+   "Myroxylon balsamum var. pereirae; extracts and distillates; Balsam Peru oil, absolute and anhydrol (Balsam Oil Peru)",
+   "0,4 %"
   ],
   "limits": [
    {
@@ -3216,7 +3366,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-tert.-Butyldihydrocinnamaldehyde; 3-(4-tert-Butylphenyl)propionaldehyde"
+   "4-tert.-Butyldihydrocinnamaldehyde; 3-(4-tert-Butylphenyl)propionaldehyde",
+   "0,6 %"
   ],
   "limits": [
    {
@@ -3245,7 +3396,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Cuminum cyminum oil and extract"
+   "Cuminum cyminum oil and extract",
+   "(a) 0,4 % of Cumin oil"
   ]
  },
  {
@@ -3275,8 +3427,7 @@
    "trans-Rose ketone 1",
    "trans-Rose ketone 2",
    "trans-Rose ketone 3",
-   "trans-beta-Damascone",
-   "—————"
+   "trans-beta-Damascone"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex III/157",
@@ -3285,7 +3436,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(2,6,6-trimethyl-2- cyclohexen-1-yl)-2-buten-1-one"
+   "1-(2,6,6-trimethyl-2- cyclohexen-1-yl)-2-buten-1-one",
+   "(b) 0,02 %"
   ]
  },
  {
@@ -3307,7 +3459,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "trans-Rose ketone-5 (16); (E)-1-(2,4,4-Trimethyl-2-cyclohexen-1-yl)-2-buten-1-one (Isodamascone)"
+   "trans-Rose ketone-5 (16); (E)-1-(2,4,4-Trimethyl-2-cyclohexen-1-yl)-2-buten-1-one (Isodamascone)",
+   "0,02 %"
   ],
   "limits": [
    {
@@ -3332,7 +3485,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Rose ketone-5 (16); 1-(2,4,4-Trimethyl-2-cyclohexen-1-yl)-2-buten-1-one"
+   "Rose ketone-5 (16); 1-(2,4,4-Trimethyl-2-cyclohexen-1-yl)-2-buten-1-one",
+   "0,02 %"
   ],
   "limits": [
    {
@@ -3355,7 +3509,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "trans-2-hexenal"
+   "trans-2-hexenal",
+   "(b) 0,002 %"
   ]
  },
  {
@@ -3375,7 +3530,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "p-Mentha-1,8-dien-7-al"
+   "p-Mentha-1,8-dien-7-al",
+   "(b) 0,1 %"
   ]
  },
  {
@@ -3395,7 +3551,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Isobergamate; Menthadiene-7-methyl formate"
+   "Isobergamate; Menthadiene-7-methyl formate",
+   "0,1 %"
   ],
   "limits": [
    {
@@ -3421,7 +3578,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methoxy dicyclopentadiene carboxaldehyde; Octahydro-5-methoxy-4,7-Methano-1H-indene-2-carboxaldehyde"
+   "Methoxy dicyclopentadiene carboxaldehyde; Octahydro-5-methoxy-4,7-Methano-1H-indene-2-carboxaldehyde",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -3444,7 +3602,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-Methylnon-2-enenitrile"
+   "3-Methylnon-2-enenitrile",
+   "0,2 %"
   ],
   "limits": [
    {
@@ -3469,7 +3628,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methyl octine carbonate; Methyl non-2-ynoate"
+   "Methyl octine carbonate; Methyl non-2-ynoate",
+   "(b) 0,002 % when used alone.",
+   "When present in combination with methyl heptine carbonate, the combined level in the finished product shall not exceed 0,01 % (of which methyl octine carbonate shall not be more than 0,002 %)"
   ]
  },
  {
@@ -3489,7 +3650,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Amylvinylcarbinyl acetate; 1-Octen-3-yl acetate"
+   "Amylvinylcarbinyl acetate; 1-Octen-3-yl acetate",
+   "(b) 0,3 %"
   ]
  },
  {
@@ -3509,7 +3671,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-Propylidene-1(3H)-isobenzofuranone;"
+   "3-Propylidene-1(3H)-isobenzofuranone;",
+   "b) 0,01 %"
   ]
  },
  {
@@ -3529,7 +3692,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Isocyclogeraniol; 2,4,6-Trimethyl-3-cyclohexene-1-methanol"
+   "Isocyclogeraniol; 2,4,6-Trimethyl-3-cyclohexene-1-methanol",
+   "0,5 %"
   ],
   "limits": [
    {
@@ -3552,7 +3716,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Hexylidene cyclopentanone"
+   "2-Hexylidene cyclopentanone",
+   "(b) 0,06 %"
   ]
  },
  {
@@ -3572,7 +3737,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methyl heptadienone; 6-Methyl-3,5-heptadien-2-one"
+   "Methyl heptadienone; 6-Methyl-3,5-heptadien-2-one",
+   "(b) 0,002 %"
   ]
  },
  {
@@ -3593,7 +3759,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "p-methylhydrocinnamic aldehyde; Cresylpropionaldehyde; p-Methyldihydrocinnamaldehyde"
+   "p-methylhydrocinnamic aldehyde; Cresylpropionaldehyde; p-Methyldihydrocinnamaldehyde",
+   "0,2 %"
   ],
   "limits": [
    {
@@ -3622,7 +3789,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Liquidambar orientalis oil and extract (styrax)"
+   "Liquidambar orientalis oil and extract (styrax)",
+   "0,6 %"
   ],
   "limits": [
    {
@@ -3651,7 +3819,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Liquidambar styraciflua oil and extract (styrax)"
+   "Liquidambar styraciflua oil and extract (styrax)",
+   "0,6 %"
   ],
   "limits": [
    {
@@ -3678,7 +3847,12 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(5,6,7,8-Tetrahydro-3,5,5,6,8,8,-hexamethyl-2-naphthyl)ethan-1-one (AHTN)"
+   "1-(5,6,7,8-Tetrahydro-3,5,5,6,8,8,-hexamethyl-2-naphthyl)ethan-1-one (AHTN)",
+   "(a) leave-on products: 0,1 %",
+   "hydroalcoholic products: 1 %",
+   "fine fragrance: 2,5 %",
+   "fragrance cream: 0,5 %",
+   "(b) rinse-off products: 0,2 %"
   ]
  },
  {
@@ -3698,7 +3872,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Commiphora erythrea Engler var. glabrescens Engler gum extract and oil"
+   "Commiphora erythrea Engler var. glabrescens Engler gum extract and oil",
+   "0,6 %"
   ],
   "limits": [
    {
@@ -3721,7 +3896,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Opopanax chironium resin"
+   "Opopanax chironium resin",
+   "0,6 %"
   ],
   "limits": [
    {
@@ -3746,7 +3922,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzene, methyl-"
+   "Benzene, methyl-",
+   "25 %"
   ],
   "fields": [
    "NAIL_PRODUCT"
@@ -3770,7 +3947,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,2′-oxydiethanol"
+   "2,2′-oxydiethanol",
+   "0,1 %"
   ]
  },
  {
@@ -3792,7 +3970,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Diethylene glycol monobutyl ether (DEGBE)"
+   "Diethylene glycol monobutyl ether (DEGBE)",
+   "9 %"
   ]
  },
  {
@@ -3814,7 +3993,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethylene glycol monobutyl ether (EGBE)"
+   "Ethylene glycol monobutyl ether (EGBE)",
+   "(a) 4,0 %",
+   "(b) 2,0 %"
   ]
  },
  {
@@ -3836,7 +4017,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-(4-sulphophenylazo)pyrazole-3-carboxylate and aluminium lake (17);"
+   "Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-(4-sulphophenylazo)pyrazole-3-carboxylate and aluminium lake (17);",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -3862,7 +4044,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzenemethanaminium, N-ethyl-N-[4-[[4-[ethyl-[(3-sulfophenyl)-methyl]-amino]-phenyl](2-sulfophenyl)methylene]-2,5-cyclohexadien-1-ylidene]-3-sulfo, inner salts, disodium salt and its ammonium and aluminium salts (17); (CI 42090)"
+   "Benzenemethanaminium, N-ethyl-N-[4-[[4-[ethyl-[(3-sulfophenyl)-methyl]-amino]-phenyl](2-sulfophenyl)methylene]-2,5-cyclohexadien-1-ylidene]-3-sulfo, inner salts, disodium salt and its ammonium and aluminium salts (17); (CI 42090)",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -3886,7 +4069,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate (17); (CI 16035)"
+   "Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate (17); (CI 16035)",
+   "0,4 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -3911,7 +4095,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4′,6,8-trisulphonate and aluminium lake (17); (CI 16255)"
+   "Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4′,6,8-trisulphonate and aluminium lake (17); (CI 16255)",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -3935,7 +4120,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hydrogen 3,6-bis(diethylamino)-9-(2,4-disulphonatophenyl)xanthylium, sodium salt (17); (CI 45100)"
+   "Hydrogen 3,6-bis(diethylamino)-9-(2,4-disulphonatophenyl)xanthylium, sodium salt (17); (CI 45100)",
+   "(b) 0,6 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -3957,7 +4143,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Glyoxal"
+   "Glyoxal",
+   "100 mg/kg"
   ]
  },
  {
@@ -3978,7 +4165,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Sodium 1-amino-4-(cyclohexylamino)-9,10-dihydro-9,10-dioxoanthracene-2-sulphonate (17); (CI 62045)"
+   "Sodium 1-amino-4-(cyclohexylamino)-9,10-dihydro-9,10-dioxoanthracene-2-sulphonate (17); (CI 62045)",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4001,7 +4189,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Verbena absolute"
+   "Verbena absolute",
+   "0,2 %"
   ],
   "limits": [
    {
@@ -4026,7 +4215,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride"
+   "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride",
+   "0,8 %"
   ]
  },
  {
@@ -4092,7 +4282,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,4,5,6-Tetraaminopyrimidine sulphate"
+   "2,4,5,6-Tetraaminopyrimidine sulphate",
+   "(b) 3,4 % (calculated as sulfate)"
   ]
  },
  {
@@ -4112,7 +4303,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Phenol, 2-Chloro-6-(ethylamino)-4-nitro-"
+   "Phenol, 2-Chloro-6-(ethylamino)-4-nitro-",
+   "(b) 3,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4154,7 +4346,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "6-Methoxy-N2-methyl-2,3-pyridinediamine hydrochloride and dihydrochloride salt"
+   "6-Methoxy-N2-methyl-2,3-pyridinediamine hydrochloride and dihydrochloride salt",
+   "(b) 0,68 % as free base (1,0 % as dihydrochloride)"
   ]
  },
  {
@@ -4175,7 +4368,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,3-Dihydro-1H-indole-5,6-diol and its hydrobromide salt"
+   "2,3-Dihydro-1H-indole-5,6-diol and its hydrobromide salt",
+   "2,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4236,7 +4430,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1H-Indole-5,6-diol"
+   "1H-Indole-5,6-diol",
+   "(b) 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4306,7 +4501,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1H-Indole-2,3-Dione"
+   "1H-Indole-2,3-Dione",
+   "1,6 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4395,7 +4591,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium 5,7-dinitro-8-oxido-2-naphthalenesulfonate CI 10316"
+   "Disodium 5,7-dinitro-8-oxido-2-naphthalenesulfonate CI 10316",
+   "(b) 0,2 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4417,7 +4614,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-Amino-3-nitrophenol"
+   "4-Amino-3-nitrophenol",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4441,7 +4639,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Naphthalene-2,7-diol"
+   "Naphthalene-2,7-diol",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4510,7 +4709,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Hydroxy-3-nitro-4-(3-hydroxypropylamino)benzene"
+   "1-Hydroxy-3-nitro-4-(3-hydroxypropylamino)benzene",
+   "(b) 2,6 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4534,7 +4734,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-[(2′-Methoxyethyl)amino]-2-nitro-4-[di-(2′-hydroxyethyl)amino]benzene"
+   "1-[(2′-Methoxyethyl)amino]-2-nitro-4-[di-(2′-hydroxyethyl)amino]benzene",
+   "2,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4557,7 +4758,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-(4-Methyl-2-nitroanilino)ethanol"
+   "2-(4-Methyl-2-nitroanilino)ethanol",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4581,7 +4783,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Hydroxy-2-beta-hydroxyethylamino-4,6-dinitrobenzene"
+   "1-Hydroxy-2-beta-hydroxyethylamino-4,6-dinitrobenzene",
+   "(b) 2,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4629,7 +4832,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Propanol, 3-[[4-[bis(2-hydroxyethyl)amino]-2-nitrophenyl]amino]"
+   "1-Propanol, 3-[[4-[bis(2-hydroxyethyl)amino]-2-nitrophenyl]amino]",
+   "2,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4652,7 +4856,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(beta-Hydroxyethyl)amino-2-nitro-4-N-ethyl-N-(.beta.-hydroxyethyl)aminobenzene and its hydrochloride"
+   "1-(beta-Hydroxyethyl)amino-2-nitro-4-N-ethyl-N-(.beta.-hydroxyethyl)aminobenzene and its hydrochloride",
+   "(b) 1,5 % (as hydrochloride)"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4677,7 +4882,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4,4′-[1,3-Propanediylbis(oxy)]bisbenzene-1,3-diamine and its tetrahydrochloride salt"
+   "4,4′-[1,3-Propanediylbis(oxy)]bisbenzene-1,3-diamine and its tetrahydrochloride salt",
+   "(b) 1,2 % as free base (1,8 % as tetrahydrochloride salt)"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4702,7 +4908,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-Amino-2,4-dichlorophenol and its hydrochloride"
+   "3-Amino-2,4-dichlorophenol and its hydrochloride",
+   "(b) 1,5 % (as hydrochloride)"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4792,7 +4999,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,5-Di-(beta-hydroxyethylamino)-2-nitro-4-chlorobenzene"
+   "1,5-Di-(beta-hydroxyethylamino)-2-nitro-4-chlorobenzene",
+   "0,1 %"
   ]
  },
  {
@@ -4837,7 +5045,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(beta-Aminoethyl)amino-4-(beta-hydroxyethyl)oxy-2-nitrobenzene and its salts"
+   "1-(beta-Aminoethyl)amino-4-(beta-hydroxyethyl)oxy-2-nitrobenzene and its salts",
+   "1,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4861,7 +5070,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethanol, 2-[(4-amino-2-methyl-5-nitrophenyl)amino]- and its salts"
+   "Ethanol, 2-[(4-amino-2-methyl-5-nitrophenyl)amino]- and its salts",
+   "(b) 0,28 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4885,7 +5095,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-[3-(methylamino)-4-nitrophenoxy]ethanol"
+   "2-[3-(methylamino)-4-nitrophenoxy]ethanol",
+   "0,15 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4909,7 +5120,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-[(2-methoxy-4-nitrophenyl)amino]ethanol and its salts"
+   "2-[(2-methoxy-4-nitrophenyl)amino]ethanol and its salts",
+   "0,2 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -4932,7 +5144,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,2′-[(4-Amino-3-nitrophenyl)imino]bisethanol and its hydrochloride"
+   "2,2′-[(4-Amino-3-nitrophenyl)imino]bisethanol and its hydrochloride",
+   "(b) 2,5 % (as hydrochloride)"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -4956,7 +5169,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Naphthalene-1,5-diol"
+   "Naphthalene-1,5-diol",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5067,7 +5281,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,3-Benzenediol, 2- methyl"
+   "1,3-Benzenediol, 2- methyl",
+   "(b) 1,8 %"
   ]
  },
  {
@@ -5151,7 +5366,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,2′-[[4-[(2-Hydroxyethyl)amino]-3-nitrophenyl]imino]bisethanol"
+   "2,2′-[[4-[(2-Hydroxyethyl)amino]-3-nitrophenyl]imino]bisethanol",
+   "2,8 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5174,7 +5390,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-[(2-Hydroxyethyl)amino]-3-nitrophenol"
+   "4-[(2-Hydroxyethyl)amino]-3-nitrophenol",
+   "(b) 1,85 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5198,7 +5415,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(beta-Ureidoethyl)amino-4-nitrobenzene"
+   "1-(beta-Ureidoethyl)amino-4-nitrobenzene",
+   "(b) 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5222,7 +5440,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Amino-2-nitro-4-(2’,3’-dihydroxypropyl)amino-5-chlorobenzene + 1,4-bis-(2’,3’-dihydroxypropyl)amino-2-nitro-5-chlorobenzene"
+   "1-Amino-2-nitro-4-(2’,3’-dihydroxypropyl)amino-5-chlorobenzene + 1,4-bis-(2’,3’-dihydroxypropyl)amino-2-nitro-5-chlorobenzene",
+   "(b) 2,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5246,7 +5465,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-(4-Amino-3-nitroanilino)ethanol"
+   "2-(4-Amino-3-nitroanilino)ethanol",
+   "1,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5267,7 +5487,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Amino-6-chloro-4-nitrophenol"
+   "2-Amino-6-chloro-4-nitrophenol",
+   "(b) 2,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5291,7 +5512,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-[bis(2-Hydroxyethyl)amino]-5-nitrophenol"
+   "2-[bis(2-Hydroxyethyl)amino]-5-nitrophenol",
+   "1,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5315,7 +5537,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium 5-amino-4-hydroxy-3-(phenylazo)naphthalene-2,7-disulphonate (17); (CI 17200)"
+   "Disodium 5-amino-4-hydroxy-3-(phenylazo)naphthalene-2,7-disulphonate (17); (CI 17200)",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5338,7 +5561,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-[(2-Nitrophenyl)amino]ethanol"
+   "2-[(2-Nitrophenyl)amino]ethanol",
+   "b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5362,7 +5586,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-[(2-Nitrophenyl)amino]phenol"
+   "4-[(2-Nitrophenyl)amino]phenol",
+   "1,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5385,7 +5610,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Polidocanol"
+   "Polidocanol",
+   "(a) 3,0 %",
+   "(b) 4,0 %"
   ],
   "limits": [
    {
@@ -5415,7 +5642,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Nitro-N1-phenyl-benzene-1,4-diamine"
+   "2-Nitro-N1-phenyl-benzene-1,4-diamine",
+   "1,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5438,7 +5666,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Methoxy-3-(β-aminoethyl)amino-4-nitrobenzene, hydrochloride"
+   "1-Methoxy-3-(β-aminoethyl)amino-4-nitrobenzene, hydrochloride",
+   "0,5 % (calculated as hydrochloride)"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5461,7 +5690,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(4’-Aminophenylazo)-2-methyl-4-(bis-2-hydroxyethyl) aminobenzene"
+   "1-(4’-Aminophenylazo)-2-methyl-4-(bis-2-hydroxyethyl) aminobenzene",
+   "0,25 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5484,7 +5714,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "N-(2-Hydroxyethyl)-2-nitro-4-trifluormethyl-aniline"
+   "N-(2-Hydroxyethyl)-2-nitro-4-trifluormethyl-aniline",
+   "(b) 2,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5508,7 +5739,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Benzenaminium, 3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-N,N,Ntrimethyl-, chloride"
+   "Benzenaminium, 3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-N,N,Ntrimethyl-, chloride",
+   "2,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5531,7 +5763,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethanol, 2,2’-[[4-[(4-aminophenyl)azo]phenyl]imino]bis-"
+   "Ethanol, 2,2’-[[4-[(4-aminophenyl)azo]phenyl]imino]bis-",
+   "0,3 % (of the mixture in the ratio 1:1 of 2,2’-[4-(4-aminophenylazo)phenylimino]diethanol and lignosulfate)"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5554,7 +5787,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "9,10-Anthracenedione, 1,4-bis[(2,3-dihydroxypropyl)amino]-"
+   "9,10-Anthracenedione, 1,4-bis[(2,3-dihydroxypropyl)amino]-",
+   "0,3 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5577,7 +5811,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,4-Diaminoanthraquinone"
+   "1,4-Diaminoanthraquinone",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5600,7 +5835,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethanol, 2-((4-amino-2-nitrophenyl)amino)-"
+   "Ethanol, 2-((4-amino-2-nitrophenyl)amino)-",
+   "(b) 3,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5624,7 +5860,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "[7-Hydroxy-8-[(2-methoxyphenyl)azo]-2-naphthyl]trimethylammonium chloride"
+   "[7-Hydroxy-8-[(2-methoxyphenyl)azo]-2-naphthyl]trimethylammonium chloride",
+   "2,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5647,7 +5884,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-[[4-(Dimethylamino)phenyl]azo]-1,3-dimethyl-1H-imidazolium chloride"
+   "2-[[4-(Dimethylamino)phenyl]azo]-1,3-dimethyl-1H-imidazolium chloride",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5695,7 +5933,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Fluorescein, 2',4',5',7'-tetrabromo-4,5,6,7-tetrachloro-, disodium salt (CI 45410)"
+   "Fluorescein, 2',4',5',7'-tetrabromo-4,5,6,7-tetrachloro-, disodium salt (CI 45410)",
+   "(b) 0,4 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5725,7 +5964,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Mixture of (1), (2) & (3) in dispersing agent (lignosulphate):"
+   "Mixture of (1), (2) & (3) in dispersing agent (lignosulphate):",
+   "2,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -5816,7 +6056,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Pyridinium, 1- methyl-4-[( methylphenylhydrazono)methyl]-, methyl sulfate"
+   "Pyridinium, 1- methyl-4-[( methylphenylhydrazono)methyl]-, methyl sulfate",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5840,7 +6081,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-[(4-Aminophenyl)azo]-1,3-dimethyl-1H-imidazolium chloride"
+   "2-[(4-Aminophenyl)azo]-1,3-dimethyl-1H-imidazolium chloride",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5865,7 +6107,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,6-Pyridinediamine, 3-(3-pyridinylazo)"
+   "2,6-Pyridinediamine, 3-(3-pyridinylazo)",
+   "(b) 0,25 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5890,7 +6133,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-((4-Amino-3-methylphenyl)(4-imino-3-methyl-2,5-cyclohexadien-1-ylidene)methyl)-2-methylphenylamine monohydrochloride (CI 42520)"
+   "4-((4-Amino-3-methylphenyl)(4-imino-3-methyl-2,5-cyclohexadien-1-ylidene)methyl)-2-methylphenylamine monohydrochloride (CI 42520)",
+   "(b) 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5937,7 +6181,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Amino-4,6-dinitrophenol and 2-amino-4,6-dinitrophenol, sodium salt"
+   "2-Amino-4,6-dinitrophenol and 2-amino-4,6-dinitrophenol, sodium salt",
+   "(b) 0,6 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5961,7 +6206,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Methylamino-2-nitro-5-(2,3-dihydroxy-propyloxy)-benzene"
+   "1-Methylamino-2-nitro-5-(2,3-dihydroxy-propyloxy)-benzene",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -5985,7 +6231,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-Propanaminium, 3-[[9,10-dihydro-4-(methylamino)-9,10-dioxo-1-anthracenyl] amino]-N,N-dimethyl-N-propyl-, bromide"
+   "1-Propanaminium, 3-[[9,10-dihydro-4-(methylamino)-9,10-dioxo-1-anthracenyl] amino]-N,N-dimethyl-N-propyl-, bromide",
+   "3,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6010,7 +6257,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-amino-2-chlor-6-methylphenol"
+   "3-amino-2-chlor-6-methylphenol",
+   "(b) 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -6034,7 +6282,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Phenol, 2,2'-methylenebis[4-amino-], dihydrochloride"
+   "Phenol, 2,2'-methylenebis[4-amino-], dihydrochloride",
+   "(b) 1,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -6080,7 +6329,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "C16-alkyltrimethylammonium chloride"
+   "C16-alkyltrimethylammonium chloride",
+   "(a) 2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
+   "(b) 1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
+   "(c) 0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
   ]
  },
  {
@@ -6100,7 +6352,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "C22-alkyltrimethylammonium chloride"
+   "C22-alkyltrimethylammonium chloride",
+   "(a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
+   "(b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
+   "(c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286."
   ]
  },
  {
@@ -6120,7 +6375,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-[(4-amino-3-methyl-9,10-dioxo-9,10-dihydroanthracen-1-yl)amino]-N,N,N -trimethylpropan-1-aminium, methylsulfate salt"
+   "3-[(4-amino-3-methyl-9,10-dioxo-9,10-dihydroanthracen-1-yl)amino]-N,N,N -trimethylpropan-1-aminium, methylsulfate salt",
+   "(b) 2,0 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -6145,7 +6401,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Phosphoric acid compound with 4-[(2,6-dichlorophenyl) (4-imino-3,5-dimethyl-2,5-cyclohexadien-1-ylidene) methyl]-2,6-dimethylaniline (1:1)"
+   "Phosphoric acid compound with 4-[(2,6-dichlorophenyl) (4-imino-3,5-dimethyl-2,5-cyclohexadien-1-ylidene) methyl]-2,6-dimethylaniline (1:1)",
+   "(b) 0,2 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -6170,7 +6427,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium 2,2′-(9,10-dioxoanthracene-1,4-diyldiimino)bis(5-methylsulphonate)"
+   "Disodium 2,2′-(9,10-dioxoanthracene-1,4-diyldiimino)bis(5-methylsulphonate)",
+   "0,3 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6193,7 +6451,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Sodium, 4-[(9,10-dihydro-4-hydroxy-9,10-dioxo-1-anthryl)amino]toluene-3-sulphonate"
+   "Sodium, 4-[(9,10-dihydro-4-hydroxy-9,10-dioxo-1-anthryl)amino]toluene-3-sulphonate",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6240,7 +6499,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-N-Methylmorpholiniumpropylamino-4-hydroxyanthraquinone, methyl sulfate"
+   "1-N-Methylmorpholiniumpropylamino-4-hydroxyanthraquinone, methyl sulfate",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6263,7 +6523,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Ethanol, 2,2′-[[3-methyl-4-[(E)-(4-nitrophenyl)azo]phenyl]imino]bis-"
+   "Ethanol, 2,2′-[[3-methyl-4-[(E)-(4-nitrophenyl)azo]phenyl]imino]bis-",
+   "(b) 0,2 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -6287,7 +6548,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-Amino-5-hydroxy-3-(4-nitrophenylazo)-6-(phenylazo)-2,7-naphthalenedisulfonic acid, disodium salt"
+   "4-Amino-5-hydroxy-3-(4-nitrophenylazo)-6-(phenylazo)-2,7-naphthalenedisulfonic acid, disodium salt",
+   "0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6310,7 +6572,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Disodium 3-hydroxy-4-[(E)-(4-methyl-2-sulfonatophenyl)diazenyl]-2-naphthoate"
+   "Disodium 3-hydroxy-4-[(E)-(4-methyl-2-sulfonatophenyl)diazenyl]-2-naphthoate",
+   "0,4 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6336,7 +6599,12 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-(2-Ethoxyethoxy)ethanol"
+   "2-(2-Ethoxyethoxy)ethanol",
+   "(a) 7 %",
+   "(b) 5 %",
+   "(c) 10 %",
+   "(d) 2,6 %",
+   "(e) 2,6 %"
   ]
  },
  {
@@ -6356,7 +6624,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Di[2-[4-[(E)-2-[4-[bis(2-hydroxyethyl)aminophenyl]vinyl]pyridin-1-ium] butanoyl]aminoethyl]di-sulfanyl dichloride"
+   "Di[2-[4-[(E)-2-[4-[bis(2-hydroxyethyl)aminophenyl]vinyl]pyridin-1-ium] butanoyl]aminoethyl]di-sulfanyl dichloride",
+   "As from 3 September 2017: 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6379,7 +6648,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Di[2-[4-[(E)-2-[2,4,5-trimethoxyphenyl]vinyl]pyridinin-1-ium]butanoyl]aminoethyl]disulfanyl dichloride"
+   "Di[2-[4-[(E)-2-[2,4,5-trimethoxyphenyl]vinyl]pyridinin-1-ium]butanoyl]aminoethyl]disulfanyl dichloride",
+   "As from 3 September 2017: 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6495,7 +6765,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Naphthalenaminium, 8-[(4-amino-3-nitrophenyl)azo]-7-hydroxy-N,N,N-trimethyl-, chloride"
+   "2-Naphthalenaminium, 8-[(4-amino-3-nitrophenyl)azo]-7-hydroxy-N,N,N-trimethyl-, chloride",
+   "As from 3 September 2017: 2,0 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6518,7 +6789,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-Amino-7-(dimethylamino)-2-methoxyphenoxazin-5-ium chloride"
+   "3-Amino-7-(dimethylamino)-2-methoxyphenoxazin-5-ium chloride",
+   "As from 3 September 2017: 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6595,7 +6867,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Tagetes minuta flower extract"
+   "Tagetes minuta flower extract",
+   "(a) 0,01 %",
+   "(b) 0,1 %"
   ],
   "limits": [
    {
@@ -6625,7 +6899,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Tagetes patula flower extract"
+   "Tagetes patula flower extract",
+   "(a) 0,01 %",
+   "(b) 0,1 %"
   ],
   "limits": [
    {
@@ -6655,7 +6931,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1-(4-Chlorophenoxy)- 1-(imidazol-1-yl)-3,3- dimethylbutan-2-one"
+   "1-(4-Chlorophenoxy)- 1-(imidazol-1-yl)-3,3- dimethylbutan-2-one",
+   "2,0 % (29)"
   ]
  },
  {
@@ -6675,7 +6952,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-Furaldehyde"
+   "2-Furaldehyde",
+   "0,001 %"
   ],
   "limits": [
    {
@@ -6792,7 +7070,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Di-[2-[(E)-2-[4-[bis(2-hydroxyethyl)aminophenyl]vinyl]pyridin-1-ium]-ethyl]disulphide dimethanesulfonate"
+   "Di-[2-[(E)-2-[4-[bis(2-hydroxyethyl)aminophenyl]vinyl]pyridin-1-ium]-ethyl]disulphide dimethanesulfonate",
+   "As from 3 June 2021: 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6815,7 +7094,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Sodium 4-[(2-hydroxy-1-naphthyl)azo]benzene sulfonate"
+   "Sodium 4-[(2-hydroxy-1-naphthyl)azo]benzene sulfonate",
+   "As from 3 June 2021: 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6838,7 +7118,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Phenol, 4,4'-(4,5,6,7-tetrabromo-1,1-dioxido-3H-2,1-benzoxathiol-3-ylidene)bis[2,6-dibromo-"
+   "Phenol, 4,4'-(4,5,6,7-tetrabromo-1,1-dioxido-3H-2,1-benzoxathiol-3-ylidene)bis[2,6-dibromo-",
+   "(b) As from 3 June 2021: 0,2 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -6864,7 +7145,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Indigofera tinctoria, dried and pulverised leaves of Indigofera tinctoria L"
+   "Indigofera tinctoria, dried and pulverised leaves of Indigofera tinctoria L",
+   "As from 3 June 2021: 25 %"
   ],
   "fields": [
    "HAIR_DYE_NON_OXIDATIVE"
@@ -6887,7 +7169,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm"
+   "Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm",
+   "(a) 25 %;",
+   "(b) 1,4 % for general consumers, and 1.1 % for professional use."
   ]
  },
  {
@@ -6907,7 +7191,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1,3-Dihydroxy-2-propanone"
+   "1,3-Dihydroxy-2-propanone",
+   "(a) 6,25 %",
+   "(b) 10 %"
   ]
  },
  {
@@ -6925,7 +7211,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methyl-N-methylanthranilate"
+   "Methyl-N-methylanthranilate",
+   "(a) 0,1 %",
+   "(b) 0,2 %"
   ],
   "limits": [
    {
@@ -6955,7 +7243,21 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Methyl 2-hydroxybenzoate"
+   "Methyl 2-hydroxybenzoate",
+   "(a) 0,06 %",
+   "(b) 0,05 %",
+   "(c) 0,002 %",
+   "(d) 0,009 %",
+   "(e) 0,003 %",
+   "(f) 0,04 %",
+   "(g) 0,06 %",
+   "(h) 0,6 %",
+   "(i) 0,6 %",
+   "(j) 0,03 %",
+   "(k) 2,52 %",
+   "(l) 0,1 %",
+   "(m) 0,6 %",
+   "(n) 0,65 %"
   ]
  },
  {
@@ -6976,7 +7278,10 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol"
+   "2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol",
+   "a) 0,001 %",
+   "b) 0,1 %",
+   "c) 0,8 %"
   ]
  },
  {
@@ -6996,7 +7301,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "1H-Indene-1,3(2H)-dione, 2-(2-quinolinyl)-, sulfonated, sodium salts (CI 47005) (35),"
+   "1H-Indene-1,3(2H)-dione, 2-(2-quinolinyl)-, sulfonated, sodium salts (CI 47005) (35),",
+   "0,5 %"
   ]
  },
  {
@@ -7993,7 +8299,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hydroxyapatite"
+   "Hydroxyapatite",
+   "(a) 10 %",
+   "(b) 0,465 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -8018,7 +8326,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Genisteol; 4',5,7-Trihydroxyisoflavone; 5,7-dihydroxy-3-(4-hydroxyphenyl)-4-benzopyrone"
+   "Genisteol; 4',5,7-Trihydroxyisoflavone; 5,7-dihydroxy-3-(4-hydroxyphenyl)-4-benzopyrone",
+   "0,007 %"
   ],
   "limits": [
    {
@@ -8045,7 +8354,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Daidzeol; 4',7-Dihydroxyisoflavone; 7-hydroxy-3-(4-hydroxyphenyl)-4-benzopyrone"
+   "Daidzeol; 4',7-Dihydroxyisoflavone; 7-hydroxy-3-(4-hydroxyphenyl)-4-benzopyrone",
+   "0,02 %"
   ],
   "limits": [
    {
@@ -8070,7 +8380,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "5-Hydroxy-2-(hydroxymethyl)-4H-pyrane-4-one"
+   "5-Hydroxy-2-(hydroxymethyl)-4H-pyrane-4-one",
+   "1 %"
   ]
  },
  {
@@ -8094,7 +8405,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraen-1-ol"
+   "(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraen-1-ol",
+   "(a) 0,05 % Retinol Equivalent (RE)",
+   "(b) 0,3 % RE"
   ]
  },
  {
@@ -8114,7 +8427,9 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-Hydroxyphenyl-alpha-D-glucopyranoside"
+   "4-Hydroxyphenyl-alpha-D-glucopyranoside",
+   "(a) 2 %",
+   "(b) 0,5 %"
   ]
  },
  {
@@ -8134,7 +8449,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "4-Hydroxyphenyl-beta-D-glucopyranoside"
+   "4-Hydroxyphenyl-beta-D-glucopyranoside",
+   "7 %"
   ]
  },
  {
@@ -8154,7 +8470,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Silver (powder) [100 nm < particle diameter < 1 mm]"
+   "Silver (powder) [100 nm < particle diameter < 1 mm]",
+   "For (a) and (b): 0,05 %"
   ],
   "fields": [
    "ORAL_HYGIENE"
@@ -8177,7 +8494,13 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Hexyl 2-hydroxybenzoate"
+   "Hexyl 2-hydroxybenzoate",
+   "(a) 2 %",
+   "(b) 0,5 %",
+   "(c) 0,3 %",
+   "(d) 0,001 %",
+   "(e) 0,001 %",
+   "(f) 0,1 %"
   ]
  },
  {
@@ -8197,7 +8520,25 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Aluminium-containing ingredients with the exception of those listed in entries 34, 50, 189, 190 and 192 of Annex III, in entries"
+   "Aluminium-containing ingredients with the exception of those listed in entries 34, 50, 189, 190 and 192 of Annex III, in entries",
+   "(a) 7,73 % (as Al)",
+   "(b) 3,24 % (as Al)",
+   "(c) 3,18 % (as Al)",
+   "(d) 14,62 % (as Al)",
+   "(e) 0,89 % (as Al)",
+   "(f) 4 % (As AI)",
+   "(g) 7,14 % (as Al)",
+   "(h) 0,15 % (as Al)",
+   "(i) 6,7 % (as Al)",
+   "(j) 23 % (as Al)",
+   "(k) 15,76 % (as Al)",
+   "(l) 43,31 % (as Al)",
+   "(m) 3,61 % (as Al)",
+   "(n) 3,13 % (As Al)",
+   "(o) 10,59 % (as Al)",
+   "(p) 0,86 % (as Al)",
+   "(q) 3,81 % (as Al)",
+   "(r) 2,0 % (as Al)"
   ]
  },
  {
@@ -8222,7 +8563,12 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "Vetiveria zizanioides, ext., acetylated"
+   "Vetiveria zizanioides, ext., acetylated",
+   "(a) 0,9 %",
+   "(b) 0,05 %",
+   "(c) 0,05 %",
+   "(d) 0,1 %",
+   "(e) 0,2 %"
   ]
  },
  {
@@ -8242,7 +8588,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "3-[(E)-(3-chloro-4-hydroxyphenyl)diazenyl]-2,l-benzisothiazole-5-sulfonamide"
+   "3-[(E)-(3-chloro-4-hydroxyphenyl)diazenyl]-2,l-benzisothiazole-5-sulfonamide",
+   "(b) 0,35 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -8290,7 +8637,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-chloro-4-[(1E)-(1-methyl-1H-pyrazol-5-yl)diazenyl]-phenol"
+   "2-chloro-4-[(1E)-(1-methyl-1H-pyrazol-5-yl)diazenyl]-phenol",
+   "(b) 1,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",
@@ -8314,7 +8662,8 @@
   "effectiveDate": "2026-05-18",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
-   "2-chloro-4-{(E)-[3-(methylthio)-1,2,4-thiadiazol-5-yl]diazenyl}phenol"
+   "2-chloro-4-{(E)-[3-(methylthio)-1,2,4-thiadiazol-5-yl]diazenyl}phenol",
+   "(b) 0,5 %"
   ],
   "fields": [
    "HAIR_DYE_OXIDATIVE",

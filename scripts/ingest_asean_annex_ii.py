@@ -13,6 +13,7 @@ import json
 import re
 import subprocess
 import sys
+import unicodedata
 from datetime import date
 
 SOURCE_URL = "https://go.gov.sg/annexes-of-the-asean-cosmetic-directive"
@@ -217,6 +218,118 @@ def band_of(y: float, bands):
     return None
 
 
+# Cells whose parsed text is not what the source prints: the cell's text block took in the
+# CAS/EC column ("87-62-7/1300-"), or its lines were joined with "; " where the source has a
+# line break. The value is the cell as printed (pdftotext -raw); every run checks it is there.
+PRINTED_NAMES = {
+    "33": "Xylidines, their isomers, salts and halogenated and sulphonated derivatives",
+    "451": ("Methyleugenol (CAS No 93-15-2) except for normal content in the natural essences used and "
+            "provided that the concentration does not exceed: (a) 0.01 % in fine fragrance (b) 0.004 % in "
+            "eau de toilette (c) 0.002 % in fragrance cream (d) 0.001 % in rinse-off products (e) 0.0002 % "
+            "in other leave-on products and oral hygiene products"),
+    "665": "2-Methoxyethanol [Ethylene glycol monomethyl ether (EGMME)]",
+    "666": "2-Ethoxyethanol [Ethylene glycol monoethyl ether (EGMEE)]",
+    "1333": ("4',5'-Dibromo-3',6'-dihydroxyspiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one; "
+             "4',5'-Dibromofluorescein; (Solvent Red 72) and its sodium salt (CI 45370) when used as a "
+             "substance in hair dye products"),
+    "1412": ('"Reaction mass of: dimethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate; diethyl '
+             '(2-(hydroxymethylcarbamoyl)ethyl)phosphonate; methyl ethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate"'),
+    "1457": "Nickel diarsenide [1] Nickel arsenide [2]",
+    "1461": ("Nickel(II) sulfite [1] Nickel tellurium trioxide [2] Nickel tellurium tetraoxide [3] "
+             "Molybdenum nickel hydroxide oxide phosphate [4]"),
+    "1463": ("Dialuminium nickel tetraoxide [1] Nickel titanium trioxide [2] Nickel titanium oxide [3] "
+             "Nickel divanadium hexaoxide [4] Cobalt dimolybdenum nickel octaoxide [5] Nickel zirkonium "
+             "trioxide [6] Molybdenum nickel tetraoxide [7] Nickel tungsten tetraoxide [8] Olivine, nickel "
+             "green [9] Lithium nickel dioxide [10] Molybdenum nickel oxide [11]"),
+    "1507": ('"Diaminotoluene, methyl-phenylenediamine, technical product-reaction mass of '
+             '[4-methyl-m-phenylenediamine and 2-methyl-m-phenylenediamine] Methyl-phenylene diamine; diaminotoluene"'),
+    "1603": "9,10-anthraquinone Anthraquinone",
+    "1708": "6-[(C10-C13)-alkyl-(branched, unsaturated)-2,5-dioxopyrrolidin-1-yl]hexanoic acid",
+    "1711": "Fluopicolide (ISO); 2,6-dichloro-N-[3-chloro- 5-(trifluoromethyl)-2-pyridylmethyl]benzamide",
+    "1713": ("N-(5-chloro-2-isopropylbenzyl)-N-cyclopropyl- 3-(difluoromethyl)-5-fluoro-1-methyl-1H-pyrazole- "
+             "4-carboxamide; isoflucypram"),
+    "1714": ("Reaction mass of 3-(difluoromethyl)-1-methyl-N-[(1RS,4SR,9RS)-1,2,3,4-tetrahydro- "
+             "9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole- 4-carboxamide and 3-(difluoromethyl)-1-methyl-N- "
+             "[(1RS,4SR,9SR)-1,2,3,4-tetrahydro-9-isopropyl-1,4-methanonaphthalen-5-yl]pyrazole- 4-carboxamide "
+             "[≥ 78 % syn isomers ≤ 15 % anti isomers relative content]; isopyrazam"),
+    "1720": "Bentazone (ISO); 3-isopropyl-2,1,3-benzothiadiazine- 4-one-2,2-dioxide",
+}
+# Cells that run across a page break (1460, 1462, 1626) or whose lines interleave with the CAS
+# and Ref columns in both reading orders (1375): no printed string holds the whole cell, so the
+# target is the cell's first name; the whole cell stays in the card text.
+SPLIT_CELLS = {"1375", "1460", "1462", "1626"}
+CAS_TAIL_RE = re.compile(r"\s+\d{2,7}-[\d-]*$")
+# Names in a cell that the row parse lost at a page break (printed in the source; checked on every run).
+MISSED_NAMES = {"1460": ["Nickel(II) neoundecanoate"], "1626": ["Phenol, 4-dodecyl-, branched"]}
+
+
+# ---------------------------------------------------------------- source quotes (rule contract)
+# The rule contract (src/lib/evals/contract) checks every quote and name against the saved PDF
+# read with `pdftotext -layout` and `-raw`, ignoring case, whitespace and hyphens. SourceText
+# reads the PDF the same way, so the scripts only emit quotes and names the contract will find.
+
+def contract_norm(text: str) -> str:
+    """Same normalisation as norm() in src/lib/evals/contract/source-text.ts."""
+    t = unicodedata.normalize("NFKC", text).lower()
+    t = re.sub("[‘’ʼ′]", "'", t)
+    t = re.sub("[“”″]", '"', t)
+    t = re.sub("[-‐‑‒–—―−]", "", t)
+    t = re.sub("[\u0000-\u001f\u007f­​-‍﻿]", "", t)
+    return re.sub(r"\s+", "", t)
+
+
+PDF_GLYPHS = {"": "α", "": "β"}  # Symbol-font alpha/beta, mapped as the contract does
+
+
+def fix_glyphs(text: str) -> str:
+    for k, v in PDF_GLYPHS.items():
+        text = text.replace(k, v)
+    return text
+
+
+class SourceText:
+    """The saved source PDF as the rule contract reads it (both pdftotext reading orders)."""
+
+    def __init__(self, pdf: str):
+        parts = []
+        for mode in ("-layout", "-raw"):
+            out = subprocess.run(["pdftotext", mode, pdf, "-"], check=True, capture_output=True, text=True).stdout
+            parts.append(contract_norm(fix_glyphs(out)))
+        self.text = "\x01".join(parts)
+
+    def has(self, text: str) -> bool:
+        n = contract_norm(text)
+        return bool(n) and n in self.text
+
+    def fragments(self, text: str, max_chars: int = 300, min_chars: int = 4):
+        """
+        Verbatim quotes covering `text`: the longest runs of whole words found in the source,
+        left to right (a cell parsed from the table layout can interleave with a neighbouring
+        column in both reading orders). Words not in the source are skipped; one-word scraps
+        shorter than min_chars are dropped. Stops once the quotes reach max_chars.
+        """
+        words = text.split()
+        out, i, total = [], 0, 0
+        while i < len(words) and total < max_chars:
+            if not self.has(words[i]):
+                i += 1
+                continue
+            j = i + 1
+            while j < len(words) and self.has(" ".join(words[i : j + 1])):
+                j += 1
+            frag = " ".join(words[i:j])
+            if len(contract_norm(frag)) >= min_chars or (j - i > 1):
+                out.append(frag)
+                total += len(frag)
+            i = j
+        return out
+
+    def name_quotes(self, text: str, max_chars: int = 300):
+        """Quotes for a name cell: its verbatim fragments, without scraps like "[1];"."""
+        frags = self.fragments(text, max_chars)
+        return [f for f in frags if len(re.findall(r"[A-Za-z]", f)) >= 3] or frags
+
+
 NOTE_RE = re.compile(r"^(Exception for\b|Except\b|\*\))", re.I)
 
 
@@ -235,6 +348,8 @@ def join_row(parts):
 
 def main(pdf: str, out_path: str, review_path: str):
     cards, problems, conditional, deleted, orphans, attached, notes = [], [], [], [], [], [], []
+    src = SourceText(pdf)
+    dropped_aliases, unsourced_targets = [], []
     seen = {}
     rows = []  # {"page", "ref", "parts": [(y, text)], "notes": [], "cas"}
     for page_no, blocks in blocks_by_page(pdf):
@@ -315,7 +430,7 @@ def main(pdf: str, out_path: str, review_path: str):
         if not row["parts"]:
             problems.append(f"p{page_no}: Ref {ref_no} has no substance cell")
             continue
-        name = join_row([t for _, t in sorted(row["parts"])])
+        name = fix_glyphs(join_row([t for _, t in sorted(row["parts"])]))
         if ref_no in seen:
             problems.append(
                 f"p{page_no}: Ref {ref_no} appears twice ('{seen[ref_no]}' and '{name}')"
@@ -332,17 +447,37 @@ def main(pdf: str, out_path: str, review_path: str):
         if is_conditional:
             conditional.append((ref_no, name, page_no))
         note = f" Note in the source: {'; '.join(row['notes'])}." if row["notes"] else ""
+        aliases = aliases_for(name, ref_no)
+        if ref_no in PRINTED_NAMES:
+            name = PRINTED_NAMES[ref_no]
+            if not src.has(name):
+                sys.exit(f"PRINTED_NAMES[{ref_no!r}] is not in the source: {name}")
+            aliases = sorted(set(aliases) | set(aliases_for(name, ref_no)) - {name})
+        target = name
+        if ref_no in SPLIT_CELLS:
+            target = re.sub(r"\s*\[\d+\]$", "", name.split(";")[0]).strip()
+            aliases = [a for a in aliases if a != target]
+        aliases += [a for a in MISSED_NAMES.get(ref_no, []) if a not in aliases]
+        # Only names printed in the source; derived joins ("A; B" with the (INN) markers
+        # removed, "X and its salts") are not label names and are listed in the review file.
+        # A trailing CAS fragment picked up from the next column ("Nickel acetate 373-02") is cut.
+        aliases = [a if src.has(a) else CAS_TAIL_RE.sub("", a) for a in aliases]
+        dropped_aliases.extend((ref_no, a) for a in aliases if not src.has(a))
+        aliases = list(dict.fromkeys(a for a in aliases if src.has(a) and a != target))
+        if not src.has(target):
+            unsourced_targets.append((ref_no, target))
         cards.append(
             {
                 "id": f"asean-ii-{ref_no.lower()}",
                 "markets": ["ASEAN_ACD"],
                 "kind": "INGREDIENT",
-                "target": name,
-                "aliases": aliases_for(name, ref_no),
+                "target": target,
+                "aliases": aliases,
                 **({"condition": name} if is_conditional else {}),
                 "ruleStatus": "BANNED",
                 "citation": f"ASEAN Cosmetic Directive Annex II/{ref_no}",
                 "text": f"{name} must not form part of the composition of cosmetic products in ASEAN (CAS {cas}).{note}",
+                "sourceQuotes": src.name_quotes(" ".join(t for _, t in sorted(row["parts"])) if ref_no in SPLIT_CELLS else name),
                 "sourceUrl": SOURCE_URL,
                 "effectiveDate": EFFECTIVE_DATE,
                 "lastVerified": date.today().isoformat(),
@@ -365,6 +500,16 @@ def main(pdf: str, out_path: str, review_path: str):
         f.writelines(f"- {r}: {t}\n" for r, t in notes)
         f.write("\n## Unattached name blocks\n\n")
         f.writelines(f"- p{p} y{y}: {t}\n" for p, y, t in orphans) if orphans else f.write("None.\n")
+        f.write("\n## Name corrections (rule contract, 2026-12-18)\n\n")
+        f.write("Targets now match the source as printed (each checked against the PDF on every run):\n\n")
+        f.writelines(f"- {r}: printed as '{n}'\n" for r, n in PRINTED_NAMES.items())
+        f.write("- 217: the PDF's Symbol-font alpha (U+F061) is written as 'α'\n")
+        f.writelines(f"- {r}: cell runs across a page break or interleaves with the CAS column; target is its first name, the whole cell stays in the text\n" for r in sorted(SPLIT_CELLS))
+        f.writelines(f"- {r}: names lost at a page break added as aliases: {', '.join(n)}\n" for r, n in MISSED_NAMES.items())
+        f.write(f"\n## Names not printed in the source as parsed ({len(unsourced_targets)})\n\n")
+        f.writelines(f"- {r}: {n}\n" for r, n in unsourced_targets) if unsourced_targets else f.write("None.\n")
+        f.write(f"\n## Derived aliases dropped: not printed in the source ({len(dropped_aliases)})\n\n")
+        f.writelines(f"- {r}: {a}\n" for r, a in dropped_aliases) if dropped_aliases else f.write("None.\n")
         f.write("\n## Conditional entries\n\n")
         f.writelines(f"- {r} (p{p}): {n}\n" for r, n, p in conditional)
 

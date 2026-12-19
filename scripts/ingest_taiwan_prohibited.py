@@ -26,13 +26,12 @@ Run: python3 -I scripts/ingest_taiwan_prohibited.py
 import json
 import pathlib
 import re
-import subprocess
 import sys
 import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from taiwan_pdf_tables import read_rows  # noqa: E402
+from taiwan_pdf_tables import BRIDGE_SOURCES, TAIWAN_SOURCES, SourceNames, printed_aliases, read_rows  # noqa: E402
 
 SRC = ROOT / "data/sources/taiwan"
 OUT = ROOT / "data/rules/taiwan"
@@ -93,7 +92,7 @@ PART = {
 }
 # English parentheticals that describe parts, references or taxonomy, not names.
 NOT_A_NAME = re.compile(
-    r"^(INNM?|e\.g\..*|.*\b(leaves|roots?|fruit|seeds?|oil|powder|galenical|preparations|water|stabilized)\b.*"
+    r"^(INNM?|ISO|Lour\.?|e\.g\..*|.*\b(leaves|roots?|fruit|seeds?|oil|powder|galenical|preparations|water|stabilized)\b.*"
     r"|.*aceae\)?\.?|L\.?|\[?\d\]?|.*\bas Inorganic compounds\b.*)$",
     re.I,
 )
@@ -155,6 +154,8 @@ def english_names(name: str, plant: bool):
         parts = [p for p in re.split(r"\s*\[\d\]\s*", name) if p.strip() and not re.match(r"(and|salts)\b", p.strip())]
     else:
         parts = [name]
+    # "X/ Y/ Z": one entry listing several substances (#112 benzidine salts, #127 cyanides).
+    parts = [q for p in parts for q in re.split(r"\s*/\s+", p)]
     for part in parts:
         part = part.strip(" ;,")
         out.add(part)
@@ -225,7 +226,8 @@ def build():
     rows, _ = read_rows(str(SRC / "prohibited-2024.pdf"))
     assert [r["n"] for r in rows] == list(range(1, 660)), "expected entries 1–659"
     bridge = cas_bridge()
-    cards, review = [], {"conditional": [], "hair_dye": [], "residue": [], "bridged": 0, "patterns": []}
+    index = SourceNames(TAIWAN_SOURCES + BRIDGE_SOURCES)
+    cards, review = [], {"conditional": [], "hair_dye": [], "residue": [], "bridged": 0, "patterns": [], "dropped": []}
     for r in rows:
         n = r["n"]
         if n in SKIP:
@@ -287,8 +289,22 @@ def build():
         if pats:
             card["namePatterns"] = pats
             review["patterns"].append((n, name, pats))
+        printed_aliases(card, index, review["dropped"])
         cards.append(card)
     return cards, review
+
+
+DROPPED_NOTE = [
+    "## Names not printed in the saved sources (dropped)",
+    "",
+    "Every alias must be printed in the saved sources (rule contract, NAMES_IN_SOURCE): this list, or for "
+    "names taken over by the CAS bridge, the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and "
+    "China STSC 2015 (data/sources/china/stsc-2015.pdf) the bridged cards are built from. Names the script "
+    "derived (an entry with '(INN)', '(ISO)' or a bracketed synonym removed, '[n]' markers joined, "
+    "'and its salts' variants) or bridged names that the ASEAN/China cards derived themselves are not "
+    "printed, and are dropped. Each listed entry keeps its printed names (e.g. the base name).",
+    "",
+]
 
 
 def write_review(cards, review):
@@ -316,6 +332,11 @@ def write_review(cards, review):
         "",
         *[f"- #{n} {name}: `{'`, `'.join(p)}`" for n, name, p in review["patterns"]],
         "",
+        *DROPPED_NOTE,
+        f"Dropped: {len(review['dropped'])}",
+        "",
+        *[f"- {cid}: {name}" for cid, name in review["dropped"]],
+        "",
     ]
     (OUT / "review.md").write_text("\n".join(lines))
 
@@ -326,7 +347,8 @@ def main():
     (OUT / "prohibited.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
     write_review(cards, review)
     print(f"{len(cards)} cards; conditional {len(review['conditional'])}; hair-dye {len(review['hair_dye'])}; "
-          f"residue {len(review['residue'])}; patterns {len(review['patterns'])}; bridged {review['bridged']}")
+          f"residue {len(review['residue'])}; patterns {len(review['patterns'])}; bridged {review['bridged']}; "
+          f"names dropped {len(review['dropped'])}")
 
 
 if __name__ == "__main__":

@@ -22,7 +22,9 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from taiwan_pdf_tables import read_rows  # noqa: E402
+from taiwan_pdf_tables import (  # noqa: E402
+    BRIDGE_SOURCES, TAIWAN_SOURCES, SourceNames, limit_quotes, printed_aliases, raw_flat, read_rows,
+)
 from ingest_taiwan_prohibited import GENERIC, NOT_A_NAME, bridged, cas_bridge  # noqa: E402
 from ingest_taiwan_restricted import CAS_RE, VERIFIED, nfkc, split_names  # noqa: E402
 
@@ -78,6 +80,7 @@ def main():
         n = r["n"]
         # The last row's bands also hold the table notes ("1.除本表所列成分…"): keep its own band.
         bands = [r["cells"][0]] if n == 27 else r["cells"]
+        lines = [r["lines"][0]] if n == 27 else r["lines"]
         col = {k: " ".join(c.get(k, "") for c in bands if c.get(k)).strip() for k in range(8)}
         if n == 27:
             col = {k: re.split(r"\s+\d\.|曬劑成分", v)[0].strip() if k in (1, 2, 4) else v for k, v in col.items()}
@@ -106,6 +109,7 @@ def main():
             "citation": f"{CITE}/{n}", "text": " ".join(parts), "sourceUrl": URL,
             "effectiveDate": "2024-07-01", "lastVerified": VERIFIED,
             "sourceQuotes": [nfkc(c[1]) for c in bands if c.get(1)] if n != 27 else ["Titanium dioxide"],
+            "_lines": lines,
         }
         all_names = names | extra
         alias = lambda ns, t: sorted({x for x in ns if x.lower() != t.lower()}, key=lambda x: (x.lower(), x))
@@ -130,6 +134,17 @@ def main():
             review["salts"].append((n, target, sorted(salts), sorted(group)))
             continue
         cards.append(dict(base, id=f"tw-sunscreen-{n}", target=target, aliases=alias(all_names, target), limits=cap))
+    # Rule contract: quote the cell stating each % and keep only aliases printed in the saved
+    # sources (this list, or the ASEAN/China lists of the CAS bridge).
+    index = SourceNames(TAIWAN_SOURCES + BRIDGE_SOURCES)
+    review["dropped"], review["unquoted"] = [], []
+    for c in cards:
+        lines = c.pop("_lines")
+        pcts = sorted({lim["maxPct"] for lim in c.get("limits", [])})
+        quotes, missing = limit_quotes(lines, pcts, raw_flat("data/sources/taiwan/sunscreen-2024.pdf"))
+        c["sourceQuotes"] = c["sourceQuotes"] + [q for q in quotes if q not in c["sourceQuotes"]]
+        review["unquoted"] += [(c["id"], p) for p in missing]
+        printed_aliases(c, index, review["dropped"])
     (OUT / "sunscreens.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
     lines = [
         "# Taiwan sunscreen list: review notes", "",
@@ -146,6 +161,16 @@ def main():
           + (f"; group wording not used as a name: {'; '.join(g)}" if g else "") for n, t, s, g in review["salts"]],
         "", f"## ASEAN Annex VII names not used (run together or cut in that list): {len(BRIDGE_JUNK)}", "",
         *[f"- {x}" for x in sorted(BRIDGE_JUNK)], "",
+        "## Provenance (rule contract)", "",
+        "Each card quotes its name cell and, for every % limit, the limit cell, verbatim from the list's PDF.",
+        f"Limits with no quotable cell: {len(review['unquoted'])}",
+        *[f"- {cid}: {p}%" for cid, p in review["unquoted"]], "",
+        "Aliases must be printed in the saved sources: this list, or for names taken over by the CAS bridge "
+        "the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and China STSC 2015 "
+        "(data/sources/china/stsc-2015.pdf). Names rejoined from line breaks that the PDF prints only broken, "
+        "or derived by the bridged cards, are dropped:",
+        f"Dropped: {len(review['dropped'])}",
+        *[f"- {cid}: {name}" for cid, name in review["dropped"]], "",
     ]
     (OUT / "sunscreens-review.md").write_text("\n".join(lines))
     print(f"{len(cards)} cards; text {len(review['text'])}; purpose {len(review['purpose'])}; "

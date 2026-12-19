@@ -1,0 +1,5 @@
+{
+  "_about": "Curated label names keyed by card id: names only, never status or limits. Every name here must say how it was verified (e.g. EU CosIng record with matching CAS) in _about or a per-card _about_<id> key. Verify with: python3 -I scripts/verify_eu_curated.py (free public CosIng search API).",
+  "_about_eu-iv-147": "Capsanthin/capsorubin: EU CosIng ingredient record with exactly this INCI name (CAPSANTHIN/CAPSORUBIN, CAS 465-42-9, EC 207-364-1). Annex IV/147 prints no CAS number; its EC numbers 207-364-1/207-425-2 include the CosIng record's EC. Annex IV prints the name as \"Capsanthin, capsorubin\".",
+  "eu-iv-147": ["Capsanthin/capsorubin"]
+}

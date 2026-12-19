@@ -13,14 +13,22 @@ Limits are structured when the official text has a simple form (a single %, rins
 leave-on, oxidative / non-oxidative hair dye, hair or nail products only, "other products",
 not on mucosa or lips). Anything else keeps the full official text and gives WARN.
 
-Outputs: data/rules/korea/annex-1.json, annex-2.json, review.md
+Rule contract (src/lib/evals/contract): every inline name must be printed in the saved sources
+(data/sources/korea, plus data/sources/asean and data/sources/china for CAS-bridged names).
+Bridged names the other cards rewrote (e.g. "(INN)" or "(CAS No. ...)" removed) are kept when the
+documented "(INN) and its salts" form is printed, otherwise dropped and listed in review.md.
+Curated names (CURATED, checked against EU CosIng) go to curated-aliases.json, not inline.
+
+Outputs: data/rules/korea/annex-1.json, annex-2.json, curated-aliases.json, review.md
 Run: python3 -I scripts/ingest_korea_standards.py
 """
 import json
 import pathlib
 import re
+import subprocess
 import sys
 import unicodedata
+import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -117,6 +125,72 @@ CURATED = {
     "트랜스-2-헥세날": ["trans-2-Hexenal"],
     "2-헥실리덴사이클로펜타논": ["2-Hexylidene Cyclopentanone"],
 }
+
+# ---- Saved-source text, read and normalised as the rule contract does (source-text.ts) ----
+BRIDGE_SOURCES = ["data/sources/korea", "data/sources/asean", "data/sources/china"]
+
+
+def contract_norm(t: str) -> str:
+    t = unicodedata.normalize("NFKC", t).lower()
+    t = re.sub(r"[‘’ʼ′]", "'", t)
+    t = re.sub(r"[“”″]", '"', t)
+    t = re.sub(r"[-‐‑‒–—―−]", "", t)
+    t = re.sub(r"[\u0000-\u001f\u007f\u00ad\u200b-\u200d\ufeff]", "", t)
+    return re.sub(r"\s+", "", t)
+
+
+def _strip_tags(t: str) -> str:
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = t.replace("&nbsp;", " ").replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"')
+    t = re.sub(r"&#39;|&apos;", "'", t)
+    t = re.sub(r"&#x([0-9a-fA-F]+);", lambda m: chr(int(m.group(1), 16)), t)
+    t = re.sub(r"&#(\d+);", lambda m: chr(int(m.group(1))), t)
+    return t.replace("&amp;", "&")
+
+
+def _unzip(f, part):
+    try:
+        with zipfile.ZipFile(f) as z:
+            return z.read(part).decode("utf8")
+    except (KeyError, zipfile.BadZipFile):
+        return ""
+
+
+def _file_text(f: pathlib.Path):
+    ext = f.suffix.lower()
+    if ext in (".txt", ".md"):
+        return f.read_text("utf8")
+    if ext in (".xml", ".xhtml", ".html", ".htm"):
+        return _strip_tags(f.read_text("utf8"))
+    if ext == ".pdf":
+        out = [subprocess.run(["pdftotext", m, str(f), "-"], capture_output=True, text=True, check=True).stdout
+               for m in ("-layout", "-raw")]
+        return "\n".join(out).replace("\uf061", "α").replace("\uf062", "β")
+    if ext == ".xlsx":
+        return _strip_tags(_unzip(f, "xl/sharedStrings.xml") + " " + _unzip(f, "xl/worksheets/sheet1.xml"))
+    if ext == ".docx":
+        return _strip_tags(_unzip(f, "word/document.xml"))
+    if ext == ".hwpx":
+        return _strip_tags(_unzip(f, "Contents/section0.xml"))
+    return None
+
+
+def source_text(dirs) -> str:
+    files = sorted(p for d in dirs for p in ([ROOT / d] if (ROOT / d).is_file() else (ROOT / d).rglob("*")) if p.is_file())
+    return "\u0001".join(contract_norm(t) for t in (_file_text(p) for p in files) if t is not None)
+
+
+# The one documented print form (contract nameForms in src/lib/evals/contract/markets/korea.ts):
+# ASEAN Annex II prints "Guanethidine (INN) and its salts"; the ASEAN card drops "(INN)".
+INN_FORM = (re.compile(r"^(\S.*?) and its salts$"), r"\1 (INN) and its salts")
+
+
+def in_source(text: str, name: str) -> bool:
+    if contract_norm(name) in text:
+        return True
+    rx, to = INN_FORM
+    return bool(rx.match(name)) and contract_norm(rx.sub(to, name)) in text
+
 
 # Scope words in the limit text -> (kind, values)
 SCOPES = [
@@ -231,8 +305,10 @@ def entry_cas_and_chem(entry, cas_col, chem_col):
     for r in entry["rows"]:
         cas.update(CAS_RE.findall(r[cas_col]))
         for c in r[chem_col].split("\n"):
-            if nfkc(c):
-                chem.add(nfkc(c))
+            # "베헨트라이모늄클로라이드 (C22)": the carbon number is an HWPX equation, not text
+            c = re.sub(r"\s*\(\s*-?\s*\)", "", nfkc(c)).strip()
+            if c:
+                chem.add(c)
     return sorted(cas), sorted(chem)
 
 
@@ -311,7 +387,7 @@ def card(cid, name, aliases, status, citation, text, quotes, **extra):
         "markets": ["KR_MFDS"],
         "kind": "INGREDIENT",
         "target": name,
-        "aliases": sorted({a for a in aliases if a and a.lower() != name.lower()}, key=str.lower),
+        "aliases": sorted({a for a in aliases if a and a.lower() != name.lower()}, key=lambda a: (a.lower(), a)),
         "ruleStatus": status,
         "citation": citation,
         "text": text,
@@ -333,10 +409,9 @@ def main():
         names = bridged_names(bridge, name, cas)
         if names:
             review["bridged"] += 1
-        cur = CURATED.get(name, [])
-        if cur:
+        if CURATED.get(name):
             review["curated"] += 1
-        return names | set(cur)
+        return names
 
     # ---- Annex 1: banned ----
     t1 = [v for k, v in blocks(str(SRC / "annex1.hwpx")) if k == "table"][0]
@@ -345,8 +420,6 @@ def main():
         name = clean_name(e["raw"])
         cas, chem = entry_cas_and_chem(e, 1, 2)
         aliases = korean_aliases(e["raw"]) | set(chem) | english(name, cas)
-        if name in CURATED:
-            aliases |= set(CURATED[name])
         cas_note = f" (CAS {', '.join(cas)})" if cas else ""
         quotes = [drop_footnote(nfkc(e["raw"].split("\n")[0]))]
         cit = f"{KR} Annex 1: {name}"
@@ -385,13 +458,40 @@ def main():
             rem_txt = nfkc(remark.replace("\n", " "))
             text = f"{name}: {lim_txt}" + (f"; {rem_txt}" if rem_txt else "") + f" (Korea MFDS Safety Standards Annex 2, {sec.lower()})."
             quotes = [drop_footnote(nfkc(e["raw"].split("\n")[0]))]
-            if lim_txt != "no % limit":
-                quotes.append(nfkc(limit.split("\n")[0]).lstrip(".·ᆞ "))
+            # every line of the limit cell, so each structured % is quoted ("-" = no limit)
+            for line in limit.split("\n"):
+                q = nfkc(line).lstrip(".·ᆞ ")
+                if q and q != "-" and q not in quotes:
+                    quotes.append(q)
             extra = parsed or {}
             if parsed is None:
                 review["unstructured"].append(f"{sec}: {name} — {lim_txt}" + (f" | {rem_txt}" if rem_txt else ""))
             a2.append(card(f"kr-std-2-{SECTIONS.index(sec) + 1}-{i}", name, aliases, "RESTRICTED",
                            f"{KR} Annex 2 ({sec}): {name}", text, quotes, **extra))
+
+    # Rule contract: inline names must be printed in the saved sources; curated names move out.
+    text = source_text(BRIDGE_SOURCES)
+    curated_out, dropped = {}, []
+    for c in a1 + a2:
+        keep = [a for a in c["aliases"] if in_source(text, a)]
+        dropped += [f"{c['id']}: {a}" for a in c["aliases"] if a not in keep]
+        c["aliases"] = keep
+        assert in_source(text, c["target"]), c["id"]
+        have = {a.lower() for a in [c["target"], *keep]}
+        extra = [n for n in CURATED.get(c["target"], []) if n.lower() not in have]
+        if extra:
+            curated_out[c["id"]] = extra
+    curated_json = {
+        "_about": "Curated label names keyed by card id: names only, never status or limits. Generated by "
+                  "scripts/ingest_korea_standards.py from its CURATED list (English/INCI names for Korean entries "
+                  "the CAS bridge does not reach). Verified by scripts/verify_korea_curated.py against the EU CosIng "
+                  "public search API: each name is a CosIng INCI name whose CAS matches the Korean entry's CAS, or, "
+                  "where the Korean entry or CosIng gives no CAS, an exact CosIng INCI name.",
+        "_about_verified": f"{VERIFIED}: all CURATED names passed scripts/verify_korea_curated.py (0 failed).",
+        **curated_out,
+    }
+    (OUT / "curated-aliases.json").write_text(json.dumps(curated_json, ensure_ascii=False, indent=2) + "\n")
+    review["dropped"] = dropped
 
     (OUT / "annex-1.json").write_text(json.dumps(a1, ensure_ascii=False, indent=2) + "\n")
     (OUT / "annex-2.json").write_text(json.dumps(a2, ensure_ascii=False, indent=2) + "\n")
@@ -410,6 +510,13 @@ def main():
         f"- Annex 1 entries marked 1) ({review['dye_exception']}) are allowed only as hair dye ingredients meeting Annex 2: FAIL outside hair dyes.",
         "- Zinc oxide and titanium dioxide UV caps (25%) are WARN only, because both are also colorants.",
         "- Remarks about aerosols, children under 13, amines, pH and nitrosamines are shown in the message, not checked.",
+        "",
+        "Rule contract (2026-12-18):",
+        "- Names: Korean names and chemical names are printed in the MFDS annexes; English names come from the CAS bridge and are printed in the ASEAN annexes or China STSC (data/sources/asean, data/sources/china are listed as sources). \"X and its salts\" passes as ASEAN's printed \"X (INN) and its salts\" (contract nameForm). Curated names are in curated-aliases.json (CosIng-verified).",
+        "- Annex 2 quotes: the name cell and every line of the limit cell. The 100% limits that mark the other product type as unrestricted (e.g. leave-on only entries) are derived, not printed, so annex-2 keeps the LIMIT_IN_QUOTE gap for them.",
+        "",
+        f"## Bridged names dropped (not printed in the saved sources) — {len(review['dropped'])}",
+        *[f"- {n}" for n in review["dropped"]],
         "",
         f"## Conditional bans (WARN) — {len(review['conditional'])}",
         *[f"- {n}" for n in review["conditional"]],

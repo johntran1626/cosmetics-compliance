@@ -1,6 +1,8 @@
 # China STSC Table 2 (banned plant/animal materials) parse report
 
 - Cards: 109; hand-written patterns for #3, #7, #17, #18, #24, #31, #32, #42, #44, #45, #46, #51, #61, #79, #91, #99, #106, #107, #108, #109
+- Quotes: each card quotes its two cells (Chinese name; Latin/English name) as printed in the source.
+- Names dropped 2026-12-18 (not printed in the saved sources, and not an INCI name in EU CosIng): #3 Elecampane oil, #91 Verbena oil. The Latin-name patterns still catch the INCI names (Inula Helenium ... Oil, Lippia Citriodora ... Oil).
 
 ## Every entry and its match pattern
 

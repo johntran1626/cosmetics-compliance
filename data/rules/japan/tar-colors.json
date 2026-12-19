@@ -283,7 +283,7 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Part 1 Aluminum Lakes",
+    "target": "1から11までに掲げるもののアルミニウムレーキ",
     "aliases": [
       "Blue 1 Aluminum Lake",
       "Blue 2 Aluminum Lake",
@@ -1545,7 +1545,7 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Part 2 Aluminum Lakes",
+    "target": "19、21から24まで、28、30、32から34まで、37、39、40、45及び46に掲げるもののアルミニウムレーキ",
     "aliases": [
       "Blue 205 Aluminum Lake",
       "Blue No. 205 Aluminum Lake",
@@ -1666,7 +1666,7 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Part 2 Barium Lakes",
+    "target": "28、34及び42並びに第一部の品目の4、7、8及び10に掲げるもののバリウムレーキ",
     "aliases": [
       "Blue 1 Barium Lake",
       "Blue 202 Barium Lake",
@@ -1726,7 +1726,7 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Part 2 Zirconium Lakes",
+    "target": "28、34及び40並びに第一部の品目の7、8及び10に掲げるもののジルコニウムレーキ",
     "aliases": [
       "Blue 1 Zirconium Lake",
       "Blue No. 1 Zirconium Lake",
@@ -2509,7 +2509,7 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Part 3 Aluminum Lakes",
+    "target": "1、5から7まで、9、11、14、15、18、19、21、24及び25に掲げるもののアルミニウムレーキ",
     "aliases": [
       "Black 401 Aluminum Lake",
       "Black No. 401 Aluminum Lake",
@@ -2607,7 +2607,7 @@
       "JP_MHLW"
     ],
     "kind": "INGREDIENT",
-    "target": "Part 3 Barium Lakes",
+    "target": "11及び21に掲げるもののバリウムレーキ",
     "aliases": [
       "Green 402 Barium Lake",
       "Green No. 402 Barium Lake",

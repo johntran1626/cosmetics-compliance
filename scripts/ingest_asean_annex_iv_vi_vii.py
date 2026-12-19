@@ -270,6 +270,40 @@ RINSE_ONLY_RE = re.compile(
 )
 
 
+# ---------------------------------------------------------------- source checks (rule contract)
+
+# Names whose parsed text is not what the source prints (checked against the PDF on every run).
+PRINTED_NAMES = {
+    # The lone "1" was taken for a footnote marker and dropped.
+    "VI/1a": "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid",
+    # The next line (the INCI-style name) was read as a continuation of the first name.
+    "VI/35": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt",
+    # The subscript "12-22" sits on its own line.
+    "VI/44": "Alkyl (C12-22) trimethyl ammonium bromide and chloride",
+}
+CI_NAME_RE = re.compile(r"^CI ?\d{5}(:\d)?( \(nano\))?$")  # built from the CI number cell (contract nameForm)
+
+
+def printed(name, src, key):
+    """The target as printed: a PRINTED_NAMES correction (verified) or the parsed name."""
+    if key in PRINTED_NAMES:
+        name = PRINTED_NAMES[key]
+        if not src.has(name):
+            sys.exit(f"PRINTED_NAMES[{key!r}] is not in the source: {name}")
+    return name
+
+
+def source_names(names, src, key, dropped):
+    """Keep names printed in the source (or CI names, see CI_NAME_RE); record the rest."""
+    out = []
+    for n in names:
+        if src.has(n) or CI_NAME_RE.match(n):
+            out.append(n)
+        else:
+            dropped.append((key, n))
+    return out
+
+
 # ---------------------------------------------------------------- Annex IV
 
 IV_FIELDS = {
@@ -307,7 +341,7 @@ def iv_names(raw):
     return name, [], slug
 
 
-def parse_annex_iv(pdf):
+def parse_annex_iv(pdf, src, dropped):
     rows = ruled_rows(pdf, 259, 265, 7)
     cards, notes = [], []
     for row in rows:
@@ -320,6 +354,10 @@ def parse_annex_iv(pdf):
                 notes.append(f"Annex IV row without a field mark skipped: {ci_raw!r}")
             continue
         target, aliases, slug = iv_names(ci_raw)
+        aliases = source_names(aliases, src, f"IV/{target}", dropped)
+        if not (src.has(target) or CI_NAME_RE.match(target)):
+            dropped.append((f"IV/{target}", f"{target} (target: not printed as one string)"))
+        quotes = src.name_quotes(f"{ci_raw} {colour}") + (src.fragments(other, min_chars=2) if other else [])
         fields_text = "; ".join(IV_FIELDS[i] for i in marks)
         parts = [f"{target} ({colour}) is a colouring agent allowed in ASEAN (Annex IV Part 1, field of application column {', '.join(map(str, marks))}: {fields_text})."]
         if other:
@@ -333,6 +371,7 @@ def parse_annex_iv(pdf):
             "ruleStatus": "ALLOWED" if marks == [1] and not other else "RESTRICTED",
             "citation": f"{CITE} IV/{target}",
             "text": " ".join(parts),
+            "sourceQuotes": list(dict.fromkeys(quotes)),
             "sourceUrl": SOURCE_URL,
             "effectiveDate": "2026-06-22",
             "lastVerified": TODAY,
@@ -433,7 +472,7 @@ def vi_rows(pdf):
     return rows
 
 
-def parse_annex_vi(pdf):
+def parse_annex_vi(pdf, src, dropped):
     cards, notes, purpose_dependent, structured = [], [], [], 0
     for row in vi_rows(pdf):
         b, c, d, e = (cell_text(row["cells"][i]) for i in range(1, 5))
@@ -442,7 +481,12 @@ def parse_annex_vi(pdf):
             notes.append(f"VI/{row['ref']} skipped (deleted or no name): {b[:60]!r}")
             continue
         aliases = expand_aliases(names)
-        target = aliases[0]
+        key = f"VI/{row['ref']}"
+        target = printed(aliases[0], src, key)
+        aliases = source_names([a for a in aliases[1:] if a != target], src, key, dropped)
+        if not src.has(target):
+            dropped.append((key, f"{target} (target: not printed as one string)"))
+        quotes = src.name_quotes(target) + (src.fragments(c, min_chars=2) if c else [])
         cas = cas_numbers(b)
         purpose = [f for f in footnotes if f in VI_NON_PRESERVATIVE_FOOTNOTES or f == "+"]
         parts = [f"{target} is a preservative allowed in ASEAN (Annex VI){f' (CAS {', '.join(cas)})' if cas else ''}."]
@@ -459,10 +503,11 @@ def parse_annex_vi(pdf):
             "markets": ["ASEAN_ACD"],
             "kind": "INGREDIENT",
             "target": target,
-            "aliases": aliases[1:],
+            "aliases": aliases,
             "ruleStatus": "RESTRICTED",
             "citation": f"{CITE} VI/{row['ref']}",
             "text": " ".join(parts),
+            "sourceQuotes": list(dict.fromkeys(quotes)),
             "sourceUrl": SOURCE_URL,
             "effectiveDate": "2026-06-22",
             "lastVerified": TODAY,
@@ -485,7 +530,7 @@ def parse_annex_vi(pdf):
 VII_ALSO_COLOURANT = {"A29": "CI 77947", "A29A": "CI 77947", "27": "CI 77891", "27A": "CI 77891"}
 
 
-def parse_annex_vii(pdf):
+def parse_annex_vii(pdf, src, dropped):
     rows = ruled_rows(pdf, 281, 290, 5)
     merged = []
     for row in rows:
@@ -503,7 +548,12 @@ def parse_annex_vii(pdf):
             notes.append(f"VII/{row['ref']} skipped (deleted or no name): {b[:60]!r}")
             continue
         aliases = expand_aliases(names)
-        target = aliases[0]
+        key = f"VII/{row['ref']}"
+        target = printed(aliases[0], src, key)
+        aliases = source_names([a for a in aliases[1:] if a != target], src, key, dropped)
+        if not src.has(target):
+            dropped.append((key, f"{target} (target: not printed as one string)"))
+        quotes = src.name_quotes(target) + (src.fragments(c, min_chars=2) if c else [])
         cas = cas_numbers(b)
         parts = [f"{target} is a UV filter allowed in ASEAN (Annex VII){f' (CAS {', '.join(cas)})' if cas else ''}."]
         if c:
@@ -520,10 +570,11 @@ def parse_annex_vii(pdf):
             "markets": ["ASEAN_ACD"],
             "kind": "INGREDIENT",
             "target": target,
-            "aliases": aliases[1:],
+            "aliases": aliases,
             "ruleStatus": "RESTRICTED",
             "citation": f"{CITE} VII/{row['ref']}",
             "text": " ".join(parts),
+            "sourceQuotes": list(dict.fromkeys(quotes)),
             "sourceUrl": SOURCE_URL,
             "effectiveDate": "2025-12-12",
             "lastVerified": TODAY,
@@ -540,9 +591,13 @@ def parse_annex_vii(pdf):
 # ---------------------------------------------------------------- main
 
 def main(pdf, out_dir):
-    iv, iv_notes = parse_annex_iv(pdf)
-    vi, vi_notes, vi_purpose, vi_structured = parse_annex_vi(pdf)
-    vii, vii_notes, vii_structured = parse_annex_vii(pdf)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ingest_asean_annex_ii import SourceText  # the rule contract's reading of the source
+
+    src, dropped = SourceText(pdf), []
+    iv, iv_notes = parse_annex_iv(pdf, src, dropped)
+    vi, vi_notes, vi_purpose, vi_structured = parse_annex_vi(pdf, src, dropped)
+    vii, vii_notes, vii_structured = parse_annex_vii(pdf, src, dropped)
     for name, cards in (("annex-iv.json", iv), ("annex-vi.json", vi), ("annex-vii.json", vii)):
         ids = [c["id"] for c in cards]
         dupes = sorted({i for i in ids if ids.count(i) > 1})
@@ -571,6 +626,10 @@ def main(pdf, out_dir):
         f.write(f"- With a structured cap: {vii_structured}\n")
         f.write(f"- Also colouring agents (UV limit applies in sunscreens only): {', '.join(sorted(VII_ALSO_COLOURANT))}\n")
         f.writelines(f"- {n}\n" for n in vii_notes)
+        f.write("\n## Name corrections (rule contract, 2026-12-18)\n\n")
+        f.writelines(f"- {k}: target printed as '{n}'\n" for k, n in PRINTED_NAMES.items())
+        f.write(f"\n## Names not printed in the source ({len(dropped)}): aliases dropped, targets kept\n\n")
+        f.writelines(f"- {k}: {n}\n" for k, n in dropped) if dropped else f.write("None.\n")
         f.write("\n## Every card (target | aliases | limits)\n\n")
         for c in [*iv, *vi, *vii]:
             f.write(f"- {c['citation']}: {c['target']} | {'; '.join(c['aliases'])} | {c.get('limits', '')}{' | excluded: ' + ','.join(c['excludedFields']) if c.get('excludedFields') else ''}\n")

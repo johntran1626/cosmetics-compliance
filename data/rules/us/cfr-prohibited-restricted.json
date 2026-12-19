@@ -1,0 +1,219 @@
+[
+  {
+    "id": "us-700-11-bithionol",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bithionol",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.11",
+    "text": "Bithionol is prohibited in US cosmetics: it causes photosensitivity, and FDA may take regulatory action against any cosmetic containing it (21 CFR 700.11).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.11",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Regulatory proceedings may be initiated with respect to any cosmetic preparation containing bithionol"
+    ]
+  },
+  {
+    "id": "us-700-13-mercury",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Mercury compounds",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 700.13",
+    "text": "Mercury compounds are prohibited in US cosmetics, with two exceptions (21 CFR 700.13(d)(2)). (i) An unavoidable trace below 1 ppm (0.0001%), calculated as the metal. (ii) Eye-area cosmetics only: up to 65 ppm (0.0065%) as the metal, as a preservative. Other limitations: (ii) applies only where no effective and safe nonmercurial preservative is available. Mercury as a skin-bleaching agent makes the product a misbranded drug (700.13(d)(1)).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.13",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "is less than 1 part per million (0.0001 percent), calculated as the metal",
+      "It is a cosmetic intended for use only in the area of the eye, it contains no more than 65 parts per million (0.0065 percent) of mercury, calculated as the metal, as a preservative, and there is no effective and safe nonmercurial substitute preservative available for use in such cosmetic."
+    ],
+    "aliases": [
+      "Mercury"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.0065,
+        "whenCategory": "EYE_PRODUCT"
+      },
+      {
+        "maxPct": 0.0001,
+        "otherwise": true
+      }
+    ]
+  },
+  {
+    "id": "us-700-14-vinyl-chloride",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Vinyl chloride",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.14",
+    "text": "Vinyl chloride is prohibited in US cosmetic aerosol products, including as a propellant (21 CFR 700.14).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.14",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Any cosmetic aerosol product containing vinyl chloride as an ingredient shipped within the jurisdiction of the Act is subject to regulatory action."
+    ],
+    "aliases": [
+      "Chloroethylene"
+    ],
+    "condition": "Any cosmetic aerosol product containing vinyl chloride as an ingredient (21 CFR 700.14(b)). Prohibited in aerosol products; confirm the product form."
+  },
+  {
+    "id": "us-700-15-halogenated-salicylanilides",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Halogenated salicylanilides",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.15",
+    "text": "Tribromsalan, dibromsalan, metabromsalan and 3,3',4,5'-tetrachlorosalicylanilide (TCSA) are prohibited in US cosmetics at any level and for any purpose (21 CFR 700.15).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.15",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "any cosmetic product that contains such a halogenated salicylanilide as an ingredient at any level for any purpose is deemed to be adulterated",
+      "Halogenated salicylanilides (tribromsalan (TBS,3,4′,5-tribromosalicylanilide), dibromsalan (DBS,4′5-dibromosalicylanilide), metabromsalan (MBS, 3,5-dibromosalicylanilide) and 3,3′,4,5′-tetrachlorosalicylanilide (TCSA))"
+    ],
+    "aliases": [
+      "Tribromsalan",
+      "Dibromsalan",
+      "Metabromsalan",
+      "3,4',5-Tribromosalicylanilide",
+      "3,4′,5-Tribromosalicylanilide",
+      "4',5-Dibromosalicylanilide",
+      "4′,5-Dibromosalicylanilide",
+      "3,5-Dibromosalicylanilide",
+      "3,3',4,5'-Tetrachlorosalicylanilide",
+      "3,3′,4,5′-Tetrachlorosalicylanilide",
+      "TCSA"
+    ]
+  },
+  {
+    "id": "us-700-16-zirconium-aerosol",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zirconium",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.16",
+    "text": "Zirconium-containing ingredients are prohibited in US aerosol cosmetic products (21 CFR 700.16). Non-aerosol use is not covered by this rule.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.16",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Any aerosol cosmetic product containing zirconium is deemed to be adulterated"
+    ],
+    "condition": "Any aerosol cosmetic product containing zirconium (21 CFR 700.16(b)). Prohibited in aerosol products only; confirm the product form."
+  },
+  {
+    "id": "us-700-18-chloroform",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chloroform",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.18",
+    "text": "Chloroform is prohibited as an ingredient of US cosmetics (21 CFR 700.18). Residues from its use as a processing solvent, or as a byproduct of making an ingredient, do not count as an ingredient.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.18",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Any cosmetic product containing chloroform as an ingredient is adulterated"
+    ]
+  },
+  {
+    "id": "us-700-19-methylene-chloride",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methylene chloride",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.19",
+    "text": "Methylene chloride is prohibited as an ingredient of US cosmetics (21 CFR 700.19).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.19",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Any cosmetic product that contains methylene chloride as an ingredient is deemed adulterated"
+    ]
+  },
+  {
+    "id": "us-700-23-cfc-propellants",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chlorofluorocarbon propellants",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.23",
+    "text": "Chlorofluorocarbons may not be used as propellants in self-pressurized (aerosol) cosmetic containers (21 CFR 700.23, referring to 21 CFR 2.125).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.23",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The use of chlorofluorocarbons in cosmetics as propellants in self-pressurized containers is prohibited"
+    ],
+    "aliases": [
+      "Chlorofluorocarbon",
+      "Chlorofluorocarbons",
+      "Trichlorofluoromethane",
+      "Dichlorodifluoromethane",
+      "Dichlorotetrafluoroethane",
+      "CFC-11",
+      "CFC-12",
+      "CFC-114"
+    ],
+    "condition": "The use of chlorofluorocarbons in cosmetics as propellants in self-pressurized containers is prohibited (21 CFR 700.23). Confirm whether the product is an aerosol using it as a propellant."
+  },
+  {
+    "id": "us-700-27-prohibited-cattle-materials",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Prohibited cattle materials",
+    "ruleStatus": "BANNED",
+    "citation": "21 CFR 700.27",
+    "text": "No US cosmetic may be made from, processed with, or contain prohibited cattle materials (specified risk materials, and others) (21 CFR 700.27). Tallow with no more than 0.15% insoluble impurities, tallow derivatives, gelatin, hides and milk products are not prohibited cattle materials. Manufacturers using cattle material must keep records.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-700.27",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "No cosmetic shall be manufactured from, processed with, or otherwise contain, prohibited cattle materials."
+    ],
+    "aliases": [
+      "Specified risk materials",
+      "Mechanically separated beef"
+    ]
+  },
+  {
+    "id": "us-250-250-hexachlorophene",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hexachlorophene",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 250.250(e)",
+    "text": "Hexachlorophene may be used in US cosmetics only as a preservative, at no more than 0.1% (w/w), and not in products applied to or meant for mucous membranes (21 CFR 250.250(e)). Other limitations: only at the lowest level needed to preserve the product, and only where no alternative preservative has yet been shown to be as effective.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-250.250",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hexachlorophene may be used as a preservative in cosmetic products other than those which in normal use may be applied to mucous membranes or which are intended to be used on mucous membranes, at a level that is no higher than necessary to achieve the intended preservative function, and in no event higher than 0.1 percent."
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  }
+]

@@ -1,0 +1,151 @@
+{
+ "batch": "us-cfr",
+ "title": "United States 21 CFR (Part 700 and color additives): judgement calls",
+ "items": [
+  {
+   "id": "us-cfr-q-weak-ban-wording",
+   "market": "US_FDA",
+   "subject": "Bithionol and vinyl chloride",
+   "question": "Most Part 700 bans say a cosmetic with the substance \"is adulterated\". Two use weaker wording. For bithionol (700.11), FDA says regulatory proceedings \"may be initiated\". For vinyl chloride in aerosols (700.14), such products are \"subject to regulatory action\". Neither says \"prohibited\" in so many words. Should both be treated as bans?",
+   "lawSays": [
+    {
+     "quote": "Regulatory proceedings may be initiated with respect to any cosmetic preparation containing bithionol",
+     "citation": "21 CFR 700.11",
+     "url": "https://www.ecfr.gov/current/title-21/section-700.11"
+    },
+    {
+     "quote": "Any cosmetic aerosol product containing vinyl chloride as an ingredient shipped within the jurisdiction of the Act is subject to regulatory action.",
+     "citation": "21 CFR 700.14",
+     "url": "https://www.ecfr.gov/current/title-21/section-700.14"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "FDA lists both on its prohibited and restricted ingredients page, and the rules exist only to take them off the market.",
+    "userMessage": "Bithionol is prohibited in US cosmetics (21 CFR 700.11)."
+   },
+   "ifApproved": "Bithionol FAILs. Vinyl chloride WARNs (prohibited in aerosols; confirm the product form).",
+   "example": {
+    "product": "Shampoo with bithionol",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "us-700-11-bithionol",
+    "us-700-14-vinyl-chloride"
+   ],
+   "createdAt": "2026-12-19T03:15:00.000Z"
+  },
+  {
+   "id": "us-cfr-q-certified-colors-pass",
+   "market": "US_FDA",
+   "subject": "Certified color additives (Part 74)",
+   "question": "Every Part 74 color (for example D&C Red No. 7) must come from a batch certified by FDA. The checker can't see certification from an ingredient list. Where the color is listed for the product type, should it PASS, mentioning certification in the message? Or should it always WARN?",
+   "lawSays": [
+    {
+     "quote": "The color additive D&C Red No. 7 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice.",
+     "citation": "21 CFR 74.2307",
+     "url": "https://www.ecfr.gov/current/title-21/section-74.2307"
+    },
+    {
+     "quote": "FD&C Blue No. 1 may be safely used for coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with current good manufacturing practice.",
+     "citation": "21 CFR 74.2101",
+     "url": "https://www.ecfr.gov/current/title-21/section-74.2101"
+    }
+   ],
+   "suggestion": {
+    "verdict": "PASS",
+    "because": "Certified colors are sold only as certified batches, so the formulator's risk is the use, which the checker does verify. The same question is open for India's purity criteria.",
+    "userMessage": "D&C Red No. 7 is a US color additive listed for cosmetics (21 CFR 74.2307). Each batch must be certified by FDA."
+   },
+   "ifApproved": "The 39 Part 74 color cards PASS where listed and FAIL where not listed.",
+   "example": {
+    "product": "Lipstick with D&C Red No. 7",
+    "result": "PASS"
+   },
+   "cardIds": [
+    "us-74-2052",
+    "us-74-2053",
+    "us-74-2101-lakes",
+    "us-74-2101",
+    "us-74-2104",
+    "us-74-2151",
+    "us-74-2203",
+    "us-74-2205",
+    "us-74-2206",
+    "us-74-2208",
+    "us-74-2254",
+    "us-74-2255",
+    "us-74-2260",
+    "us-74-2261",
+    "us-74-2304",
+    "us-74-2306",
+    "us-74-2307",
+    "us-74-2317",
+    "us-74-2321",
+    "us-74-2322",
+    "us-74-2327",
+    "us-74-2328",
+    "us-74-2330",
+    "us-74-2331",
+    "us-74-2333",
+    "us-74-2334",
+    "us-74-2336",
+    "us-74-2340-lakes",
+    "us-74-2340",
+    "us-74-2602",
+    "us-74-2602a",
+    "us-74-2705-lakes",
+    "us-74-2705",
+    "us-74-2706",
+    "us-74-2707",
+    "us-74-2707a",
+    "us-74-2708",
+    "us-74-2710",
+    "us-74-2711"
+   ],
+   "createdAt": "2026-12-19T03:15:00.000Z"
+  },
+  {
+   "id": "us-cfr-q-specific-use-categories",
+   "market": "US_FDA",
+   "subject": "Colors limited to named uses",
+   "question": "Some colors are listed only for named uses, and the checker maps each use to a product category. Henna, \"coloring hair only\", goes to hair dyes and hair care. Disodium EDTA-copper, \"shampoos\", goes to hair care. D&C Black No. 2 and No. 3 (eyeliner, mascara, lipstick, makeup and so on) go to eye, lip, makeup and nail products. Luminescent zinc sulfide (facial makeup, nail polish) goes to makeup and nail products. Silver nitrate (eyebrow and eyelash tints) goes to eye products. Use in any other category FAILs. Is that mapping right?",
+   "lawSays": [
+    {
+     "quote": "The color additive henna may be safely used for coloring hair only.",
+     "citation": "21 CFR 73.2190",
+     "url": "https://www.ecfr.gov/current/title-21/section-73.2190"
+    },
+    {
+     "quote": "D&C Black No. 2 may be safely used for coloring the following cosmetics in amounts consistent with current good manufact",
+     "citation": "21 CFR 74.2052",
+     "url": "https://www.ecfr.gov/current/title-21/section-74.2052"
+    },
+    {
+     "quote": "The color additive luminescent zinc sulfide may be safely used for coloring externally applied facial makeup preparations and nail polish in",
+     "citation": "21 CFR 73.2995",
+     "url": "https://www.ecfr.gov/current/title-21/section-73.2995"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "The listings name the uses. A color outside its listed use is not authorised (21 CFR 70.5 and FD&C Act 721).",
+    "userMessage": "Henna is listed for coloring hair only (21 CFR 73.2190); not permitted in skin care."
+   },
+   "ifApproved": "These 6 colors FAIL outside the mapped categories and PASS (or are checked against their caps) inside them.",
+   "example": {
+    "product": "Skin cream with henna",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "us-73-2190",
+    "us-73-2120",
+    "us-74-2052",
+    "us-74-2053",
+    "us-73-2995",
+    "us-73-2550"
+   ],
+   "createdAt": "2026-12-19T03:15:00.000Z"
+  }
+ ]
+}
