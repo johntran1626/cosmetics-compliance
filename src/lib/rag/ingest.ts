@@ -29,6 +29,7 @@ import taiwanProhibited from "../../../data/rules/taiwan/prohibited.json";
 import taiwanRestricted from "../../../data/rules/taiwan/restricted.json";
 import taiwanPreservatives from "../../../data/rules/taiwan/preservatives.json";
 import taiwanSunscreens from "../../../data/rules/taiwan/sunscreens.json";
+import taiwanColorants from "../../../data/rules/taiwan/colorants.json";
 import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
@@ -249,6 +250,7 @@ const PARSED_RULE_FILES: unknown[][] = [
   taiwanRestricted,
   taiwanPreservatives,
   taiwanSunscreens,
+  taiwanColorants,
 ];
 
 /**

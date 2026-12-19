@@ -114,7 +114,8 @@
   - Restricted list approved and committed 2026-12-18 (7f5013c)
   - Preservative list built 2026-12-18 (`scripts/ingest_taiwan_preservatives.py` → `data/rules/taiwan/preservatives.json`, `preservatives-review.md`): 化粧品防腐劑成分名稱及使用限制表, 衛授食字第1081609206號 (2019-12-05, in force 2020-07-01), entries 1–57, saved `preservatives-2019.pdf` + notice. 64 cards: caps structured where the columns map; footnote (1)/(3) dual-use entries kept as text (WARN); caps counted as the acid checked on the free acid only (salts and esters scope only); "not in oral/lip/eye/mucosa products" conditions bar those categories. Shared fix in the restricted script: "(口腔製劑除外)" no longer bars oral products when another group of the entry allows them (restricted cards unchanged). 15 golden cases and provenance pass. Review batch approved 2026-12-18
   - Sunscreen list (化粧品防曬劑成分使用限制表, 2024-07-01): 28 cards for entries 1–27 (`data/rules/taiwan/sunscreens.json`, `scripts/ingest_taiwan_sunscreens.py`); headline % checked; "以 acid 計" checked on the free acid (Benzophenone-5 salt card without %); zinc oxide and titanium dioxide text-only (also colorants); 10 golden cases + provenance test; review list `sunscreens-review.md`
-  - Next: colorant table; then claims
+  - Colorant list (化粧品色素成分使用限制表, 2021-07-01): 171 cards, entries 1–152 plus the 19 note-2 colorants (BANNED) (`data/rules/taiwan/colorants.json`, `scripts/ingest_taiwan_colorants.py`); use categories as ASEAN Annex IV; hair-dye bar; CI salts (":n") match; 9 golden cases + provenance test. Hair-dye entries of the restricted list that are also permitted colorants (16) now cap hair dyes only and WARN elsewhere (restricted ingest reads colorants.json; build colorants first). Review list `colorants-review.md` (approved)
+  - Next: claims (化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則)
 
 ### Cross-cutting
 - [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)

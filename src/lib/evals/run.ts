@@ -1770,8 +1770,86 @@ const TW_RES_2027 = "Taiwan TFDA Restricted List (2027)";
 /** Preservative list, 衛授食字第1081609206號 (2019-12-05, in force 2020-07-01). */
 const TW_PRES = "Taiwan TFDA Preservative List";
 const TW_SUN = "Taiwan TFDA Sunscreen List";
+const TW_COL = "Taiwan TFDA Colorant List";
 
 export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "tw-col-hair-dye-entry-in-lipstick",
+    description: "Acid Red 33 is a permitted colorant (#37): its hair-dye entry (restricted #138) does not fail a lipstick",
+    input: { productName: "Lipstick", market: "TW_TFDA", productCategory: "LIP_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Acid Red 33", concentrationPct: 0.5 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_COL}/37`,
+  },
+  {
+    id: "tw-res-acid-red-18-hair-dye-over",
+    description: "Acid Red 18 0.8% in a non-oxidative hair dye is over the 0.5% hair-dye cap (restricted #134)",
+    input: { productName: "Hair colour", market: "TW_TFDA", productCategory: "HAIR_DYE_NON_OXIDATIVE", productType: "RINSE_OFF", ingredients: [{ name: "Acid Red 18", concentrationPct: 0.8 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_RES}/134`,
+  },
+  {
+    id: "tw-col-ci12085-over",
+    description: "CI 12085 4% is over its 3% limit (#9)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "LIP_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "CI 12085", concentrationPct: 4 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL}/9`,
+  },
+  {
+    id: "tw-col-ci12085-within",
+    description: "CI 12085 2% is within its 3% limit (#9)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "LIP_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "CI 12085", concentrationPct: 2 }] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_COL}/9`,
+  },
+  {
+    id: "tw-col-cat2-eye",
+    description: "CI 10316 (category 2) is not allowed around the eyes (#3)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "EYE_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "CI 10316", concentrationPct: 0.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL}/3`,
+  },
+  {
+    id: "tw-col-cat3-lip",
+    description: "Pigment Yellow 1, CI 11680 (category 3), is not allowed on mucous membranes (#4)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "LIP_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Pigment Yellow 1", concentrationPct: 0.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL}/4`,
+  },
+  {
+    id: "tw-col-cat4-leave-on",
+    description: "CI 10006 (category 4) is for rinse-off products only (#1)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "CI 10006", concentrationPct: 0.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL}/1`,
+  },
+  {
+    id: "tw-col-hair-dye",
+    description: "CI 11920 may not be used in hair dyes (#7)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "HAIR_DYE_OXIDATIVE", productType: "RINSE_OFF", ingredients: [{ name: "CI 11920", concentrationPct: 0.5 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL}/7`,
+  },
+  {
+    id: "tw-col-lake-limit",
+    description: "A salt of CI 15630 (CI 15630:1) takes the entry's 3% limit (note 1, #25)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "MAKEUP", productType: "LEAVE_ON", ingredients: [{ name: "CI 15630:1", concentrationPct: 4 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL}/25`,
+  },
+  {
+    id: "tw-col-note2",
+    description: "CI 16150 is excluded by note 2 (#8)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "MAKEUP", productType: "LEAVE_ON", ingredients: [{ name: "CI 16150", concentrationPct: 0.1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL} (note 2)/8`,
+  },
+  {
+    id: "tw-col-note2-name",
+    description: "Metanil Yellow (CI 13065) is excluded by note 2 (#6)",
+    input: { productName: "Colour test", market: "TW_TFDA", productCategory: "MAKEUP", productType: "LEAVE_ON", ingredients: [{ name: "Metanil Yellow", concentrationPct: 0.1 }] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_COL} (note 2)/6`,
+  },
   {
     id: "tw-sun-octocrylene-over",
     description: "Octocrylene 12% is over 10% (#10)",
