@@ -259,6 +259,9 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Import registration or manufacturing license",
       "BIS standard conformity and labeling",
+      "IS 4707 lists (Part 1 colourants; Part 2 prohibited and restricted ingredients, preservatives, UV filters), incorporated by Cosmetics Rules 2020 rule 39(2)-(3): not loaded yet (needs the BIS 2025 edition)",
+      "Animal testing bans (rules 18(4), 39(7)), heavy-metal limits in colours (rule 39(3)), soap colours (Tenth Schedule Part II), country-of-origin standards for products outside the Ninth Schedule (rule 39(1))",
+      "Mercury and fluoride limits are counted as the metal or fluoride: a compound's % is not checked against them",
     ],
   },
 };

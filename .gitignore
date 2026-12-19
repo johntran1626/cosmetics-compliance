@@ -18,3 +18,6 @@ AGENTS.md
 # Python bytecode
 __pycache__/
 *.pyc
+
+# BIS standards are copyrighted: keep local, commit only the derived rule cards
+data/sources/india/bis/

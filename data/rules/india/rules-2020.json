@@ -1,0 +1,132 @@
+[
+  {
+    "id": "in-rule-39-4-hexachlorophene",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Hexachlorophene",
+    "ruleStatus": "BANNED",
+    "citation": "India Cosmetics Rules 2020 Rule 39(4)",
+    "text": "Hexachlorophene may not be used in cosmetics imported into or manufactured in India (Cosmetics Rules 2020, rules 18(3) and 39(4)). Exception: soaps manufactured in India may contain up to 1% w/w, with the label warning \"Contains hexachlorophene - not to be used on babies\".",
+    "sourceUrl": "https://thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf",
+    "effectiveDate": "2020-12-15",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "No cosmetic containing hexachlorophene shall be manufactured",
+      "No cosmetic containing hexachlorophene shall be imported."
+    ],
+    "condition": "in case of soaps, hexachlorophene may be used in concentrations not exceeding one per cent weight by weight (manufacture only; imports barred by rule 18(3)), with the warning \"Contains hexachlorophene - not to be used on babies\""
+  },
+  {
+    "id": "in-rule-39-5-mercury",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Mercury",
+    "ruleStatus": "RESTRICTED",
+    "citation": "India Cosmetics Rules 2020 Rule 39(5)",
+    "text": "Mercury in cosmetics in India (Cosmetics Rules 2020, rule 39(5)): in products for use only in the eye area, not more than 70 ppm (0.007%) calculated as the metal, as a preservative; in other finished products, unintentional mercury not more than 1 ppm. Mercury compounds count as the metal (not checked on the compound's %).",
+    "sourceUrl": "https://thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf",
+    "effectiveDate": "2020-12-15",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "in cosmetics intended for use only in the area of eye, the level of mercury not exceeding seventy",
+      "in other finished cosmetic products, unintentional mercury shall not exceed one part per million"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.007,
+        "whenCategory": "EYE_PRODUCT"
+      },
+      {
+        "maxPct": 0.0001,
+        "otherwise": true
+      }
+    ]
+  },
+  {
+    "id": "in-rule-39-6-lead",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Lead compounds (for colouring)",
+    "ruleStatus": "BANNED",
+    "citation": "India Cosmetics Rules 2020 Rule 39(6)",
+    "text": "Lead compounds may not be used to colour cosmetics in India (Cosmetics Rules 2020, rule 39(6)).",
+    "sourceUrl": "https://thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf",
+    "effectiveDate": "2020-12-15",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The use of lead and arsenic compounds for the purpose of colouring cosmetics is prohibited."
+    ],
+    "condition": "for the purpose of colouring cosmetics",
+    "namePatterns": [
+      "^lead(?=\\s|$)"
+    ]
+  },
+  {
+    "id": "in-rule-39-6-arsenic",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Arsenic compounds (for colouring)",
+    "ruleStatus": "BANNED",
+    "citation": "India Cosmetics Rules 2020 Rule 39(6)",
+    "text": "Arsenic compounds may not be used to colour cosmetics in India (Cosmetics Rules 2020, rule 39(6)).",
+    "sourceUrl": "https://thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf",
+    "effectiveDate": "2020-12-15",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The use of lead and arsenic compounds for the purpose of colouring cosmetics is prohibited."
+    ],
+    "condition": "for the purpose of colouring cosmetics",
+    "namePatterns": [
+      "^arsenic(?=\\s|$)"
+    ]
+  },
+  {
+    "id": "in-rule-37-ppd",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Para-phenylenediamine",
+    "ruleStatus": "RESTRICTED",
+    "citation": "India Cosmetics Rules 2020 Rule 37",
+    "text": "Hair dyes containing para-phenylenediamine or other dyes, colours and pigments must carry the caution legend of rule 37 (skin irritation; preliminary patch test; not for eyelashes or eyebrows) in English and local languages on the inner and outer labels, with patch-test instructions in the pack (Cosmetics Rules 2020, rule 37).",
+    "sourceUrl": "https://thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf",
+    "effectiveDate": "2020-12-15",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hair dyes containing Para- phenylenediamine or other dyes, colours and pigments shall be labelled with the following legend"
+    ],
+    "aliases": [
+      "p-Phenylenediamine"
+    ]
+  },
+  {
+    "id": "in-rule-38-fluoride",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Fluoride (toothpaste)",
+    "ruleStatus": "RESTRICTED",
+    "citation": "India Cosmetics Rules 2020 Rule 38",
+    "text": "Toothpaste fluoride content may not exceed 1000 ppm, and the fluoride content in ppm must be stated on the tube and carton, with the date of expiry (Cosmetics Rules 2020, rule 38). The limit is counted as fluoride, so a fluoride compound's % is not checked against it.",
+    "sourceUrl": "https://thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf",
+    "effectiveDate": "2020-12-15",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Fluoride content in toothpaste shall not be more than 1000 ppm and the content of fluoride in terms"
+    ],
+    "namePatterns": [
+      "fluoride$",
+      "monofluorophosphate$"
+    ]
+  }
+]
