@@ -3,6 +3,7 @@
 ## Current Step
 - **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) and Phase 2 (China) live 2026-12-18; Phase 3 Japan and Korea loaded and approved (PLANNED); Phase 4.1 Taiwan prohibited list approved; restricted list approved; preservative list built, awaiting review
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
+- **Decisions page live (2026-12-18):** interpretive questions now go to `npm run decisions` (http://localhost:3000/decisions) instead of review lists in chat. First batch waiting: "near the limit: ingredients that also have other rules" (ASEAN 25, China 41, Taiwan 79, Korea 57 rules)
 
 ## Completed
 - [x] Workspace initialized with Next.js 15, TypeScript (strict), Zod, and Vitest boilerplate
@@ -126,6 +127,12 @@ Decision log: every approved interpretive decision, by country, in plain English
   - Japan and Korea → ACTIVE when approved
 
 ### Cross-cutting
+- [x] 2026-12-18: Decisions page and review workflow (approved 2026-12-18)
+  - `/decisions` (local only; 404 in production): tabs Needs review / Approved / Rejected / History, country filter, plain-English question cards with the law quoted, buttons Approve / Approve as… / Reject (reason required), approve-all per batch, Reopen
+  - Data: questions in `data/decisions/items/<batch>.json` (written by scripts), decisions appended to `data/decisions/log.jsonl`; fingerprints make an approval go stale when its rules or question change
+  - Checker: fourth verdict NEEDS_REVIEW (severity REVIEW) for unconfirmed rules, ranked between WARN and FAIL; every WARN carries a reason; near-limit = 70% of the cap (below → PASS); 8 golden cases WARN → PASS (citations unchanged)
+  - Claude's side: `npm run decisions:status` (what was decided, rejection reasons, what's waiting) and `npm run decisions:applied -- <id> "<note>"`; launch-gate test uses each ACTIVE market's `launchedAt`
+  - First batch `near-limit-conditions` (scripts/decisions/near-limit-conditions.ts): pending your review
 - [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)
 - [ ] Real-LLM eval run across all markets (evals currently only exercise `evaluateFromRules`) 🔒 costs money
 - [ ] Freshness: report of cards past a `lastVerified` threshold; re-run ingest when annexes update

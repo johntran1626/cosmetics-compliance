@@ -7,7 +7,7 @@ import type {
   ProductCategory,
   ProductType,
 } from "@/lib/schemas/compliance";
-import { PRODUCT_CATEGORY_LABELS } from "@/lib/schemas/compliance";
+import { PRODUCT_CATEGORY_LABELS, WARN_REASON_LABELS } from "@/lib/schemas/compliance";
 import { activeMarkets } from "@/lib/markets/registry";
 
 const MARKET_OPTIONS = activeMarkets();
@@ -23,7 +23,23 @@ const REGION_LABELS: Record<string, string> = {
 const STATUS_STYLES = {
   PASS: { bg: "#dcfce7", border: "#16a34a", text: "#14532d" },
   WARN: { bg: "#fef9c3", border: "#ca8a04", text: "#713f12" },
+  NEEDS_REVIEW: { bg: "#ede9fe", border: "#7c3aed", text: "#4c1d95" },
   FAIL: { bg: "#fee2e2", border: "#dc2626", text: "#7f1d1d" },
+} as const;
+
+const STATUS_LABELS = {
+  PASS: "PASS",
+  WARN: "WARN",
+  NEEDS_REVIEW: "NEEDS REVIEW",
+  FAIL: "FAIL",
+} as const;
+
+/** A finding's label: severity shown as its verdict, with the WARN reason. */
+const SEVERITY_LABELS = {
+  INFO: "PASS",
+  WARNING: "WARN",
+  REVIEW: "NEEDS REVIEW",
+  CRITICAL: "FAIL",
 } as const;
 
 /** "Salicylic Acid 2%" → { name: "Salicylic Acid", concentrationPct: 2 }. */
@@ -259,7 +275,7 @@ export default function ComplianceCheckerPage() {
           }}
         >
           <div style={{ fontSize: 20, fontWeight: 700, marginBottom: 6 }}>
-            Verdict: {verdict.status}
+            Verdict: {STATUS_LABELS[verdict.status]}
           </div>
           <p style={{ marginTop: 0 }}>{verdict.summary}</p>
 
@@ -267,7 +283,10 @@ export default function ComplianceCheckerPage() {
             <ul style={{ paddingLeft: 20, marginBottom: 0 }}>
               {verdict.findings.map((finding, idx) => (
                 <li key={`${finding.target}-${idx}`} style={{ marginBottom: 8 }}>
-                  <strong>[{finding.severity}]</strong>{" "}
+                  <strong>
+                    [{SEVERITY_LABELS[finding.severity]}
+                    {finding.warnReason ? ` · ${WARN_REASON_LABELS[finding.warnReason]}` : ""}]
+                  </strong>{" "}
                   <code>{finding.target}</code> — {finding.message}{" "}
                   <em>({finding.citation})</em>
                 </li>

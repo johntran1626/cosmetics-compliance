@@ -4,6 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "decisions": "(sleep 6 && open http://localhost:3000/decisions) & next dev",
+    "decisions:status": "vite-node --config vitest.config.ts scripts/decisions/cli.ts status",
+    "decisions:applied": "vite-node --config vitest.config.ts scripts/decisions/cli.ts applied",
+    "decisions:build-near-limit": "vite-node --config vitest.config.ts scripts/decisions/near-limit-conditions.ts",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",

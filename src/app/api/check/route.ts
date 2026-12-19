@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { ZodError } from "zod";
 import { evaluateCompliance, GroundingError } from "@/lib/ai/evaluate";
 import { ComplianceCheckInputSchema } from "@/lib/schemas/compliance";
+import { loadReviewOverlay } from "@/lib/decisions/store";
 
 /** POST /api/check — Validate a cosmetic product submission and return a compliance verdict. */
 export async function POST(request: Request): Promise<NextResponse> {
@@ -27,7 +28,8 @@ export async function POST(request: Request): Promise<NextResponse> {
   }
 
   try {
-    const verdict = await evaluateCompliance(parsed.data);
+    // Rules not yet confirmed on the decisions page show as NEEDS_REVIEW.
+    const verdict = await evaluateCompliance(parsed.data, { reviewOverlay: loadReviewOverlay() });
     return NextResponse.json(verdict, { status: 200 });
   } catch (error) {
     if (error instanceof ZodError || error instanceof GroundingError) {

@@ -261,11 +261,32 @@ describe("Concentration limits", () => {
     expect(v.status).toBe("FAIL");
   });
 
-  it("warns when within the limit for the product type", () => {
+  it("passes well within the limit (under 70% of it), with the share shown", () => {
     const v = check(
       input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid(1) })
     );
+    expect(v.status).toBe("PASS");
+    expect(v.findings[0]?.message).toContain("50% of the 2% limit");
+  });
+
+  it("warns near the limit (70% of it or more) with the NEAR_LIMIT reason", () => {
+    for (const pct of [1.4, 2]) {
+      const v = check(
+        input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid(pct) })
+      );
+      expect(v.status).toBe("WARN");
+      expect(v.findings[0]?.warnReason).toBe("NEAR_LIMIT");
+    }
+    const below = check(
+      input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid(1.39) })
+    );
+    expect(below.status).toBe("PASS");
+  });
+
+  it("gives every rule-based WARN a reason", () => {
+    const v = check(input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid() }));
     expect(v.status).toBe("WARN");
+    expect(v.findings[0]?.warnReason).toBe("PERCENT_MISSING");
   });
 
   it("uses the strictest limit when product type is unknown", () => {
