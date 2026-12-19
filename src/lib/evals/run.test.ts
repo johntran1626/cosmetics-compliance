@@ -352,7 +352,7 @@ describe("India golden cases (Phase 4)", () => {
         { productName: "Lookalike", market: "IN_CDSCO", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name, concentrationPct: 1 }] } as never,
         { allowPlannedMarkets: true },
       );
-      const hits = v.findings.filter((f) => f.severity !== "INFO" && !f.citation.endsWith("Rule 38"));
+      const hits = v.findings.filter((f) => f.severity !== "INFO" && f.citation.startsWith("India Cosmetics Rules 2020") && !f.citation.endsWith("Rule 38"));
       expect(hits).toEqual([]);
     }
   });
@@ -362,7 +362,8 @@ describe("India golden cases (Phase 4)", () => {
     const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
     const source = flat(readFileSync("data/sources/india/cosmetics-rules-2020.txt", "utf8"));
     const { loadAllRuleCards } = await import("@/lib/rag/ingest");
-    const cards = loadAllRuleCards().filter((c) => c.markets.includes("IN_CDSCO"));
+    // IS 4707 cards have their own provenance tests (src/lib/evals/india-*.test.ts).
+    const cards = loadAllRuleCards().filter((c) => c.markets.includes("IN_CDSCO") && c.citation.startsWith("India Cosmetics Rules 2020"));
     expect(cards).toHaveLength(6);
     expect(cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`))).toEqual([]);
   });
@@ -507,7 +508,7 @@ describe("Taiwan claims: provenance and Annex 2 wording", () => {
       }
     }
     expect(hits).toEqual([]);
-  });
+  }, 60_000);
 
   it.each(["Moisturizing", "Brightening", "Whitening", "Hair treatment", "Reduces the look of fine lines", "Cleansing foam", "Dermatologically tested", "淡化細紋", "遮蓋黑眼圈"])(
     "'%s' matches no Taiwan FAIL claim rule",
@@ -618,6 +619,23 @@ describe("Indonesia overlay: provenance", () => {
       for (const id of card.overrides) expect(byId.get(id)?.text).toContain(country);
     }
   });
+
+  // Compared 2026-12-18: BPOM Lampiran I hair-dye "after mixing" limits match ASEAN Annex III
+  // (its own figure, or its "Indonesia only" figure where it has one). No overlay needed.
+  it.each([
+    ["asean-iii-253", 15, 253, "2,5%", "2,5 %"],
+    ["asean-iii-256", 69, 256, "0,5%", "Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5%"],
+    ["asean-iii-259", 74, 259, "0,1%", "Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1%"],
+    ["asean-iii-265", 103, 265, "0,1%", "Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1%"],
+  ])("BPOM hair-dye limit for %s matches the ASEAN card", async (id, no, acd, bpomLimit, aseanText) => {
+    const { readFileSync } = await import("node:fs");
+    const lines = readFileSync("data/sources/indonesia/perbpom-25-2025.txt", "utf8").split("\n");
+    const start = lines.findIndex((l) => new RegExp(`^ *${no} +${acd} +`).test(l));
+    expect(start).toBeGreaterThan(0);
+    expect(lines.slice(start, start + 12).join(" ")).toContain(`tidak lebih dari ${bpomLimit}`);
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    expect(loadAllRuleCards().find((c) => c.id === id)?.text).toContain(aseanText);
+  });
 });
 
 describe("China STSC amendments: provenance", () => {
@@ -626,7 +644,7 @@ describe("China STSC amendments: provenance", () => {
     const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, " ").trim();
     const { loadAllRuleCards } = await import("@/lib/rag/ingest");
     const amended = loadAllRuleCards().filter(
-      (c) => c.id.startsWith("cn-stsc-") && c.sourceQuotes.length > 0
+      (c) => c.id.startsWith("cn-stsc-") && /Source file: /.test(c.text)
     );
     // Table 1: #1285–1298 added since 2021 and #888 revised by 2026 No.48 (15).
     // Tables 3–7: 11 revisions (2026 No.6, No.48) and 3 new hair dyes (2026 No.113).

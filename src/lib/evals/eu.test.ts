@@ -39,7 +39,7 @@ describe("EU Annexes II–VI: provenance and lookalikes", () => {
     const source = flat(readFileSync(SOURCE, "utf8"));
     const cards = await euCards();
     const byAnnex = (a: string) => cards.filter((c) => c.citation.startsWith(`EU 1223/2009 Annex ${a}/`)).length;
-    expect([byAnnex("II"), byAnnex("III"), byAnnex("IV"), byAnnex("V"), byAnnex("VI")]).toEqual([1732, 372, 154, 55, 33]);
+    expect([byAnnex("II"), byAnnex("III"), byAnnex("IV"), byAnnex("V"), byAnnex("VI")]).toEqual([1733, 372, 154, 55, 33]);
     expect(cards.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
     const missing = cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(norm(q))).map((q) => `${c.id}: ${q}`));
     expect(missing).toEqual([]);

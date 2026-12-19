@@ -65,7 +65,8 @@ def main(xlsx, out_path, review_path):
         current["category"] |= cn.rstrip().endswith("*") and not cn.rstrip().endswith("**")
         current["unclear"] |= cn.rstrip().endswith("**")
         former = cells.get("F") == "曾用名"
-        current["names"].append({"cn": clean(cn), "inci": clean(inci), "former": former})
+        current["names"].append({"cn": clean(cn), "inci": clean(inci), "former": former,
+                                 "cn_cell": cn, "inci_cell": inci})
         if cells.get("F") and not former:
             current["notes"].append(cells["F"])
         if not serial.isdigit():
@@ -87,6 +88,14 @@ def main(xlsx, out_path, review_path):
             no_name.append(str(e["serial"]))
             continue
         target = all_names[0]
+        # Quotes: the source cells (as the spreadsheet holds them) of the target and the
+        # standard Chinese name.
+        cells = {}
+        for n in e["names"]:
+            for key in ("inci", "cn"):
+                if n[key]:
+                    cells.setdefault(n[key], n[key + "_cell"])
+        quotes = list(dict.fromkeys(cells[x] for x in [target] + current_cn[:1]))
         aliases = list(dict.fromkeys(a for a in all_names if a.lower() != target.lower()))
         parts = [f"{target} is listed in the Inventory of Existing Cosmetic Ingredients in China (IECIC 2021, #{e['serial']})."]
         if current_cn and current_cn[0] != target:
@@ -114,6 +123,7 @@ def main(xlsx, out_path, review_path):
             "text": " ".join(parts),
             "sourceUrl": SOURCE_URL,
             "lastVerified": date.today().isoformat(),
+            "sourceQuotes": quotes,
         })
 
     expected = set(range(1, max(serials) + 1))
@@ -130,6 +140,7 @@ def main(xlsx, out_path, review_path):
         f.write(f"- Remarks: {sum(bool(e['notes']) for e in entries)} entries, e.g. "
                 f"{'; '.join(sorted({n for e in entries for n in e['notes']})[:8])}\n")
         f.write(f"- Skipped rows: {len(orphans)}\n")
+        f.write("- Quotes: each card quotes the spreadsheet cells of its target name and its standard Chinese name, as the cells hold them.\n")
     print(f"{len(cards)} cards, gaps {gaps[:10]}, no name {no_name[:10]}")
 
 

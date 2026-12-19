@@ -27,6 +27,7 @@ export const MARKET_IDS = [
   "KR_MFDS",
   "TW_TFDA",
   "IN_CDSCO",
+  "TR_TITCK",
 ] as const;
 
 export type MarketId = (typeof MARKET_IDS)[number];
@@ -119,6 +120,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "MoCRA facility registration and product listing",
       "Safety substantiation records and adverse event reporting",
       "Labeling requirements (21 CFR 701)",
+      "Sunscreen products are OTC drugs (monograph M020): active ingredient limits not checked",
+      "Color additive purity specifications and FDA batch certification",
     ],
   },
   EU_1223: {
@@ -288,6 +291,33 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "IS 4707 lists (Part 1 colourants; Part 2 prohibited and restricted ingredients, preservatives, UV filters), incorporated by Cosmetics Rules 2020 rule 39(2)-(3): not loaded yet (needs the BIS 2025 edition)",
       "Animal testing bans (rules 18(4), 39(7)), heavy-metal limits in colours (rule 39(3)), soap colours (Tenth Schedule Part II), country-of-origin standards for products outside the Ninth Schedule (rule 39(1))",
       "Mercury and fluoride limits are counted as the metal or fluoride: a compound's % is not checked against them",
+    ],
+  },
+  // Owned by the Turkey agent (2026-12-18): only this block.
+  TR_TITCK: {
+    id: "TR_TITCK",
+    name: "Turkey (TİTCK Cosmetic Products Regulation)",
+    region: "EUROPE",
+    status: "PLANNED",
+    unlistedIngredient: "PASS",
+    notCovered: [
+      "Product notification (ÜTS) and responsible person",
+      "Product safety report and product information file",
+      "Labeling requirements (Article 22), including fragrance allergen labeling",
+      "EU changes since July 2023 that Turkey has not adopted (its annexes were last amended on 5 March 2024): newer EU bans and limits (e.g. 4-methylbenzylidene camphor, retinol, alpha-arbutin, triclosan) are not applied unless Turkey's own text has them",
+      "Petroleum, coal-tar and natural-gas derived ingredients: benzene and benzo[a]pyrene contaminant limits, Annex II 1539–1542 (check supplier certificates)",
+      "Preservatives and UV filters not in Annexes V and VI (Article 17(1)(ç), (d)): the label does not say which ingredient is used for that purpose",
+      "Nanomaterial notification and the specifications required for (nano) colorants and UV filters (conditions are shown, not checked)",
+      "Ingredients named only in Turkish: English names come from the EU annexes by CAS number; an entry with no CAS match matches only its Turkish name",
+    ],
+    positiveLists: [
+      {
+        // Article 17(1)(c)(1): colorants not listed in Annex IV are prohibited, except in hair colouring products (Article 17(2)).
+        namePattern: /^ci ?\d{5}$/i,
+        description: "Annex IV, the list of colorants allowed in cosmetic products",
+        citation: "Turkey Cosmetics Regulation Annex IV (not listed)",
+        exemptCategories: ["HAIR_DYE_OXIDATIVE", "HAIR_DYE_NON_OXIDATIVE"],
+      },
     ],
   },
 };

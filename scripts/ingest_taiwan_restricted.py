@@ -35,7 +35,9 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from taiwan_pdf_tables import read_rows  # noqa: E402
+from taiwan_pdf_tables import (  # noqa: E402
+    BRIDGE_SOURCES, TAIWAN_SOURCES, SourceNames, limit_quotes, printed_aliases, raw_flat, read_rows,
+)
 from ingest_taiwan_prohibited import bridged, cas_bridge, GENERIC, NOT_A_NAME  # noqa: E402
 
 SRC = ROOT / "data/sources/taiwan"
@@ -226,7 +228,9 @@ def read(year):
             # The table's "※" footnotes share the last row's bands.
             bands = [c for c in r["cells"] if not c.get(0, "").startswith("※")]
             col = {k: " ".join(c.get(k, "") for c in bands if c.get(k)).strip() for k in range(8)}
-        out.append({"n": r["n"], "col": col, "bands": [c for c in r["cells"] if not c.get(0, "").startswith("※")]})
+        keep = [i for i, c in enumerate(r["cells"]) if not c.get(0, "").startswith("※")]
+        out.append({"n": r["n"], "col": col, "bands": [r["cells"][i] for i in keep],
+                     "lines": [r["lines"][i] for i in keep]})
     join_merged(out)
     return out
 
@@ -319,6 +323,7 @@ def build_card(e, year, bridge, review):
         # Name cells only (limit cells put subscripts on their own line). A cell holding several
         # names in sub-rows (retinol and its esters) is quoted name by name.
         "sourceQuotes": [q for b in e["bands"] if b.get(1) for q in re.split(r"\s(?=\[\()", nfkc(b[1]))],
+        "_entry": (year, e),
     }
     basis = [b for b in re.findall(r"以\s*([^計]+?)\s*計", nfkc(col[5])) if b]
     flat = lambda x: re.sub(r"[-\s]", "", x.lower())
@@ -442,11 +447,26 @@ def main():
         review["added"].append((e["n"], nc["target"]))
     OUT.mkdir(parents=True, exist_ok=True)
     colorant_overlap(cards, review)
+    provenance(cards, review)
     (OUT / "restricted.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
     write_review(cards, review)
     print(f"{len(cards)} cards; structured {review['structured']}; text-only {len(review['text_only'])}; "
           f"changed {len(review['changed'])}; added {len(review['added'])}; removed {len(review['removed'])}; "
           f"bridged {review['bridged']}")
+
+
+def provenance(cards, review):
+    """Rule contract: add the limit cell that states each % to the quotes, and keep only the
+    aliases printed in the saved sources (this list, or the ASEAN/China lists of the CAS bridge)."""
+    index = SourceNames(TAIWAN_SOURCES + BRIDGE_SOURCES)
+    review["dropped"], review["unquoted"] = [], []
+    for c in cards:
+        year, e = c.pop("_entry")
+        pcts = sorted({lim["maxPct"] for lim in c.get("limits", [])})
+        quotes, missing = limit_quotes(e["lines"], pcts, raw_flat(f"data/sources/taiwan/restricted-{year}.pdf"))
+        c["sourceQuotes"] += [q for q in quotes if q not in c["sourceQuotes"]]
+        review["unquoted"] += [(c["id"], p) for p in missing]
+        printed_aliases(c, index, review["dropped"])
 
 
 HAIR_DYES = {"HAIR_DYE_OXIDATIVE", "HAIR_DYE_NON_OXIDATIVE"}
@@ -524,6 +544,20 @@ def write_review(cards, review):
         f"## Not in the 2025 list (2024 card ends {IN_FORCE_2025}): {len(review['removed'])}",
         "",
         *[f"- 2024 #{n}: {t}" for n, t in review["removed"]],
+        "",
+        "## Provenance (rule contract)",
+        "",
+        "Each card quotes its name cell and, for every % limit, the limit cell (with the product-type cell "
+        "beside it where the PDF text keeps them together), verbatim from the list's PDF.",
+        f"Limits with no quotable cell: {len(review['unquoted'])}",
+        *[f"- {cid}: {p}%" for cid, p in review["unquoted"]],
+        "",
+        "Aliases must be printed in the saved sources: this list, or for names taken over by the CAS bridge "
+        "the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and China STSC 2015 "
+        "(data/sources/china/stsc-2015.pdf). Names the PDF reader or the bridged cards derived (rejoined "
+        "line breaks, several names run together, spelling variants) are dropped:",
+        f"Dropped: {len(review['dropped'])}",
+        *[f"- {cid}: {name}" for cid, name in review["dropped"]],
         "",
     ]
     (OUT / "restricted-review.md").write_text("\n".join(lines))

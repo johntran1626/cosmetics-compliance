@@ -26,10 +26,12 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from taiwan_pdf_tables import read_rows  # noqa: E402
+from taiwan_pdf_tables import (  # noqa: E402
+    BRIDGE_SOURCES, TAIWAN_SOURCES, SourceNames, limit_quotes, printed_aliases, raw_flat, read_rows,
+)
 from ingest_taiwan_prohibited import GENERIC, NOT_A_NAME, bridged, cas_bridge  # noqa: E402
 from ingest_taiwan_restricted import (  # noqa: E402
-    CAS_RE, VERIFIED, join_merged, joined, nfkc, split_names, structure, tight, variants,
+    CAS_RE, VERIFIED, join_merged, joined, nfkc, split_names, structure, variants,
 )
 
 SRC = ROOT / "data/sources/taiwan"
@@ -58,9 +60,10 @@ def read():
     rows, _ = read_rows(str(SRC / "preservatives-2019.pdf"))
     out = []
     for r in rows:
-        bands = [c for c in r["cells"] if not re.match(r"^\(\d\)|^※", c.get(0, ""))]
+        keep = [i for i, c in enumerate(r["cells"]) if not re.match(r"^\(\d\)|^※", c.get(0, ""))]
+        bands = [r["cells"][i] for i in keep]
         col = {k: " ".join(c.get(k, "") for c in bands if c.get(k)).strip() for k in range(8)}
-        out.append({"n": r["n"], "col": col, "bands": bands})
+        out.append({"n": r["n"], "col": col, "bands": bands, "lines": [r["lines"][i] for i in keep]})
     join_merged(out)
     return out
 
@@ -108,6 +111,7 @@ def main():
             "effectiveDate": "2020-07-01",
             "lastVerified": VERIFIED,
             "sourceQuotes": [q for b in e["bands"] if b.get(1) for q in [nfkc(b[1])]],
+            "_entry": e,
         }
         s = None if marks & NON_PRESERVATIVE else structure(col[4], col[5])
         bar = barred(col[6])
@@ -167,6 +171,17 @@ def main():
                     aliases=sorted({x for x in all_names if x.lower() != target.lower()}, key=lambda x: (x.lower(), x)))
         card.update({k: v for k, v in s.items() if v})
         cards.append(card)
+    # Rule contract: quote the cell stating each % and keep only aliases printed in the saved
+    # sources (this list, or the ASEAN/China lists of the CAS bridge).
+    index = SourceNames(TAIWAN_SOURCES + BRIDGE_SOURCES)
+    review["dropped"], review["unquoted"] = [], []
+    for c in cards:
+        e = c.pop("_entry")
+        pcts = sorted({lim["maxPct"] for lim in c.get("limits", [])})
+        quotes, missing = limit_quotes(e["lines"], pcts, raw_flat("data/sources/taiwan/preservatives-2019.pdf"))
+        c["sourceQuotes"] = c["sourceQuotes"] + [q for q in quotes if q not in c["sourceQuotes"]]
+        review["unquoted"] += [(c["id"], p) for p in missing]
+        printed_aliases(c, index, review["dropped"])
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "preservatives.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
     lines = [
@@ -191,6 +206,19 @@ def main():
         f"## Categories barred by the conditions column: {len(review['barred'])}",
         "",
         *[f"- #{n} {t}: {', '.join(b)}" for n, t, b in review["barred"]],
+        "",
+        "## Provenance (rule contract)",
+        "",
+        "Each card quotes its name cell and, for every % limit, the limit cell (with the product-type cell "
+        "beside it where the PDF text keeps them together), verbatim from the list's PDF.",
+        f"Limits with no quotable cell: {len(review['unquoted'])}",
+        *[f"- {cid}: {p}%" for cid, p in review["unquoted"]],
+        "",
+        "Aliases must be printed in the saved sources: this list, or for names taken over by the CAS bridge "
+        "the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and China STSC 2015 "
+        "(data/sources/china/stsc-2015.pdf). Names the PDF reader or the bridged cards derived are dropped:",
+        f"Dropped: {len(review['dropped'])}",
+        *[f"- {cid}: {name}" for cid, name in review["dropped"]],
         "",
     ]
     (OUT / "preservatives-review.md").write_text("\n".join(lines))

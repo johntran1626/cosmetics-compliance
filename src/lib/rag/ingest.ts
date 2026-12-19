@@ -36,8 +36,27 @@ import euAnnexIII from "../../../data/rules/eu/annex-iii.json";
 import euAnnexIV from "../../../data/rules/eu/annex-iv.json";
 import euAnnexV from "../../../data/rules/eu/annex-v.json";
 import euAnnexVI from "../../../data/rules/eu/annex-vi.json";
+import usProhibitedRestricted from "../../../data/rules/us/cfr-prohibited-restricted.json";
+import usColorAdditives from "../../../data/rules/us/color-additives.json";
 import indiaRules from "../../../data/rules/india/rules-2020.json";
+import indiaIs4707Part1 from "../../../data/rules/india/is4707-part1-colourants.json";
+import indiaIs4707Part2A from "../../../data/rules/india/is4707-part2-annex-a-prohibited.json";
+import indiaIs4707Part2B from "../../../data/rules/india/is4707-part2-annex-b-restricted.json";
+import indiaIs4707Part3 from "../../../data/rules/india/is4707-part3-preservatives.json";
+import indiaIs4707Part4 from "../../../data/rules/india/is4707-part4-uv-filters.json";
 import chinaCuratedAliases from "../../../data/rules/china/curated-aliases.json";
+import euCuratedAliases from "../../../data/rules/eu/curated-aliases.json";
+import japanCuratedAliases from "../../../data/rules/japan/curated-aliases.json";
+import koreaCuratedAliases from "../../../data/rules/korea/curated-aliases.json";
+import taiwanCuratedAliases from "../../../data/rules/taiwan/curated-aliases.json";
+import indiaCuratedAliases from "../../../data/rules/india/curated-aliases.json";
+import usCuratedAliases from "../../../data/rules/us/curated-aliases.json";
+import turkeyAnnexII from "../../../data/rules/turkey/annex-ii.json";
+import turkeyAnnexIII from "../../../data/rules/turkey/annex-iii.json";
+import turkeyAnnexIV from "../../../data/rules/turkey/annex-iv.json";
+import turkeyAnnexV from "../../../data/rules/turkey/annex-v.json";
+import turkeyAnnexVI from "../../../data/rules/turkey/annex-vi.json";
+import turkeyCuratedAliases from "../../../data/rules/turkey/curated-aliases.json";
 
 /** Whether a rule applies to an INCI ingredient or a marketing claim. */
 export const RuleKindSchema = z.enum(["INGREDIENT", "CLAIM"]);
@@ -61,8 +80,8 @@ export const ConcentrationLimitSchema = z.object({
   whenCategory: ProductCategorySchema.optional(),
   maxPct: z.number().min(0).max(100),
   /**
-   * "Other products" limit: applies only when no category-specific limit of the same card
-   * matches (e.g. Korea: resorcinol 2.0% in oxidative hair dyes, 0.1% in other products).
+   * "Other products" limit: applies only when no category- or product-type-specific limit of the
+   * same card matches (e.g. Korea: resorcinol 2.0% in oxidative hair dyes, 0.1% in other products).
    */
   otherwise: z.boolean().optional(),
 });
@@ -179,15 +198,7 @@ export function ingestRuleCards(rawCards: unknown[]): RegulatoryRuleCard[] {
 /** Curated seed cards (originally the 5-card "One Thin Slice"; the EU ones now come from the full annexes). */
 const RAW_SEED_CARDS: RawRuleCard[] = [
   // EU seed cards (hydroquinone II/1339, salicylic acid III/98) replaced 2026-12-18 by data/rules/eu (full annexes).
-  {
-    id: "fda-titanium-dioxide-limit",
-    markets: ["US_FDA"],
-    kind: "INGREDIENT",
-    target: "Titanium Dioxide",
-    ruleStatus: "RESTRICTED",
-    citation: "21 CFR 73.2575",
-    text: "Titanium Dioxide is permitted in US cosmetics as a color additive or sunscreen active only within FDA purity and monograph limits.",
-  },
+  // fda-titanium-dioxide-limit replaced 2026-12-18 by us-73-2575 (data/rules/us, same citation 21 CFR 73.2575).
   {
     id: "fda-cures-eczema-claim",
     markets: ["US_FDA"],
@@ -247,7 +258,19 @@ const PARSED_RULE_FILES: unknown[][] = [
   euAnnexIV,
   euAnnexV,
   euAnnexVI,
+  usProhibitedRestricted,
+  usColorAdditives,
   indiaRules,
+  indiaIs4707Part1,
+  indiaIs4707Part2A,
+  indiaIs4707Part2B,
+  indiaIs4707Part3,
+  indiaIs4707Part4,
+  turkeyAnnexII,
+  turkeyAnnexIII,
+  turkeyAnnexIV,
+  turkeyAnnexV,
+  turkeyAnnexVI,
 ];
 
 /**
@@ -257,7 +280,17 @@ const PARSED_RULE_FILES: unknown[][] = [
 const OVERLAY_RULE_FILES: unknown[][] = [indonesiaOverlay, aseanMemberExceptions];
 
 /** Curated label (INCI) names keyed by card id; names only, never status or limits. */
-const CURATED_ALIAS_FILES: Record<string, unknown>[] = [aseanCuratedAliases, chinaCuratedAliases];
+export const CURATED_ALIAS_FILES: Record<string, unknown>[] = [
+  aseanCuratedAliases,
+  chinaCuratedAliases,
+  euCuratedAliases,
+  japanCuratedAliases,
+  koreaCuratedAliases,
+  taiwanCuratedAliases,
+  indiaCuratedAliases,
+  usCuratedAliases,
+  turkeyCuratedAliases,
+];
 
 /** Add curated aliases to their cards. An id that matches no card is an error, not a silent no-op. */
 export function applyCuratedAliases(

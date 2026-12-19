@@ -23,7 +23,7 @@ LEAD = r"(^|\()"  # start of name, or inside a bracket after a Chinese name
 
 # Entries the generic rules can't express: (patterns, exact aliases, condition or None).
 SPECIAL = {
-    3: ([LEAD + r"inula helenium\b.*\boil\b"], ["Alanroot oil", "Elecampane oil"],
+    3: ([LEAD + r"inula helenium\b.*\boil\b"], ["Alanroot oil"],
         "Alanroot oil (Inula helenium L.), when used as a fragrance ingredient"),
     7: ([LEAD + r"anamirta cocculus\b.*\bfruit"], [], None),
     17: ([LEAD + r"bufo bufo gargarizans\b", LEAD + r"bufo melanostictus\b"], [], None),
@@ -41,7 +41,7 @@ SPECIAL = {
     51: ([LEAD + r"illicium\b(?! verum\b)"], [], None),
     61: ([LEAD + r"laurus nobilis\b.*\bseed\b.*\boil\b"], [], None),
     79: ([LEAD + r"sophora flavescens\b.*\bseed"], [], None),
-    91: ([LEAD + r"lippia citriodora\b.*\boil\b"], ["Verbena essential oil", "Verbena oil"],
+    91: ([LEAD + r"lippia citriodora\b.*\boil\b"], ["Verbena essential oil"],
          "Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute, when used as a fragrance ingredient"),
     99: ([LEAD + r"clematis terniflora\b.*\bmandshurica\b", LEAD + r"clematis mandshurica\b"], [], None),
     106: ([], ["Tagetes erecta flower extract", "Tagetes erecta flower oil"], None),
@@ -61,7 +61,8 @@ def parse(text):
     i, exp, out = lines.index("1"), 1, []
     while i < len(lines) and not lines[i].startswith("注"):
         if lines[i] == str(exp):
-            out.append({"n": exp, "cn": lines[i + 1], "en": nfkc(lines[i + 2])})
+            out.append({"n": exp, "cn": lines[i + 1], "en": nfkc(lines[i + 2]),
+                        "quotes": [lines[i + 1], lines[i + 2]]})
             exp, i = exp + 1, i + 3
         else:
             out[-1]["en"] += " " + nfkc(lines[i])
@@ -112,6 +113,8 @@ def main(src, out_path, review_path):
             "text": text,
             "sourceUrl": SOURCE_URL,
             "lastVerified": date.today().isoformat(),
+            # The entry's two cells as printed: Chinese name and Latin/English name.
+            "sourceQuotes": list(dict.fromkeys(e["quotes"])),
         }
         if condition:
             card["condition"] = condition
@@ -123,7 +126,11 @@ def main(src, out_path, review_path):
         json.dump(cards, f, ensure_ascii=False, indent=1)
     with open(review_path, "w", encoding="utf-8") as f:
         f.write("# China STSC Table 2 (banned plant/animal materials) parse report\n\n")
-        f.write(f"- Cards: {len(cards)}; hand-written patterns for #{', #'.join(map(str, SPECIAL))}\n\n")
+        f.write(f"- Cards: {len(cards)}; hand-written patterns for #{', #'.join(map(str, SPECIAL))}\n")
+        f.write("- Quotes: each card quotes its two cells (Chinese name; Latin/English name) as printed in the source.\n")
+        f.write("- Names dropped 2026-12-18 (not printed in the saved sources, and not an INCI name in EU CosIng): "
+                "#3 Elecampane oil, #91 Verbena oil. The Latin-name patterns still catch the INCI names "
+                "(Inula Helenium ... Oil, Lippia Citriodora ... Oil).\n\n")
         f.write("## Every entry and its match pattern\n\n")
         f.write("\n".join(review) + "\n")
     print(f"{len(cards)} cards")

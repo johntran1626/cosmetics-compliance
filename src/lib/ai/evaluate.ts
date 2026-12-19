@@ -126,7 +126,9 @@ function applicableLimit(
       (!l.appliesTo || !productType || l.appliesTo === productType) &&
       (!l.whenCategory || l.whenCategory === productCategory)
   );
-  const specific = candidates.filter((l) => l.whenCategory);
+  // A category- or product-type-specific limit that matches replaces the "otherwise" limit
+  // (e.g. Korea benzalkonium: 0.1% rinse-off, 0.05% other products). Found by the rule contract.
+  const specific = candidates.filter((l) => l.whenCategory || (l.appliesTo && productType));
   const applicable = specific.length > 0 ? candidates.filter((l) => !l.otherwise) : candidates;
   if (applicable.length === 0) return undefined;
   return Math.min(...applicable.map((l) => l.maxPct));

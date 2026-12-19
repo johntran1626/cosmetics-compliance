@@ -50,11 +50,16 @@ TRAILING_MARKS_RE = re.compile(r"(\s*\(\d{1,2}\))+\s*$")
 t = eu_tables.text
 
 
+def ref_of(row):
+    """The entry's reference number. One entry is printed "345." (with a full stop)."""
+    return re.sub(r"^(\d+[a-z]?)\.$", r"\1", t(row[0]))
+
+
 def entries(rows, ncols):
     """Group rows by reference number; rows with no ref continue the entry above."""
     out, footnotes, current = {}, {}, None
     for row in rows[3:]:
-        ref = t(row[0])
+        ref = ref_of(row)
         if REF_RE.match(ref):
             current = out.setdefault(ref, [[] for _ in range(ncols)])
         elif re.match(r"^\(\d{1,2}\)", ref):
@@ -71,9 +76,30 @@ def entries(rows, ncols):
     return out, footnotes
 
 
+def multi_row_refs(rows, col=1):
+    """Entries whose name column is printed over several table rows (one substance per row,
+    each with its own CAS number): joined, the names are a list, not one printed name."""
+    count = {}
+    for row in rows[3:]:
+        ref = ref_of(row)
+        if REF_RE.match(ref) and len(row) > col and t(row[col]):
+            count[ref] = count.get(ref, 0) + 1
+    return {ref for ref, n in count.items() if n > 1}
+
+
 def quote_of(name_lines):
     """The entry's first name line, as printed, for the provenance test."""
     return TRAILING_MARKS_RE.sub("", name_lines[0]).strip() if name_lines else ""
+
+
+def limit_quotes(lines):
+    """The maximum-concentration cell's lines that state a number, as printed: the quotes a limit is
+    checked against (the rule contract's LIMIT_IN_QUOTE)."""
+    return [x for x in lines if re.search(r"\d", x)]
+
+
+def add_quotes(card, lines):
+    card["sourceQuotes"] += [x for x in lines if x not in card["sourceQuotes"]]
 
 
 def base_card(annex, ref, target, aliases, status, text, quote):
@@ -99,8 +125,24 @@ def deleted(lines):
 
 # ---------------------------------------------------------------- Annex II
 
+DASHES_RE = re.compile(r"^[-–—\s]+$")  # a separator line printed in a name cell, not a name
+
+# Aliases the ASEAN helper derives wrongly from these entries' printed names (checked against the
+# consolidated text): dropped, each with the reason. The target and the other aliases stay.
+II_DROPPED_ALIASES = {
+    "234": ('"[1]" here is part of the chemical name ("[3,2-c][1]benzopyran"), not a CAS link',
+            lambda a: "[3,2-c]- benzopyran" in a),
+    "358": ('removing "(INN)" inside the list of examples gives a name not printed',
+            lambda a: a.startswith("Furocoumarines (")),
+    "1623": ('the source prints "Amisulbrom (ISO)3-(..." with no space; without the marker two names run together',
+             lambda a: a.startswith("Amisulbrom3-")),
+    "1636": ('"and its sodium [2]" / "and ammonium [3] salts" are fragments of one name printed over three rows',
+             lambda a: a.startswith("and ")),
+}
+
 def annex_ii(rows, report):
     data, _ = entries(rows, 4)
+    multi = multi_row_refs(rows)
     cards, conditional = [], 0
     for ref, (a, b, c, d) in data.items():
         if deleted(b):
@@ -112,7 +154,19 @@ def annex_ii(rows, report):
         name = "; ".join(TRAILING_MARKS_RE.sub("", x).strip() for x in b)
         _, is_conditional = A2.split_condition(name)
         cas = " / ".join(c) or "-"
-        card = base_card("II", ref, name, A2.aliases_for(name, ref), "BANNED",
+        aliases, target = [x for x in A2.aliases_for(name, ref) if not DASHES_RE.match(x)], name
+        if ref in II_DROPPED_ALIASES:
+            why, drop = II_DROPPED_ALIASES[ref]
+            report["II aliases dropped"] += [f"{ref}: {x} ({why})" for x in aliases if drop(x)]
+            aliases = [x for x in aliases if not drop(x)]
+        if ref in multi or len(b) > 1:
+            # Several rows (one substance per row) or lines (synonyms, a condition): the first printed
+            # name is the target. Each name stays an alias; the lines joined with "; " are not a
+            # printed name, so neither they nor aliases built from them are kept.
+            target = re.sub(r"\s*\[\d+\]", "", quote_of(b)).strip(" ;")
+            aliases = [x for x in aliases if ";" not in x]
+            report["II name over several rows or lines (target = first name)"].append(f"{ref}: {target}")
+        card = base_card("II", ref, target, aliases, "BANNED",
                          f"{name} must not form part of the composition of cosmetic products in the EU (CAS {cas}).",
                          quote_of(b))
         if is_conditional:
@@ -133,7 +187,7 @@ def names_of(b, c):
     for line in [*c, *b]:
         for piece in re.split(r";", line):
             piece = TRAILING_MARKS_RE.sub("", piece).strip()
-            if piece and piece not in out and not re.fullmatch(r"[-–—]", piece):
+            if piece and piece not in out and not re.fullmatch(r"[-–—]+", piece):
                 out.append(piece)
     return out
 
@@ -158,6 +212,7 @@ def annex_iii(rows, report):
         if cols["i"]:
             parts.append(f"Label warnings: {cols['i']}.")
         card = base_card("III", ref, target, A3.aliases_for(names), "RESTRICTED", " ".join(parts), quote_of(b))
+        add_quotes(card, limit_quotes(g))
         limits = A3.limits_from_text(cols["f"], cols["g"])
         if limits:
             card["limits"] = limits
@@ -179,6 +234,10 @@ IV_EXCLUDED = {
 }
 
 
+# The INCI name joins the colours printed "Capsanthin, capsorubin" with "/": in curated-aliases.json.
+IV_CURATED = {"147": ("Capsanthin/capsorubin",)}
+
+
 def annex_iv(rows, report):
     data, _ = entries(rows, 10)
     cards = []
@@ -188,6 +247,8 @@ def annex_iv(rows, report):
             continue
         ci_raw = TRAILING_MARKS_RE.sub("", t(c)).strip()
         target, aliases, _slug = A4.iv_names(ci_raw)
+        # Names not printed in Annex IV move to curated-aliases.json (verified in EU CosIng).
+        aliases = [x for x in aliases if x not in IV_CURATED.get(ref, ())]
         chem = TRAILING_MARKS_RE.sub("", t(b)).strip()
         if chem and chem not in aliases and chem != target:
             aliases = [*aliases, chem]
@@ -203,6 +264,7 @@ def annex_iv(rows, report):
             parts.append(f"Label warnings: {warn}.")
         status = "ALLOWED" if not (field or max_c or other or warn) else "RESTRICTED"
         card = base_card("IV", ref, target, aliases, status, " ".join(parts), quote_of(b))
+        add_quotes(card, limit_quotes(h))
         key = field.lower().strip(" .")
         if key in IV_EXCLUDED:
             card["excludedFields"] = IV_EXCLUDED[key]
@@ -259,6 +321,7 @@ def annex_v_vi(rows, annex, kind, report, colorant_cas=frozenset()):
         for n in other_uses:
             parts.append(f"Note: {n}")
         card = base_card(annex, ref, target, names[1:], "RESTRICTED", " ".join(parts), quote_of(b))
+        add_quotes(card, limit_quotes(g))
         limits = A3.limits_from_text(field, max_c)
         cap = A4.cap_limit(re.sub(r"\s*\(\d{1,2}\)", "", max_c))
         if other_uses and not colorant:
@@ -279,10 +342,28 @@ def annex_v_vi(rows, annex, kind, report, colorant_cas=frozenset()):
 
 # ---------------------------------------------------------------- main
 
+CONTRACT_NOTES = """
+## Rule contract (src/lib/evals/contract/markets/eu.ts)
+
+- Quotes: each card quotes its first printed name line; Annex III/IV/V/VI cards also quote the
+  lines of their maximum-concentration cell that state a number (the cell each limit is read from).
+- Annex II target: an entry whose name is printed over several rows (one substance per row, each
+  with its own CAS) or several lines (synonyms, a condition) has its first printed name as target.
+  Every name stays an alias; the lines joined with "; " are not a printed name and are not kept as
+  target or alias. The full wording stays in the card's text and condition.
+- Name forms (eu.ts): Annex II aliases without the "(INN)" / "(ISO)" marker; Annex IV "CI nnnnn"
+  printed as the bare number in the colour index column.
+- Curated (curated-aliases.json, CosIng-verified by scripts/verify_eu_curated.py): IV/147
+  "Capsanthin/capsorubin".
+- Open, not changed (would change a card count): the source prints entry 345 as "345." (with a
+  dot), so "Pyrethrum album L. and its galenical preparations" is read as part of II/344 and has
+  no card of its own; it is an alias of II/344 (citation II/344, should be II/345).
+"""
+
 def main(src, out_dir):
     tables = eu_tables.load_tables(src)
     report = {k: [] for k in [
-        "II deleted", "II category entries (notCovered)", "III deleted", "IV deleted",
+        "II deleted", "II category entries (notCovered)", "II name over several rows or lines (target = first name)", "II aliases dropped", "III deleted", "IV deleted",
         "IV field kept as text", "IV limit kept as text", "V deleted", "VI deleted", "V no name", "VI no name",
         "V purpose-dependent (no cap)", "VI purpose-dependent (no cap)",
         "V also a colorant (cap in sunscreens only)", "VI also a colorant (cap in sunscreens only)",
@@ -310,6 +391,7 @@ def main(src, out_dir):
         fh.write(f"- IV ALLOWED (no column limits it): {sum(c['ruleStatus'] == 'ALLOWED' for c in iv)}\n")
         for annex, cards in (("IV", iv), ("V", v), ("VI", vi)):
             fh.write(f"- {annex} with a structured cap: {sum('limits' in c for c in cards)}\n")
+        fh.write(CONTRACT_NOTES)
         for k, items in report.items():
             fh.write(f"\n## {k} ({len(items) if not (len(items) == 1 and items[0].isdigit()) else items[0]})\n\n")
             if not (len(items) == 1 and items[0].isdigit()):

@@ -3,7 +3,7 @@
 Source: MFDS Notice 2026-19 (in force 2026-03-18). Annex 1: 1077 entries; Annex 2: 248 entries.
 
 Interpretive choices:
-- English/INCI names come from other official lists with the same CAS number (1007 entries bridged) and 89 curated names.
+- English/INCI names come from other official lists with the same CAS number (1004 entries bridged) and 89 curated names.
 - A source card's English names are used only when all its CAS numbers are in the Korean entry, or the Korean entry is a group ("및 그 염류") that falls inside the source card. A single salt never takes a whole group's names.
 - Curated names cover entries with no CAS link to the other lists (e.g. Diazolidinyl Urea, MDM Hydantoin, Cyclopentasiloxane, Sodium Lauroyl Sarcosinate, Benzophenone-4, the hair dye salts). Each is checked against EU CosIng by scripts/verify_korea_curated.py: 80 are INCI names whose CosIng CAS matches the Korean entry; 6 are CosIng INCI names for Korean entries with no CAS (Methylchloroisothiazolinone, rh-Oligopeptide-1, Triethanolamine, Triisopropanolamine, Polyacrylamide, Henna). Unverifiable synonyms (Iscotrizinol, Bemotrizinol, Sulisobenzone and the like) were dropped.
 - Annex 1 entries banned only above a threshold or when a quality standard is not met (asbestos in talc, peroxide value of limonene and terpenes, secondary amines, petroleum impurities, microplastics in rinse-off products) are conditional: WARN, not FAIL. Plain Talc and Limonene therefore WARN.
@@ -12,6 +12,12 @@ Interpretive choices:
 - Annex 1 entries marked 1) (62) are allowed only as hair dye ingredients meeting Annex 2: FAIL outside hair dyes.
 - Zinc oxide and titanium dioxide UV caps (25%) are WARN only, because both are also colorants.
 - Remarks about aerosols, children under 13, amines, pH and nitrosamines are shown in the message, not checked.
+
+Rule contract (2026-12-18):
+- Names: Korean names and chemical names are printed in the MFDS annexes; English names come from the CAS bridge and are printed in the ASEAN annexes or China STSC (data/sources/asean, data/sources/china are listed as sources). "X and its salts" passes as ASEAN's printed "X (INN) and its salts" (contract nameForm). Curated names are in curated-aliases.json (CosIng-verified).
+- Annex 2 quotes: the name cell and every line of the limit cell. The 100% limits that mark the other product type as unrestricted (e.g. leave-on only entries) are derived, not printed, so annex-2 keeps the LIMIT_IN_QUOTE gap for them.
+
+## Bridged names dropped (not printed in the saved sources) — 0
 
 ## Conditional bans (WARN) — 63
 - 무기 나이트라이트(소듐나이트라이트 제외)

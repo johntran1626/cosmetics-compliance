@@ -40,3 +40,11 @@ Source: Taiwan TFDA Preservative List (化粧品防腐劑成分名稱及使用�
 - #13 Citric acid (and) Silver citrate: EYE_PRODUCT, ORAL_HYGIENE
 - #21 7-Ethylbicyclooxazolidine: EYE_PRODUCT, LIP_PRODUCT, ORAL_HYGIENE
 - #27 Iodopropynyl butylcarbamate: LIP_PRODUCT, ORAL_HYGIENE
+
+## Provenance (rule contract)
+
+Each card quotes its name cell and, for every % limit, the limit cell (with the product-type cell beside it where the PDF text keeps them together), verbatim from the list's PDF.
+Limits with no quotable cell: 0
+
+Aliases must be printed in the saved sources: this list, or for names taken over by the CAS bridge the ASEAN Annexes (data/sources/asean/annexes-2026-06.pdf) and China STSC 2015 (data/sources/china/stsc-2015.pdf). Names the PDF reader or the bridged cards derived are dropped:
+Dropped: 0

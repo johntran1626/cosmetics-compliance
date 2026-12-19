@@ -75,17 +75,40 @@ def col_index(x_center, cols):
     return idx
 
 
+def cell_lines(ws):
+    """Words of one cell → its lines top to bottom, words in a line joined by a space.
+
+    A subscript or superscript ("C12", "TiO2", "NH3") sits a few points off the line: it belongs
+    to the line whose box holds its vertical centre, and joins the word it touches without a space.
+    """
+    lines = []  # [top, bottom, words]
+    for w in sorted(ws, key=lambda w: (w[1], w[0])):
+        centre = (w[1] + w[3]) / 2
+        for line in lines:
+            if line[0] <= centre <= line[1] and abs(line[0] - w[1]) > 3:
+                line[2].append(w)
+                break
+        else:
+            if lines and abs(lines[-1][0] - w[1]) <= 3:
+                lines[-1][2].append(w)
+            else:
+                lines.append([w[1], w[3], [w]])
+    out = []
+    for _, _, lw in sorted(lines, key=lambda l: l[0]):
+        text = ""
+        prev = None
+        for w in sorted(lw, key=lambda w: w[0]):
+            shifted = prev is not None and abs(prev[1] - w[1]) > 1 and w[0] - prev[2] < 0.5
+            text = (text + w[4]) if shifted else (f"{text} {w[4]}" if text else w[4])
+            prev = w
+        out.append(text)
+    return out
+
+
 def cell_text(ws):
     """Words of one cell → text, lines top to bottom, joined without spaces between CJK."""
-    lines = []
-    for w in sorted(ws, key=lambda w: (round(w[1] / 3), w[0])):
-        if lines and abs(lines[-1][0] - w[1]) <= 3:
-            lines[-1][1].append(w)
-        else:
-            lines.append([w[1], [w]])
     out = ""
-    for _, lw in lines:
-        t = " ".join(w[4] for w in sorted(lw, key=lambda w: w[0]))
+    for t in cell_lines(ws):
         if not out:
             out = t
         elif re.search(r"[一-鿿（(，、：:-]$", out) or re.match(r"^[一-鿿）)，、%]", t):
@@ -112,6 +135,7 @@ def read_table(pdf, number):
             for w in band:
                 cells.setdefault(col_index((w[0] + w[2]) / 2, cols), []).append(w)
             texts = {i: cell_text(c) for i, c in cells.items()}
+            lines = {i: cell_lines(c) for i, c in cells.items()}
             cuts = [top] + [y for y in name_ys if top + 2 < y < bottom - 2] + [bottom]
             subrows = []
             for a, b in zip(cuts, cuts[1:]):
@@ -122,6 +146,7 @@ def read_table(pdf, number):
                 if sub:
                     subrows.append({i: cell_text(c) for i, c in sub.items()})
             texts["_sub"] = subrows if len(subrows) > 1 else []
+            texts["_lines"] = lines  # each cell's printed lines, for verbatim source quotes
             serial = texts.get(0, "")
             if "序号" in serial or any(isinstance(t, str) and ("中文名称" in t or "物质名称" in t or "着色剂索引号" in t)
                                       for t in texts.values()):

@@ -13,7 +13,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Allantoin"
+      "Allantoin",
+      "0.5%"
     ],
     "limits": [
       {
@@ -37,7 +38,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Aluminum potassium bis(sulfate)"
+      "Aluminum potassium bis(sulfate)",
+      "1%"
     ],
     "limits": [
       {
@@ -59,7 +61,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Alcloxa"
+      "Alcloxa",
+      "1%"
     ],
     "limits": [
       {
@@ -83,7 +86,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Bismuth nitrate, basic"
+      "Bismuth nitrate, basic",
+      "3%"
     ],
     "limits": [
       {
@@ -105,7 +109,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Urea"
+      "Urea",
+      "(b)其他產品 5%",
+      "(a)染髮產品 10%"
     ],
     "limits": [
       {
@@ -140,7 +146,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Zinc 4-hydroxyben-zene sulphonate"
+      "Zinc 4-hydroxyben-zene sulphonate",
+      "2%"
     ],
     "limits": [
       {
@@ -165,7 +172,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Cantharides tincture/ Capsicum tincture/ Ginger tincture"
+      "Cantharides tincture/ Capsicum tincture/ Ginger tincture",
+      "髮類產品 1%(總量)"
     ],
     "fields": [
       "HAIR_CARE",
@@ -196,7 +204,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ascorbic acid, mo-noester with phos-phoric acid, magne-sium salt (2:3)"
+      "Ascorbic acid, mo-noester with phos-phoric acid, magne-sium salt (2:3)",
+      "3%"
     ],
     "limits": [
       {
@@ -221,7 +230,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "5-Hydroxy-2-hy-droxymethyl-4-py-rone"
+      "5-Hydroxy-2-hy-droxymethyl-4-py-rone",
+      "2%"
     ],
     "limits": [
       {
@@ -247,7 +257,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "5-Hydroxy-2-hydroxyme-thyl-4-pyrone"
+      "5-Hydroxy-2-hydroxyme-thyl-4-pyrone",
+      "臉部及手部產品 1%"
     ],
     "fields": [
       "MAKEUP",
@@ -277,7 +288,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-O-alpha-D-Gluco-pyranosyl-L-ascorbic acid"
+      "2-O-alpha-D-Gluco-pyranosyl-L-ascorbic acid",
+      "2%"
     ],
     "limits": [
       {
@@ -302,7 +314,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-Hydroxyphenyl-beta-D-glucopyra-noside"
+      "4-Hydroxyphenyl-beta-D-glucopyra-noside",
+      "7%"
     ],
     "limits": [
       {
@@ -324,7 +337,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Sodium ascorbyl phosphate"
+      "Sodium ascorbyl phosphate",
+      "3%"
     ],
     "limits": [
       {
@@ -349,7 +363,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,3,7,8-Tetrahydroxy-[1]-benzopy-rano[5,4,3,-cde]-[1]-benzopyran-5,10-di-one"
+      "2,3,7,8-Tetrahydroxy-[1]-benzopy-rano[5,4,3,-cde]-[1]-benzopyran-5,10-di-one",
+      "0.5%"
     ],
     "limits": [
       {
@@ -371,7 +386,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Chamomile ET"
+      "Chamomile ET",
+      "0.5%"
     ],
     "limits": [
       {
@@ -396,7 +412,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,7,7-Trimethylbicy-clo[2.2.1]-2-hep-tanone; Bornan-2-one"
+      "1,7,7-Trimethylbicy-clo[2.2.1]-2-hep-tanone; Bornan-2-one",
+      "3%"
     ],
     "limits": [
       {
@@ -435,7 +452,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Methyl salicylate"
+      "Methyl salicylate",
+      "1%"
     ],
     "limits": [
       {
@@ -459,7 +477,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Arylsulfonamide–for-maldehyde resin"
+      "Arylsulfonamide–for-maldehyde resin",
+      "指甲用產品 25%"
     ],
     "fields": [
       "ARTIFICIAL_NAIL_SYSTEM",
@@ -487,7 +506,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Benzene, methyl-"
+      "Benzene, methyl-",
+      "指甲用產品 25%"
     ],
     "fields": [
       "ARTIFICIAL_NAIL_SYSTEM",
@@ -513,7 +533,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "3-O-Ethyl ascorbic acid"
+      "3-O-Ethyl ascorbic acid",
+      "2%"
     ],
     "limits": [
       {
@@ -538,7 +559,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Cyclohexanecarbox-ylic acid, 4-(ami-nomethyl)-, trans-"
+      "Cyclohexanecarbox-ylic acid, 4-(ami-nomethyl)-, trans-",
+      "3%"
     ],
     "limits": [
       {
@@ -564,7 +586,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Benzoic acid, 2-hy-droxy-4-methoxy-, monopotassium salt"
+      "Benzoic acid, 2-hy-droxy-4-methoxy-, monopotassium salt",
+      "3%"
     ],
     "limits": [
       {
@@ -589,7 +612,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "5,5'-Dipropyl-bi-phenyl-2,2'-diol"
+      "5,5'-Dipropyl-bi-phenyl-2,2'-diol",
+      "0.5%"
     ],
     "limits": [
       {
@@ -614,7 +638,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Cyclohexanecarbox-ylic acid, 4-(Ami-nomethyl)-, hexa-decyl ester, hydro-chloride, trans-"
+      "Cyclohexanecarbox-ylic acid, 4-(Ami-nomethyl)-, hexa-decyl ester, hydro-chloride, trans-",
+      "3%"
     ],
     "limits": [
       {
@@ -636,7 +661,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "α-Hydroxy acids (AHA)"
+      "α-Hydroxy acids (AHA)",
+      "為 3%以下"
     ],
     "limits": [
       {
@@ -659,7 +685,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "α-Hydroxy acids (AHA)"
+      "α-Hydroxy acids (AHA)",
+      "AHA 含量為 3%"
     ],
     "limits": [
       {
@@ -908,7 +935,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,3-benzenediol"
+      "1,3-benzenediol",
+      "產品 (b)0.5%",
+      "(a)1.25%"
     ],
     "fields": [
       "HAIR_CARE",
@@ -962,7 +991,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Verbena absolute (Lippia citriodora Kunth.)"
+      "Verbena absolute (Lippia citriodora Kunth.)",
+      "0.2%"
     ],
     "limits": [
       {
@@ -1479,7 +1509,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Boric acid, borates and tetraborates with the exception of sub-stance N,N-Dime-thylanilinium tetrakis(pentafluoro-phenyl)borate"
+      "Boric acid, borates and tetraborates with the exception of sub-stance N,N-Dime-thylanilinium tetrakis(pentafluoro-phenyl)borate",
+      "0.1%(以 boric"
     ],
     "fields": [
       "ORAL_HYGIENE"
@@ -1505,7 +1536,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "6-Methylcoumarin"
+      "6-Methylcoumarin",
+      "口腔製劑 0.003%"
     ],
     "fields": [
       "ORAL_HYGIENE"
@@ -1534,7 +1566,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Chlorates of alkali metals"
+      "Chlorates of alkali metals",
+      "非藥用牙膏 5%"
     ],
     "fields": [
       "ORAL_HYGIENE"
@@ -1565,7 +1598,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "p-Phenylenediamine and its salts"
+      "p-Phenylenediamine and its salts",
+      "2% ( 以 free"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1618,7 +1652,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "5-Amino-o-cresol"
+      "5-Amino-o-cresol",
+      "1.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1649,7 +1684,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "m-Aminophenol and its salts"
+      "m-Aminophenol and its salts",
+      "1.2%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1676,7 +1712,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-Aminophenol"
+      "4-Aminophenol",
+      "0.9%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1704,7 +1741,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,4-Diaminoanthra-quinone"
+      "1,4-Diaminoanthra-quinone",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -1732,7 +1770,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,4-Diaminoanthraquinone"
+      "1,4-Diaminoanthraquinone",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -1765,7 +1804,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,4-Diaminophenox-yethanol, its hydro-chloride and its sul-phate"
+      "2,4-Diaminophenox-yethanol, its hydro-chloride and its sul-phate",
+      "2% (以 hydro-"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1792,7 +1832,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Naphthalene-1,5-diol"
+      "Naphthalene-1,5-diol",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -1827,7 +1868,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Pyridine-2,6-diyldia-mine"
+      "Pyridine-2,6-diyldia-mine",
+      "0.15%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1856,7 +1898,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "5-[(2-Hydroxy-ethyl)amino]-o-cresol"
+      "5-[(2-Hydroxy-ethyl)amino]-o-cresol",
+      "1.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1911,7 +1954,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-Nitro-1,2-phe-nylenediamine"
+      "4-Nitro-1,2-phe-nylenediamine",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1940,7 +1984,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "N-(4-aminophe-nyl)aniline"
+      "N-(4-aminophe-nyl)aniline",
+      "3%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1967,7 +2012,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "N-Phenyl-p-phe-nylenediamine ace-tate"
+      "N-Phenyl-p-phe-nylenediamine ace-tate",
+      "3%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -1996,7 +2042,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "N-phenylbenzene-p-diamine monohydro-chloride (CI 76085)"
+      "N-phenylbenzene-p-diamine monohydro-chloride (CI 76085)",
+      "3%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2026,7 +2073,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-Amino-4,6-dinitro-phenol and 2-Amino-4,6-dinitrophenol, so-dium salt"
+      "2-Amino-4,6-dinitro-phenol and 2-Amino-4,6-dinitrophenol, so-dium salt",
+      "(a)0.6%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2057,7 +2105,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-Amino-6-chloro-4-nitrophenol"
+      "2-Amino-6-chloro-4-nitrophenol",
+      "(a)2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2088,7 +2137,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-Amino-m-cresol"
+      "4-Amino-m-cresol",
+      "1.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2147,7 +2197,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[(3-Amino-4-meth-oxyphenyl)amino] ethanol and its sul-phate"
+      "2-[(3-Amino-4-meth-oxyphenyl)amino] ethanol and its sul-phate",
+      "1.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2174,7 +2225,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-Amino-3-nitrophe-nol"
+      "4-Amino-3-nitrophe-nol",
+      "產品 (b)1%",
+      "(a)1.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2234,7 +2287,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,2'-[(4-Aminophe-nyl)imino]bis(etha-nol) sulphate"
+      "2,2'-[(4-Aminophe-nyl)imino]bis(etha-nol) sulphate",
+      "2.5% ( 以 sul-"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2263,7 +2317,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Phenol, 2-chloro-6-(ethylamino)-4-nitro-"
+      "Phenol, 2-chloro-6-(ethylamino)-4-nitro-",
+      "(a)1.5%",
+      "(b)3%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2297,7 +2353,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,3-Benzenediol,4-chloro-"
+      "1,3-Benzenediol,4-chloro-",
+      "2.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2326,7 +2383,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "6-Hydroxy-3,4-dime-thyl-2-pyridone"
+      "6-Hydroxy-3,4-dime-thyl-2-pyridone",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2378,7 +2436,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ethanol, 2,2'-[[4-[(4-aminophe-nyl)azo]phe-nyl]imino]bis-"
+      "Ethanol, 2,2'-[[4-[(4-aminophe-nyl)azo]phe-nyl]imino]bis-",
+      "0.3%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2407,7 +2466,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,2'-[[4-[(2-Hydroxy-ethyl)amino]-3-nitro-phenyl]imino]biseth-anol"
+      "2,2'-[[4-[(2-Hydroxy-ethyl)amino]-3-nitro-phenyl]imino]biseth-anol",
+      "2.8%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2436,7 +2496,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-[(2'-Methoxy-ethyl)amino]-2-nitro-4-[di-(2'-hydroxy-ethyl)amino]benzene"
+      "1-[(2'-Methoxy-ethyl)amino]-2-nitro-4-[di-(2'-hydroxy-ethyl)amino]benzene",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2490,7 +2551,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-[(2-Nitro-phenyl)amino]phenol"
+      "4-[(2-Nitro-phenyl)amino]phenol",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2520,7 +2582,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-(beta-Ami-noethyl)amino-4-(beta-hydroxy-ethyl)oxy-2-nitroben-zene and its salts"
+      "1-(beta-Ami-noethyl)amino-4-(beta-hydroxy-ethyl)oxy-2-nitroben-zene and its salts",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2549,7 +2612,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-Nitro-N1-phenyl-benzene-1,4-diamine"
+      "2-Nitro-N1-phenyl-benzene-1,4-diamine",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2578,7 +2642,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Amino-2-nitro-4-(2', 3'-dihydroxypro-pyl)amino-5-chloro-benzene + 1,4-bis-(2',3'-dihy-droxypropyl)amino-2-nitro-5-chloroben-zene"
+      "1-Amino-2-nitro-4-(2', 3'-dihydroxypro-pyl)amino-5-chloro-benzene + 1,4-bis-(2',3'-dihy-droxypropyl)amino-2-nitro-5-chloroben-zene",
+      "(a) 氧 化 性 染 髮 (a)1%",
+      "(b)2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2640,7 +2706,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ethanol, 2-[(4-amino-2-methyl-5-nitro-phenyl)amino]- and its salts"
+      "Ethanol, 2-[(4-amino-2-methyl-5-nitro-phenyl)amino]- and its salts",
+      "(a)0.25%",
+      "(b)0.28%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2675,7 +2743,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Propanol, 3-[[4-[bis(2-hydroxy-ethyl)amino]-2-nitro-phenyl]amino]"
+      "1-Propanol, 3-[[4-[bis(2-hydroxy-ethyl)amino]-2-nitro-phenyl]amino]",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2705,7 +2774,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[(2-Nitro-phenyl)amino]etha-nol"
+      "2-[(2-Nitro-phenyl)amino]etha-nol",
+      "(a)0.75%",
+      "產品 (b)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2741,7 +2812,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[bis(2-Hydroxy-ethyl)amino]- 5-nitro-phenol"
+      "2-[bis(2-Hydroxy-ethyl)amino]- 5-nitro-phenol",
+      "1.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2771,7 +2843,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,5-Di-(beta-hydrox-yethylamino)-2-nitro-4-chlorobenzene"
+      "1,5-Di-(beta-hydrox-yethylamino)-2-nitro-4-chlorobenzene",
+      "0.1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2799,7 +2872,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "3,4-Dihydro-2H-1,4-benzoxazin-6-ol"
+      "3,4-Dihydro-2H-1,4-benzoxazin-6-ol",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2827,7 +2901,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-(4-Methyl-2-ni-troanilino)ethanol"
+      "2-(4-Methyl-2-ni-troanilino)ethanol",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2862,7 +2937,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Hydroxyethyl-3,4-methylenedioxyani-line and its hydro-chloride"
+      "Hydroxyethyl-3,4-methylenedioxyani-line and its hydro-chloride",
+      "1.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2892,7 +2968,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Hydroxypro-pyl bis(N-hydroxy-ethyl-p-phenylenedi-amine)and its tetrahy-drochloride"
+      "Hydroxypro-pyl bis(N-hydroxy-ethyl-p-phenylenedi-amine)and its tetrahy-drochloride",
+      "0.4% (以 tetra-"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -2923,7 +3000,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[(2-methoxy-4-ni-trophenyl)amino]eth-anol and its salts"
+      "2-[(2-methoxy-4-ni-trophenyl)amino]eth-anol and its salts",
+      "0.2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -2953,7 +3031,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Hydroxy- 2-beta-hydroxyethylamino-4,6-dinitrobenzene"
+      "1-Hydroxy- 2-beta-hydroxyethylamino-4,6-dinitrobenzene",
+      "(a)1.5%",
+      "(b)2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -2988,7 +3068,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Hydroxy-3-nitro-4-(3-hydroxypropyla-mino)benzene"
+      "1-Hydroxy-3-nitro-4-(3-hydroxypropyla-mino)benzene",
+      "(a)2.6%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3022,7 +3103,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,3-Benzenediol, 2-methyl"
+      "1,3-Benzenediol, 2-methyl",
+      "(a)1.8%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3058,7 +3140,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[3-(Methylamino)-4-nitrophenoxy]etha-nol"
+      "2-[3-(Methylamino)-4-nitrophenoxy]etha-nol",
+      "0.15%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -3085,7 +3168,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Naphthalene-2,7-diol"
+      "Naphthalene-2,7-diol",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3118,7 +3202,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Naphthalenol"
+      "1-Naphthalenol",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3147,7 +3232,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-[(2-Hydroxy-ethyl)amino]-3-nitro-phenol"
+      "4-[(2-Hydroxy-ethyl)amino]-3-nitro-phenol",
+      "(b)1.85%",
+      "(a)3%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3181,7 +3268,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-(beta-Ureidoethyl)amino-4-nitrobenzene"
+      "1-(beta-Ureidoethyl)amino-4-nitrobenzene",
+      "(a)0.25%",
+      "產品 (b)0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3216,7 +3305,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "3-Methyl-1-phenyl-5-pyrazolone"
+      "3-Methyl-1-phenyl-5-pyrazolone",
+      "0.25%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3247,7 +3337,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "3-Amino-2-chloro-6-methylphenol/ 3-Amino-4-chloro-6-methylphenol HCl"
+      "3-Amino-2-chloro-6-methylphenol/ 3-Amino-4-chloro-6-methylphenol HCl",
+      "產品 (b)0.5%",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3281,7 +3373,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-Aminopyridin-3-ol"
+      "2-Aminopyridin-3-ol",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3310,7 +3403,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[(4-Aminophe-nyl)azo]-1,3-dime-thyl-1H-imidazolium chloride"
+      "2-[(4-Aminophe-nyl)azo]-1,3-dime-thyl-1H-imidazolium chloride",
+      "(a)0.5%",
+      "產品 (b)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3345,7 +3440,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[[4-(Dimethyla-mino) phenyl]azo]-1,3-dimethyl-1H-im-idazolium chloride"
+      "2-[[4-(Dimethyla-mino) phenyl]azo]-1,3-dimethyl-1H-im-idazolium chloride",
+      "(a)0.5%",
+      "產品 (b)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3380,7 +3477,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "[7-Hydroxy-8-[(2-methoxyphenyl) azo]-2-naphthyl]trime-thylammonium chlo-ride"
+      "[7-Hydroxy-8-[(2-methoxyphenyl) azo]-2-naphthyl]trime-thylammonium chlo-ride",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -3409,7 +3507,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Pyridinium, 1-me-thyl-4-[(methylphenylhydra-zono)methyl]-,methyl sulfate"
+      "Pyridinium, 1-me-thyl-4-[(methylphenylhydra-zono)methyl]-,methyl sulfate",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3444,7 +3543,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Methyl-2,6-bis(2-hydroxyethylamino)-benzene"
+      "1-Methyl-2,6-bis(2-hydroxyethylamino)-benzene",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3474,7 +3574,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ethanol, 2-((4-amino-2-nitro-phenyl)amino)-"
+      "Ethanol, 2-((4-amino-2-nitro-phenyl)amino)-",
+      "(a)0.45%",
+      "(b)3%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3511,7 +3613,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "3-(2-Hydroxyethyl)-p-phenylenediammo-nium sulphate"
+      "3-(2-Hydroxyethyl)-p-phenylenediammo-nium sulphate",
+      "2% (以 sulfate"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3588,7 +3691,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Trisodium 5-hy-droxy-1-(4-sulpho-phenyl)- 4-(4-sulpho-phenylazo)pyrazole-3-carboxylate and al-uminium lake (CI 19140)"
+      "Trisodium 5-hy-droxy-1-(4-sulpho-phenyl)- 4-(4-sulpho-phenylazo)pyrazole-3-carboxylate and al-uminium lake (CI 19140)",
+      "0.5%"
     ],
     "limits": [
       {
@@ -3619,7 +3723,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Benzenemethanamin-ium, N-ethyl-N-[4-[[4-[ethyl-[(3-sul-fophenyl)-methyl]-amino]-phenyl](2-sulfophenyl)meth-ylene]-2,5-cyclohexa-dien-1-ylidene]-3-sulfo, inner salts, disodium salt and its ammonium and aluminium salts (CI 42090)"
+      "Benzenemethanamin-ium, N-ethyl-N-[4-[[4-[ethyl-[(3-sul-fophenyl)-methyl]-amino]-phenyl](2-sulfophenyl)meth-ylene]-2,5-cyclohexa-dien-1-ylidene]-3-sulfo, inner salts, disodium salt and its ammonium and aluminium salts (CI 42090)",
+      "0.5%"
     ],
     "limits": [
       {
@@ -3645,7 +3750,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Disodium 6-hydroxy-5-[(2-methoxy-4-sul-phonato-m-tolyl)azo]naphtha-lene-2-sulphonate (CI 16035)"
+      "Disodium 6-hydroxy-5-[(2-methoxy-4-sul-phonato-m-tolyl)azo]naphtha-lene-2-sulphonate (CI 16035)",
+      "0.4%"
     ],
     "limits": [
       {
@@ -3673,7 +3779,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Trisodium 1-(1-naph-thylazo)-2-hy-droxynaphthalene-4',6,8-trisulphonate and aluminium lake (CI 16255)"
+      "Trisodium 1-(1-naph-thylazo)-2-hy-droxynaphthalene-4',6,8-trisulphonate and aluminium lake (CI 16255)",
+      "0.5%"
     ],
     "limits": [
       {
@@ -3699,7 +3806,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Hydrogen-3,6-bis(di-ethylamino)-9-(2,4-disulphona-tophenyl)xanthylium, sodium salt (CI 45100)"
+      "Hydrogen-3,6-bis(di-ethylamino)-9-(2,4-disulphona-tophenyl)xanthylium, sodium salt (CI 45100)",
+      "(b)0.6%",
+      "(a)1.5%"
     ],
     "limits": [
       {
@@ -3729,7 +3838,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Sodium 1-amino-4-(cyclohexylamino)-9,10-dihydro-9,10-di-oxoanthracene-2-sul-phonate (CI 62045)"
+      "Sodium 1-amino-4-(cyclohexylamino)-9,10-dihydro-9,10-di-oxoanthracene-2-sul-phonate (CI 62045)",
+      "0.5%"
     ],
     "limits": [
       {
@@ -3756,7 +3866,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,3-Dihydro-1H-in-dole-5,6-diol and its hydrobromide salt"
+      "2,3-Dihydro-1H-in-dole-5,6-diol and its hydrobromide salt",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -3785,7 +3896,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Disodium 5-amino-4-hydroxy-3-(phe-nylazo)naphathlene-2, 7-disulphonate (CI 17200)"
+      "Disodium 5-amino-4-hydroxy-3-(phe-nylazo)naphathlene-2, 7-disulphonate (CI 17200)",
+      "0.5%"
     ],
     "limits": [
       {
@@ -3811,7 +3923,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,4,5,6-Tetraamino-pyrimidine sulphate"
+      "2,4,5,6-Tetraamino-pyrimidine sulphate",
+      "(a)3.4% (以"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3844,7 +3957,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1H-Indole-5,6-diol"
+      "1H-Indole-5,6-diol",
+      "(a)0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -3878,7 +3992,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "5-Amino-4-chloro-2-methylphenol hydro-chloride"
+      "5-Amino-4-chloro-2-methylphenol hydro-chloride",
+      "1.5% ( 以 hy-"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3905,7 +4020,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1H-Indole-2,3-Dione"
+      "1H-Indole-2,3-Dione",
+      "1.6%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -3933,7 +4049,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-Methyl-1-naphthyl acetate"
+      "2-Methyl-1-naphthyl acetate",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3961,7 +4078,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Hydroxy-2-methyl-naphthalene"
+      "1-Hydroxy-2-methyl-naphthalene",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -3990,7 +4108,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Disodium 5,7-dinitro-8-oxido-2-naphtha-lenesulfonate (CI 10316)"
+      "Disodium 5,7-dinitro-8-oxido-2-naphtha-lenesulfonate (CI 10316)",
+      "(b)0.2%",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "limits": [
       {
@@ -4045,7 +4165,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-(4’-Aminophe-nylazo)-2-methyl-4-(bis-2-hydroxy-ethyl)aminobenzene"
+      "1-(4’-Aminophe-nylazo)-2-methyl-4-(bis-2-hydroxy-ethyl)aminobenzene",
+      "0.25%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -4073,7 +4194,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Benzenaminium, 3-[(4,5-dihydro-3-me-thyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-N,N,Ntrime-thyl-, chloride"
+      "Benzenaminium, 3-[(4,5-dihydro-3-me-thyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-N,N,Ntrime-thyl-, chloride",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -4103,7 +4225,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "9,10-Anthracenedi-one, 1,4-bis[(2,3-di-hydroxypro-pyl)amino]-"
+      "9,10-Anthracenedi-one, 1,4-bis[(2,3-di-hydroxypro-pyl)amino]-",
+      "0.3%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -4135,7 +4258,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4,5-Diamino-1-(2-hy-droxyethyl)-1H-pyra-zole sulfate (1:1)"
+      "4,5-Diamino-1-(2-hy-droxyethyl)-1H-pyra-zole sulfate (1:1)",
+      "3%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -4165,7 +4289,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Quinolinium, 4-formyl-1-me-thyl-, salt with 4-methylbenzenesul-fonic acid (1:1)"
+      "Quinolinium, 4-formyl-1-me-thyl-, salt with 4-methylbenzenesul-fonic acid (1:1)",
+      "2.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -4197,7 +4322,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,6-Pyridinedia-mine, 3-(3-pyridi-nylazo)"
+      "2,6-Pyridinedia-mine, 3-(3-pyridi-nylazo)",
+      "(a)0.25%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4232,7 +4358,9 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "4-((4-Amino-3-",
-      "methylphenyl)(4-imino-3-methyl-2,5-cyclohexadien-1-yli-dene) methyl)-2-methylphenylamine monohydrochloride (CI 42520)"
+      "methylphenyl)(4-imino-3-methyl-2,5-cyclohexadien-1-yli-dene) methyl)-2-methylphenylamine monohydrochloride (CI 42520)",
+      "產品 (b)0.5%",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "limits": [
       {
@@ -4265,7 +4393,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2,3-Diamino-6,7-di-hydro-1H,5H-pyra-zolo[1,2-a] Pyrazol-1-one dimethanesul-fonate"
+      "2,3-Diamino-6,7-di-hydro-1H,5H-pyra-zolo[1,2-a] Pyrazol-1-one dimethanesul-fonate",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -4296,7 +4425,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Methylamino-2-ni-tro-5-(2,3-dihydroxy-propyloxy)-benzene"
+      "1-Methylamino-2-ni-tro-5-(2,3-dihydroxy-propyloxy)-benzene",
+      "(a)0.8%",
+      "產品 (b)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4331,7 +4462,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-Propanaminium, 3-[[9,10-dihydro-4-(methylamino)-9,10-dioxo-1-anthra-cenyl]amino]-N,N-di-methyl-N-propyl-, bromide"
+      "1-Propanaminium, 3-[[9,10-dihydro-4-(methylamino)-9,10-dioxo-1-anthra-cenyl]amino]-N,N-di-methyl-N-propyl-, bromide",
+      "3%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -4361,7 +4493,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Phenol, 2,2'-meth-ylenebis[4-amino-], dihydro-chloride"
+      "Phenol, 2,2'-meth-ylenebis[4-amino-], dihydro-chloride",
+      "(a) 氧 化 性 染 髮 (a)1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4396,7 +4529,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Fluores-cein, 2',4',5',7'-tetra-bromo-4,5,6,7-tetra-chloro-, disodium salt (CI 45410)"
+      "Fluores-cein, 2',4',5',7'-tetra-bromo-4,5,6,7-tetra-chloro-, disodium salt (CI 45410)",
+      "(b)0.4%",
+      "(a)2%"
     ],
     "limits": [
       {
@@ -4426,7 +4561,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Mixture of (1), (2) & (3) in dispersing agent (lignosulphate):(1) 9,10-Anthracene-dione-1,4-bis[(2-Hy-droxyethyl)amino] (2) 9,10-Anthracene-dione-1-[(2-Hydroxy-ethyl)amino]-4-[(3-Hydroxypro-pyl)amino] (3) 9,10-anthracene-dione-1,4-bis[(3-hy-droxypropyl)amino"
+      "Mixture of (1), (2) & (3) in dispersing agent (lignosulphate):(1) 9,10-Anthracene-dione-1,4-bis[(2-Hy-droxyethyl)amino] (2) 9,10-Anthracene-dione-1-[(2-Hydroxy-ethyl)amino]-4-[(3-Hydroxypro-pyl)amino] (3) 9,10-anthracene-dione-1,4-bis[(3-hy-droxypropyl)amino",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -4455,7 +4591,8 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Sodium, 4-",
-      "[(9,10-di-hydro-4-hydroxy-9,10-dioxo-1-an-thryl)amino]toluene-3-sulphonate"
+      "[(9,10-di-hydro-4-hydroxy-9,10-dioxo-1-an-thryl)amino]toluene-3-sulphonate",
+      "0.5%"
     ],
     "limits": [
       {
@@ -4482,7 +4619,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-(4-Amino-3-ni-troanilino)ethanol"
+      "2-(4-Amino-3-ni-troanilino)ethanol",
+      "1%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -4511,7 +4649,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Phosphoric acid com-pound with 4-[(2,6-dichlorophenyl) (4-imino-3,5-dimethyl-2,5-cyclohexadien-1-ylidene)methyl]-2,6-dimethylaniline (1:1)"
+      "Phosphoric acid com-pound with 4-[(2,6-dichlorophenyl) (4-imino-3,5-dimethyl-2,5-cyclohexadien-1-ylidene)methyl]-2,6-dimethylaniline (1:1)",
+      "(a)0.2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4545,7 +4684,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Diammonium perox-odisulphate"
+      "Diammonium perox-odisulphate",
+      "脫色、脫染產品 61.3%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4574,7 +4714,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Dipotassium perox-odisulphate"
+      "Dipotassium perox-odisulphate",
+      "脫色、脫染產品 70%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4603,7 +4744,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Disodium peroxodi-sulphate"
+      "Disodium peroxodi-sulphate",
+      "脫色、脫染產品 47%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4632,7 +4774,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ammonia"
+      "Ammonia",
+      "6% (以 NH"
     ],
     "limits": [
       {
@@ -4658,7 +4801,9 @@
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Hydrogen peroxide, and other compounds or mixtures that re-lease hydrogen",
-      "peroxide"
+      "peroxide",
+      "(b)6%( 含 釋 出",
+      "(a)12% (40 vol-"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -4772,7 +4917,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Sodium bromate"
+      "Sodium bromate",
+      "燙髮產品二劑 11.5%"
     ],
     "fields": [
       "HAIR_WAVING_STRAIGHTENING"
@@ -4800,7 +4946,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Aluminum chlorohy-drate"
+      "Aluminum chlorohy-drate",
+      "止汗制臭產品 25%(以無水物"
     ],
     "fields": [
       "DEODORANT_ANTIPERSPIRANT"
@@ -4825,7 +4972,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Aluminum zirconium salts"
+      "Aluminum zirconium salts",
+      "止汗制臭產品 20%(以無水物"
     ],
     "fields": [
       "DEODORANT_ANTIPERSPIRANT"
@@ -4850,7 +4998,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Aluminum chloride"
+      "Aluminum chloride",
+      "止汗制臭產品 15%(以水溶液"
     ],
     "fields": [
       "DEODORANT_ANTIPERSPIRANT"
@@ -4877,7 +5026,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Aluminum sesqui-chlorohydrate 及其衍生物"
+      "Aluminum sesqui-chlorohydrate 及其衍生物",
+      "止汗制臭產品 25%"
     ],
     "fields": [
       "DEODORANT_ANTIPERSPIRANT"
@@ -4904,7 +5054,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ammonium silver zinc aluminum sili-cate"
+      "Ammonium silver zinc aluminum sili-cate",
+      "抗菌制臭產品 10%"
     ],
     "fields": [
       "DEODORANT_ANTIPERSPIRANT"
@@ -4931,7 +5082,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ascorbyl Tetraisopal-mitate"
+      "Ascorbyl Tetraisopal-mitate",
+      "3.0%"
     ],
     "limits": [
       {
@@ -4953,7 +5105,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Sulfur"
+      "Sulfur",
+      "2%"
     ],
     "limits": [
       {
@@ -5017,7 +5170,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Alkylisoquinolinium bromide (Laurylisoquinolin-ium bromide) (2-Dodecyl isoquino-linium bromide)"
+      "Alkylisoquinolinium bromide (Laurylisoquinolin-ium bromide) (2-Dodecyl isoquino-linium bromide)",
+      "(b)0.05%",
+      "(a)0.5%"
     ],
     "limits": [
       {
@@ -5065,7 +5220,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Halocarban"
+      "Halocarban",
+      "0.3%"
     ],
     "limits": [
       {
@@ -5087,7 +5243,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Homosulfamine"
+      "Homosulfamine",
+      "1%"
     ],
     "limits": [
       {
@@ -5109,7 +5266,10 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Photosensitizing dyes"
+      "Photosensitizing dyes",
+      "0.001%",
+      "0.005%",
+      "0.004%"
     ],
     "limits": [
       {
@@ -5131,7 +5291,10 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Photosensitizing dyes"
+      "Photosensitizing dyes",
+      "0.001%",
+      "0.005%",
+      "0.004%"
     ],
     "limits": [
       {
@@ -5153,7 +5316,10 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Photosensitizing dyes"
+      "Photosensitizing dyes",
+      "0.001%",
+      "0.005%",
+      "0.004%"
     ],
     "limits": [
       {
@@ -5175,7 +5341,10 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Photosensitizing dyes"
+      "Photosensitizing dyes",
+      "0.001%",
+      "0.005%",
+      "0.004%"
     ],
     "limits": [
       {
@@ -5200,7 +5369,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Selenium disulfide"
+      "Selenium disulfide",
+      "0.5%"
     ],
     "limits": [
       {
@@ -5224,7 +5394,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Sodium salt of sul-phosuccinic acid half ester of undecylenic acid monoethanola-mide"
+      "Sodium salt of sul-phosuccinic acid half ester of undecylenic acid monoethanola-mide",
+      "2%"
     ],
     "limits": [
       {
@@ -5249,7 +5420,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ethanol, 2,2’-[(2-nitro-1,4-phenylene)diimino]bis-(9CI)"
+      "Ethanol, 2,2’-[(2-nitro-1,4-phenylene)diimino]bis-(9CI)",
+      "(a)1%",
+      "(b)1.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -5329,7 +5502,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1H-Indol-6-ol"
+      "1H-Indol-6-ol",
+      "氧化性染髮產品 0.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -5360,7 +5534,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "N-(2-Hydroxyethyl)- 2-ni-tro-4-trifluormethyl-ani-line"
+      "N-(2-Hydroxyethyl)- 2-ni-tro-4-trifluormethyl-ani-line",
+      "(a)2.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -5396,7 +5571,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Phenol, 2-Amino-5-Ethyl-, Hydrochloride"
+      "Phenol, 2-Amino-5-Ethyl-, Hydrochloride",
+      "氧化性染髮產品 1%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -5426,7 +5602,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "3-[(4-amino-3- methyl-9,10-dioxo- 9,10-dihydro-anthracen-1-yl) amino]-N,N,N -trimethylpropan-1-aminium, methylsulfate salt"
+      "3-[(4-amino-3- methyl-9,10-dioxo- 9,10-dihydro-anthracen-1-yl) amino]-N,N,N -trimethylpropan-1-aminium, methylsulfate salt",
+      "(a)2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -5461,7 +5638,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Disodium 2,2’- (9,10-di-oxoanthracene-1,4-diyldiimino)bis(5- methyl-sulphonate)"
+      "Disodium 2,2’- (9,10-di-oxoanthracene-1,4-diyldiimino)bis(5- methyl-sulphonate)",
+      "0.3%"
     ],
     "limits": [
       {
@@ -5492,7 +5670,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1,4-Benzenediamine, 2-(methoxymethyl)/ 1,4-Benzenediamine, 2-(methoxymethyl)-, sulfate"
+      "1,4-Benzenediamine, 2-(methoxymethyl)/ 1,4-Benzenediamine, 2-(methoxymethyl)-, sulfate",
+      "氧化性染髮產品 1.8%(以 free"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -5523,7 +5702,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1-N-Methylmorpholini-umpropylamino- 4-hy-droxyanthraquinone, me-thyl sulfate"
+      "1-N-Methylmorpholini-umpropylamino- 4-hy-droxyanthraquinone, me-thyl sulfate",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -5552,7 +5732,9 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Ethanol, 2,2’-[[3- methyl-4-[(E)-(4- nitrophenyl)azo] phenyl]imino]bis-"
+      "Ethanol, 2,2’-[[3- methyl-4-[(E)-(4- nitrophenyl)azo] phenyl]imino]bis-",
+      "(b)0.2%",
+      "(a)2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -5587,7 +5769,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-Amino-5-hydroxy- 3-(4-nitrophenylazo)-6-(phe-nylazo)- 2,7-naphtha-lenedisulfonic acid, diso dium salt"
+      "4-Amino-5-hydroxy- 3-(4-nitrophenylazo)-6-(phe-nylazo)- 2,7-naphtha-lenedisulfonic acid, diso dium salt",
+      "0.5%"
     ],
     "limits": [
       {
@@ -5615,7 +5798,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Disodium 3-hydroxy-4-[(E)-(4- methyl-2-sulfona-tophenyl)diazenyl]- 2-naphthoate"
+      "Disodium 3-hydroxy-4-[(E)-(4- methyl-2-sulfona-tophenyl)diazenyl]- 2-naphthoate",
+      "0.4%"
     ],
     "limits": [
       {
@@ -5668,7 +5852,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Di[2-[4-[(E)-2-[4- [bis(2-hydroxyethyl) aminophe-nyl]vinyl] pyridin-1-ium] butanoyl] aminoethyl]di-sulfanyl dichloride"
+      "Di[2-[4-[(E)-2-[4- [bis(2-hydroxyethyl) aminophe-nyl]vinyl] pyridin-1-ium] butanoyl] aminoethyl]di-sulfanyl dichloride",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -5698,7 +5883,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Di[2-[4-[(E)-2- [2,4,5-tri-methoxyphenyl]vinyl] pyr-idinin-1-ium] butanoyl] aminoethyl] disulfanyl di-chloride"
+      "Di[2-[4-[(E)-2- [2,4,5-tri-methoxyphenyl]vinyl] pyr-idinin-1-ium] butanoyl] aminoethyl] disulfanyl di-chloride",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -5731,7 +5917,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1H-Pyrazole-4,5- diamine, 1-hexyl-, sulfate (2:1)"
+      "1H-Pyrazole-4,5- diamine, 1-hexyl-, sulfate (2:1)",
+      "氧化性染髮產品 1%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -5763,7 +5950,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "4-Hydroxy-2,5,6- tri-aminopyrimidine sulfate"
+      "4-Hydroxy-2,5,6- tri-aminopyrimidine sulfate",
+      "氧化性染髮產品 0.5%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -5794,7 +5982,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-[(3-Aminopyrazolo[1,5-a]pyridin- 2-yl)oxy]etha-nol hydrochloride"
+      "2-[(3-Aminopyrazolo[1,5-a]pyridin- 2-yl)oxy]etha-nol hydrochloride",
+      "氧化性染髮產品 2%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -5826,7 +6015,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Phenol, 3-amino- 2,6-di-methyl"
+      "Phenol, 3-amino- 2,6-di-methyl",
+      "氧化性染髮產品 2%"
     ],
     "fields": [
       "HAIR_DYE_OXIDATIVE"
@@ -5855,7 +6045,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "2-Naphthalenaminium, 8-[(4- amino-3-nitro-phenyl)azo]-7- hydroxy-N,N,N- trimethyl-, chlo-ride"
+      "2-Naphthalenaminium, 8-[(4- amino-3-nitro-phenyl)azo]-7- hydroxy-N,N,N- trimethyl-, chlo-ride",
+      "2%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -5884,7 +6075,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "3-Amino-7-(dimethyla-mino)-2- methoxyphenox-azin-5-ium chloride"
+      "3-Amino-7-(dimethyla-mino)-2- methoxyphenox-azin-5-ium chloride",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -5961,7 +6153,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Di-[2-[(E)-2-[4-[bis (2-hy-droxyethyl) aminophe-nyl]vinyl] pyridin-1-ium]-ethyl]disulphide dime-thanesulfonate"
+      "Di-[2-[(E)-2-[4-[bis (2-hy-droxyethyl) aminophe-nyl]vinyl] pyridin-1-ium]-ethyl]disulphide dime-thanesulfonate",
+      "0.5%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -5990,7 +6183,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Sodium 4-[(2-hydroxy-1-naphthyl) azo]benzene sul-fonate"
+      "Sodium 4-[(2-hydroxy-1-naphthyl) azo]benzene sul-fonate",
+      "0.5%"
     ],
     "limits": [
       {
@@ -6017,7 +6211,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Phenol, 4,4'-(4,5,6,7-tetra-bromo-1,1-dioxido-3H-2,1-benzoxathiol-3-yli-dene)bis[2,6-dibromo-"
+      "Phenol, 4,4'-(4,5,6,7-tetra-bromo-1,1-dioxido-3H-2,1-benzoxathiol-3-yli-dene)bis[2,6-dibromo-",
+      "(a)0.2%(以 free"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE",
@@ -6055,7 +6250,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "Indigofera tinctoria, dried and pulverised leaves of Indigofera tinctoria L"
+      "Indigofera tinctoria, dried and pulverised leaves of Indigofera tinctoria L",
+      "25%"
     ],
     "fields": [
       "HAIR_DYE_NON_OXIDATIVE"
@@ -6105,7 +6301,8 @@
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
-      "1H-Indene-1,3(2H)-dione, 2-(2-quinolinyl)-, sul-fonated, sodium salts (CI 47005)"
+      "1H-Indene-1,3(2H)-dione, 2-(2-quinolinyl)-, sul-fonated, sodium salts (CI 47005)",
+      "0.5%"
     ],
     "limits": [
       {
@@ -6165,8 +6362,6 @@
     "kind": "INGREDIENT",
     "target": "Retinol",
     "aliases": [
-      "(2E,4E,6E,8E)-3,7- dime-thyl-9-(2,6,6- trimethylcy-clohexen-1-yl)nona-2,4,6,8-tetraen-1-ol [(2E,4E,6E,8E)-3,7- dime-thyl-9-(2,6,6- trimethylcy-clohexen-1-yl)nona-2,4,6,8-tetraenyl] acetate [(2E,4E,6E,8E)-3,7- dime-thyl-9-(2,6,6- trimethylcy-clohexen-1-yl)nona-2,4,6,8-tetraenyl] hexadec-anoate",
-      "(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraen-1-ol [(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenyl] acetate [(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenyl] hexadecanoate",
       "Retinyl Acetate",
       "Retinyl Palmitate"
     ],

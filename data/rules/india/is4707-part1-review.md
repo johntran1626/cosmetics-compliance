@@ -1,0 +1,271 @@
+# India IS 4707 Part 1 (colourants): review notes
+
+Sources: IS 4707 (Part 1) : 2020 (Fourth Revision, July 2020), Table 1 "GRAS list of colorants", Sl No. 1-154; Amendment No. 1 (February 2023), which inserts Sl No. 155-179 after 154. Built by scripts/ingest_india_is4707_part1.py.
+
+- Entries in source: 154 + 24 (amendment) = 178. Cards: 178 (one per Sl No.; none split, none skipped). By status: {'ALLOWED': 122, 'RESTRICTED': 56}.
+- effectiveDate: the standard and the amendment print a month only, so the first of the month is used (2020-07-01, 2023-02-01). Cosmetics Rules 2020 (Tenth Schedule note) make a new or amended BIS standard mandatory six months after publication; both dates are in the past either way.
+- The page watermark is dropped before parsing; no part of it is in any output.
+
+## Policies
+
+- Target "CI nnnnn"; aliases are the printed chemical name (lakes phrase removed), the common-ingredient glossary names and CAS numbers. EC numbers are not used as names.
+- Column 7 (product type, body parts), as the Taiwan/ASEAN colorant categories approved there: "Rinse-off products" FAILs in leave-on products; "Not to be used in products applied on mucous membranes" FAILs in lip, eye and oral-hygiene products; "Not to be used in eye products" FAILs in eye products.
+- Column 8 (maximum concentration in ready for use preparation): a % limit (80% near-limit rule applies). 5 ppm = 0.0005%. Sl 77 (CI 45396): 1 percent only when used in lip products.
+- Column 9 ("Other"): kept as text "Other limitations: ..." -> RESTRICTED, WARN (conditions of use). This includes the purity criteria entries (decision item in-is4707-p1-q-purity-criteria).
+- No column 8 or 9 -> ALLOWED (PASS), even with a column 7 field limit (the field still FAILs a wrong product).
+- Note 1 (lakes or salts are equally allowed): a "CI nnnnn:n" name matches the entry. Lakes named in words are not matched. 15 chemical names also print "and its insoluble barium, strontium and zirconium lakes, salts and pigments".
+- Positive list (rule 39(3): no dyes, colours or pigments other than those in IS 4707 Part 1/Part 2 and the Tenth Schedule): NOT encoded. An unlisted colourant is not flagged. Raised for review (see report); it needs a positiveLists entry for IN_CDSCO in src/lib/markets/registry.ts.
+- Notes 1-2 under Table 1 (titanium dioxide / zinc oxide "for use as a UV-filter", see Part 2 Annex D): quoted in the text of Sl 144 and 145. The checker can't tell colourant use from UV-filter use, so the Part 1 card and the UV-filter card both apply and the strictest finding wins (as Taiwan notes 3-4).
+- Not encoded: Annex A (strontium compounds excluded from the scope of the standard; covered by Part 2), clause 3.1 general GRAS wording.
+
+## Column 7 field of application: {'(all products)': 119, 'Not to be used in eye products': 4, 'Not to be used in products applied on mucous membranes': 19, 'Rinse-off products': 36}
+
+## With a maximum concentration: 5
+
+- #9 CI 12085: 3 percent
+- #25 CI 15630: 3 percent
+- #67 CI 42520: 5 ppm
+- #74 CI 45350: 6 percent
+- #77 CI 45396: 1 percent, when used in lip products
+
+## Column 9 kept as text (WARN): 52
+
+- #19 CI 14720: Purity criteria as set out in Commission Directive 95/45/EC (E 122)
+- #27 CI 15850: Purity criteria as set out in Commission Directive 95/45/EC (E 180)
+- #31 CI 15985: Purity criteria as set out in Commission Directive 95/45/EC (E 110)
+- #32 CI 16035: Purity criteria as set out in Commission Directive 95/45/EC (E 129)
+- #33 CI 16185: Purity criteria as set out in Commission Directive 95/45/EC (E 123)
+- #35 CI 16255: Purity criteria as set out in Commission Directive 95/45/EC (E 124)
+- #38 CI 18050: Purity criteria as set out in Commission Directive 95/45/EC (E 128)
+- #44 CI 19140: Purity criteria as set out in Commission Directive 95/45/EC (E 102)
+- #45 CI 20040: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm
+- #47 CI 21100: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm
+- #48 CI 21108: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm
+- #51 CI 26100: Purity criteria: aniline ≤ 0.2 percent 2-naphtol ≤ 0.2 percent 4-aminoazobenzene ≤ 0.1 percent 1-(phenylazo)-2-naphtol ≤ 3 percent 1-[2-(phenylazo) phenylazo]-2-napthalenol ≤ 2 percent
+- #53 CI 28440: Purity criteria as set out in Commission Directive 95/45/EC (E 151)
+- #55 CI 40800: Purity criteria as set out in Commission Directive 95/45/EC (E 160a)
+- #56 CI 40820: Purity criteria as set out in Commission Directive 95/45/EC (E 160e)
+- #57 CI 40825: Purity criteria as set out in Commission Directive 95/45/EC (E 160f)
+- #58 CI 40850: Purity criteria as set out in Commission Directive 95/45/EC (E 161g)
+- #60 CI 42051: Purity criteria as set out in Commission Directive 95/45/EC (E 131)
+- #63 CI 42090: Purity criteria as set out in Commission Directive 95/45/EC (E 133)
+- #70 CI 44090: Purity criteria as set out in Commission Directive 95/45/EC (E 142)
+- #75 CI 45370: Not more than 1 percent 2-(6-hydroxy-3-oxo-3H-xanthen-9-y1) benzoic acid and 2 percent 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
+- #76 CI 45380: Not more than 1 percent 2-(6-hydroxy-3-oxo-3H-xanthen-9-y1) benzoic acid and 2 percent 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
+- #77 CI 45396: Only in free acid form, when used in lip products
+- #78 CI 45405: Not more than 1 percent 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 percent 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
+- #79 CI 45410: Not more than 1 percent 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 percent 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
+- #80 CI 45430: Purity criteria as set out in Commission Directive 95/45/EC (E 127)
+- #82 CI 47005: Purity criteria as set out in Commission Directive 95/45/EC (E 104)
+- #99 CI 73015: Purity criteria as set out in Commission Directive 95/45/EC (E 132)
+- #109 CI 75120: Purity criteria as set out in Commission Directive 95/45/EC (E 160b)
+- #110 CI 75125: Purity criteria as set out in Commission Directive 95/45/EC (E 160d)
+- #111 CI 75130: Purity criteria as set out in Commission Directive 95/45/EC (E 160a)
+- #114 CI 75300: Purity criteria as set out in Commission Directive 95/45/EC (E 100)
+- #115 CI 75470: Purity criteria as set out in Commission Directive 95/45/EC (E 120)
+- #116 CI 75810: Purity criteria as set out in Commission Directive 95/45/EC (E 140, E141)
+- #117 CI 77000: Purity criteria as set out in Commission Directive 95/45/EC (E 173)
+- #125 CI 77220: Purity criteria as set out in Commission Directive 95/45/EC (E 170)
+- #127 CI 77266: Purity > 97 percent, with the following impurity profile: Ash content ≤ 0,15 percent, total sulphur ≤ 0.65 percent, total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm.
+- #130 CI 77288: free from chromate ion
+- #131 CI 77289: free from chromate ion
+- #134 CI 77480: Purity criteria as set out in Commission Directive 95/45/EC (E 175)
+- #136 CI 77491: Purity criteria as set out in Commission Directive 95/45/EC (E 172)
+- #137 CI 77492: Purity criteria as set out in Commission Directive 95/45/EC (E 172)
+- #138 CI 77499: Purity criteria as set out in Commission Directive 95/45/EC (E 172)
+- #139 CI 77510: free from cyanide ions
+- #143 CI 77820: Purity criteria as set out in Commission Directive 95/45/EC (E 174)
+- #144 CI 77891: Purity criteria as set out in Commission Directive 95/45/EC (E 171)
+- #145 CI 77947: Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation.
+- #146 Riboflavin: Purity criteria as set out in Commission Directive 95/45/EC (E 101)
+- #147 Caramel: Purity criteria as set out in Commission Directive 95/45/EC (E 150a-d)
+- #148 Paprika extract: Purity criteria as set out in Commission Directive 95/45/EC (E 160c)
+- #149 Beetroot red: Purity criteria as set out in Commission Directive 95/45/EC (E 162)
+- #150 Anthocyanins: Purity criteria as set out in Commission Directive 95/45/EC (E 163)
+
+## Amendment No. 1: 24 entries inserted (all products, no conditions)
+
+- The amendment prints no Sl No. 177. Sl 176 and 178 print the same (truncated) chemical name and CI 12740; 176 also prints CAS 6407-78-9. Both are kept as printed; they give the same result.
+- No colour printed for Sl 162, 163, 167, 168, 170, 171, 173, 174, 175, 176, 178, 179 (no effect on the result).
+- CI numbers shared by two or more entries: CI 42095: India IS 4707 Part 1/156 (Amd. 1), India IS 4707 Part 1/157 (Amd. 1); CI 15500: India IS 4707 Part 1/158 (Amd. 1), India IS 4707 Part 1/159 (Amd. 1), India IS 4707 Part 1/160 (Amd. 1); CI 45366: India IS 4707 Part 1/162 (Amd. 1), India IS 4707 Part 1/163 (Amd. 1); CI 45365: India IS 4707 Part 1/167 (Amd. 1), India IS 4707 Part 1/168 (Amd. 1); CI 42052: India IS 4707 Part 1/172 (Amd. 1), India IS 4707 Part 1/173 (Amd. 1); CI 12740: India IS 4707 Part 1/176 (Amd. 1), India IS 4707 Part 1/178 (Amd. 1)
+
+## Every card (citation: target | aliases | scope)
+
+- India IS 4707 Part 1/1: CI 10006 | Sodium tris(1,2-naphthoquinone 1-oximato-O,O’)ferrate(1-) | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/2: CI 10020 | Trisodium tris[5,6-dihydro-5-(hydroxyimino)-6-oxonaphthalene-2-sulphonato(2-)-N5,O6] ferrate(3-) | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/3: CI 10316 | Disodium 5,7-dinitro-8-oxidonaphthalene-2-sulphonate | not in EYE_PRODUCT | ALLOWED
+- India IS 4707 Part 1/4: CI 11680 | 2-[(4-Methyl-2-nitrophenyl)azo]-3-oxo-N-phenylbutyramide | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/5: CI 11710 | 2-[(4-Chloro-2-nitrophenyl)azo]-N-(2-chlorophenyl)-3-oxobutyramide | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/6: CI 11725 | 2-[(4-Methoxy-2-nitrophenyl)azo]-3-oxo-N-(o-tolyl)butyramide | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/7: CI 11920 | 4-(Phenylazo)resorcinol | ALLOWED
+- India IS 4707 Part 1/8: CI 12010 | 4-[(4-Ethoxyphenyl)azo]naphthol | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/9: CI 12085 | 1-[(2-Chloro-4-nitrophenyl)azo]-2-naphthol | max 3.0% | RESTRICTED
+- India IS 4707 Part 1/10: CI 12120 | 1-[(4-Methyl-2-nitrophenyl)azo]-2-naphthol | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/11: CI 12370 | 3-Hydroxy-N-(o-tolyl)-4-[(2,4,5-trichlorophenyl)azo]naphthalene-2-carboxamide | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/12: CI 12420 | N-(4-Chloro-2-methylphenyl)-4-[(4-chloro-2-methylphenyl)azo]-3-hydroxynaphthalene-2-carboxamide | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/13: CI 12480 | 4-[(2,5-Dichlorophenyl)azo]-N-(2,5-dimethoxyphenyl)-3-hydroxynaphthalene-2-carboxamide | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/14: CI 12490 | N-(5-Chloro-2,4-dimethoxyphenyl)-4-[5-[(diethylamino)sulphonyl]-2-methoxyphenyl]azo]-3-hydroxynaphthalene-2-carboxamide | ALLOWED
+- India IS 4707 Part 1/15: CI 12700 | 2,4-Dihydro-5-methyl-2-phenyl-4-(phenylazo)-3H-pyrazol-3-one | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/16: CI 13015 | Disodium 2-amino-5-[(4-sulphonatophenyl) azo] benzenesulphonate | ALLOWED
+- India IS 4707 Part 1/17: CI 14270 | Sodium 4-(2,4-dihydroxyphenylazo) benzenesulphonate | ALLOWED
+- India IS 4707 Part 1/18: CI 14700 | Disodium 3-[(2,4-dimethyl-5-sulphonatophenyl)azo]-4-hydroxynaphthalene-1-sulphonate | ALLOWED
+- India IS 4707 Part 1/19: CI 14720 | Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo] naphthalenesulphonate | RESTRICTED
+- India IS 4707 Part 1/20: CI 14815 | Disodium 6-[(2,4-dimethyl-6-sulphonatophenyl)azo]-5-hydroxynaphthalene-1-sulphonate | ALLOWED
+- India IS 4707 Part 1/21: CI 15510 | Sodium 4-[(2-hydroxy-1-naphthyl)azo] benzenesulphonate | not in EYE_PRODUCT | ALLOWED
+- India IS 4707 Part 1/22: CI 15525 | Calcium disodium bis[2-chloro-5-[(2-hydroxy-1-naphthyl)azo]-4-sulphonatobenzoate] | ALLOWED
+- India IS 4707 Part 1/23: CI 15580 | Barium bis[4-[(2-hydroxy-1-naphthyl)azo]-2-methylbenzenesul-phonate] | ALLOWED
+- India IS 4707 Part 1/24: CI 15620 | Sodium 4-[(2-Hydroxy-1-naphthyl)azo] naphthalenesulphonate | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/25: CI 15630 | Sodium 2-[(2-hydroxynaphthyl)azo] naphthalenesulphonate | max 3.0% | RESTRICTED
+- India IS 4707 Part 1/26: CI 15800 | Calcium bis[3-hydroxy-4-(phenylazo)-2-naphthoate] | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/27: CI 15850 | Disodium 3-hydroxy-4-[(4-methyl-2-sulphonatophenyl)azo]-2-naphthoate | RESTRICTED
+- India IS 4707 Part 1/28: CI 15865 | Disodium 4-[(5-chloro-4-methyl-2-sulphonatophenyl)azo]-3-hydroxy-2-naphthoate | ALLOWED
+- India IS 4707 Part 1/29: CI 15880 | Calcium 3-hydroxy-4-[(1-sulphonato-2-naphthyl)azo]-2-naphthoate | ALLOWED
+- India IS 4707 Part 1/30: CI 15980 | Disodium 6-hydroxy-5-[(3-sulphonatophenyl) azo]naphthalene-2-sulphonate | ALLOWED
+- India IS 4707 Part 1/31: CI 15985 | Disodium 6-hydroxy-5-[(4-sulphonatophenyl) azo]naphthalene-2-sulphonate | RESTRICTED
+- India IS 4707 Part 1/32: CI 16035 | Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate | RESTRICTED
+- India IS 4707 Part 1/33: CI 16185 | Trisodium 3-hydroxy-4-[(4’-sulphonatonaphthyl)azo]naphthalene-2,7-disulphonate | RESTRICTED
+- India IS 4707 Part 1/34: CI 16230 | Disodium 7-hydroxy-8-(phenylazo) naphthalene-1,3-disulphonate | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/35: CI 16255 | Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4’,6,8-trisulphonate | RESTRICTED
+- India IS 4707 Part 1/36: CI 16290 | Tetrasodium 7-hydroxy-8-[(4-sulphonato-1-naphthyl)azo]naphthalene-1,3,6-trisulphonate | ALLOWED
+- India IS 4707 Part 1/37: CI 17200 | Disodium 5-amino-4-hydroxy-3-(phenylazo) naphthalene-2,7-disulphonate | ALLOWED
+- India IS 4707 Part 1/38: CI 18050 | Disodium 5-acetylamino-4-hydroxy-3-(phenylazo)naphthalene-2,7-disulphonate | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | RESTRICTED
+- India IS 4707 Part 1/39: CI 18130 | 2,7-Naphthalenedisulfonic acid, 3-((4-cyclohexyl-2-methylphenyl)azo)-4-hydroxy-5-(((4-methylphenyl)sulfonyl) amino)-, disodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/40: CI 18690 | Hydrogen bis[2-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]benzoato(2-)] chromate(1-) | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/41: CI 18736 | Disodium hydrogen bis[5-chloro-3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-2-hydroxybenzenesulphonato(3-)] chromate(3-) | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/42: CI 18820 | Sodium 4-(3-hydroxy-5-methyl-4-(phenylazo) pyrazol-2-yl)benzenesulphonate | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/43: CI 18965 | Disodium 2,5-dichloro-4-(5-hydroxy-3-methyl-4-((sulphophenyl)azo)pyrazol-1-yl) benzenesulphonate | ALLOWED
+- India IS 4707 Part 1/44: CI 19140 | Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-((4-sulphophenyl)azo)pyrazole-3-carboxylate | RESTRICTED
+- India IS 4707 Part 1/45: CI 20040 | N,N’-(3,3’-Dimethyl[1,1’-biphenyl]-4,4’-diyl)bis[2-[(2,4-dichlorophenyl)azo]-3-oxobutyramide] | RINSE_OFF only | RESTRICTED
+- India IS 4707 Part 1/46: CI 20470 | Sodium 4-amino-5-hydroxy-3-((4-nitrophenyl) azo)-6-(phenylazo)naphthalene-2,7-disulphonate | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/47: CI 21100 | 2,2’-[(3,3’-Dichloro[1,1’-biphenyl]-4,4’-diyl) bis(azo)]bis[N-(2,4-dimethylphenyl)-3-oxobutyramide] | RINSE_OFF only | RESTRICTED
+- India IS 4707 Part 1/48: CI 21108 | 2,2’-[(3,3’-Dichloro[1,1’-biphenyl]-4,4’-diyl)bis(azo)]bis[N-(4-chloro-2,5-dimethoxyphenyl)-3-oxobutyramide] | RINSE_OFF only | RESTRICTED
+- India IS 4707 Part 1/49: CI 21230 | 2,2’-[Cyclohexylidenebis[(2-methyl-4,1-phenylene)azo]]bis[4-cyclohexylphenol] | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/50: CI 24790 | Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl] phenyl]azo]naphthalene-2-sulphonate | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/51: CI 26100 | 1-(4-(Phenylazo)phenylazo)-2-naphthol | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | RESTRICTED
+- India IS 4707 Part 1/52: CI 27755 | Tetrasodium 6-amino-4-hydroxy-3-[[7-sulphonato-4-[(4-sulphonatophenyl)azo]-1-naphthyl]azo]naphthalene-2,7-disulphonate | ALLOWED
+- India IS 4707 Part 1/53: CI 28440 | Tetrasodium 1-acetamido-2-hydroxy-3-(4-((4-sulphonatophenylazo)-7-sulphonato-1-naphthylazo))naphthalene-4,6-disulphonate | RESTRICTED
+- India IS 4707 Part 1/54: CI 40215 | Benzenesulfonic acid, 2,2’-(1,2-ethenediyl) bis[5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo] benzenesulfonic acid, sodium salts | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/55: CI 40800 | beta Carotene | RESTRICTED
+- India IS 4707 Part 1/56: CI 40820 | 8’-apo-.beta.-Caroten-8’-al | RESTRICTED
+- India IS 4707 Part 1/57: CI 40825 | Ethyl 8’-apo-.beta.-caroten-8’-oate | RESTRICTED
+- India IS 4707 Part 1/58: CI 40850 | Canthaxanthin | RESTRICTED
+- India IS 4707 Part 1/59: CI 42045 | Ammonium, (4-(alpha-(p-(diethylamino) phenyl)-2,4-disulfobenzylidene)-2,5-cyclohexadien-1-ylidene)diethyl-, hydroxide, monosodium salt | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/60: CI 42051 | Ethanaminium, N-(4-((4-(diethylamino) phenyl)(5-hydroxy-2,4-disulfophenyl) methylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl-, hydroxide, inner salt, calcium salt (2:1) | RESTRICTED
+- India IS 4707 Part 1/61: CI 42053 | Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino) phenyl) (4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt | ALLOWED
+- India IS 4707 Part 1/62: CI 42080 | Hydrogen (benzyl)[4-[[4-[benzylethylamino] phenyl](2,4-disulphonatophenyl)methylene] cyclohexa-2,5-dien-1-ylidene](ethyl) ammonium, sodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/63: CI 42090 | Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino) phenyl) (2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt | RESTRICTED
+- India IS 4707 Part 1/64: CI 42100 | Hydrogen [4-[(2-chlorophenyl)[4-[ethyl(3-sulphonatobenzyl)amino]phenyl]methylene] cyclohexa-2,5-dien-1-ylidene](ethyl) (3-sulphonatobenzyl)ammonium, sodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/65: CI 42170 | Hydrogen [4-[(2-chlorophenyl)[4-[ethyl(3-sulphonatobenzyl)amino]-o-tolyl]methylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl) (3-sulphonatobenzyl)ammonium, sodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/66: CI 42510 | (4-(4-Aminophenyl)(4-iminocyclohexa-2,5-dienylidene)methyl)-2-methylaniline hydrochloride | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/67: CI 42520 | 4-[(4-Amino-m-tolyl)(4-imino-3-methylcyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine monohydrochloride | RINSE_OFF only | max 0.0005% | RESTRICTED
+- India IS 4707 Part 1/68: CI 42735 | Hydrogen [4-[[4-(diethylamino)phenyl] [4-[ethyl[(3-sulphonatobenzyl)amino]-o-tolyl]methylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl)(3-sulphonatobenzyl) ammonium, sodium salt | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/69: CI 44045 | [4-[[4-Anilino-1-naphthyl][4-(dimethylamino) phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/70: CI 44090 | Hydrogen [4-[4-(dimethylamino)-.alpha.-(2-hydroxy-3,6-disulphonato-1-naphthyl) benzylidene]cyclohexa-2,5-dien-1-ylidene] dimethylammonium, monosodium salt | RESTRICTED
+- India IS 4707 Part 1/71: CI 45100 | Hydrogen 3,6-bis(diethylamino)-9-(2,4-disulphonatophenyl)xanthylium, sodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/72: CI 45190 | Hydrogen 9-(2-carboxylatophenyl)-3-(2-methylanilino)-6-(2-methyl-4-sulphoanilino)xanthylium, monosodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/73: CI 45220 | Hydrogen 9-(2,4-disulphonatophenyl)-3,6-bis(ethylamino)-2,7-dimethylxanthylium, monosodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/74: CI 45350 | Disodium 2-(3-oxo-6-oxidoxanthen-9-yl) benzoate | max 6.0% | RESTRICTED
+- India IS 4707 Part 1/75: CI 45370 | 4’,5’-Dibromo-3’,6’-dihydroxyspiro [isobenzofuran-1(3H),9’-[9H]xanthene]-3-one | RESTRICTED
+- India IS 4707 Part 1/76: CI 45380 | Disodium 2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl)benzoate | RESTRICTED
+- India IS 4707 Part 1/77: CI 45396 | 3’,6’-Dihydroxy-4’,5’-dinitrospiro [isobenzofuran-1(3H),9’-[9H]xanthene]-3-one | max 1.0% in LIP_PRODUCT | RESTRICTED
+- India IS 4707 Part 1/78: CI 45405 | Dipotassium 3,6-dichloro-2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl) benzoate | not in EYE_PRODUCT | RESTRICTED
+- India IS 4707 Part 1/79: CI 45410 | 3,4,5,6-Tetrachloro-2-(1,4,5,8-tetrabromo-6-hydroxy-3-oxoxanthen-9-yl)benzoic acid | RESTRICTED
+- India IS 4707 Part 1/80: CI 45430 | Disodium 2-(2,4,5,7-tetraiodo-6-oxido-3-oxoxanthen-9-yl)benzoate | RESTRICTED
+- India IS 4707 Part 1/81: CI 47000 | 1,3-Isobenzofurandione, reaction products with methylquinoline and quinoline | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/82: CI 47005 | 1H-Indene-1,3(2H)-dione, 2-(2-quinolinyl)-, sulfonated, sodium salts | RESTRICTED
+- India IS 4707 Part 1/83: CI 50325 | Hydrogen 9-[(3-methoxyphenyl) amino]-7-phenyl-5-(phenylamino)-4,10-disulphonatobenzo[a]phenazinium, sodium salt | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/84: CI 50420 | Sulfonated nigrosine color | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/85: CI 51319 | 8,18-Dichloro-5,15-diethyl-5,15-dihydrodiindolo[3,2-b:3’,2’-m] triphenodioxazine | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/86: CI 58000 | 1,2-Dihydroxyanthraquinone | ALLOWED
+- India IS 4707 Part 1/87: CI 59040 | Trisodium 8-hydroxypyrene-1,3,6-trisulphonate | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/88: CI 60724 | 1-Anilino-4-hydroxyanthraquinone | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/89: CI 60725 | 1-Hydroxy-4-(p-toluidino)anthraquinone | ALLOWED
+- India IS 4707 Part 1/90: CI 60730 | Sodium 4-[(9,10-dihydro-4-hydroxy-9,10-dioxo-1-anthryl)amino]toluene-3-sulphonate | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/91: CI 61565 | 1,4-bis(p-Tolylamino)anthraquinone | ALLOWED
+- India IS 4707 Part 1/92: CI 61570 | Disodium 2,2’-(9,10-dioxoanthracene-1,4-diyldiimino)bis(5-methylsulphonate) | ALLOWED
+- India IS 4707 Part 1/93: CI 61585 | Sodium 3,3’-(9,10-dioxoanthracene-1,4-diyldiimino)bis(2,4,6-trimethylbenzenesulphonate) | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/94: CI 62045 | Sodium 1-amino-4-(cyclohexylamino)-9,10-dihydro-9,10-dioxoanthracene-2-sulphonate | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/95: CI 69800 | 6,15-Dihydroanthrazine-5,9,14,18-tetrone | ALLOWED
+- India IS 4707 Part 1/96: CI 69825 | 7,16-dichloro-6,15-dihydroanthrazine-5,9,14,18-tetrone | ALLOWED
+- India IS 4707 Part 1/97: CI 71105 | Bisbenzimidazo[2,1-b:2’,1’-i]benzo[lmn][3,8] phenanthroline-8,17-dione | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/98: CI 73000 | 2-(1,3-Dihydro-3-oxo-2H-indazol-2-ylidene)-1,2-dihydro-3H-indol-3-one | ALLOWED
+- India IS 4707 Part 1/99: CI 73015 | Disodium 5,5’-(2-(1,3-dihydro-3-oxo-2H-indazol-2-ylidene)-1,2-dihydro-3H-indol-3-one)disulphonate | RESTRICTED
+- India IS 4707 Part 1/100: CI 73360 | 6-Chloro-2-(6-chloro-4-methyl-3-oxobenzo[b] thien-2(3H)-ylidene)-4-methylbenzo[b] thiophene-3(2H)-one | ALLOWED
+- India IS 4707 Part 1/101: CI 73385 | 5-Chloro-2-(5-chloro-7-methyl-3-oxobenzo[b] thien-2(3H)-ylidene)-7-methylbenzo[b] thiophene-3(2H)-one | ALLOWED
+- India IS 4707 Part 1/102: CI 73900 | 5,12-Dihydroquino[2,3-b]acridine-7,14-dione | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/103: CI 73915 | 5,12-Dihydro-2,9-dimethylquino[2,3-b] acridine-7,14-dione | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/104: CI 74100 | 29H,31H-Phthalocyanine | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/105: CI 74160 | 29H,31H-Phthalocyaninato(2-)-N29,N30,N31,N32 copper | ALLOWED
+- India IS 4707 Part 1/106: CI 74180 | Disodium [29H,31H-phthalocyaninedisulphonato (4-)-N29,N30,N31,N32] cuprate (2-) | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/107: CI 74260 | Polychloro copper phthalocyanine | not in EYE_PRODUCT | ALLOWED
+- India IS 4707 Part 1/108: CI 75100 | 8,8’-diapo-.psi.,.psi.-Carotenedioic acid | ALLOWED
+- India IS 4707 Part 1/109: CI 75120 | Annatto | RESTRICTED
+- India IS 4707 Part 1/110: CI 75125 | Lycopene | RESTRICTED
+- India IS 4707 Part 1/111: CI 75130 | CI Food Orange 5 | RESTRICTED
+- India IS 4707 Part 1/112: CI 75135 | (3R)-beta-4-Caroten-3-ol | ALLOWED
+- India IS 4707 Part 1/113: CI 75170 | 2-Amino-1,7-dihydro-6H-purin-6-one | ALLOWED
+- India IS 4707 Part 1/114: CI 75300 | Curcumins | RESTRICTED
+- India IS 4707 Part 1/115: CI 75470 | Carmines | RESTRICTED
+- India IS 4707 Part 1/116: CI 75810 | Trisodium (2S-trans)-[18-carboxy-20-(carboxymethyl)-13-ethyl-2,3-dihydro-3,7,12,17-tetramethyl-8-vinyl-21H,23H-porphine-2-propionato(5-)-N21,N22,N23,N24]cuprate(3-), Chlorophylls | RESTRICTED
+- India IS 4707 Part 1/117: CI 77000 | Aluminium | RESTRICTED
+- India IS 4707 Part 1/118: CI 77002 | Aluminium hydroxide sulphate | ALLOWED
+- India IS 4707 Part 1/119: CI 77004 | Natural hydrated aluminium silicate | ALLOWED
+- India IS 4707 Part 1/120: CI 77007 | Lazurite | ALLOWED
+- India IS 4707 Part 1/121: CI 77015 | Aluminum silicate coloured with ferric oxide | ALLOWED
+- India IS 4707 Part 1/122: CI 77019 | Mica | ALLOWED
+- India IS 4707 Part 1/123: CI 77120 | Barium sulfate | ALLOWED
+- India IS 4707 Part 1/124: CI 77163 | Bismuth chloride oxide | ALLOWED
+- India IS 4707 Part 1/125: CI 77220 | Calcium carbonate | RESTRICTED
+- India IS 4707 Part 1/126: CI 77231 | Calcium sulfate | ALLOWED
+- India IS 4707 Part 1/127: CI 77266 | Carbon black, 1333-86-4, 7440-44-0 | RESTRICTED
+- India IS 4707 Part 1/128: CI 77267 | Charcoal, bone | ALLOWED
+- India IS 4707 Part 1/129: CI 77268:1 | Coke black | ALLOWED
+- India IS 4707 Part 1/130: CI 77288 | Chromium (III) oxide | RESTRICTED
+- India IS 4707 Part 1/131: CI 77289 | Chromium (III) hydroxide | RESTRICTED
+- India IS 4707 Part 1/132: CI 77346 | Cobalt Aluminum Oxide | ALLOWED
+- India IS 4707 Part 1/133: CI 77400 | Copper | ALLOWED
+- India IS 4707 Part 1/134: CI 77480 | Gold | RESTRICTED
+- India IS 4707 Part 1/135: CI 77489 | Iron oxide | ALLOWED
+- India IS 4707 Part 1/136: CI 77491 | Iron Oxide Red | RESTRICTED
+- India IS 4707 Part 1/137: CI 77492 | Iron Oxide Yellow, 51274-00-1 | RESTRICTED
+- India IS 4707 Part 1/138: CI 77499 | Iron Oxide Black | RESTRICTED
+- India IS 4707 Part 1/139: CI 77510 | Ferric Ammonium Ferrocyanide | RESTRICTED
+- India IS 4707 Part 1/140: CI 77713 | Magnesium carbonate | ALLOWED
+- India IS 4707 Part 1/141: CI 77742 | Ammonium manganese(3+) diphosphate | ALLOWED
+- India IS 4707 Part 1/142: CI 77745 | Trimanganese bis (orthophosphate) | ALLOWED
+- India IS 4707 Part 1/143: CI 77820 | Silver | RESTRICTED
+- India IS 4707 Part 1/144: CI 77891 | Titanium dioxide | RESTRICTED
+- India IS 4707 Part 1/145: CI 77947 | Zinc oxide, 1314-13-2 | RESTRICTED
+- India IS 4707 Part 1/146: Riboflavin | Lactoflavin | RESTRICTED
+- India IS 4707 Part 1/147: Caramel |  | RESTRICTED
+- India IS 4707 Part 1/148: Paprika extract | Capsanthin, capsorubin | RESTRICTED
+- India IS 4707 Part 1/149: Beetroot red | 7659-95-2 | RESTRICTED
+- India IS 4707 Part 1/150: Anthocyanins | Cyanidin, Peonidin, Malvidin, Delphinidin, Petunidin, Pelargonidin, 528-58-5, 134-01-0, 528-53-0, 643-84-5, 134-04-3 | RESTRICTED
+- India IS 4707 Part 1/151: Aluminium, zinc, magnesium and calcium stearates | Aluminum stearate, Zinc stearate, Magnesium stearate, Calcium stearate, 7047-84-9, 557-05-1, 557-04-0, 1592-23-0 | ALLOWED
+- India IS 4707 Part 1/152: Bromothymol blue | Phenol, 4,4’-(3H-2,1-benzoxathiol-3-ylidene)bis[2-bromo-3-methyl-6-(1-methylethyl)-, S,S-dioxide, 76-59-5 | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/153: Bromocresol green | Phenol, 4,4’-(3H-2,1-benzoxathiol-3-ylidene)bis[2,6-dibromo-3-methyl-,S,S-dioxide, 76-60-8 | RINSE_OFF only | ALLOWED
+- India IS 4707 Part 1/154: Acid red 195 | Sodium 4-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-3-hydroxynaphthalene-1-sulphonate, 12220-24-5 | not in LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE | ALLOWED
+- India IS 4707 Part 1/155 (Amd. 1): CI 42085 | Monosodium salt of 4-(N-ethyl-p-sulfobenzylamino)– diphenylmethylone-(1-(N-ethyl-N-p-sulfoniumbenzyl)∆-2,5-cyclohexadienimine), 4680-78-8 | ALLOWED
+- India IS 4707 Part 1/156 (Amd. 1): CI 42095 | Disodium salt of 4-[4-(N-ethyl-p-sulfobenzylamine)-phenyl)-4-sulphoniumphenyl) methylene]-2(-(N-ethyl-N-sulfobenzyl) ∆ 2,5-Cyclohexadienimine, 5141-20-8 | ALLOWED
+- India IS 4707 Part 1/157 (Amd. 1): CI 42095 | Calcium salt of 4-(4-(N-ethyl-p-sulfobenzyl) (minophenyl) (4- sulfonium-phenyl)methylene), (1-(N-ethyl-N-p-sulfobenzyl)-∆2,5-cyclohexadienimine) | ALLOWED
+- India IS 4707 Part 1/158 (Amd. 1): CI 15500 | Monosodium salt of 1-0-carboxyphenylazo-2-naphthol, 5850-76-0 | ALLOWED
+- India IS 4707 Part 1/159 (Amd. 1): CI 15500 | Barium salt of 1-o-carboxyphenylazo-2-naphthol | ALLOWED
+- India IS 4707 Part 1/160 (Amd. 1): CI 15500 | Calcium salt of 1-o-carboxyphenylazo-2-naphthol | ALLOWED
+- India IS 4707 Part 1/161 (Amd. 1): CI 26125 | I-Xylylazoxylylazo-2-napththol, 1320-06-5 | ALLOWED
+- India IS 4707 Part 1/162 (Amd. 1): CI 45366 | 2,4,5,7- tetrachloro-S, 6-fluorandiol, 6262-21-1 | ALLOWED
+- India IS 4707 Part 1/163 (Amd. 1): CI 45366 | Disodium salt of 9-0-carboxyphenyl-2,4,5,7-tetrachloro-6- hydroxy-3-isoxanthone | ALLOWED
+- India IS 4707 Part 1/164 (Amd. 1): CI 45457 | 1,4,5,8, 15-Pentabromo-2, 7-dicarboxy-3, 6-fluoran diol | ALLOWED
+- India IS 4707 Part 1/165 (Amd. 1): CI 12350 | 3-Hydroxy-N- (m-nitrophenyl)-4-(o-nitro-p-tolylazo)-2- naphthamide, 3563-22-5 | ALLOWED
+- India IS 4707 Part 1/166 (Amd. 1): CI 13058 | o-(p,β,β-Dihydroxy-diethylamino)-phenylazo)-benzoic acid, 6731-55-7 | ALLOWED
+- India IS 4707 Part 1/167 (Amd. 1): CI 45365 | 4,5-Dichloro-3, 6-fluorandiol, 76-54-0 | ALLOWED
+- India IS 4707 Part 1/168 (Amd. 1): CI 45365 | Disodium salt of 9-o-carboxyphenyl-1-4,5-dichloro-6- hydroxy-3-isoxanthone | ALLOWED
+- India IS 4707 Part 1/169 (Amd. 1): CI 45456 | 4,5, 15-Tribromo 2, 7-dicarboxy-3, 6- fluorandiol, 33014-42-5 | ALLOWED
+- India IS 4707 Part 1/170 (Amd. 1): CI 45371 | 4 ,5- Dibromo-2, 7-diiodo-3, 6-fluorandiol, 31544-98-6 | ALLOWED
+- India IS 4707 Part 1/171 (Amd. 1): CI 61530 | Monosodium salt of 1-methylamino-4-(o-sulfo-p-toluino)- anthroquinone, 6408-51-1 | ALLOWED
+- India IS 4707 Part 1/172 (Amd. 1): CI 42052 | Monosodium salt of 4-(4-(N-ethyl- benzyl-amino)-phenyl – (5-hydroxy-4-sulfo-2-sulfoniumphenyl-methylene)(N-ethyl-Benzyl- Δ 2, 5-cyclohexadienimine), 3374-30-9 | ALLOWED
+- India IS 4707 Part 1/173 (Amd. 1): CI 42052 | Calcium salt of 4-(4- (N-ethyl- benzyl-amino)-phenyl – (5-hydroxy-4-sulfo-2-sulfoniumphenyl-methylene)(N-ethyl-Benzyl- Δ 2, 5-cyclohexadienimine) | ALLOWED
+- India IS 4707 Part 1/174 (Amd. 1): CI 23910 | [1,1'-Biphenyl]-2,2'-disulfonic acid, 4,4'-bis[(2-hydroxy-1-naphthalenyl)azo]-5,5'-dimethyl-, disodium salt, 6472-50-0 | ALLOWED
+- India IS 4707 Part 1/175 (Amd. 1): CI 22890 | Disodium salt of 5-[(2-hydroxynaphthalen-1-yl)diazenyl]-2-[4-[(2-hydroxynaphthalen-1-yl)diazenyl]-2-sulfonatophenyl]benzenesulf onate, 10169-02-5 | ALLOWED
+- India IS 4707 Part 1/176 (Amd. 1): CI 12740 | 3H-Pyrazol-3-one, 4-[(2,4-dimethylphenyl)azo]-2,4-dihydro-5-methyl-2-phenyl-, 6407-78-9 | ALLOWED
+- India IS 4707 Part 1/178 (Amd. 1): CI 12740 | 3H-Pyrazol-3-one, 4-[(2,4-dimethylphenyl)azo]-2,4-dihydro-5-methyl-2-phenyl- | ALLOWED
+- India IS 4707 Part 1/179 (Amd. 1): CI 48045 | Chromium(III) Salt of 5-nitro-2-oxido-3-{[(2-oxidophenyl)methylidene]a mino}benzene-1-sulfonate, 61931-84-8 | ALLOWED

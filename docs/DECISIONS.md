@@ -41,7 +41,7 @@ How to read it:
 
 ## EU — ACTIVE (full annexes loaded 2026-12-18)
 
-Source: Regulation (EC) No 1223/2009, consolidated text of 18 May 2026 (CELEX 02009R1223-20260518), saved in `data/sources/eu/`. 2,346 rule cards: Annex II 1,732, III 372, IV 154, V 55, VI 33. Parse report: `data/rules/eu/review.md`.
+Source: Regulation (EC) No 1223/2009, consolidated text of 18 May 2026 (CELEX 02009R1223-20260518), saved in `data/sources/eu/`. 2,347 rule cards: Annex II 1,733, III 372, IV 154, V 55, VI 33. Parse report: `data/rules/eu/review.md`.
 
 | Decision | Detail | Date |
 |---|---|---|
@@ -50,6 +50,21 @@ Source: Regulation (EC) No 1223/2009, consolidated text of 18 May 2026 (CELEX 02
 | Zinc oxide and titanium dioxide UV-filter caps (25%) apply in sunscreens only | Both are also colorants (Annex IV/143, 144), as approved for ASEAN. Zinc oxide is linked to its colorant entry by CAS number, because the EU text has no footnote for it. | 2026-12-18 |
 | The 2 sample EU cards were replaced by the full annexes | Same citations (Annex II/1339, III/98). The hydroquinone sample case now says it is a leave-on skin cream; with no category, hydroquinone WARNs, because Annex III/14 allows it in artificial nail systems. | 2026-12-18 |
 | Not checked: petroleum/coal-tar contaminant entries (Annex II/1539–1542) and nanomaterial specifications | Listed under "Not checked for this market". | 2026-12-18 |
+
+---
+
+## US — ACTIVE (21 CFR rules loaded 2026-12-18)
+
+Source: eCFR Title 21, version 2026-12-17 (XML saved in `data/sources/us/`). 78 rule cards: Part 700 Subpart B and 250.250(e), 10 cards; color additives listed for cosmetics (Part 73 Subpart C and Part 74 Subpart C), 68 cards. Parse report: `data/rules/us/review.md`. Open questions: batch `us-cfr` on the decisions page.
+
+| Decision | Detail | Date |
+|---|---|---|
+| Color listing wording mapped to product categories | "Externally applied" excludes lips and mucous membranes (lip and oral products), per 21 CFR 70.3(v). A listing that doesn't name the eye area excludes eye products, per 70.5(a). Specific uses are hand-mapped; that mapping is open as `us-cfr-q-specific-use-categories`. | 2026-12-18 |
+| Lakes match their color | Lakes are named "<color> <radical> Lake" (21 CFR 82.51, 82.1051), and short label names ("Red 7", "Red 7 Lake") match the same card. For FD&C Blue 1, Red 40 and Yellow 5, only the straight color and its aluminum lake are listed for the eye area. Other named lakes FAIL in eye products; a bare "Lake" is read as the aluminum lake. | 2026-12-18 |
+| Titanium dioxide and zinc oxide WARN | Both are listed for cosmetics including the eye area, but both are also sunscreen actives (21 CFR 700.35). The sample card `fda-titanium-dioxide-limit` was replaced; the citation is unchanged (21 CFR 73.2575). | 2026-12-18 |
+| Mercury: 0.0065% in eye products, 0.0001% elsewhere; hexachlorophene 0.1%, not in lip or oral products | Both quoted from 700.13(d)(2) and 250.250(e). Both WARN within the limit because of their other conditions (preservative only, no alternative available). | 2026-12-18 |
+| Aerosol-only bans (vinyl chloride, zirconium, CFC propellants) WARN | The checker can't see the product form. | 2026-12-18 |
+| Not yet built: colors not listed in Parts 73/74 FAIL (positive list) | Waiting for your answer. | 2026-12-18 |
 
 ---
 
@@ -68,7 +83,7 @@ Source: ASEAN Cosmetic Directive annexes v2026-1 (22 June 2026) and the ASEAN cl
 | Indonesia: ASEAN bans kept over older BPOM allowances; ASEAN's 7.34% homosalate cap kept | Where Indonesia's own older list is looser, the stricter ASEAN rule wins. Camphor/menthol WARN; microbeads matched by name only; halal stays "not covered". | 2026-12-18 |
 | Laos: formaldehyde only in nail hardeners up to 2.2% | National exception recorded in `member-exceptions.json`. | 2026-12-18 |
 | Malaysia: exempt from the phenacetin ban | National exception recorded in `member-exceptions.json`. | 2026-12-18 |
-| Open item: compare Indonesian hair-dye "after mixing" limits line by line | Not done yet. | — |
+| Indonesian hair-dye "after mixing" limits match ASEAN, so no overlay needed | BPOM Lampiran I gives 2.5% (III/253), 0.5% (III/256), 0.1% (III/259) and 0.1% (III/265). These equal the ASEAN figure or ASEAN's own "Indonesia only" figure, which the card text already shows. A test pins all four. | 2026-12-18 |
 
 ---
 
@@ -169,7 +184,7 @@ Sources: Cosmetics Rules 2020 (G.S.R. 763(E)) and the 2025 amendment (G.S.R. 513
 
 | Decision | What it means in practice | Approved |
 |---|---|---|
-| Use the current BIS IS 4707 (2025 edition, Parts 1–4, plus Amendment No. 1), not the free 2017 copy | The 2017 edition is out of date and could ban or allow the wrong things. BIS standards are copyrighted, so the PDFs stay in `data/sources/india/bis/` (git-ignored) and only the derived rule cards are committed. | 2026-12-18 |
+| Use the current BIS IS 4707 (Part 1: 2020 + Amd. 1: 2023, colourants; Part 2: 2025 + Amd. 1: 2026, GNRAS and restricted ingredients; Part 3: 2025, preservatives; Part 4: 2022, UV filters), not the free 2017 copy | The 2017 edition is out of date and could ban or allow the wrong things. BIS standards are copyrighted, so the PDFs stay in `data/sources/india/bis/` (git-ignored) and only the derived rule cards are committed. | 2026-12-18 |
 | Hexachlorophene WARNs (soaps may contain up to 1% with a warning) | The checker can't tell a soap from other products, so it shows the exception. | 2026-12-18 |
 | Mercury: FAIL over 0.007% in eye products (as a preservative) or over 0.0001% elsewhere | Straight from rule 39(5). Mercury compounds count as the metal, so their % isn't checked. | 2026-12-18 |
 | Lead and arsenic compounds WARN ("not for colouring") | The ban covers colouring use only; matched on names starting "Lead"/"Arsenic" ("Lead-free" doesn't match). | 2026-12-18 |

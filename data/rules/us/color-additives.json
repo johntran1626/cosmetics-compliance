@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "us-73-2030",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Annatto",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2030",
+    "text": "Annatto is a US color additive listed for cosmetics (21 CFR 73.2030). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive annatto may be safely used in coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2085",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Caramel",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2085",
+    "text": "Caramel is a US color additive listed for cosmetics (21 CFR 73.2085). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2085",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Caramel is safe for use in coloring cosmetics generally, including cosmetics applied to the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2087",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Carmine",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2087",
+    "text": "Carmine is a US color additive listed for cosmetics (21 CFR 73.2087). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2087",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Carmine may be safely used in cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practices."
+    ],
+    "aliases": [
+      "Cochineal"
+    ]
+  },
+  {
+    "id": "us-73-2095",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "β-Carotene",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2095",
+    "text": "β-Carotene is a US color additive listed for cosmetics (21 CFR 73.2095). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2095",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive β-carotene may be safely used in coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practices."
+    ]
+  },
+  {
+    "id": "us-73-2110",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bismuth citrate",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 73.2110",
+    "text": "Bismuth citrate is a US color additive listed for cosmetics (21 CFR 73.2110). Only in products for colouring hair on the scalp, at most 2.0% (w/v). Other limitations: not for eyelashes, eyebrows or body hair. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2110",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive bismuth citrate may be safely used in cosmetics intended for coloring hair on the scalp, subject to the following restrictions:",
+      "The amount of bismuth citrate in the cosmetic shall not be in excess of 2.0 percent (w/v)."
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "us-73-2120",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Disodium EDTA-copper",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2120",
+    "text": "Disodium EDTA-copper is a US color additive listed for cosmetics (21 CFR 73.2120). Only for colouring shampoos. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2120",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Disodium EDTA-copper may be safely used in amounts consistent with good manufacturing practices in the coloring of shampoos which are cosmetics."
+    ],
+    "fields": [
+      "HAIR_CARE"
+    ]
+  },
+  {
+    "id": "us-73-2125",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Potassium sodium copper chlorophyllin",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 73.2125",
+    "text": "Potassium sodium copper chlorophyllin (chlorophyllin-copper complex) is a US color additive listed for cosmetics (21 CFR 73.2125). Only for colouring dentifrices, at most 0.1%. Other limitations: only in combination with the substances listed in 21 CFR 73.2125(b)(2). Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2125",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Potassium sodium copper chlorophyllin may be safely used for coloring dentifrices that are cosmetics subject to the following conditions:",
+      "It shall not be used at a level in excess of 0.1 percent."
+    ],
+    "aliases": [
+      "chlorophyllin-copper complex",
+      "Chlorophyllin-copper complex",
+      "Sodium copper chlorophyllin"
+    ],
+    "fields": [
+      "ORAL_HYGIENE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "id": "us-73-2150",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Dihydroxyacetone",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2150",
+    "text": "Dihydroxyacetone is a US color additive listed for cosmetics (21 CFR 73.2150). Listed for externally applied cosmetics (not the eye area). Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2150",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Dihydroxyacetone may be safely used in amounts consistent with good manufacturing practice in externally applied cosmetics intended solely or in part to impart a color to the human body."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2162",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bismuth oxychloride",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2162",
+    "text": "Bismuth oxychloride is a US color additive listed for cosmetics (21 CFR 73.2162). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2162",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive bismuth oxychloride may be safely used in coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2180",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Guaiazulene",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2180",
+    "text": "Guaiazulene is a US color additive listed for cosmetics (21 CFR 73.2180). Listed for externally applied cosmetics (not the eye area). Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2180",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Guaiazulene may be safely used in externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2190",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Henna",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2190",
+    "text": "Henna is a US color additive listed for cosmetics (21 CFR 73.2190). For colouring hair only; not for eyelashes, eyebrows or the area of the eye. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2190",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive henna may be safely used for coloring hair only."
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE",
+      "HAIR_CARE"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "us-73-2250",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Iron oxides",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2250",
+    "text": "Iron oxides is a US color additive listed for cosmetics (21 CFR 73.2250). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2250",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Iron oxides are safe for use in coloring cosmetics generally, including cosmetics applied to the area of the eye, in amounts consistent with good manufacturing practice."
+    ],
+    "aliases": [
+      "Iron oxide",
+      "Red iron oxide"
+    ]
+  },
+  {
+    "id": "us-73-2298",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ferric ammonium ferrocyanide",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2298",
+    "text": "Ferric ammonium ferrocyanide is a US color additive listed for cosmetics (21 CFR 73.2298). Listed for externally applied cosmetics, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2298",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Ferric ammonium ferrocyanide is safe for use in coloring externally applied cosmetics, including cosmetics applied to the area of the eye, in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2299",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ferric ferrocyanide",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2299",
+    "text": "Ferric ferrocyanide is a US color additive listed for cosmetics (21 CFR 73.2299). Listed for externally applied cosmetics, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2299",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Ferric ferrocyanide is safe for use in coloring externally applied cosmetics, including cosmetics applied to the area of the eye, in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2326",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chromium hydroxide green",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2326",
+    "text": "Chromium hydroxide green is a US color additive listed for cosmetics (21 CFR 73.2326). Listed for externally applied cosmetics, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2326",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chromium hydroxide green is safe for use in coloring externally applied cosmetics, including those intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2327",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Chromium oxide greens",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2327",
+    "text": "Chromium oxide greens is a US color additive listed for cosmetics (21 CFR 73.2327). Listed for externally applied cosmetics, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2327",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive chromium oxide greens may be safely used in externally applied cosmetics, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2329",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Guanine",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2329",
+    "text": "Guanine is a US color additive listed for cosmetics (21 CFR 73.2329). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2329",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive guanine may be safely used in cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2400",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Pyrophyllite",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2400",
+    "text": "Pyrophyllite is a US color additive listed for cosmetics (21 CFR 73.2400). Listed for externally applied cosmetics (not the eye area). Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2400",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Pyrophyllite may be safely used for coloring externally applied cosmetics, in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2496",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Mica",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2496",
+    "text": "Mica is a US color additive listed for cosmetics (21 CFR 73.2496). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2496",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Mica is safe for use in coloring cosmetics generally, including cosmetics applied to the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2500",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Silver",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 73.2500",
+    "text": "Silver is a US color additive listed for cosmetics (21 CFR 73.2500). Only for colouring fingernail polish, at most 1% of the final product. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2500",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive silver may be safely used for coloring fingernail polish at a level not to exceed 1 percent of the final product."
+    ],
+    "fields": [
+      "NAIL_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "us-73-2550",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Silver nitrate",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 73.2550",
+    "text": "Silver nitrate is a US color additive listed for cosmetics (21 CFR 73.2550). Only in professional-use eyebrow and eyelash tints, at most 4% by weight. Other limitations: viscosity 120-180 Pa·s, not for persons under 16, and the label conditions in 21 CFR 73.2550(c)-(d). Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2550",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive silver nitrate may be safely used in externally applied professional-use only cosmetics intended to impart color to the eyebrows and eyelashes subject to the following restrictions:",
+      "The amount of silver nitrate in the cosmetic product shall not be more than 4 percent by weight."
+    ],
+    "fields": [
+      "EYE_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 4.0
+      }
+    ]
+  },
+  {
+    "id": "us-73-2575",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Titanium dioxide",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 73.2575",
+    "text": "Titanium dioxide is a US color additive listed for cosmetics (21 CFR 73.2575). Listed for cosmetics generally, including the eye area. Exempt from batch certification. Other limitations: it is also a sunscreen active; a product labeled or used as a sunscreen is regulated as a drug (21 CFR 700.35), not only as a cosmetic.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2575",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive titanium dioxide may be safely used in cosmetics, including cosmetics intended for use in the ara of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2645",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Aluminum powder",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2645",
+    "text": "Aluminum powder is a US color additive listed for cosmetics (21 CFR 73.2645). Listed for externally applied cosmetics, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2645",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Aluminum powder may be safely used in coloring externally applied cosmetics, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2646",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bronze powder",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2646",
+    "text": "Bronze powder is a US color additive listed for cosmetics (21 CFR 73.2646). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2646",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Bronze powder may be safely used in coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2647",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Copper powder",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2647",
+    "text": "Copper powder is a US color additive listed for cosmetics (21 CFR 73.2647). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2647",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Copper powder may be safely used in coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2725",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ultramarines",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2725",
+    "text": "Ultramarines is a US color additive listed for cosmetics (21 CFR 73.2725). Listed for externally applied cosmetics, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2725",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The ultramarine pigments may be safely used for coloring externally applied cosmetics, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ],
+    "aliases": [
+      "Ultramarine",
+      "Ultramarine blue"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "us-73-2775",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Manganese violet",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 73.2775",
+    "text": "Manganese violet is a US color additive listed for cosmetics (21 CFR 73.2775). Listed for cosmetics generally, including the eye area. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2775",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Manganese violet is safe for use in coloring cosmetics generally, including cosmetics applied to the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2991",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zinc oxide",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 73.2991",
+    "text": "Zinc oxide is a US color additive listed for cosmetics (21 CFR 73.2991). Listed for cosmetics generally, including the eye area. Exempt from batch certification. Other limitations: it is also a sunscreen active; a product labeled or used as a sunscreen is regulated as a drug (21 CFR 700.35), not only as a cosmetic.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2991",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Zinc oxide may be safely used in cosmetics, including cosmetics intended for use in the area of the eye, in amounts consistent with good manufacturing practice."
+    ]
+  },
+  {
+    "id": "us-73-2995",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Luminescent zinc sulfide",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 73.2995",
+    "text": "Luminescent zinc sulfide is a US color additive listed for cosmetics (21 CFR 73.2995). Only in externally applied facial makeup (at most 10%) and nail polish. Other limitations: facial makeup with it is for occasional use only (e.g. Halloween), not daily use. Exempt from batch certification.",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-73.2995",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive luminescent zinc sulfide may be safely used for coloring externally applied facial makeup preparations and nail polish included under § 720.4(c)(7)(ix) and (c)(8)(v) of this chapter, respectively, to the following restrictions:",
+      "The amount of luminescent zinc sulfide in facial makeup preparations shall not exceed 10 percent by weight of the final product."
+    ],
+    "fields": [
+      "MAKEUP",
+      "NAIL_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0,
+        "whenCategory": "MAKEUP"
+      }
+    ]
+  },
+  {
+    "id": "us-74-2052",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Black No. 2",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2052",
+    "text": "D&C Black No. 2 is a US color additive listed for cosmetics (21 CFR 74.2052). Only in eyeliner, brush-on-brow, eye shadow, mascara, lipstick, blushers and rouge, makeup and foundation, and nail enamel. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2052",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Black No. 2 may be safely used for coloring the following cosmetics in amounts consistent with current good manufacturing practice: Eyeliner, brush-on-brow, eye shadow, mascara, lipstick, blushers and rouge, makeup and foundation, and nail enamel."
+    ],
+    "fields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "MAKEUP",
+      "NAIL_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?black (?:no\\.? ?)?2(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2053",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Black No. 3",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2053",
+    "text": "D&C Black No. 3 is a US color additive listed for cosmetics (21 CFR 74.2053). Only in eyeliner, eye shadow, mascara and face powder; must also comply with 21 CFR 700.27 (prohibited cattle materials). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2053",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Cosmetics containing D&C Black No. 3 must comply with § 700.27 of this chapter with respect to prohibited cattle materials in cosmetic products."
+    ],
+    "fields": [
+      "EYE_PRODUCT",
+      "MAKEUP"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?black (?:no\\.? ?)?3(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2101-lakes",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Blue No. 1 lakes other than aluminum",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2101",
+    "text": "Lakes of FD&C Blue No. 1 other than the aluminum lake are listed for cosmetics generally (21 CFR 82.51 / 82.1051) but not for the eye area: only FD&C Blue No. 1 and its aluminum lake are (21 CFR 74.2101). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2101",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Blue No. 1 Aluminum Lake may be safely used for coloring cosmetics intended for use in the area of the eye"
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?blue (?:no\\.? ?)?1(?: ?[-—–] ?| )(?:calcium|barium|sodium|potassium|strontium|zirconium) lake$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "us-74-2101",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Blue No. 1",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2101",
+    "text": "FD&C Blue No. 1 is a US color additive listed for cosmetics (21 CFR 74.2101). Listed for cosmetics generally, including the eye area. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2101",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Blue No. 1 may be safely used for coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with current good manufacturing practice."
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?blue (?:no\\.? ?)?1(?:(?: ?[-—–] ?| )(?:aluminum )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2104",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Blue No. 4",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2104",
+    "text": "D&C Blue No. 4 is a US color additive listed for cosmetics (21 CFR 74.2104). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2104",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Blue No. 4 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?blue (?:no\\.? ?)?4(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2151",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Brown No. 1",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2151",
+    "text": "D&C Brown No. 1 is a US color additive listed for cosmetics (21 CFR 74.2151). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2151",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Brown No. 1 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?brown (?:no\\.? ?)?1(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2203",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Green No. 3",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2203",
+    "text": "FD&C Green No. 3 is a US color additive listed for cosmetics (21 CFR 74.2203). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2203",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive FD&C Green No. 3 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?green (?:no\\.? ?)?3(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2205",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Green No. 5",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2205",
+    "text": "D&C Green No. 5 is a US color additive listed for cosmetics (21 CFR 74.2205). Listed for cosmetics generally, including the eye area. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2205",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Green No. 5 may be safely used for coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with current good manufacturing practice."
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?green (?:no\\.? ?)?5(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2206",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Green No. 6",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2206",
+    "text": "D&C Green No. 6 is a US color additive listed for cosmetics (21 CFR 74.2206). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2206",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Green No. 6 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?green (?:no\\.? ?)?6(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2208",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Green No. 8",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 74.2208",
+    "text": "D&C Green No. 8 is a US color additive listed for cosmetics (21 CFR 74.2208). Only in externally applied cosmetics (not lips or mucous membranes, not the eye area), at most 0.01% by weight. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2208",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Green No. 8 may be safely used for coloring externally applied cosmetics in amounts not exceeding 0.01 percent by weight of the finished cosmetic product."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.01
+      }
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?green (?:no\\.? ?)?8(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2254",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Orange No. 4",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2254",
+    "text": "D&C Orange No. 4 is a US color additive listed for cosmetics (21 CFR 74.2254). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2254",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Orange No. 4 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?orange (?:no\\.? ?)?4(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2255",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Orange No. 5",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 74.2255",
+    "text": "D&C Orange No. 5 is a US color additive listed for cosmetics (21 CFR 74.2255). Allowed in mouthwashes and dentifrices, in lip products at most 5.0%, and in externally applied cosmetics; not in the eye area. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2255",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Orange No. 5 may be safely used for coloring mouthwashes and dentifrices that are ingested cosmetics in amounts consistent with current good manufacturing practice.",
+      "D&C Orange No. 5 may be safely used for coloring lipsticks and other cosmetics intended to be applied to the lips in amounts not exceeding 5.0 percent by weight of the finished cosmetic products."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0,
+        "whenCategory": "LIP_PRODUCT"
+      }
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?orange (?:no\\.? ?)?5(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2260",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Orange No. 10",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2260",
+    "text": "D&C Orange No. 10 is a US color additive listed for cosmetics (21 CFR 74.2260). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2260",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Orange No. 10 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?orange (?:no\\.? ?)?10(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2261",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Orange No. 11",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2261",
+    "text": "D&C Orange No. 11 is a US color additive listed for cosmetics (21 CFR 74.2261). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2261",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Orange No. 11 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?orange (?:no\\.? ?)?11(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2304",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Red No. 4",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2304",
+    "text": "FD&C Red No. 4 is a US color additive listed for cosmetics (21 CFR 74.2304). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2304",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Red No. 4 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?red (?:no\\.? ?)?4(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2306",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 6",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2306",
+    "text": "D&C Red No. 6 is a US color additive listed for cosmetics (21 CFR 74.2306). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2306",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Red No. 6 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?6(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2307",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 7",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2307",
+    "text": "D&C Red No. 7 is a US color additive listed for cosmetics (21 CFR 74.2307). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2307",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Red No. 7 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?7(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2317",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 17",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2317",
+    "text": "D&C Red No. 17 is a US color additive listed for cosmetics (21 CFR 74.2317). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2317",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Red No. 17 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?17(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2321",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 21",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2321",
+    "text": "D&C Red No. 21 is a US color additive listed for cosmetics (21 CFR 74.2321). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2321",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Red No. 21 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?21(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2322",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 22",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2322",
+    "text": "D&C Red No. 22 is a US color additive listed for cosmetics (21 CFR 74.2322). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2322",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Red No. 22 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?22(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2327",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 27",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2327",
+    "text": "D&C Red No. 27 is a US color additive listed for cosmetics (21 CFR 74.2327). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2327",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Red No. 27 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?27(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2328",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 28",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2328",
+    "text": "D&C Red No. 28 is a US color additive listed for cosmetics (21 CFR 74.2328). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2328",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Red No. 28 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?28(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2330",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 30",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2330",
+    "text": "D&C Red No. 30 is a US color additive listed for cosmetics (21 CFR 74.2330). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2330",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Red No. 30 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?30(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2331",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 31",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2331",
+    "text": "D&C Red No. 31 is a US color additive listed for cosmetics (21 CFR 74.2331). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2331",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Red No. 31 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?31(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2333",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 33",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 74.2333",
+    "text": "D&C Red No. 33 is a US color additive listed for cosmetics (21 CFR 74.2333). Allowed in lip products at most 3% total color, and in mouthwashes, dentifrices and externally applied cosmetics; not in the eye area. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2333",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Red No. 33 may be safely used for coloring cosmetic lip products in amounts not to exceed 3 percent total color by weight of the finished cosmetic products."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0,
+        "whenCategory": "LIP_PRODUCT"
+      }
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?33(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2334",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 34",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2334",
+    "text": "D&C Red No. 34 is a US color additive listed for cosmetics (21 CFR 74.2334). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2334",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Red No. 34 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?34(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2336",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Red No. 36",
+    "ruleStatus": "RESTRICTED",
+    "citation": "21 CFR 74.2336",
+    "text": "D&C Red No. 36 is a US color additive listed for cosmetics (21 CFR 74.2336). Allowed in lip products at most 3% total color, and in externally applied cosmetics; not in the eye area or oral products. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2336",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Red No. 36 may be safely used for coloring cosmetic lip products in amounts not to exceed 3 percent total color by weight of the finished cosmetic products."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0,
+        "whenCategory": "LIP_PRODUCT"
+      }
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?red (?:no\\.? ?)?36(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2340-lakes",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Red No. 40 lakes other than aluminum",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2340",
+    "text": "Lakes of FD&C Red No. 40 other than the aluminum lake are listed for cosmetics generally (21 CFR 82.51 / 82.1051) but not for the eye area: only FD&C Red No. 40 and its aluminum lake are (21 CFR 74.2340). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2340",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Red No. 40 may be safely used in coloring cosmetics generally, except that only FD&C Red No. 40 and FD&C Red No. 40 Aluminum Lake may be safely used in coloring cosmetics intended for use in the area of the eye. These uses are subject to the following restrictions:"
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?red (?:no\\.? ?)?40(?: ?[-—–] ?| )(?:calcium|barium|sodium|potassium|strontium|zirconium) lake$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "us-74-2340",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Red No. 40",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2340",
+    "text": "FD&C Red No. 40 is a US color additive listed for cosmetics (21 CFR 74.2340). Listed for cosmetics generally, including the eye area. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2340",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Red No. 40 may be safely used in coloring cosmetics generally, except that only FD&C Red No. 40 and FD&C Red No. 40 Aluminum Lake may be safely used in coloring cosmetics intended for use in the area of the eye."
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?red (?:no\\.? ?)?40(?:(?: ?[-—–] ?| )(?:aluminum )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2602",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Violet No. 2",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2602",
+    "text": "D&C Violet No. 2 is a US color additive listed for cosmetics (21 CFR 74.2602). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2602",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Violet No. 2 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?violet (?:no\\.? ?)?2(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2602a",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ext. D&C Violet No. 2",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2602a",
+    "text": "Ext. D&C Violet No. 2 is a US color additive listed for cosmetics (21 CFR 74.2602a). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2602a",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive Ext. D&C Violet No. 2 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^ext\\.? ?d ?& ?c violet (?:no\\.? ?)?2(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2705-lakes",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Yellow No. 5 lakes other than aluminum",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2705",
+    "text": "Lakes of FD&C Yellow No. 5 other than the aluminum lake are listed for cosmetics generally (21 CFR 82.51 / 82.1051) but not for the eye area: only FD&C Yellow No. 5 and its aluminum lake are (21 CFR 74.2705). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2705",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Yellow No. 5 Aluminum Lake may be safely used for coloring cosmetics intended for use in the area of the eye"
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?yellow (?:no\\.? ?)?5(?: ?[-—–] ?| )(?:calcium|barium|sodium|potassium|strontium|zirconium) lake$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "us-74-2705",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Yellow No. 5",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2705",
+    "text": "FD&C Yellow No. 5 is a US color additive listed for cosmetics (21 CFR 74.2705). Listed for cosmetics generally, including the eye area. Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2705",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Yellow No. 5 may be safely used for coloring cosmetics generally, including cosmetics intended for use in the area of the eye, in amounts consistent with current good manufacturing practice."
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?yellow (?:no\\.? ?)?5(?:(?: ?[-—–] ?| )(?:aluminum )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2706",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "FD&C Yellow No. 6",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2706",
+    "text": "FD&C Yellow No. 6 is a US color additive listed for cosmetics (21 CFR 74.2706). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2706",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "FD&C Yellow No. 6 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:(?:fd|d) ?& ?c )?yellow (?:no\\.? ?)?6(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2707",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Yellow No. 7",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2707",
+    "text": "D&C Yellow No. 7 is a US color additive listed for cosmetics (21 CFR 74.2707). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2707",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Yellow No. 7 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?yellow (?:no\\.? ?)?7(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2707a",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ext. D&C Yellow No. 7",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2707a",
+    "text": "Ext. D&C Yellow No. 7 is a US color additive listed for cosmetics (21 CFR 74.2707a). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2707a",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Ext. D&C Yellow No. 7 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^ext\\.? ?d ?& ?c yellow (?:no\\.? ?)?7(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2708",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Yellow No. 8",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2708",
+    "text": "D&C Yellow No. 8 is a US color additive listed for cosmetics (21 CFR 74.2708). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2708",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Yellow No. 8 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?yellow (?:no\\.? ?)?8(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2710",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Yellow No. 10",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2710",
+    "text": "D&C Yellow No. 10 is a US color additive listed for cosmetics (21 CFR 74.2710). Listed for cosmetics generally (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2710",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "The color additive D&C Yellow No. 10 may be safely used for coloring cosmetics generally in amounts consistent with current good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?yellow (?:no\\.? ?)?10(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  },
+  {
+    "id": "us-74-2711",
+    "markets": [
+      "US_FDA"
+    ],
+    "kind": "INGREDIENT",
+    "target": "D&C Yellow No. 11",
+    "ruleStatus": "ALLOWED",
+    "citation": "21 CFR 74.2711",
+    "text": "D&C Yellow No. 11 is a US color additive listed for cosmetics (21 CFR 74.2711). Listed for externally applied cosmetics (not the eye area). Each batch must be certified by FDA (21 CFR Part 74 Subpart C).",
+    "sourceUrl": "https://www.ecfr.gov/current/title-21/section-74.2711",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "D&C Yellow No. 11 may be safely used for coloring externally applied cosmetics in amounts consistent with good manufacturing practice."
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ],
+    "namePatterns": [
+      "^(?:d ?& ?c )?yellow (?:no\\.? ?)?11(?:(?: ?[-—–] ?| )(?:(?:aluminum|calcium|barium|sodium|potassium|strontium|zirconium) )?lake)?$"
+    ]
+  }
+]

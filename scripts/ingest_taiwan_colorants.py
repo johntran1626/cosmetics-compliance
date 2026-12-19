@@ -25,7 +25,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from taiwan_pdf_tables import read_rows  # noqa: E402
+from taiwan_pdf_tables import limit_quotes, raw_flat, read_rows  # noqa: E402
 from ingest_taiwan_restricted import VERIFIED, nfkc  # noqa: E402
 
 SRC = ROOT / "data/sources/taiwan"
@@ -130,6 +130,11 @@ def main():
         m = None if cond.startswith("屬奈米等級者") else re.search(r"限量[:：](\d+(?:\.\d+)?)%", cond)
         if m:
             card["limits"] = [{"maxPct": float(m.group(1))}]
+            # Rule contract: quote the condition line that states the limit.
+            quotes, missing = limit_quotes(lines, [float(m.group(1))], raw_flat("data/sources/taiwan/colorants-2020.pdf"),
+                                           cols=(3, 4))
+            assert not missing, (n, m.group(0))
+            card["sourceQuotes"] += quotes
             notes.append(f"限量 {m.group(1)}% (limit)")
             review["limits"].append((n, target, m.group(1)))
             cond = cond.replace(m.group(0), "")

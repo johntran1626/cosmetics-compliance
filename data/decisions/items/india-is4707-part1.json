@@ -1,0 +1,91 @@
+{
+  "batch": "india-is4707-part1",
+  "title": "India IS 4707 Part 1: colourants",
+  "items": [
+    {
+      "id": "in-is4707-p1-q-purity-criteria",
+      "market": "IN_CDSCO",
+      "subject": "Colourants with a purity requirement (India IS 4707 Part 1)",
+      "question": "In India's colourant list, 50 colourants have nothing in the 'Other' column except a purity requirement for the colourant itself: 38 say \"Purity criteria as set out in Commission Directive 95/45/EC\" (the EU food-colour specs, e.g. titanium dioxide E 171, iron oxides E 172, carmine E 120), and the rest set impurity caps such as \"free from chromate ion\". The checker can't see the purity of a raw material from an ingredient list. Should a product using one of them show WARN (check your supplier's spec), or PASS?",
+      "lawSays": [
+        {
+          "quote": "Purity criteria as set out in Commission Directive 95/45/EC (E 171)",
+          "citation": "India IS 4707 Part 1/144"
+        },
+        {
+          "quote": "free from chromate ion",
+          "citation": "India IS 4707 Part 1/130"
+        },
+        {
+          "quote": "Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm",
+          "citation": "India IS 4707 Part 1/45"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "The standard puts the purity rule in its 'Conditions' columns, and purity limits already keep a WARN elsewhere (near-limit decision). PASS would hide a check the brand still has to make with its supplier.",
+        "userMessage": "Allowed in India, but the colourant must meet the purity requirement in IS 4707 Part 1 (shown above). Check your supplier's specification."
+      },
+      "ifApproved": "These 50 colourants keep showing WARN (Conditions of use) in India. If you choose PASS instead, they show PASS like other listed colourants.",
+      "example": {
+        "product": "Foundation with CI 77891 (titanium dioxide)",
+        "result": "WARN · Conditions of use"
+      },
+      "cardIds": [
+        "in-is4707-p1-19",
+        "in-is4707-p1-27",
+        "in-is4707-p1-31",
+        "in-is4707-p1-32",
+        "in-is4707-p1-33",
+        "in-is4707-p1-35",
+        "in-is4707-p1-38",
+        "in-is4707-p1-44",
+        "in-is4707-p1-45",
+        "in-is4707-p1-47",
+        "in-is4707-p1-48",
+        "in-is4707-p1-51",
+        "in-is4707-p1-53",
+        "in-is4707-p1-55",
+        "in-is4707-p1-56",
+        "in-is4707-p1-57",
+        "in-is4707-p1-58",
+        "in-is4707-p1-60",
+        "in-is4707-p1-63",
+        "in-is4707-p1-70",
+        "in-is4707-p1-75",
+        "in-is4707-p1-76",
+        "in-is4707-p1-78",
+        "in-is4707-p1-79",
+        "in-is4707-p1-80",
+        "in-is4707-p1-82",
+        "in-is4707-p1-99",
+        "in-is4707-p1-109",
+        "in-is4707-p1-110",
+        "in-is4707-p1-111",
+        "in-is4707-p1-114",
+        "in-is4707-p1-115",
+        "in-is4707-p1-116",
+        "in-is4707-p1-117",
+        "in-is4707-p1-125",
+        "in-is4707-p1-127",
+        "in-is4707-p1-130",
+        "in-is4707-p1-131",
+        "in-is4707-p1-134",
+        "in-is4707-p1-136",
+        "in-is4707-p1-137",
+        "in-is4707-p1-138",
+        "in-is4707-p1-139",
+        "in-is4707-p1-143",
+        "in-is4707-p1-144",
+        "in-is4707-p1-146",
+        "in-is4707-p1-147",
+        "in-is4707-p1-148",
+        "in-is4707-p1-149",
+        "in-is4707-p1-150"
+      ],
+      "scope": "WHOLE_RULE",
+      "createdAt": "2026-12-19T02:49:07.049Z"
+    }
+  ]
+}

@@ -3,6 +3,11 @@ import type {
   ComplianceCheckRequest,
   VerdictStatus,
 } from "@/lib/schemas/compliance";
+import { CASES as IN_PART1_CASES } from "@/lib/evals/india/part1.cases";
+import { CASES as IN_PART2A_CASES } from "@/lib/evals/india/part2a.cases";
+import { CASES as IN_PART2B_CASES } from "@/lib/evals/india/part2b.cases";
+import { CASES as IN_PART3_CASES } from "@/lib/evals/india/part3.cases";
+import { CASES as IN_PART4_CASES } from "@/lib/evals/india/part4.cases";
 
 export interface GoldenEvalCase {
   id: string;
@@ -2433,6 +2438,12 @@ export const INDIA_GOLDEN_CASES: GoldenEvalCase[] = [
     expectedStatus: "WARN",
     expectedCitation: `${IN_RULES} Rule 38`,
   },
+  // IS 4707 cases live in one file per part (src/lib/evals/india/), so each part is built separately.
+  ...IN_PART1_CASES,
+  ...IN_PART2A_CASES,
+  ...IN_PART2B_CASES,
+  ...IN_PART3_CASES,
+  ...IN_PART4_CASES,
 ];
 
 /** Run all golden eval cases and report overall accuracy. */

@@ -61,8 +61,9 @@ CARDS = [
          "area, not more than 70 ppm (0.007%) calculated as the metal, as a preservative; in other finished "
          "products, unintentional mercury not more than 1 ppm. Mercury compounds count as the metal (not checked "
          "on the compound's %).",
-         ["in cosmetics intended for use only in the area of eye, the level of mercury not exceeding seventy",
-          "in other finished cosmetic products, unintentional mercury shall not exceed one part per million"],
+         ["in cosmetics intended for use only in the area of eye, the level of mercury not exceeding seventy "
+          "parts per million (0.007 per cent.) of mercury, calculated as the metal, as a preservative",
+          "in other finished cosmetic products, unintentional mercury shall not exceed one part per million (1 ppm)"],
          limits=[{"maxPct": 0.007, "whenCategory": "EYE_PRODUCT"}, {"maxPct": 0.0001, "otherwise": True}]),
     base("in-rule-39-6-lead", "Lead compounds (for colouring)", "BANNED", f"{CITE} Rule 39(6)",
          "Lead compounds may not be used to colour cosmetics in India (Cosmetics Rules 2020, rule 39(6)).",

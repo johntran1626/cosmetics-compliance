@@ -72,7 +72,6 @@
     "aliases": [
       "Guanethidine",
       "Guanethidine (INN) and its salts",
-      "Guanethidine and its salts",
       "구아네티딘",
       "구아네티딘 설페이트",
       "구아네티딘 하이드로클로라이드"
@@ -136,7 +135,6 @@
     "aliases": [
       "Glutethimide",
       "Glutethimide (INN) and its salts",
-      "Glutethimide and its salts",
       "글루테티미드"
     ],
     "ruleStatus": "BANNED",
@@ -222,7 +220,6 @@
     "aliases": [
       "Naphazoline",
       "Naphazoline (INN) and its salts",
-      "Naphazoline and its salts",
       "나파졸린",
       "나파졸린 하이드로클로라이드"
     ],
@@ -465,7 +462,6 @@
     "target": "날로르핀, 그 염류 및 에텔",
     "aliases": [
       "Nalorphine (INN), its salts and ethers",
-      "Nalorphine, its salts and ethers",
       "날로르핀",
       "날로르핀 하이드로브로마이드",
       "날로르핀 하이드로클로라이드"
@@ -540,8 +536,6 @@
       "e.g.neostigmine bromide",
       "Neostigmine and its salts",
       "Neostigmine and its salts (e.g. neostigmine bromide (INN))",
-      "Neostigmine and its salts (e.g. neostigmine bromide)",
-      "Neostigmine and its salts (e.g.neostigmine bromide)",
       "네오스티그민",
       "네오스티그민 및 그 염류",
       "네오스티그민 브로마이드",
@@ -585,7 +579,6 @@
     "target": "노닐페놀[1] ; 4-노닐페놀, 가지형[2]",
     "aliases": [
       "4-노닐페놀, 가지형",
-      "Nonylphenol,4-nonylphenol, branched",
       "노닐페놀"
     ],
     "ruleStatus": "BANNED",
@@ -631,7 +624,6 @@
     "aliases": [
       "Noscapine",
       "Noscapine (INN) and its salts",
-      "Noscapine and its salts",
       "노스카핀",
       "노스카핀 하이드로클로라이드"
     ],
@@ -1110,9 +1102,7 @@
     "kind": "INGREDIENT",
     "target": "5-니트로-o-톨루이딘 및 5-니트로-o-톨루이딘 하이드로클로라이드",
     "aliases": [
-      "5-Nitro-o-toluidine 5-Nitro-o-toluidine hydrochloride",
       "5-Nitro-o-toluidine [1] 5-Nitro-o-toluidine hydrochloride [2]",
-      "5-Nitro-o-toluidine,5-Nitro-o-toluidine hydrochloride",
       "5-니트로-o-톨루이딘",
       "5-니트로-o-톨루이딘 하이드로클로라이드"
     ],
@@ -1322,7 +1312,6 @@
     "kind": "INGREDIENT",
     "target": "니트로퓨란계 화합물(예 : 니트로푸란토인, 푸라졸리돈)",
     "aliases": [
-      "5-Tribromosalicylanilide (Tribromsalan )",
       "Antibiotics",
       "Dihydrotachysterol",
       "Ethionamide",
@@ -1422,7 +1411,6 @@
     "aliases": [
       "Nitroxoline",
       "Nitroxoline (INN) and its salts",
-      "Nitroxoline and its salts",
       "니트록솔린"
     ],
     "ruleStatus": "BANNED",
@@ -1573,7 +1561,6 @@
     "aliases": [
       "Dextromethorphan",
       "Dextromethorphan (INN) and its salts",
-      "Dextromethorphan and its salts",
       "덱스트로메토르판",
       "덱스트로메토르판 하이드로브로마이드"
     ],
@@ -1747,8 +1734,8 @@
     "aliases": [
       "all heterosides of Digitalis purpurea L.",
       "Digitaline",
-      "Digitaline and all heterosides of digitalis purpurea L.",
       "Digitaline and all heterosides of Digitalis purpurea L.",
+      "Digitaline and all heterosides of digitalis purpurea L.",
       "디기탈린"
     ],
     "ruleStatus": "BANNED",
@@ -1770,7 +1757,6 @@
     "target": "디노셉, 그 염류 및 에스텔류",
     "aliases": [
       "Dinoseb, its salts and esters",
-      "Dinoseb,its salts and esters",
       "디노셉",
       "디노셉 소듐"
     ],
@@ -1793,7 +1779,6 @@
     "target": "디노터브, 그 염류 및 에스텔류",
     "aliases": [
       "Dinoterb, its salts and esters",
-      "Dinoterb,its salts and esters",
       "디노터브"
     ],
     "ruleStatus": "BANNED",
@@ -2003,7 +1988,6 @@
     "aliases": [
       "Dimevamide",
       "Dimevamide (INN) and its salts",
-      "Dimevamide and its salts",
       "디메바미드",
       "디메바미드 설페이트"
     ],
@@ -2049,11 +2033,11 @@
     "target": "2,6-디메칠-1,3-디옥산-4-일아세테이트(디메톡산, o-아세톡시-2,4-디메칠-m-디옥산)",
     "aliases": [
       "2,6-Dimethyl-1,3-dioxan-4-yl acetate",
-      "2,6-Dimethyl-1,3-dioxan-4-yl acetate (dimethoxane)",
       "2,6-Dimethyl-1,3-dioxan-4-yl acetate (Dimethoxane)",
+      "2,6-Dimethyl-1,3-dioxan-4-yl acetate (dimethoxane)",
       "2,6-디메칠-1,3-디옥산-4-일아세테이트",
-      "dimethoxane",
       "Dimethoxane",
+      "dimethoxane",
       "o-아세톡시-2,4-디메칠-m-디옥산",
       "디메톡산"
     ],
@@ -2223,8 +2207,8 @@
     "kind": "INGREDIENT",
     "target": "N,N-디메칠아닐린",
     "aliases": [
-      "N,N-dimethylaniline",
-      "N,N-Dimethylaniline"
+      "N,N-Dimethylaniline",
+      "N,N-dimethylaniline"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: N,N-디메칠아닐린",
@@ -2335,8 +2319,8 @@
     "kind": "INGREDIENT",
     "target": "N,N-디메칠아세타마이드",
     "aliases": [
-      "N,N-dimethylacetamide",
-      "N,N-Dimethylacetamide"
+      "N,N-Dimethylacetamide",
+      "N,N-dimethylacetamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: N,N-디메칠아세타마이드",
@@ -2450,7 +2434,6 @@
     "aliases": [
       "1,3-dimethylpentylamine",
       "1,3-dimethylpentylamine and its salts",
-      "1,3-Dimethylpentylamineand its salts",
       "1,3-디메칠펜틸아민",
       "1,3-디메칠펜틸아민 하이드로클로라이드"
     ],
@@ -3093,7 +3076,6 @@
       "4'-디아미노디페닐아민 설페이트",
       "4,4'-Diaminodiphenylamine",
       "4,4'-Diaminodiphenylamine and its salts",
-      "4,4'-Diaminodiphenylamine and its saltss",
       "4,4'-디아미노디페닐아민",
       "4,4'-디아미노디페닐아민 및 그 염류",
       "4,4'-디아미노디페닐아민 설페이트"
@@ -3443,7 +3425,6 @@
     "target": "디에칠-4-니트로페닐포스페이트",
     "aliases": [
       "Diethyl 4-nitrophenyl phosphate",
-      "Diethyl 4-nitrophenyl phosphate (Paraoxon)",
       "Paraoxon"
     ],
     "ruleStatus": "BANNED",
@@ -3781,7 +3762,6 @@
     "aliases": [
       "Dioxethedrin",
       "Dioxethedrin (INN) and its salts",
-      "Dioxethedrin and its salts",
       "디옥세테드린",
       "디옥세테드린 하이드로클로라이드"
     ],
@@ -4205,8 +4185,7 @@
     "kind": "INGREDIENT",
     "target": "디페녹시레이트 히드로클로라이드",
     "aliases": [
-      "Diphenoxylate (INN) hydrochloride",
-      "Diphenoxylate hydrochloride"
+      "Diphenoxylate (INN) hydrochloride"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 디페녹시레이트 히드로클로라이드",
@@ -4269,8 +4248,8 @@
     "aliases": [
       "Diphenylether",
       "Diphenylether; Octabromo derivate",
-      "octabromo derivate",
-      "Octabromo derivate"
+      "Octabromo derivate",
+      "octabromo derivate"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 디페닐에텔; 옥타브로모 유도체",
@@ -4634,8 +4613,8 @@
       "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane",
       "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane (hexachlorophene)",
       "2,2'-디히드록시-3,3'5,5',6,6'-헥사클로로디페닐메탄",
-      "hexachlorophene",
       "Hexachlorophene",
+      "hexachlorophene",
       "헥사클로로펜"
     ],
     "ruleStatus": "BANNED",
@@ -4833,7 +4812,6 @@
     "aliases": [
       "Lobeline",
       "Lobeline (INN) and its salts",
-      "Lobeline and its salts",
       "로벨린",
       "로벨린 설페이트",
       "로벨린 하이드로클로라이드"
@@ -4897,7 +4875,6 @@
     "kind": "INGREDIENT",
     "target": "과산화물가가 20mmol/L을 초과하는 d-리모넨",
     "aliases": [
-      "d-Limonene",
       "d-리모넨"
     ],
     "ruleStatus": "BANNED",
@@ -4919,9 +4896,7 @@
     "kind": "INGREDIENT",
     "target": "과산화물가가 20mmol/L을 초과하는 dl-리모넨",
     "aliases": [
-      "dl-Limonene",
-      "dl-리모넨",
-      "Limonene"
+      "dl-리모넨"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 과산화물가가 20mmol/L을 초과하는 dl-리모넨",
@@ -4942,7 +4917,6 @@
     "kind": "INGREDIENT",
     "target": "과산화물가가 20mmol/L을 초과하는 l-리모넨",
     "aliases": [
-      "l-Limonene",
       "l-리모넨"
     ],
     "ruleStatus": "BANNED",
@@ -4966,8 +4940,6 @@
     "aliases": [
       "Lysergide",
       "Lysergide (INN) and its salts",
-      "Lysergide (LSD)",
-      "Lysergide and its salts",
       "라이서자이드",
       "라이서자이드(Lysergide)"
     ],
@@ -5013,7 +4985,6 @@
       "2-(4-chlorophenyl)-2-(1H-1,2,4-triazol-1-ylmethyl)hexanenitrile",
       "2-(4-클로로페닐)-2-(1H-1,2,4-트리아졸-1-일메칠)헥사네니트릴",
       "Myclobutanil",
-      "Myclobutanil, 2-(4-chlorophenyl)-2-(1H-1,2,4-triazol-1-ylmethyl) hexanenitrile",
       "Myclobutanil; 2-(4-chlorophenyl)-2-(1H-1,2,4-triazol-1-ylmethyl)hexanenitrile",
       "마이클로부타닐"
     ],
@@ -5058,7 +5029,6 @@
     "aliases": [
       "Mannomustine",
       "Mannomustine (INN) and its salts",
-      "Mannomustine and its salts",
       "만노무스틴",
       "만노무스틴 디하이드로클로라이드"
     ],
@@ -5081,8 +5051,6 @@
     "target": "말라카이트그린 및 그 염류",
     "aliases": [
       "Malachite green hydrochloride [1] Malachite green oxalate [2]",
-      "Malachite green hydrochloride Malachite green oxalate",
-      "Malachite green hydrochloride,Malachite green oxalate",
       "말라카이트그린",
       "말라카이트그린 클로라이드"
     ],
@@ -5406,8 +5374,8 @@
     "target": "메칠렌클로라이드",
     "aliases": [
       "Dichloromethane",
-      "methylene chloride",
       "Methylene chloride",
+      "methylene chloride",
       "Methylene chloride (Dichloromethane)"
     ],
     "ruleStatus": "BANNED",
@@ -5515,9 +5483,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 p-메칠아미노페놀",
-    "aliases": [
-      "p-Methylaminophenol Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 황산 p-메칠아미노페놀",
     "text": "황산 p-메칠아미노페놀 (CAS 150-75-4) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -5778,7 +5744,6 @@
     "aliases": [
       "Methylphenidate",
       "Methylphenidate (INN) and its salts",
-      "Methylphenidate and its salts",
       "메칠페니데이트",
       "메칠페니데이트 하이드로클로라이드"
     ],
@@ -6080,8 +6045,6 @@
     "aliases": [
       "Metethoheptazine",
       "Metethoheptazine (INN) and its salts",
-      "Metethoheptazine and its salts",
-      "Metethoheptazineand its salts",
       "메테토헵타진",
       "메테토헵타진 하이드로클로라이드"
     ],
@@ -6386,7 +6349,7 @@
     "target": "2-메톡시에탄올(에칠렌글리콜 모노메칠에텔, EGMME)",
     "aliases": [
       "2-Methoxyethanol",
-      "2-Methoxyethanol; [Ethylene glycol monomethyl ether (EGMME)]",
+      "2-Methoxyethanol [Ethylene glycol monomethyl ether (EGMME)]",
       "2-메톡시에탄올",
       "[Ethylene glycol monomethyl ether (EGMME)]",
       "EGMME",
@@ -6454,7 +6417,6 @@
     "target": "4-메톡시톨루엔-2,5-디아민 및 그 염산염",
     "aliases": [
       "4-Methoxytoluene-2,5-diamine and its HCl salt",
-      "4-Methoxytoluene-2,5-Diamine and its HCl salt",
       "4-메톡시톨루엔-2,5-디아민",
       "4-메톡시톨루엔-2,5-디아민 하이드로클로라이드"
     ],
@@ -6634,7 +6596,6 @@
     "target": "6-메톡시-2,3-피리딘디아민 및 그 염산염",
     "aliases": [
       "6-Methoxy-2,3-pyridinediamine and its HCl salt",
-      "6-Methoxy-2,3-Pyridinediamine and its HCl salt",
       "6-메톡시-2,3-피리딘디아민",
       "6-메톡시-2,3-피리딘디아민 하이드로클로라이드"
     ],
@@ -6678,8 +6639,6 @@
     "aliases": [
       "Metamfepramone",
       "Metamfepramone (INN) and its salts",
-      "Metamfepramone and its salts",
-      "Metamfepramoneand its salts",
       "메트암페프라몬",
       "메트암페프라몬 하이드로클로라이드"
     ],
@@ -6703,7 +6662,6 @@
     "aliases": [
       "Metformin",
       "Metformin (INN) and its salts",
-      "Metformin and its salts",
       "메트포르민",
       "메트포르민 하이드로클로라이드"
     ],
@@ -6727,8 +6685,6 @@
     "aliases": [
       "Metheptazine",
       "Metheptazine (INN) and its salts",
-      "Metheptazine and its salts",
-      "Metheptazineand its salts",
       "메트헵타진"
     ],
     "ruleStatus": "BANNED",
@@ -6772,7 +6728,6 @@
     "aliases": [
       "Methyprylon",
       "Methyprylon (INN) and its salts",
-      "Methyprylon and its salts",
       "메티프릴온"
     ],
     "ruleStatus": "BANNED",
@@ -6795,7 +6750,6 @@
     "aliases": [
       "Mephenesin",
       "Mephenesin (INN) and its esters",
-      "Mephenesin and its esters",
       "메페네신"
     ],
     "ruleStatus": "BANNED",
@@ -6818,7 +6772,6 @@
     "aliases": [
       "Mefeclorazine",
       "Mefeclorazine (INN) and its salts",
-      "Mefeclorazine and its salts",
       "메페클로라진"
     ],
     "ruleStatus": "BANNED",
@@ -7425,7 +7378,6 @@
     "aliases": [
       "Bemegride",
       "Bemegride (INN) and its salts",
-      "Bemegride and its salts",
       "베메그리드"
     ],
     "ruleStatus": "BANNED",
@@ -7448,7 +7400,6 @@
     "aliases": [
       "Betoxycaine",
       "Betoxycaine (INN) and its salts",
-      "Betoxycaine and its salts",
       "베록시카인",
       "베록시카인 하이드로클로라이드"
     ],
@@ -7569,7 +7520,6 @@
     "target": "벤드로플루메치아자이드 및 그 유도체",
     "aliases": [
       "Bendroflumethiazide (INN) and its derivatives",
-      "Bendroflumethiazide and its derivatives",
       "벤드로플루메치아자이드"
     ],
     "ruleStatus": "BANNED",
@@ -7826,8 +7776,6 @@
     "aliases": [
       "Benzatropine",
       "Benzatropine (INN) and its salts",
-      "Benzatropine and its salts",
-      "Benzatropineand its salts",
       "벤즈아트로핀"
     ],
     "ruleStatus": "BANNED",
@@ -8135,7 +8083,6 @@
     "aliases": [
       "Butanilicaine",
       "Butanilicaine (INN) and its salts",
-      "Butanilicaine and its salts",
       "부타닐리카인",
       "부타닐리카인 포스페이트",
       "부타닐리카인 하이드로클로라이드"
@@ -8180,7 +8127,6 @@
     "aliases": [
       "Butopiprine",
       "Butopiprine (INN) and its salts",
-      "Butopiprine and its salts",
       "부토피프린",
       "부토피프린 하이드로브로마이드",
       "부토피프린 하이드로클로라이드"
@@ -8337,8 +8283,8 @@
       "5-tert-Butyl-1,2,3-trimethyl-4,6-dinitrobenzene",
       "5-tert-Butyl-1,2,3-trimethyl-4,6-dinitrobenzene (Musk tibetene)",
       "5-tert-부틸-1,2,3-트리메칠-4,6-디니트로벤젠",
-      "Musk tibetene",
       "Musk Tibetene",
+      "Musk tibetene",
       "머스크티베텐"
     ],
     "ruleStatus": "BANNED",
@@ -8501,7 +8447,6 @@
     "target": "브로모메탄",
     "aliases": [
       "Bromomethane",
-      "Bromomethane (Methyl bromide)",
       "Methyl bromide"
     ],
     "ruleStatus": "BANNED",
@@ -9248,7 +9193,6 @@
     "kind": "INGREDIENT",
     "target": "2,6-비스(2-히드록시에톡시)-3,5-피리딘디아민 및 그 염산염",
     "aliases": [
-      "2,6-Bis(2-Hydroxyethoxy)-3,5-Pyridinediamine and its HCl salt",
       "2,6-Bis(2-hydroxyethoxy)-3,5-pyridinediamine and its HCl salt",
       "2,6-비스(2-히드록시에톡시)-3,5-피리딘디아민",
       "2,6-비스(2-히드록시에톡시)-3,5-피리딘디아민 하이드로클로라이드"
@@ -9500,8 +9444,8 @@
     "kind": "INGREDIENT",
     "target": "N-사이클로펜틸-m-아미노페놀",
     "aliases": [
-      "N-Cyclopentyl-m-aminophenol",
       "N-Cyclopentyl-m-Aminophenol",
+      "N-Cyclopentyl-m-aminophenol",
       "N-Cyclopentyl-m-aminophenol, when used as a substance in hair dye products"
     ],
     "ruleStatus": "BANNED",
@@ -9543,8 +9487,7 @@
     "target": "N-사이클로헥실-N-메톡시-2,5-디메칠-3-퓨라마이드",
     "aliases": [
       "Furmecyclox",
-      "N-cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide",
-      "N-cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide (Furmecyclox)"
+      "N-cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: N-사이클로헥실-N-메톡시-2,5-디메칠-3-퓨라마이드",
@@ -10005,9 +9948,7 @@
     "target": "소듐헵타데카플루오로노나노에이트",
     "aliases": [
       "ammonium salts",
-      "Perfluorononan-1-oic acid [1] and its sodium [2] and ammonium [3] salts",
-      "Perfluorononan-1-oic acid and its sodium",
-      "Perfluorononan-1-oic acid and its sodium and ammonium salts"
+      "Perfluorononan-1-oic acid [1] and its sodium [2] and ammonium [3] salts"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 소듐헵타데카플루오로노나노에이트",
@@ -10266,8 +10207,6 @@
     "aliases": [
       "Sparteine",
       "Sparteine (INN) and its salts",
-      "Sparteine and its salts",
-      "Sparteineand its salts",
       "스파르테인",
       "스파르테인 설페이트"
     ],
@@ -10398,7 +10337,6 @@
     "aliases": [
       "Cyclomenol",
       "Cyclomenol (INN) and its salts",
-      "Cyclomenol and its salts",
       "시클로메놀"
     ],
     "ruleStatus": "BANNED",
@@ -10421,7 +10359,6 @@
     "aliases": [
       "Cyclophosphamide",
       "Cyclophosphamide (INN) and its salts",
-      "Cyclophosphamide and its salts",
       "시클로포스파미드"
     ],
     "ruleStatus": "BANNED",
@@ -10469,7 +10406,6 @@
     "aliases": [
       "Cinchocaine",
       "Cinchocaine (INN) and its salts",
-      "Cinchocaine and its salts",
       "신코카인",
       "신코카인 설페이트",
       "신코카인 하이드로클로라이드"
@@ -10493,7 +10429,6 @@
     "target": "신코펜 및 그 염류(유도체 포함)",
     "aliases": [
       "Cinchophen (INN), its salts, derivatives and salts of these derivatives",
-      "Cinchophen, its salts, derivatives and salts of these derivatives",
       "신코펜",
       "신코펜 리티움",
       "신코펜 및 그 염류",
@@ -11239,7 +11174,6 @@
     "aliases": [
       "Aminocaproic acid",
       "Aminocaproic acid (INN) and its salts",
-      "Aminocaproic acid and its salts",
       "아미노카프로익애씨드",
       "아미노카프로익애씨드 하이드로클로라이드"
     ],
@@ -11403,9 +11337,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "m-아미노페놀",
-    "aliases": [
-      "m-Aminophenol"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: m-아미노페놀",
     "text": "m-아미노페놀 (CAS 591-27-5) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -11427,9 +11359,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 m-아미노페놀",
-    "aliases": [
-      "m-Aminophenol Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 황산 m-아미노페놀",
     "text": "황산 m-아미노페놀 (CAS 68239-81-6) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -11514,9 +11444,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 p-아미노페놀",
-    "aliases": [
-      "p-Aminophenol Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 황산 p-아미노페놀",
     "text": "황산 p-아미노페놀 (CAS 63084-98-0) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -11539,7 +11467,6 @@
     "kind": "INGREDIENT",
     "target": "1-[(3-아미노프로필)아미노]-4-(메칠아미노)안트라퀴논 및 그 염류",
     "aliases": [
-      "1-((3-Aminopropyl)amino)-4-(methylamino)anthraquinoneand its salts",
       "1-[(3-Aminopropyl)amino]-4-(methylamino)anthraquinone",
       "1-[(3-Aminopropyl)amino]-4-(methylamino)anthraquinone and its salts",
       "1-[(3-아미노프로필)아미노]-4-(메칠아미노)안트라퀴논"
@@ -11689,7 +11616,6 @@
     "aliases": [
       "Amitriptyline",
       "Amitriptyline (INN) and its salts",
-      "Amitriptyline and its salts",
       "아미트리프틸린",
       "아미트리프틸린 하이드로클로라이드"
     ],
@@ -11733,8 +11659,6 @@
     "aliases": [
       "Amyl 4-dimethylaminobenzoate, mixed isomers",
       "Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A (INN))",
-      "Amyl 4-dimethylaminobenzoate, mixed isomers (padimate A)",
-      "Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A)",
       "Padimate A",
       "padimate A",
       "아밀 4-디메칠아미노벤조익애씨드",
@@ -12035,7 +11959,6 @@
     "aliases": [
       "Azacyclonol",
       "Azacyclonol (INN) and its salts",
-      "Azacyclonol and its salts",
       "아자시클로놀",
       "아자시클로놀 하이드로클로라이드"
     ],
@@ -12434,7 +12357,6 @@
     "aliases": [
       "Alloclamide",
       "Alloclamide (INN) and its salts",
-      "Alloclamide and its salts",
       "알로클아미드",
       "알로클아미드 하이드로클로라이드"
     ],
@@ -12836,8 +12758,6 @@
       "Cholecalciferol",
       "Ergocalciferol",
       "Ergocalciferol (INN) and Cholecalciferol (vitamins D2 and D3)",
-      "Ergocalciferol and Cholecalciferol",
-      "Ergocalciferol and Cholecalciferol (vitamins D2 and D3)",
       "vitamins D2 and D3",
       "비타민D2와 D3",
       "에르고칼시페롤 및 콜레칼시페롤",
@@ -12883,7 +12803,6 @@
     "target": "에메틴, 그 염류 및 유도체",
     "aliases": [
       "Emetine , its salts and derivatives",
-      "Emetine, its salts and derivatives",
       "에메틴",
       "에메틴 디하이드로클로라이드"
     ],
@@ -13228,7 +13147,6 @@
     "kind": "INGREDIENT",
     "target": "에칠비스(4-히드록시-2-옥소-1-벤조피란-3-일)아세테이트 및 그 산의 염류",
     "aliases": [
-      "Ethyl bis (4-hydroxy-2-oxo-1-benzopyran-3-yl)acetate and salts of the acid",
       "에칠비스(4-히드록시-2-옥소-1-벤조피란-3-일)아세테이트"
     ],
     "ruleStatus": "BANNED",
@@ -13425,7 +13343,6 @@
     "aliases": [
       "Ethoheptazine",
       "Ethoheptazine (INN) and its salts",
-      "Ethoheptazine and its salts",
       "에토헵타진",
       "에토헵타진 하이드로클로라이드"
     ],
@@ -13489,7 +13406,7 @@
     "target": "2-에톡시에탄올(에칠렌글리콜 모노에칠에텔, EGMEE)",
     "aliases": [
       "2-Ethoxyethanol",
-      "2-Ethoxyethanol; [Ethylene glycol monoethyl ether (EGMEE)]",
+      "2-Ethoxyethanol [Ethylene glycol monoethyl ether (EGMEE)]",
       "2-에톡시에탄올",
       "[Ethylene glycol monoethyl ether (EGMEE)]",
       "EGMEE",
@@ -13534,7 +13451,6 @@
     "target": "5-에톡시-3-트리클로로메칠-1,2,4-치아디아졸",
     "aliases": [
       "5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole",
-      "5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole (Etridiazole)",
       "Etridiazole"
     ],
     "ruleStatus": "BANNED",
@@ -13814,7 +13730,6 @@
     "target": "옥산아미드 및 그 유도체",
     "aliases": [
       "Oxanamide (INN) and its derivatives",
-      "Oxanamide and its derivatives",
       "옥산아미드"
     ],
     "ruleStatus": "BANNED",
@@ -13837,7 +13752,6 @@
     "aliases": [
       "Oxpheneridine",
       "Oxpheneridine (INN) and its salts",
-      "Oxpheneridine and its salts",
       "옥스페네리딘"
     ],
     "ruleStatus": "BANNED",
@@ -13923,7 +13837,6 @@
     "kind": "INGREDIENT",
     "target": "옥시퀴놀린(히드록시-8-퀴놀린 또는 퀴놀린-8-올) 및 그 황산염",
     "aliases": [
-      "Hydroxy-8-quinoline and its sulfate",
       "Hydroxy-8-quinoline and its sulphate",
       "Oxyquinoline and Oxyquinoline Sulphate",
       "Quinolin-8-ol and bis (8-hydroxyquinolium) sulphate",
@@ -13951,7 +13864,6 @@
     "aliases": [
       "Octamoxin",
       "Octamoxin (INN) and its salts",
-      "Octamoxin and its salts",
       "옥타목신",
       "옥타목신 설페이트"
     ],
@@ -13975,7 +13887,6 @@
     "aliases": [
       "Octamylamine",
       "Octamylamine (INN) and its salts",
-      "Octamylamine and its salts",
       "옥타밀아민",
       "옥타밀아민 하이드로클로라이드"
     ],
@@ -13999,7 +13910,6 @@
     "aliases": [
       "Octodrine",
       "Octodrine (INN) and its salts",
-      "Octodrine and its salts",
       "옥토드린",
       "옥토드린 하이드로클로라이드"
     ],
@@ -14043,7 +13953,6 @@
     "aliases": [
       "Warfarin",
       "Warfarin (INN) and its salts",
-      "Warfarin and its salts",
       "와파린",
       "와파린 소듐",
       "와파린 포타슘"
@@ -14156,8 +14065,8 @@
     "target": "우로카닌산, 우로카닌산에칠",
     "aliases": [
       "3-Imidazol-4-ylacrylic acid and its ethyl ester",
-      "3-Imidazol-4-ylacrylic acid and its ethyl ester (urocanic acid)",
       "3-Imidazol-4-ylacrylic acid and its ethyl ester (Urocanic acid)",
+      "3-Imidazol-4-ylacrylic acid and its ethyl ester (urocanic acid)",
       "Urocanic acid",
       "urocanic acid",
       "우로카닌산",
@@ -14328,7 +14237,6 @@
     "aliases": [
       "Isometheptene",
       "Isometheptene (INN) and its salts",
-      "Isometheptene and its salts",
       "이소메트헵텐",
       "이소메트헵텐 하이드로클로라이드"
     ],
@@ -14814,7 +14722,6 @@
     "aliases": [
       "Xylometazoline",
       "Xylometazoline (INN) and its salts",
-      "Xylometazoline and its salts",
       "자일로메타졸린",
       "자일로메타졸린 하이드로클로라이드"
     ],
@@ -14840,7 +14747,6 @@
       "2,5-자일리딘",
       "2,6-자일리딘",
       "3,4-자일리딘",
-      "Xylidines, their isomers, salts and halogenated and sulfonated derivatives",
       "자일리딘"
     ],
     "ruleStatus": "BANNED",
@@ -15141,7 +15047,6 @@
     "aliases": [
       "Caramiphen",
       "Caramiphen (INN) and its salts",
-      "Caramiphen and its salts",
       "카라미펜",
       "카라미펜 하이드로클로라이드"
     ],
@@ -16347,8 +16252,8 @@
     "kind": "INGREDIENT",
     "target": "4-클로로-2-아미노페놀",
     "aliases": [
-      "4-Chloro-2-aminophenol",
       "4-Chloro-2-Aminophenol",
+      "4-Chloro-2-aminophenol",
       "4-Chloro-2-aminophenol, when used as a substance in hair dye products"
     ],
     "ruleStatus": "BANNED",
@@ -16664,8 +16569,8 @@
     "kind": "INGREDIENT",
     "target": "(2RS,3RS)-3-(2-클로로페닐)-2-(4-플루오로페닐)-[1H-1,2,4-트리아졸-1-일)메칠]옥시란(에폭시코나졸)",
     "aliases": [
-      "epoxiconazole",
-      "Epoxiconazole"
+      "Epoxiconazole",
+      "epoxiconazole"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: (2RS,3RS)-3-(2-클로로페닐)-2-(4-플루오로페닐)-[1H-1,2,4-트리아졸-1-일)메칠]옥시란(에폭시코나졸)",
@@ -16902,7 +16807,6 @@
     "aliases": [
       "Chlormethine",
       "Chlormethine (INN) and its salts",
-      "Chlormethine and its salts",
       "클로르메틴",
       "클로르메틴 하이드로클로라이드"
     ],
@@ -16968,7 +16872,6 @@
     "aliases": [
       "Chlorprothixene",
       "Chlorprothixene (INN) and its salts",
-      "Chlorprothixene and its salts",
       "클로르프로티센",
       "클로르프로티센 하이드로클로라이드"
     ],
@@ -17053,7 +16956,6 @@
     "aliases": [
       "Clofenotane",
       "Clofenotane (INN); DDT (ISO)",
-      "Clofenotane; DDT",
       "DDT",
       "ISO",
       "클로페노탄 ; DDT"
@@ -17163,7 +17065,6 @@
     "aliases": [
       "Thalidomide",
       "Thalidomide (INN) and its salts",
-      "Thalidomide and its salts",
       "탈리도마이드"
     ],
     "ruleStatus": "BANNED",
@@ -17420,7 +17321,6 @@
     "aliases": [
       "Tetrabenazine",
       "Tetrabenazine (INN) and its salts",
-      "Tetrabenazine and its salts",
       "테트라베나진"
     ],
     "ruleStatus": "BANNED",
@@ -17554,7 +17454,6 @@
     "aliases": [
       "Tetracaine",
       "Tetracaine (INN) and its salts",
-      "Tetracaine and its salts",
       "테트라카인",
       "테트라카인 하이드로클로라이드"
     ],
@@ -17726,7 +17625,6 @@
       "Tetrahydrozoline",
       "Tetrahydrozoline (Tetryzoline)",
       "Tetrahydrozoline (Tetryzoline) (INN) and its salts",
-      "Tetrahydrozoline (Tetryzoline) and its salts",
       "Tetrahydrozoline Tetryzoline",
       "Tetryzoline",
       "테트라히드로졸린",
@@ -17813,7 +17711,6 @@
     "aliases": [
       "Tefazoline",
       "Tefazoline (INN) and its salts",
-      "Tefazoline and its salts",
       "테파졸린"
     ],
     "ruleStatus": "BANNED",
@@ -17899,9 +17796,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "톨루엔-2,5-디아민",
-    "aliases": [
-      "Toluene-2,5-Diamine"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 톨루엔-2,5-디아민",
     "text": "톨루엔-2,5-디아민 (CAS 95-70-5) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -17945,9 +17840,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 톨루엔-2,5-디아민",
-    "aliases": [
-      "Toluene-2,5-Diamine Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 황산 톨루엔-2,5-디아민",
     "text": "황산 톨루엔-2,5-디아민 (CAS 615-50-9) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -18014,7 +17907,6 @@
     "aliases": [
       "o-톨루이딘",
       "p-톨루이딘",
-      "Toluidines, their isomers, salts and halogenated and sulfonated derivatives",
       "Toluidines, their isomers, salts and halogenated and sulphonated derivatives",
       "톨루이딘"
     ],
@@ -18292,7 +18184,6 @@
     "target": "투아미노헵탄, 이성체 및 그 염류",
     "aliases": [
       "Tuaminoheptane (INN), its isomers and salts",
-      "Tuaminoheptane, its isomers and salts",
       "투아미노헵탄",
       "투아미노헵탄 설페이트",
       "투아미노헵탄 하이드로클로라이드",
@@ -18360,7 +18251,6 @@
     "aliases": [
       "Tranylcypromine",
       "Tranylcypromine (INN) and its salts",
-      "Tranylcypromine and its salts",
       "트라닐시프로민",
       "트라닐시프로민 설페이트",
       "트라닐시프로민 하이드로클로라이드"
@@ -18408,8 +18298,6 @@
       "retinoic acid and its salts",
       "Tretinoin",
       "Tretinoin (INN) (retinoic acid and its salts)",
-      "Tretinoin (retinoic acid and its salts)",
-      "Tretinoin (retinoic acid)",
       "레티노익애씨드 및 그 염류",
       "트레티노인",
       "트레티노인(레티노익애씨드)"
@@ -18498,8 +18386,6 @@
       "2,4,5-Trimethylaniline",
       "2,4,5-Trimethylaniline [1]; 2,4,5-trimethylaniline hydrochloride [2]",
       "2,4,5-trimethylaniline hydrochloride",
-      "2,4,5-Trimethylaniline,2,4,5-Trimethylaniline hydrochloride",
-      "2,4,5-Trimethylaniline; 2,4,5-trimethylaniline hydrochloride",
       "2,4,5-트리메칠아닐린",
       "2,4,5-트리메칠아닐린 하이드로클로라이드"
     ],
@@ -18765,8 +18651,8 @@
     "kind": "INGREDIENT",
     "target": "트리스(2-클로로에칠)포스페이트",
     "aliases": [
-      "Tris(2-chloroethyl) phosphate",
-      "Tris(2-Chloroethyl) phosphate"
+      "Tris(2-Chloroethyl) phosphate",
+      "Tris(2-chloroethyl) phosphate"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 트리스(2-클로로에칠)포스페이트",
@@ -18849,7 +18735,6 @@
     "aliases": [
       "Triamterene",
       "Triamterene (INN) and its salts",
-      "Triamterene and its salts",
       "트리암테렌"
     ],
     "ruleStatus": "BANNED",
@@ -18920,9 +18805,8 @@
     "target": "N-(트리클로로메칠치오)프탈이미드",
     "aliases": [
       "Folpet",
-      "N-(trichloromethylthio)phthalimide",
       "N-(Trichloromethylthio)phthalimide",
-      "N-(trichloromethylthio)phthalimide (Folpet)"
+      "N-(trichloromethylthio)phthalimide"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: N-(트리클로로메칠치오)프탈이미드",
@@ -19029,8 +18913,8 @@
     "kind": "INGREDIENT",
     "target": "1,1,2-트리클로로에탄",
     "aliases": [
-      "1,1,2-trichloroethane",
-      "1,1,2-Trichloroethane"
+      "1,1,2-Trichloroethane",
+      "1,1,2-trichloroethane"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 1,1,2-트리클로로에탄",
@@ -19130,7 +19014,6 @@
     "aliases": [
       "Trichlormethine",
       "Trichlormethine (INN) and its salts",
-      "Trichlormethine and its salts",
       "트리클로르메틴",
       "트리클로르메틴 하이드로클로라이드"
     ],
@@ -19299,7 +19182,6 @@
     "aliases": [
       "Thyropropic acid",
       "Thyropropic acid (INN) and its salts",
-      "Thyropropic acid and its salts",
       "티로프로픽애씨드"
     ],
     "ruleStatus": "BANNED",
@@ -19410,8 +19292,6 @@
     "aliases": [
       "Parethoxycaine",
       "Parethoxycaine (INN) and its salts",
-      "Parethoxycaine and its salts",
-      "Parethoxycaineand its salts",
       "파르에톡시카인",
       "파르에톡시카인 하이드로클로라이드"
     ],
@@ -19553,8 +19433,8 @@
     "kind": "INGREDIENT",
     "target": "p-페네티딘(4-에톡시아닐린)",
     "aliases": [
-      "4-ethoxyaniline",
       "4-Ethoxyaniline",
+      "4-ethoxyaniline",
       "4-에톡시아닐린",
       "p-Phenetidine",
       "p-Phenetidine (4-ethoxyaniline)",
@@ -19602,7 +19482,6 @@
     "aliases": [
       "Phenothiazine",
       "Phenothiazine (INN) and its compounds",
-      "Phenothiazine and its compounds",
       "페노티아진"
     ],
     "ruleStatus": "BANNED",
@@ -19772,7 +19651,6 @@
     "kind": "INGREDIENT",
     "target": "N-페닐-p-페닐렌디아민 및 그 염류",
     "aliases": [
-      "N-Phenyl-p-Phenylenediamine",
       "N-페닐-p-페닐렌디아민",
       "N-페닐-p-페닐렌디아민 설페이트",
       "N-페닐-p-페닐렌디아민 하이드로클로라이드"
@@ -19798,9 +19676,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "p-페닐렌디아민",
-    "aliases": [
-      "p-Phenylenediamine"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: p-페닐렌디아민",
     "text": "p-페닐렌디아민 (CAS 106-50-3) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -19822,9 +19698,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "염산 p-페닐렌디아민",
-    "aliases": [
-      "p-Phenylenediamine HCl"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 염산 p-페닐렌디아민",
     "text": "염산 p-페닐렌디아민 (CAS 624-18-0) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -19846,9 +19720,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "황산 p-페닐렌디아민",
-    "aliases": [
-      "p-Phenylenediamine Sulfate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 황산 p-페닐렌디아민",
     "text": "황산 p-페닐렌디아민 (CAS 16245-77-5) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -20115,7 +19987,6 @@
     "aliases": [
       "Pemoline",
       "Pemoline (INN) and its salts",
-      "Pemoline and its salts",
       "페몰린",
       "페몰린 마그네슘"
     ],
@@ -20159,7 +20030,6 @@
     "target": "펜메트라진 및 그 유도체 및 그 염류",
     "aliases": [
       "Phenmetrazine (INN), its derivatives and salts",
-      "Phenmetrazine, its derivatives and salts",
       "펜메트라진",
       "펜메트라진 및 그 유도체",
       "펜메트라진 하이드로클로라이드"
@@ -20499,7 +20369,6 @@
     "aliases": [
       "metalphosphides",
       "Phosphorus",
-      "Phosphorus and metal phosphides",
       "Phosphorus and metalphosphides",
       "포스포러스"
     ],
@@ -20772,7 +20641,6 @@
     "target": "프로카인아미드, 그 염류 및 유도체",
     "aliases": [
       "Procainamide (INN), its salts and derivatives",
-      "Procainamide, its salts and derivatives",
       "프로카인아미드",
       "프로카인아미드 설페이트",
       "프로카인아미드 하이드로클로라이드"
@@ -21253,9 +21121,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "피크라민산",
-    "aliases": [
-      "Picramic Acid"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 피크라민산",
     "text": "피크라민산 (CAS 96-91-3) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -21277,9 +21143,7 @@
     ],
     "kind": "INGREDIENT",
     "target": "피크라민산 나트륨",
-    "aliases": [
-      "Sodium Picramate"
-    ],
+    "aliases": [],
     "ruleStatus": "RESTRICTED",
     "citation": "Korea MFDS Safety Standards Annex 1: 피크라민산 나트륨",
     "text": "피크라민산 나트륨 (CAS 831-52-7) must not be used in cosmetics in Korea except as a hair dye ingredient meeting Annex 2 (Korea MFDS Safety Standards Annex 1, note 2).",
@@ -21741,8 +21605,8 @@
     "kind": "INGREDIENT",
     "target": "피이지-3,2',2'-디-p-페닐렌디아민",
     "aliases": [
-      "PEG-3,2',2'-di-p-phenylenediamine",
-      "PEG-3,2',2'-di-p-Phenylenediamine"
+      "PEG-3,2',2'-di-p-Phenylenediamine",
+      "PEG-3,2',2'-di-p-phenylenediamine"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 피이지-3,2',2'-디-p-페닐렌디아민",
@@ -21805,7 +21669,6 @@
       "K-1 Phytonadione",
       "phytomenadione",
       "Phytonadione (INCI), phytomenadione (INN)",
-      "Phytonadione, phytomenadione",
       "비타민 K1",
       "피토나디온"
     ],
@@ -21853,7 +21716,6 @@
     "aliases": [
       "Pipazetate",
       "Pipazetate (INN) and its salts",
-      "Pipazetate and its salts",
       "피파제테이트"
     ],
     "ruleStatus": "BANNED",
@@ -21878,8 +21740,8 @@
       "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (minoxidil)",
       "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (minoxidil) and its salts",
       "6-(피페리디닐)-2,4-피리미딘디아민-3-옥사이드(미녹시딜)",
-      "minoxidil",
       "Minoxidil",
+      "minoxidil",
       "미녹시딜"
     ],
     "ruleStatus": "BANNED",
@@ -21928,7 +21790,6 @@
     "aliases": [
       "Pipradrol",
       "Pipradrol (INN) and its salts",
-      "Pipradrol and its salts",
       "피프라드롤",
       "피프라드롤 하이드로클로라이드"
     ],
@@ -21995,7 +21856,6 @@
     "kind": "INGREDIENT",
     "target": "히드라스틴, 히드라스티닌 및 그 염류",
     "aliases": [
-      "Hydrastine, hydrastinine",
       "Hydrastine, hydrastinine and their salts",
       "히드라스티닌",
       "히드라스틴",
@@ -22062,7 +21922,6 @@
     "kind": "INGREDIENT",
     "target": "히드라진, 그 유도체 및 그 염류",
     "aliases": [
-      "Hydrazine, its derivatives",
       "Hydrazine, its derivatives and their salts",
       "히드라진",
       "히드라진, 그 유도체"
@@ -22808,7 +22667,6 @@
       "Hydroxypyridinone",
       "Hydroxypyridinone and its salts",
       "Hydroxypyridinone and its salts, when used as a substance in hair dye products",
-      "Hydroxypyridinoneand its salts",
       "하이드록시피리디논"
     ],
     "ruleStatus": "BANNED",
@@ -22909,23 +22767,18 @@
     "aliases": [
       "Brompheniramine",
       "Brompheniramine (INN) and its salts",
-      "Brompheniramine and its salts",
       "Chlorphenoxamine",
       "Chlorphenoxamine (INN)",
       "Cyclizine",
       "Cyclizine (INN) and its salts",
-      "Cyclizine and its salts",
       "Diphenylpyraline",
       "Diphenylpyraline (INN) and its salts",
-      "Diphenylpyraline and its salts",
       "Doxylamine",
       "Doxylamine (INN) and its salts",
-      "Doxylamine and its salts",
       "Hydroxyzine",
       "Hydroxyzine (INN)",
       "Methapyrilene",
       "Methapyrilene (INN) and its salts",
-      "Methapyrilene and its salts",
       "Tripelennamine",
       "Tripelennamine (INN)",
       "독실아민",
@@ -23272,8 +23125,8 @@
     "kind": "INGREDIENT",
     "target": "트랜스-2-헥세날디메칠아세탈",
     "aliases": [
-      "trans-2-Hexenal dimethyl acetal",
       "Trans-2-hexenal dimethyl acetal",
+      "trans-2-Hexenal dimethyl acetal",
       "trans-2-Hexenal dimethyl acetal, when used as a fragrance ingredient."
     ],
     "ruleStatus": "BANNED",
@@ -23316,7 +23169,6 @@
     "kind": "INGREDIENT",
     "target": "헨나(Lawsonia Inermis)엽가루",
     "aliases": [
-      "Henna",
       "Lawsonia inermis, ext."
     ],
     "ruleStatus": "RESTRICTED",
@@ -23421,8 +23273,8 @@
     "kind": "INGREDIENT",
     "target": "황산 4,5-디아미노-1-((4-클로르페닐)메칠)-1H-피라졸",
     "aliases": [
-      "4,5-Diamino-1-((4-chlorophenyl)methyl)-1H-pyrazole sulfate",
-      "4,5-Diamino-1-((4-Chlorophenyl)Methyl)-1H-Pyrazole Sulfate"
+      "4,5-Diamino-1-((4-Chlorophenyl)Methyl)-1H-Pyrazole Sulfate",
+      "4,5-Diamino-1-((4-chlorophenyl)methyl)-1H-pyrazole sulfate"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 황산 4,5-디아미노-1-((4-클로르페닐)메칠)-1H-피라졸",
@@ -23442,8 +23294,8 @@
     "kind": "INGREDIENT",
     "target": "황산 5-아미노-4-플루오르-2-메칠페놀",
     "aliases": [
-      "5-Amino-4-fluoro-2-methylphenol sulfate",
-      "5-Amino-4-Fluoro-2-Methylphenol Sulfate"
+      "5-Amino-4-Fluoro-2-Methylphenol Sulfate",
+      "5-Amino-4-fluoro-2-methylphenol sulfate"
     ],
     "ruleStatus": "BANNED",
     "citation": "Korea MFDS Safety Standards Annex 1: 황산 5-아미노-4-플루오르-2-메칠페놀",
