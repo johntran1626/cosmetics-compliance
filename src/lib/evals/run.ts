@@ -1771,8 +1771,107 @@ const TW_RES_2027 = "Taiwan TFDA Restricted List (2027)";
 const TW_PRES = "Taiwan TFDA Preservative List";
 const TW_SUN = "Taiwan TFDA Sunscreen List";
 const TW_COL = "Taiwan TFDA Colorant List";
+const TW_CLAIM = "Taiwan Claims Criteria";
 
 export const TAIWAN_GOLDEN_CASES: GoldenEvalCase[] = [
+  {
+    id: "tw-claim-slimming-zh",
+    description: "瘦身 is Annex 1 wording (false or exaggerated)",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["瘦身緊緻霜"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 1/22`,
+  },
+  {
+    id: "tw-claim-slimming-en",
+    description: "'Slimming' is read as Annex 1 item 22",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["Slimming body gel"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 1/22`,
+  },
+  {
+    id: "tw-claim-breast",
+    description: "豐胸 is Annex 1 item 29",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["豐胸美體霜"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 1/29`,
+  },
+  {
+    id: "tw-claim-hypoallergenic",
+    description: "'Hypoallergenic' is read as Annex 1 item 32 (不過敏/過敏測試)",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["Hypoallergenic formula"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 1/32`,
+  },
+  {
+    id: "tw-claim-collagen",
+    description: "Stimulating collagen synthesis is Annex 1 item 17",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["促進膠原蛋白合成"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 1/17`,
+  },
+  {
+    id: "tw-claim-wrinkles-eliminate",
+    description: "消除皺紋 is medical efficacy (Annex 4 item 16)",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["有效消除皺紋"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 4/16`,
+  },
+  {
+    id: "tw-claim-hair-growth",
+    description: "Hair growth is medical efficacy (Annex 4 item 18)",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "HAIR_CARE", ingredients: ["Glycerin"], claims: ["Promotes hair growth"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 4/18`,
+  },
+  {
+    id: "tw-claim-medicated",
+    description: "藥用 is medical efficacy (Annex 4 item 20)",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "HAIR_CARE", ingredients: ["Glycerin"], claims: ["藥用洗髮精"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 4/20`,
+  },
+  {
+    id: "tw-claim-anti-inflammatory",
+    description: "Anti-inflammatory is Annex 4 item 10",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["Anti-inflammatory serum"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 4/10`,
+  },
+  {
+    id: "tw-claim-eczema",
+    description: "Treating eczema is disease wording (Art.5(1))",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["治療濕疹"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Art.5(1)`,
+  },
+  {
+    id: "tw-claim-anti-dandruff",
+    description: "抗屑 is Annex 2 wording that needs test data (note 1)",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "HAIR_CARE", ingredients: ["Glycerin"], claims: ["控油抗屑洗髮精"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_CLAIM} Annex 2 note 1`,
+  },
+  {
+    id: "tw-claim-caries-toothpaste",
+    description: "Caries claims are Annex 3 oral-care claims: WARN in a toothpaste",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "ORAL_HYGIENE", ingredients: ["Glycerin"], claims: ["幫助預防蛀牙"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_CLAIM} Annex 3/1`,
+  },
+  {
+    id: "tw-claim-caries-skin",
+    description: "An Annex 3 oral-care claim on a skin-care product FAILs",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "SKIN_CARE", ingredients: ["Glycerin"], claims: ["幫助預防蛀牙"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${TW_CLAIM} Annex 3/1`,
+  },
+  {
+    id: "tw-claim-sensitive-teeth",
+    description: "Sensitive-teeth pain wording is Annex 3 (not Annex 4 item 10) in a toothpaste",
+    input: { productName: "Claim test", market: "TW_TFDA", productCategory: "ORAL_HYGIENE", ingredients: ["Glycerin"], claims: ["減低敏感性牙齒疼痛"] },
+    expectedStatus: "WARN",
+    expectedCitation: `${TW_CLAIM} Annex 3/2`,
+  },
   {
     id: "tw-col-hair-dye-entry-in-lipstick",
     description: "Acid Red 33 is a permitted colorant (#37): its hair-dye entry (restricted #138) does not fail a lipstick",

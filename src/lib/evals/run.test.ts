@@ -446,6 +446,49 @@ describe("Taiwan: provenance and lookalikes", () => {
   });
 });
 
+describe("Taiwan claims: provenance and Annex 2 wording", () => {
+  const twClaimCards = async (claim: string, category = "SKIN_CARE") => {
+    const { ComplianceCheckAnyMarketSchema } = await import("@/lib/schemas/compliance");
+    return retrieveRelevantRuleCards(
+      ComplianceCheckAnyMarketSchema.parse({ productName: "Lookalike", market: "TW_TFDA", productCategory: category, ingredients: ["Glycerin"], claims: [claim] }),
+    ).filter((r) => r.card.kind === "CLAIM");
+  };
+
+  it("no Annex 2 wording (allowed) matches a FAIL claim card", async () => {
+    const { readFileSync } = await import("node:fs");
+    const phrases: string[] = JSON.parse(readFileSync("data/rules/taiwan/claims-annex2-phrases.json", "utf8"));
+    expect(phrases.length).toBe(170);
+    const hits: string[] = [];
+    for (const phrase of phrases) {
+      for (const part of [phrase, ...phrase.split(/[、/,，]/)]) {
+        const banned = (await twClaimCards(part)).filter((r) => r.card.ruleStatus === "BANNED");
+        if (banned.length) hits.push(`${part} -> ${banned.map((r) => r.card.citation).join(", ")}`);
+      }
+    }
+    expect(hits).toEqual([]);
+  });
+
+  it.each(["Moisturizing", "Brightening", "Whitening", "Hair treatment", "Reduces the look of fine lines", "Cleansing foam", "Dermatologically tested", "淡化細紋", "遮蓋黑眼圈"])(
+    "'%s' matches no Taiwan FAIL claim rule",
+    async (claim) => {
+      expect((await twClaimCards(claim)).filter((r) => r.card.ruleStatus === "BANNED").map((r) => r.card.citation)).toEqual([]);
+    },
+  );
+
+  it("every Taiwan claim card quotes the saved criteria or annexes", async () => {
+    const { readFileSync } = await import("node:fs");
+    const flat = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
+    const source = ["claims-criteria-2019.txt", "claims-annex1-2019.txt", "claims-annex2-2019.txt", "claims-annex3-2019.txt", "claims-annex4-2019.txt"]
+      .map((f) => flat(readFileSync(`data/sources/taiwan/${f}`, "utf8")))
+      .join("");
+    const { loadAllRuleCards } = await import("@/lib/rag/ingest");
+    const claims = loadAllRuleCards().filter((c) => c.markets.includes("TW_TFDA") && c.kind === "CLAIM");
+    expect(claims).toHaveLength(60);
+    expect(claims.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    expect(claims.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`))).toEqual([]);
+  });
+});
+
 describe("Launch gate", () => {
   it("no ACTIVE market has pending golden cases", () => {
     const blocked = [...GOLDEN_CASES, ...ASEAN_GOLDEN_CASES, ...CHINA_GOLDEN_CASES, ...JAPAN_GOLDEN_CASES, ...KOREA_GOLDEN_CASES, ...TAIWAN_GOLDEN_CASES].filter(
