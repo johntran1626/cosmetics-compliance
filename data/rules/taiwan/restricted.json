@@ -3584,18 +3584,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/131",
-    "text": "Acid Yellow 23 (CAS 12225-21-7, 1934-21-0) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #131). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%.",
+    "text": "Acid Yellow 23 (CAS 12225-21-7, 1934-21-0) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #131). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/44): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Trisodium 5-hy-droxy-1-(4-sulpho-phenyl)- 4-(4-sulpho-phenylazo)pyrazole-3-carboxylate and al-uminium lake (CI 19140)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ]
   },
@@ -3617,18 +3615,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/132",
-    "text": "Acid Blue 9 (CAS 2650-18-2, 3844-45-9, 68921-42-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #132). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%.",
+    "text": "Acid Blue 9 (CAS 2650-18-2, 3844-45-9, 68921-42-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #132). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/63): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Benzenemethanamin-ium, N-ethyl-N-[4-[[4-[ethyl-[(3-sul-fophenyl)-methyl]-amino]-phenyl](2-sulfophenyl)meth-ylene]-2,5-cyclohexa-dien-1-ylidene]-3-sulfo, inner salts, disodium salt and its ammonium and aluminium salts (CI 42090)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ]
   },
@@ -3645,18 +3641,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/133",
-    "text": "Curry Red (CAS 25956-17-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #133). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.4%.",
+    "text": "Curry Red (CAS 25956-17-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #133). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.4%. Also a permitted colorant (Taiwan TFDA Colorant List/32): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Disodium 6-hydroxy-5-[(2-methoxy-4-sul-phonato-m-tolyl)azo]naphtha-lene-2-sulphonate (CI 16035)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.4
+        "maxPct": 0.4,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ]
   },
@@ -3675,18 +3669,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/134",
-    "text": "Acid Red 18 (CAS 12227-64-4, 2611-82-7) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #134). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%.",
+    "text": "Acid Red 18 (CAS 12227-64-4, 2611-82-7) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #134). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/35): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Trisodium 1-(1-naph-thylazo)-2-hy-droxynaphthalene-4',6,8-trisulphonate and aluminium lake (CI 16255)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ]
   },
@@ -3703,15 +3695,11 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/135",
-    "text": "Acid Red 52 (CAS 3520-42-1) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #135). 產品類型/使用範圍: (a) 氧 化 性 染 髮產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)1.5% (b)0.6%.",
+    "text": "Acid Red 52 (CAS 3520-42-1) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #135). 產品類型/使用範圍: (a) 氧 化 性 染 髮產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)1.5% (b)0.6%. Also a permitted colorant (Taiwan TFDA Colorant List/69): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Hydrogen-3,6-bis(di-ethylamino)-9-(2,4-disulphona-tophenyl)xanthylium, sodium salt (CI 45100)"
-    ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE",
-      "HAIR_DYE_OXIDATIVE"
     ],
     "limits": [
       {
@@ -3737,18 +3725,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/136",
-    "text": "Acid Blue 62 (CAS 4368-56-3) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #136). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%. 限制規定 (conditions): 不得與亞硝基化劑一起使用;亞硝胺限量:50 mi-crogram/kg (ppb);應置於無亞硝基酸鹽之容器",
+    "text": "Acid Blue 62 (CAS 4368-56-3) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #136). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%. 限制規定 (conditions): 不得與亞硝基化劑一起使用;亞硝胺限量:50 mi-crogram/kg (ppb);應置於無亞硝基酸鹽之容器 Also a permitted colorant (Taiwan TFDA Colorant List/92): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Sodium 1-amino-4-(cyclohexylamino)-9,10-dihydro-9,10-di-oxoanthracene-2-sul-phonate (CI 62045)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ]
   },
@@ -3795,18 +3781,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/138",
-    "text": "Acid Red 33 (CAS 3567-66-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #138). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%.",
+    "text": "Acid Red 33 (CAS 3567-66-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #138). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/37): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Disodium 5-amino-4-hydroxy-3-(phe-nylazo)naphathlene-2, 7-disulphonate (CI 17200)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ]
   },
@@ -4002,15 +3986,11 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/145",
-    "text": "Acid Yellow 1 (CAS 846-70-8) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #145). 產品類型/使用範圍: (a) 氧 化 性 染 髮產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)1% (b)0.2%.",
+    "text": "Acid Yellow 1 (CAS 846-70-8) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #145). 產品類型/使用範圍: (a) 氧 化 性 染 髮產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)1% (b)0.2%. Also a permitted colorant (Taiwan TFDA Colorant List/3): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Disodium 5,7-dinitro-8-oxido-2-naphtha-lenesulfonate (CI 10316)"
-    ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE",
-      "HAIR_DYE_OXIDATIVE"
     ],
     "limits": [
       {
@@ -4247,16 +4227,12 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/153",
-    "text": "Basic Violet 2 (CAS 3248-91-7) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #153). 產品類型/使用範圍: (a) 氧 化 性 染 髮 產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)1% (b)0.5%.",
+    "text": "Basic Violet 2 (CAS 3248-91-7) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #153). 產品類型/使用範圍: (a) 氧 化 性 染 髮 產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)1% (b)0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/66): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "4-((4-Amino-3-",
       "methylphenyl)(4-imino-3-methyl-2,5-cyclohexadien-1-yli-dene) methyl)-2-methylphenylamine monohydrochloride (CI 42520)"
-    ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE",
-      "HAIR_DYE_OXIDATIVE"
     ],
     "limits": [
       {
@@ -4416,15 +4392,11 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/158",
-    "text": "Acid Red 92 (CAS 18472-87-2) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #158). 產品類型/使用範圍: (a) 氧 化 性 染 髮產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)2% (b)0.4%.",
+    "text": "Acid Red 92 (CAS 18472-87-2) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #158). 產品類型/使用範圍: (a) 氧 化 性 染 髮產品(b) 非 氧 化 性 染髮產品; 限量標準: (a)2% (b)0.4%. Also a permitted colorant (Taiwan TFDA Colorant List/77): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Fluores-cein, 2',4',5',7'-tetra-bromo-4,5,6,7-tetra-chloro-, disodium salt (CI 45410)"
-    ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE",
-      "HAIR_DYE_OXIDATIVE"
     ],
     "limits": [
       {
@@ -4478,19 +4450,17 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List/160",
-    "text": "Acid Violet 43 (CAS 4430-18-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #160). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%.",
+    "text": "Acid Violet 43 (CAS 4430-18-6) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List #160). 產品類型/使用範圍: 非 氧 化 性 染 髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/88): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQ0",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Sodium, 4-",
       "[(9,10-di-hydro-4-hydroxy-9,10-dioxo-1-an-thryl)amino]toluene-3-sulphonate"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ]
   },
@@ -5487,18 +5457,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List (2027)/193",
-    "text": "Acid Green 25 (CAS 4403-90-1) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #193). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.3%.",
+    "text": "Acid Green 25 (CAS 4403-90-1) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #193). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.3%. Also a permitted colorant (Taiwan TFDA Colorant List/90): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Disodium 2,2’- (9,10-di-oxoanthracene-1,4-diyldiimino)bis(5- methyl-sulphonate)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.3
+        "maxPct": 0.3,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ],
     "effectiveDate": "2027-10-01"
@@ -5615,18 +5583,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List (2027)/197",
-    "text": "Acid Black 1 (CAS 1064-48-8) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #197). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.5%.",
+    "text": "Acid Black 1 (CAS 1064-48-8) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #197). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/46): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "4-Amino-5-hydroxy- 3-(4-nitrophenylazo)-6-(phe-nylazo)- 2,7-naphtha-lenedisulfonic acid, diso dium salt"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ],
     "effectiveDate": "2027-10-01"
@@ -5645,18 +5611,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List (2027)/198",
-    "text": "Pigment Red 57 (CAS 5858-81-1) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #198). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.4%.",
+    "text": "Pigment Red 57 (CAS 5858-81-1) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #198). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.4%. Also a permitted colorant (Taiwan TFDA Colorant List/27): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Disodium 3-hydroxy-4-[(E)-(4- methyl-2-sulfona-tophenyl)diazenyl]- 2-naphthoate"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.4
+        "maxPct": 0.4,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ],
     "effectiveDate": "2027-10-01"
@@ -6022,18 +5986,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List (2027)/211",
-    "text": "Acid Orange 7 (CAS 633-96-5) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #211). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.5%.",
+    "text": "Acid Orange 7 (CAS 633-96-5) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #211). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/21): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "Sodium 4-[(2-hydroxy-1-naphthyl) azo]benzene sul-fonate"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ],
     "effectiveDate": "2027-10-01"
@@ -6139,18 +6101,16 @@
     ],
     "ruleStatus": "RESTRICTED",
     "citation": "Taiwan TFDA Restricted List (2027)/215",
-    "text": "Acid Yellow 3 (CAS 8004-92-0) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #215). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.5%.",
+    "text": "Acid Yellow 3 (CAS 8004-92-0) is restricted in cosmetics in Taiwan (Taiwan TFDA Restricted List (2027) #215). 產品類型/使用範圍: 非氧化性染髮產品; 限量標準: 0.5%. Also a permitted colorant (Taiwan TFDA Colorant List/80): outside hair dyes its use as a colorant follows the colorant list.",
     "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mzc5",
     "lastVerified": "2026-12-18",
     "sourceQuotes": [
       "1H-Indene-1,3(2H)-dione, 2-(2-quinolinyl)-, sul-fonated, sodium salts (CI 47005)"
     ],
-    "fields": [
-      "HAIR_DYE_NON_OXIDATIVE"
-    ],
     "limits": [
       {
-        "maxPct": 0.5
+        "maxPct": 0.5,
+        "whenCategory": "HAIR_DYE_NON_OXIDATIVE"
       }
     ],
     "effectiveDate": "2027-10-01"

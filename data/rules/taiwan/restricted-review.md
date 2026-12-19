@@ -72,6 +72,25 @@ Product types mapped to app categories: 氧化性染髮 → oxidative hair dye; 
 - 2025 #208 Dimethylpiperazinium Aminopyrazolopyridine HCl: as free base
 - 2025 #209 Methylimidazoliumpropyl p-phenylenediamine HCl: as free base
 
+## Hair-dye entries also on the colorant list: cap checked in hair dyes, WARN elsewhere (colorant list governs colorant use): 16
+
+- Taiwan TFDA Restricted List/131 Acid Yellow 23 ↔ Taiwan TFDA Colorant List/44
+- Taiwan TFDA Restricted List/132 Acid Blue 9 ↔ Taiwan TFDA Colorant List/63
+- Taiwan TFDA Restricted List/133 Curry Red ↔ Taiwan TFDA Colorant List/32
+- Taiwan TFDA Restricted List/134 Acid Red 18 ↔ Taiwan TFDA Colorant List/35
+- Taiwan TFDA Restricted List/135 Acid Red 52 ↔ Taiwan TFDA Colorant List/69
+- Taiwan TFDA Restricted List/136 Acid Blue 62 ↔ Taiwan TFDA Colorant List/92
+- Taiwan TFDA Restricted List/138 Acid Red 33 ↔ Taiwan TFDA Colorant List/37
+- Taiwan TFDA Restricted List/145 Acid Yellow 1 ↔ Taiwan TFDA Colorant List/3
+- Taiwan TFDA Restricted List/153 Basic Violet 2 ↔ Taiwan TFDA Colorant List/66
+- Taiwan TFDA Restricted List/158 Acid Red 92 ↔ Taiwan TFDA Colorant List/77
+- Taiwan TFDA Restricted List/160 Acid Violet 43 ↔ Taiwan TFDA Colorant List/88
+- Taiwan TFDA Restricted List (2027)/193 Acid Green 25 ↔ Taiwan TFDA Colorant List/90
+- Taiwan TFDA Restricted List (2027)/197 Acid Black 1 ↔ Taiwan TFDA Colorant List/46
+- Taiwan TFDA Restricted List (2027)/198 Pigment Red 57 ↔ Taiwan TFDA Colorant List/27
+- Taiwan TFDA Restricted List (2027)/211 Acid Orange 7 ↔ Taiwan TFDA Colorant List/21
+- Taiwan TFDA Restricted List (2027)/215 Acid Yellow 3 ↔ Taiwan TFDA Colorant List/80
+
 ## Changed by the 2025 amendment (new card from 2027-10-01): 4
 
 - 2024 #9 → 2025 #9: Kojic acid

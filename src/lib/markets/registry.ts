@@ -237,7 +237,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Product registration and Product Information File",
       "Traditional Chinese labeling",
-      "Colorant table (not loaded yet; the specific-purpose table was abolished 2024-07-01)",
+      "Colorants not on the colorant list (allowed as the EU, US or Japan permit them, except the 19 of note 2; not checked); lakes named in words (e.g. 'Red 7 Lake') are not matched; colorant conditions other than use category, hair-dye bar and % (ppm caps, lip-only caps, nano grade) are text",
       "UV filters not on the sunscreen list (allowed only as the EU, US or Japan permit them; not checked); sunscreen-list conditions other than the headline % (lower caps for other uses, no sprays for #26); SPF claims need supporting data in the PIF",
       "Preservatives not in the preservative list, which Taiwan allows at the strictest EU, US or Japan limit",
       "Preservative caps apply to preservative use; dual-use entries (footnotes 1 and 3) are shown as text, and the formaldehyde-releaser 1,000 ppm total is not checked",

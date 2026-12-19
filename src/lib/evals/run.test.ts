@@ -384,6 +384,16 @@ describe("Taiwan: provenance and lookalikes", () => {
     expect(missing).toEqual([]);
   });
 
+  it("every colorant-list card quotes the saved TFDA colorant list (PDF text)", async () => {
+    const source = await pdfText(["data/sources/taiwan/colorants-2020.pdf"]);
+    const cards = await taiwanCards("tw-colorant-");
+    expect(cards.filter((c) => c.citation.startsWith("Taiwan TFDA Colorant List/")).length).toBe(152);
+    expect(cards.filter((c) => c.citation.startsWith("Taiwan TFDA Colorant List (note 2)/")).length).toBe(19);
+    expect(cards.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
+    const missing = cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`));
+    expect(missing).toEqual([]);
+  });
+
   const check = (name: string) =>
     evaluateCompliance(
       {
@@ -400,7 +410,7 @@ describe("Taiwan: provenance and lookalikes", () => {
   // other parts of a part-limited plant, the stated exceptions, synthetic "human" peptides.
   it.each([
     "Water", "Glycerin", "Niacinamide", "Dimethicone", "Mica", "Iron Oxides", "Limonene",
-    "Sodium Hyaluronate", "Barium Sulfate",
+    "Sodium Hyaluronate", "Barium Sulfate", "CI 77491", "Red Iron Oxide", "CI 15850:1", "Carmine",
     "Laurus Nobilis Leaf Oil", "Ficus Carica Fruit Extract", "Croton Tiglium Leaf Extract", "Human Oligopeptide-1",
     "Cannabis Sativa Seed Oil", "Lead-free", "Mercurialis Annua Extract",
   ])("%s raises no warning or failure", async (name) => {

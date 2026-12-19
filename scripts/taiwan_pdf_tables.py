@@ -25,6 +25,17 @@ def page_count(pdf):
     return int(re.search(r"Pages:\s+(\d+)", info).group(1))
 
 
+def cell_lines(ws):
+    """Words of one cell → its printed lines, top to bottom (for cells that list one name a line)."""
+    lines = []
+    for w in sorted(ws, key=lambda w: (round(w[1] / 3), w[0])):
+        if lines and abs(lines[-1][0] - w[1]) <= 3:
+            lines[-1][1].append(w)
+        else:
+            lines.append([w[1], [w]])
+    return [" ".join(w[4] for w in sorted(lw, key=lambda w: w[0])) for _, lw in lines]
+
+
 def layout(segs):
     starts = Counter(x0 for _, x0, _ in segs)
     cols = sorted(x for x, n in starts.items() if n >= 2)  # a page can hold one tall row
@@ -67,6 +78,7 @@ def read_rows(pdf, first=1, last=None):
             for w in band:
                 cells.setdefault(col_index((w[0] + w[2]) / 2, cols), []).append(w)
             texts = {i: cell_text(c) for i, c in cells.items()}
+            lines = {i: cell_lines(c) for i, c in cells.items()}
             # Header row: "編號" in the serial column or "成分名" opening the name column (body text
             # can mention "編號31", so only those two cells count).
             if texts.get(0, "").startswith("編號") or texts.get(1, "").startswith("成分名"):
@@ -74,9 +86,10 @@ def read_rows(pdf, first=1, last=None):
             serial = texts.get(0, "")
             m = re.fullmatch(r"(\d+)", serial)
             if m:
-                rows.append({"n": int(m.group(1)), "page": page, "cols": len(cols), "cells": [texts]})
+                rows.append({"n": int(m.group(1)), "page": page, "cols": len(cols), "cells": [texts], "lines": [lines]})
             elif rows:
                 rows[-1]["cells"].append(texts)
+                rows[-1]["lines"].append(lines)
         below = max(ys) if ys else 0
         tail.extend(w[4] for w in ws if w[1] > below + 2)
     return rows, " ".join(tail)

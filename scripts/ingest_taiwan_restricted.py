@@ -441,11 +441,51 @@ def main():
         cards.append(nc)
         review["added"].append((e["n"], nc["target"]))
     OUT.mkdir(parents=True, exist_ok=True)
+    colorant_overlap(cards, review)
     (OUT / "restricted.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
     write_review(cards, review)
     print(f"{len(cards)} cards; structured {review['structured']}; text-only {len(review['text_only'])}; "
           f"changed {len(review['changed'])}; added {len(review['added'])}; removed {len(review['removed'])}; "
           f"bridged {review['bridged']}")
+
+
+HAIR_DYES = {"HAIR_DYE_OXIDATIVE", "HAIR_DYE_NON_OXIDATIVE"}
+
+
+def colorant_overlap(cards, review):
+    """A hair-dye entry whose substance is also on the colorant list (化粧品色素成分使用限制表):
+    the restricted-list cap applies in hair dyes; outside them its use as a colorant follows the
+    colorant list, so this card WARNs with its text instead of failing the product. Needs
+    data/rules/taiwan/colorants.json (scripts/ingest_taiwan_colorants.py) to be built first."""
+    review["colorant"] = []
+    path = OUT / "colorants.json"
+    if not path.exists():
+        return
+    by_name, by_ci = {}, {}
+    for c in json.loads(path.read_text()):
+        if c["ruleStatus"] == "BANNED":
+            continue
+        for x in [c["target"], *c["aliases"]]:
+            by_name[x.lower()] = c["citation"]
+        m = re.fullmatch(r"CI (\d{5})", c["target"])
+        if m:
+            by_ci[m.group(1)] = c["citation"]
+    for c in cards:
+        if not c.get("fields") or not set(c["fields"]) <= HAIR_DYES:
+            continue
+        names = [c["target"], *c.get("aliases", [])]
+        hit = next((by_name[x.lower()] for x in names if x.lower() in by_name), None)
+        if not hit:
+            ci = {m for x in names for m in re.findall(r"\bCI\s*(\d{5})\b", x)}
+            hit = next((by_ci[x] for x in sorted(ci) if x in by_ci), None)
+        if not hit:
+            continue
+        fields = c.pop("fields")
+        c["limits"] = [lim if lim.get("whenCategory") else dict(lim, whenCategory=f)
+                       for lim in c.get("limits", []) for f in ([None] if lim.get("whenCategory") else sorted(fields))]
+        c["text"] += (f" Also a permitted colorant ({hit}): outside hair dyes its use as a colorant follows "
+                      "the colorant list.")
+        review["colorant"].append((c["citation"], c["target"], hit))
 
 
 def write_review(cards, review):
@@ -470,6 +510,9 @@ def write_review(cards, review):
         "",
         *[f"- {y} #{n} {t}: as {b}" for y, n, t, b in review["scope_only"]],
         "",
+        f"## Hair-dye entries also on the colorant list: cap checked in hair dyes, WARN elsewhere "
+        f"(colorant list governs colorant use): {len(review.get('colorant', []))}", "",
+        *[f"- {cit} {t} ↔ {col}" for cit, t, col in review.get("colorant", [])], "",
         f"## Changed by the 2025 amendment (new card from {IN_FORCE_2025}): {len(review['changed'])}",
         "",
         *[f"- 2024 #{a} → 2025 #{b}: {t}" for a, b, t in review["changed"]],
