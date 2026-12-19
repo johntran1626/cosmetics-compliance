@@ -11,6 +11,7 @@
 - [x] EU dated entries: Regulation 2026/909 entries footnoted "From 1 January 2027 ... shall not be placed on the Union market". New entries (II/1767 Triphenyl Phosphate, III/381 aluminium-containing, III/382 acetylated vetiver) start 2027-01-01 (WARN "not yet in force" until then); rewritten entries (III/24 zinc salts, III/70 citral, III/75 benzyl salicylate, VI/28 DHHB) keep the 1 May 2026 wording until then (previous consolidated text saved, `data/sources/eu/reg-1223-2009-consolidated-2026-05-01.xhtml`). Tests pin the date on both sides
 - [x] US color additives: CI numbers ("CI 16035" / "CI16035") for 49 cards, each printed with the card's name in the Taiwan TFDA colorant list or EU/ASEAN Annex IV (`CI_NUMBERS` in `scripts/ingest_us_cfr.py`; a test checks every pairing)
 - [x] `npm run sources:report`: per market and rule file, saved sources, in-force dates, last verified, cards starting/ending soon, superseded cards
+- [x] Golden-case tests no longer depend on the real date: China and Taiwan cases pinned to the date they were written for (`src/lib/evals/clock.ts`, `pinDate`), plus tests that the dated rules really switch (China 4-MBC on 2027-01-01, Taiwan kojic acid on 2027-10-01). Suite checked with the clock set to 2027-01, 2027-10, 2028-01 and 2029-01
 - [ ] Open: see `docs/handoff/review-list.md` ("2026-12-18 smaller items")
 
 ## 2026-12-18: rule contract, agent retrofit, Turkey, lint

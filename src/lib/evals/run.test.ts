@@ -3,6 +3,7 @@ import { ASEAN_GOLDEN_CASES, CHINA_GOLDEN_CASES, GOLDEN_CASES, JAPAN_GOLDEN_CASE
 import { MARKETS, marketLineage, type MarketId } from "@/lib/markets/registry";
 import { retrieveRelevantRuleCards } from "@/lib/rag/retrieve";
 import { evaluateCompliance } from "@/lib/ai/evaluate";
+import { pinDate, setDay } from "@/lib/evals/clock";
 import {
   ComplianceCheckAnyMarketSchema,
   ComplianceCheckInputSchema,
@@ -63,6 +64,9 @@ describe("ASEAN golden cases (Phase 1)", () => {
 });
 
 describe("China golden cases (Phase 2)", () => {
+  // Some cases WARN for rules that start on 2027-01-01, 2028-01-01 and 2028-12-01: pinned to the date they were written for.
+  pinDate();
+
   it("passes every non-pending China case with the exact citation", async () => {
     const summary = await runEvals(CHINA_GOLDEN_CASES.filter((c) => !c.pending));
     expect(summary.results.filter((r) => !r.passed)).toEqual([]);
@@ -72,6 +76,33 @@ describe("China golden cases (Phase 2)", () => {
     const summary = await runEvals(CHINA_GOLDEN_CASES.filter((c) => c.pending));
     // If one starts passing, remove its `pending` flag.
     expect(summary.results.filter((r) => r.passed).map((r) => r.id)).toEqual([]);
+  });
+});
+
+// The dated rules really switch: the golden cases above are pinned to before the dates.
+describe("Dated rules switch on their day", () => {
+  pinDate();
+  const run = async (market: string, name: string, pct: number, extra: Record<string, unknown> = {}) =>
+    evaluateCompliance({ productName: "Dated", market, ingredients: [{ name, concentrationPct: pct }], ...extra } as never, {
+      allowPlannedMarkets: true,
+    });
+
+  it("China: 4-Methylbenzylidene Camphor is WARN before 2027-01-01 and FAIL (Table 1/1291) from then", async () => {
+    const input = ["CN_NMPA", "4-Methylbenzylidene Camphor", 3, { productCategory: "SUNSCREEN" }] as const;
+    expect((await run(...input)).status).toBe("WARN");
+    setDay("2027-01-01");
+    const after = await run(...input);
+    expect(after.status).toBe("FAIL");
+    expect(after.findings.find((f) => f.severity === "CRITICAL")?.citation).toBe("China STSC 2015 Table 1/1291");
+  });
+
+  it("Taiwan: Kojic Acid 1.5% is WARN before 2027-10-01 and FAIL (2027 list, 1% cap) from then", async () => {
+    const input = ["TW_TFDA", "Kojic Acid", 1.5, { productCategory: "SKIN_CARE", productType: "LEAVE_ON" }] as const;
+    expect((await run(...input)).status).toBe("WARN");
+    setDay("2027-10-01");
+    const after = await run(...input);
+    expect(after.status).toBe("FAIL");
+    expect(after.findings.find((f) => f.severity === "CRITICAL")?.citation).toBe("Taiwan TFDA Restricted List (2027)/9");
   });
 });
 
@@ -334,6 +365,9 @@ describe("Japan claims: provenance and the 56 efficacies", () => {
 });
 
 describe("Taiwan golden cases (Phase 4)", () => {
+  // The kojic acid cases compare today's list with the amendment that starts on 2027-10-01.
+  pinDate();
+
   it("passes every non-pending Taiwan case with the exact citation", async () => {
     const summary = await runEvals(TAIWAN_GOLDEN_CASES.filter((c) => !c.pending));
     expect(summary.results.filter((r) => !r.passed)).toEqual([]);
@@ -370,6 +404,8 @@ describe("India golden cases (Phase 4)", () => {
 });
 
 describe("Taiwan: provenance and lookalikes", () => {
+  pinDate();
+
   const pdfText = async (files: string[]) => {
     const { execFileSync } = await import("node:child_process");
     return files
