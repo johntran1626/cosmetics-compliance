@@ -15,7 +15,7 @@ export const SuggestedVerdictSchema = z.enum(["PASS", "WARN", "FAIL", "NOT_CHECK
 /**
  * Which findings of the item's rules are unconfirmed while it is pending.
  * WHOLE_RULE: every finding of the rules. CONDITIONS_BELOW_NEAR_LIMIT: only the
- * "within the limit, but has other conditions" finding below 70% of the cap.
+ * "within the limit, but has other conditions" finding below 80% of the cap.
  */
 export const ItemScopeSchema = z.enum(["WHOLE_RULE", "CONDITIONS_BELOW_NEAR_LIMIT"]);
 

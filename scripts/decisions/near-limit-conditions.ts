@@ -1,7 +1,7 @@
 /**
  * Writes the decisions batch data/decisions/items/near-limit-conditions.json.
  *
- * The 70% rule (approved 2026-12-18) makes an ingredient well under its cap a PASS. Some
+ * The 80% near-limit rule (approved 2026-12-18) makes an ingredient well under its cap a PASS. Some
  * capped ingredients also have rules the checker can't verify (a label warning, "not in
  * sprays", a purity limit). This batch asks, per market, whether those should still WARN.
  *
@@ -146,7 +146,7 @@ function main(): void {
       subject: "Ingredients with a % limit and other rules",
       question:
         `In ${cfg.place}, ${cardIds.length} ingredients have a maximum % and also another rule the checker can't see ` +
-        `from an ingredient list, such as ${cfg.kinds}. Under the new 70% rule, a product well under the maximum ` +
+        `from an ingredient list, such as ${cfg.kinds}. Under the new 80% rule, a product well under the maximum ` +
         `would show PASS, and that other rule would only appear as small print. Should these still show WARN?`,
       lawSays,
       suggestion: {
@@ -154,7 +154,7 @@ function main(): void {
         warnReason: "CONDITIONS_OF_USE",
         because:
           "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. " +
-          "WARN keeps it visible. Ingredients with no other rules still get PASS under 70%.",
+          "WARN keeps it visible. Ingredients with no other rules still get PASS under 80%.",
         userMessage:
           "Within the limit, but this ingredient has other rules to follow (shown above). Check them.",
       },

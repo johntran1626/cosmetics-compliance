@@ -6,7 +6,7 @@
       "id": "asean-near-limit-conditions",
       "market": "ASEAN_ACD",
       "subject": "Ingredients with a % limit and other rules",
-      "question": "In ASEAN (including Indonesia's and Laos's own rules), 25 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as a warning that must be printed on the label (\"Contains Ammonia\"), a purity limit, or \"professional use only\". Under the new 70% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
+      "question": "In ASEAN (including Indonesia's and Laos's own rules), 25 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as a warning that must be printed on the label (\"Contains Ammonia\"), a purity limit, or \"professional use only\". Under the new 80% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
       "lawSays": [
         {
           "quote": "Maximum concentration: 6% calculated as NH 3. Label warnings: Above 2%: Contains Ammonia.",
@@ -22,7 +22,7 @@
       "suggestion": {
         "verdict": "WARN",
         "warnReason": "CONDITIONS_OF_USE",
-        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 70%.",
+        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 80%.",
         "userMessage": "Within the limit, but this ingredient has other rules to follow (shown above). Check them."
       },
       "ifApproved": "These 25 ingredients show WARN (Conditions of use) at any % up to their limit, instead of PASS.",
@@ -64,7 +64,7 @@
       "id": "china-near-limit-conditions",
       "market": "CN_NMPA",
       "subject": "Ingredients with a % limit and other rules",
-      "question": "In China, 41 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as a warning that must be printed on the label, \"not for children under 3\", or \"not in sprays\". Under the new 70% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
+      "question": "In China, 41 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as a warning that must be printed on the label, \"not for children under 3\", or \"not in sprays\". Under the new 80% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
       "lawSays": [
         {
           "quote": "Other limits: 除香波外,不得用于三岁以下儿童使用的产品中. Label warnings: 含水杨酸;三岁以下儿童勿用",
@@ -82,7 +82,7 @@
       "suggestion": {
         "verdict": "WARN",
         "warnReason": "CONDITIONS_OF_USE",
-        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 70%.",
+        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 80%.",
         "userMessage": "Within the limit, but this ingredient has other rules to follow (shown above). Check them."
       },
       "ifApproved": "These 41 ingredients show WARN (Conditions of use) at any % up to their limit, instead of PASS.",
@@ -140,7 +140,7 @@
       "id": "taiwan-near-limit-conditions",
       "market": "TW_TFDA",
       "subject": "Ingredients with a % limit and other rules",
-      "question": "In Taiwan, 79 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as a warning that must be printed on the label, a limit on an impurity, or a nitrosamine limit. Under the new 70% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
+      "question": "In Taiwan, 79 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as a warning that must be printed on the label, a limit on an impurity, or a nitrosamine limit. Under the new 80% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
       "lawSays": [
         {
           "quote": "限量標準: 3%. 應刊載之注意事項 (required label warning): 可能使用於二歲以下孩童之產品(立即沖洗產品得免刊載該注意事項):二歲以下孩童使用前請諮詢醫師或藥師。",
@@ -158,7 +158,7 @@
       "suggestion": {
         "verdict": "WARN",
         "warnReason": "CONDITIONS_OF_USE",
-        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 70%.",
+        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 80%.",
         "userMessage": "Within the limit, but this ingredient has other rules to follow (shown above). Check them."
       },
       "ifApproved": "These 79 ingredients show WARN (Conditions of use) at any % up to their limit, instead of PASS.",
@@ -254,7 +254,7 @@
       "id": "korea-near-limit-conditions",
       "market": "KR_MFDS",
       "subject": "Ingredients with a % limit and other rules",
-      "question": "In Korea, 57 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as \"not in sprays\", \"not in products used on mucous membranes\", or \"not in products containing amines\". Under the new 70% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
+      "question": "In Korea, 57 ingredients have a maximum % and also another rule the checker can't see from an ingredient list, such as \"not in sprays\", \"not in products used on mucous membranes\", or \"not in products containing amines\". Under the new 80% rule, a product well under the maximum would show PASS, and that other rule would only appear as small print. Should these still show WARN?",
       "lawSays": [
         {
           "quote": "글루타랄(펜탄-1,5-디알): 0.1%; 에어로졸(스프레이에 한함) 제품에는 사용금지",
@@ -272,7 +272,7 @@
       "suggestion": {
         "verdict": "WARN",
         "warnReason": "CONDITIONS_OF_USE",
-        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 70%.",
+        "because": "A PASS would hide a step the brand still has to take, like printing the warning or keeping it out of sprays. WARN keeps it visible. Ingredients with no other rules still get PASS under 80%.",
         "userMessage": "Within the limit, but this ingredient has other rules to follow (shown above). Check them."
       },
       "ifApproved": "These 57 ingredients show WARN (Conditions of use) at any % up to their limit, instead of PASS.",

@@ -172,7 +172,7 @@ describe("Decisions: states", () => {
 
 // ---------- what users of the checker see ----------
 
-describe("Decisions: the checker shows unconfirmed rules as NEEDS REVIEW", () => {
+describe("Decisions: users see unconfirmed rules as WARN \"Not yet verified\"", () => {
   const taiwan = (ingredients: { name: string; concentrationPct?: number }[]) => ({
     productName: "Test",
     market: "TW_TFDA" as const,
@@ -180,52 +180,80 @@ describe("Decisions: the checker shows unconfirmed rules as NEEDS REVIEW", () =>
     productCategory: "SKIN_CARE" as const,
     ingredients,
   });
+  const run = (dir: string, ingredients: { name: string; concentrationPct?: number }[]) =>
+    evaluateCompliance(taiwan(ingredients), { reviewOverlay: buildReviewOverlay(state(dir)) });
 
-  it("a pending ban shows NEEDS REVIEW instead of FAIL, with the proposal", async () => {
+  it("a likely ban under review is a WARN that says 'may not be allowed', listed first, and the summary says so", async () => {
     // Boric acid is on the prohibited list (#6) and the restricted list (#62): both under review.
     const dir = folder([item("a", { cardIds: ["tw-prohibited-6", "tw-restricted-2024-62"] })]);
-    const overlay = buildReviewOverlay(state(dir));
-    const v = await evaluateCompliance(taiwan([{ name: "Boric Acid" }, { name: "Glycerin" }]), { reviewOverlay: overlay });
-    expect(v.status).toBe("NEEDS_REVIEW");
-    const f = v.findings.find((x) => x.citation === "Taiwan TFDA Prohibited List/6")!;
-    expect(f.severity).toBe("REVIEW");
-    expect(f.message).toContain("proposed: FAIL");
+    const v = await run(dir, [{ name: "Phenoxyethanol", concentrationPct: 0.9 }, { name: "Boric Acid" }, { name: "Glycerin" }]);
+    expect(v.status).toBe("WARN");
+    expect(v.findings[0]).toMatchObject({ target: "Boric Acid", severity: "WARNING", warnReason: "NOT_YET_VERIFIED" });
+    expect(v.findings[0]?.message).toContain("Boric Acid may not be allowed in Taiwan");
+    expect(v.findings[0]?.message).toContain("Treat it as not allowed until confirmed");
+    expect(v.summary).toContain("still being verified");
+  });
+
+  it("the verdict is only ever PASS, WARN or FAIL", async () => {
+    const dir = folder([item("a", { cardIds: ["tw-prohibited-6", "tw-restricted-2024-62"] })]);
+    const v = await run(dir, [{ name: "Boric Acid" }]);
+    expect(["PASS", "WARN", "FAIL"]).toContain(v.status);
+    expect(v.findings.every((f) => ["INFO", "WARNING", "CRITICAL"].includes(f.severity))).toBe(true);
   });
 
   it("once approved, the rule applies normally", async () => {
     const dir = folder([item("a")]);
     act(dir, { action: "approve", itemId: "a" });
-    const v = await evaluateCompliance(taiwan([{ name: "Boric Acid" }]), { reviewOverlay: buildReviewOverlay(state(dir)) });
-    expect(v.status).toBe("FAIL");
+    expect((await run(dir, [{ name: "Boric Acid" }])).status).toBe("FAIL");
   });
 
   it("a confirmed FAIL elsewhere in the product still makes it FAIL", async () => {
     const dir = folder([item("a", { cardIds: ["tw-restricted-2024-15"] })]);
-    const v = await evaluateCompliance(taiwan([{ name: "Boric Acid" }, { name: "Camphor", concentrationPct: 1 }]), {
-      reviewOverlay: buildReviewOverlay(state(dir)),
-    });
+    const v = await run(dir, [{ name: "Boric Acid" }, { name: "Camphor", concentrationPct: 1 }]);
     expect(v.status).toBe("FAIL");
-    expect(v.findings.find((x) => x.target === "Camphor")?.severity).toBe("REVIEW");
+    expect(v.findings.find((x) => x.target === "Camphor")?.warnReason).toBe("NOT_YET_VERIFIED");
   });
 
-  it("a rejected rule says it is being reworked and doesn't repeat the rejected reading", async () => {
+  it("each kind of pending rule has its own wording", async () => {
+    const suggest = (verdict: "PASS" | "WARN") => ({
+      verdict,
+      ...(verdict === "WARN" ? { warnReason: "CONDITIONS_OF_USE" as const } : {}),
+      because: "b",
+      userMessage: "u",
+    });
+    const likelyWarn = folder([item("a", { cardIds: ["tw-restricted-2024-15"], suggestion: suggest("WARN") })]);
+    expect((await run(likelyWarn, [{ name: "Camphor", concentrationPct: 1 }])).findings[0]?.message).toContain(
+      "Camphor may have conditions to meet in Taiwan"
+    );
+    const likelyPass = folder([item("a", { cardIds: ["tw-restricted-2024-15"], suggestion: suggest("PASS") })]);
+    expect((await run(likelyPass, [{ name: "Camphor", concentrationPct: 1 }])).findings[0]?.message).toContain(
+      "It is expected to be allowed"
+    );
+    const stale = folder([item("a")]);
+    act(stale, { action: "approve", itemId: "a" });
+    const changed = new Map(cards);
+    changed.set("tw-prohibited-6", { ...cards.get("tw-prohibited-6")!, text: "Reworded by an amendment." });
+    const staleOverlay = buildReviewOverlay(state(stale, changed));
+    const v = await evaluateCompliance(taiwan([{ name: "Boric Acid" }]), { reviewOverlay: staleOverlay });
+    expect(v.findings.find((f) => f.citation === "Taiwan TFDA Prohibited List/6")?.message).toContain(
+      "Taiwan updated its rule on Boric Acid recently"
+    );
+  });
+
+  it("a rejected reading is never shown: the rule is 're-checked'", async () => {
     const dir = folder([item("a")]);
     act(dir, { action: "reject", itemId: "a", reason: "no" });
-    const v = await evaluateCompliance(taiwan([{ name: "Boric Acid" }]), { reviewOverlay: buildReviewOverlay(state(dir)) });
-    const f = v.findings.find((x) => x.target === "Boric Acid")!;
-    expect(f.severity).toBe("REVIEW");
-    expect(f.message).toContain("being reworked");
-    expect(f.message).not.toContain("proposed");
+    const f = (await run(dir, [{ name: "Boric Acid" }])).findings.find((x) => x.citation === "Taiwan TFDA Prohibited List/6")!;
+    expect(f.warnReason).toBe("NOT_YET_VERIFIED");
+    expect(f.message).toContain("is being re-checked");
+    expect(f.message).not.toContain("may not be allowed");
   });
 
-  it("near-limit-conditions scope: only the below-70% 'other rules' finding waits for review", async () => {
+  it("near-limit-conditions scope: only the below-80% 'other rules' finding is unverified", async () => {
     const dir = folder([item("a", { cardIds: ["tw-restricted-2024-15"], scope: "CONDITIONS_BELOW_NEAR_LIMIT", suggestion: { verdict: "WARN", warnReason: "CONDITIONS_OF_USE", because: "b", userMessage: "u" } })]);
-    const overlay = buildReviewOverlay(state(dir));
     const camphor = async (pct: number) =>
-      (await evaluateCompliance(taiwan([{ name: "Camphor", concentrationPct: pct }]), { reviewOverlay: overlay })).findings.find(
-        (f) => f.target === "Camphor"
-      )!;
-    expect((await camphor(1)).severity).toBe("REVIEW"); // 33% of the 3% cap, has a label warning
+      (await run(dir, [{ name: "Camphor", concentrationPct: pct }])).findings.find((f) => f.target === "Camphor")!;
+    expect((await camphor(1)).warnReason).toBe("NOT_YET_VERIFIED"); // 33% of the 3% cap, has a label warning
     expect(await camphor(2.5)).toMatchObject({ severity: "WARNING", warnReason: "NEAR_LIMIT" }); // 83%
     expect((await camphor(4)).severity).toBe("CRITICAL"); // over the cap
     const confirmed = await evaluateCompliance(taiwan([{ name: "Camphor", concentrationPct: 1 }]));
