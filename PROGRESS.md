@@ -116,7 +116,8 @@
   - Sunscreen list (化粧品防曬劑成分使用限制表, 2024-07-01): 28 cards for entries 1–27 (`data/rules/taiwan/sunscreens.json`, `scripts/ingest_taiwan_sunscreens.py`); headline % checked; "以 acid 計" checked on the free acid (Benzophenone-5 salt card without %); zinc oxide and titanium dioxide text-only (also colorants); 10 golden cases + provenance test; review list `sunscreens-review.md`
   - Colorant list (化粧品色素成分使用限制表, 2021-07-01): 171 cards, entries 1–152 plus the 19 note-2 colorants (BANNED) (`data/rules/taiwan/colorants.json`, `scripts/ingest_taiwan_colorants.py`); use categories as ASEAN Annex IV; hair-dye bar; CI salts (":n") match; 9 golden cases + provenance test. Hair-dye entries of the restricted list that are also permitted colorants (16) now cap hair dyes only and WARN elsewhere (restricted ingest reads colorants.json; build colorants first). Review list `colorants-review.md` (approved)
   - Claims (化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則, law.moj.gov.tw L0030099, in force 2019-07-01): 60 cards (`data/rules/taiwan/claims.json`, `scripts/build_taiwan_claims.py`): Annex 1 (34) and Annex 4 (20) FAIL, Art.5(1) disease and Art.5(2) drug wording FAIL, Annex 2 *1 wording WARN (test data), Annex 3 oral claims WARN in oral products / FAIL elsewhere; 14 golden cases; test that none of the 170 Annex 2 items matches a FAIL card; provenance test. Review list `claims-review.md` (approved)
-  - Next: decide TW_TFDA → ACTIVE (needs approval); then India
+  - TW_TFDA switched to ACTIVE (approved 2026-12-18): live checks run without the planned-market override; launch test added
+  - Next: India (CDSCO); Japan and Korea → ACTIVE when approved
 
 ### Cross-cutting
 - [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)

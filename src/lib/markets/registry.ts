@@ -232,7 +232,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     id: "TW_TFDA",
     name: "Taiwan (TFDA Cosmetic Hygiene and Safety Act)",
     region: "EAST_ASIA",
-    status: "PLANNED",
+    status: "ACTIVE",
     unlistedIngredient: "PASS",
     notCovered: [
       "Product registration and Product Information File",

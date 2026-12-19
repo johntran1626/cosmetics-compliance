@@ -683,6 +683,24 @@ describe("China launch (2.5)", () => {
   });
 });
 
+describe("Taiwan launch (4.3)", () => {
+  it("Taiwan is ACTIVE, accepted by the public API schema, and a live check runs without the planned-market override", async () => {
+    expect(MARKETS.TW_TFDA.status).toBe("ACTIVE");
+    expect(ComplianceCheckInputSchema.safeParse({ productName: "Cream", market: "TW_TFDA", ingredients: ["Aqua"] }).success).toBe(true);
+    const { evaluateCompliance } = await import("@/lib/ai/evaluate");
+    const verdict = await evaluateCompliance({
+      productName: "Slimming Gel",
+      market: "TW_TFDA",
+      ingredients: ["Glycerin", "Boric Acid"],
+      claims: ["瘦身"],
+    });
+    expect(verdict.status).toBe("FAIL");
+    const citations = verdict.findings.map((f) => f.citation);
+    expect(citations).toContain("Taiwan TFDA Prohibited List/6");
+    expect(citations).toContain("Taiwan Claims Criteria Annex 1/22");
+  });
+});
+
 describe("ASEAN launch (1.6)", () => {
   it("ASEAN and all 10 members are ACTIVE and accepted by the public API schema", () => {
     const asean = (Object.keys(MARKETS) as MarketId[]).filter((m) => marketLineage(m).includes("ASEAN_ACD"));
