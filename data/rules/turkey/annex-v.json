@@ -40,7 +40,19 @@
   "target": "Ammonium benzoate, calcium benzoate, potassium benzoate, magnesium benzoate, MEA-benzoate, methyl benzoate, ethyl benzoate, propyl benzoate, butyl benzoate, isobutyl benzoate, isopropyl benzoate, phenyl benzoate",
   "aliases": [
    "1 referans numarası altında listelenenler dışındaki benzoik asit tuzları ve benzoik asit esterleri",
-   "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid"
+   "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid",
+   "Ammonium benzoate",
+   "calcium benzoate",
+   "potassium benzoate",
+   "magnesium benzoate",
+   "MEA-benzoate",
+   "methyl benzoate",
+   "ethyl benzoate",
+   "propyl benzoate",
+   "butyl benzoate",
+   "isobutyl benzoate",
+   "isopropyl benzoate",
+   "phenyl benzoate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/1a",
@@ -69,7 +81,12 @@
   "aliases": [
    "Propiyonik asit ve tuzları",
    "Propionic acid and its salts",
-   "Propionic acid"
+   "Propionic acid",
+   "ammonium propionate",
+   "calcium propionate",
+   "magnesium propionate",
+   "potassium propionate",
+   "sodium propionate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/2",
@@ -103,7 +120,12 @@
    "Salisilik asit (1) ve tuzları",
    "Salicylic acid (1) and its salts",
    "Calcium salicylate, magnesium salicylate, MEA- salicylate, sodium salicylate, potassium salicylate, TEA- salicylate",
-   "Salicylic acid (1)"
+   "Salicylic acid (1)",
+   "magnesium salicylate",
+   "MEA-salicylate",
+   "sodium salicylate",
+   "potassium salicylate",
+   "TEA-salicylate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/3",
@@ -127,7 +149,11 @@
   "aliases": [
    "Hekza-2,4-dienoik asit ve tuzları",
    "Hexa-2,4-dienoic acid and its salts",
-   "Hexa-2,4-dienoic acid"
+   "Hexa-2,4-dienoic acid",
+   "Sorbic acid",
+   "calcium sorbate",
+   "sodium sorbate",
+   "potassium sorbate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/4",
@@ -184,7 +210,15 @@
   "target": "Sodium sulfite, ammonium bisulfite, ammonium sulfite, potassium sulfite, potassium hydrogen sulfite, sodium bisulfite, sodium metabisulfite, potassium metabisulfite",
   "aliases": [
    "İnorganik sülfitler ve hidrojen- sülfitler",
-   "Inorganic sulphites and hydrogen- sulphites"
+   "Inorganic sulphites and hydrogen- sulphites",
+   "Sodium sulfite",
+   "ammonium bisulfite",
+   "ammonium sulfite",
+   "potassium sulfite",
+   "potassium hydrogen sulfite",
+   "sodium bisulfite",
+   "sodium metabisulfite",
+   "potassium metabisulfite"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/9",
@@ -305,7 +339,8 @@
    "3-Asetil-6-metilpiran-2,4 (3H)-dion ve tuzları",
    "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
    "Dehydroacetic acid, sodium dehydroacetate",
-   "3-Acetyl-6-methylpyran-2,4 (3H)-dione"
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione",
+   "sodium dehydroacetate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/13",
@@ -334,7 +369,8 @@
   "aliases": [
    "Formik asit ve onun sodyum tuzu",
    "Formic acid and its sodium salt",
-   "Formic acid"
+   "Formic acid",
+   "sodium formate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/14",
@@ -444,7 +480,13 @@
   "aliases": [
    "Undek-10-enoik asit ve tuzları",
    "Undec-10-enoic acid and its salts",
-   "Undec-10-enoic acid"
+   "Undec-10-enoic acid",
+   "Undecylenic acid",
+   "potassium undecylenate",
+   "sodium undecylenate",
+   "calcium undecylenate",
+   "TEA-undecylenate",
+   "MEA-undecylenate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/18",
@@ -1344,7 +1386,10 @@
   "aliases": [
    "Benzalkonyum klorür, bromür ve sakkarinat ( 10)",
    "Benzalkonium chloride, bromide and saccharinate",
-   "Benzalkonium chloride, benzalkonium bromide, benzalkonium saccharinate"
+   "Benzalkonium chloride, benzalkonium bromide, benzalkonium saccharinate",
+   "Benzalkonium chloride",
+   "benzalkonium bromide",
+   "benzalkonium saccharinate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex V/54",

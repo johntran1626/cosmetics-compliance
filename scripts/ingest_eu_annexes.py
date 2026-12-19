@@ -22,8 +22,14 @@ same way:
 - Annex V / VI: the highest plain % is a cap (FAIL above it). An entry footnoted to another
   annex for other uses has no cap (the limit depends on purpose), except UV filters that
   are also colorants (zinc oxide, titanium dioxide): their cap binds in sunscreens only.
+- Future dates: an entry footnoted "From <date> cosmetic products containing ... shall not be placed
+  on the Union market" with a date after the consolidation date is not yet in force. Its card gets
+  that effectiveDate (WARN "Not yet in force" until then). If the entry was rewritten rather than
+  added, the wording of the previous consolidated version (PREVIOUS, saved next to the source) stays
+  in force until that date (supersededOn), as for Taiwan's 2025 list.
 Only the Python standard library is used.
 """
+import collections
 import json
 import os
 import re
@@ -43,6 +49,13 @@ SOURCE_URL = f"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:{CELEX}
 EFFECTIVE_DATE = "2026-05-18"
 CITE = "EU 1223/2009 Annex"
 TODAY = date.today().isoformat()
+# The consolidated version before the latest: the wording in force until a rewritten entry's new date.
+PREVIOUS = {"celex": "02009R1223-20260501", "file": "reg-1223-2009-consolidated-2026-05-01.xhtml",
+            "effectiveDate": "2026-05-01"}
+MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August",
+                                       "September", "October", "November", "December"], 1)}
+PLACING_FROM_RE = re.compile(r"^From (\d{1,2}) (" + "|".join(MONTHS) + r") (\d{4}) cosmetic products containing .*?"
+                             r"shall not be placed on the Union market\.")
 REF_RE = re.compile(r"^\d+[a-z]?$")
 FOOTNOTE_MARK_RE = re.compile(r"\((\d{1,2})\)")
 FOOTNOTE_TEXT_RE = re.compile(r"\((\d{1,2})\)\s*(.*?)(?=\s\(\d{1,2}\)\s|$)", re.S)
@@ -140,6 +153,16 @@ II_DROPPED_ALIASES = {
              lambda a: a.startswith("and ")),
 }
 
+# Names printed together inside one entry's brackets, split by hand: chemical index names also use
+# commas ("Citric acid, nickel salt"), so the split is not automatic. Same split as ASEAN
+# (data/rules/asean/curated-aliases.json, "_about_annex_ii"). Each name is printed in the entry.
+II_PRINTED_NAMES = {
+    "143": ["amydricaine", "alypine"],
+    "1371": ["Phytonadione", "phytomenadione"],
+    "1657": ["Deoxyarbutin", "Tetrahydropyranyloxy Phenol"],
+}
+
+
 def annex_ii(rows, report):
     data, _ = entries(rows, 4)
     multi = multi_row_refs(rows)
@@ -166,6 +189,7 @@ def annex_ii(rows, report):
             target = re.sub(r"\s*\[\d+\]", "", quote_of(b)).strip(" ;")
             aliases = [x for x in aliases if ";" not in x]
             report["II name over several rows or lines (target = first name)"].append(f"{ref}: {target}")
+        aliases += [x for x in II_PRINTED_NAMES.get(ref, []) if x not in aliases]
         card = base_card("II", ref, target, aliases, "BANNED",
                          f"{name} must not form part of the composition of cosmetic products in the EU (CAS {cas}).",
                          quote_of(b))
@@ -291,6 +315,26 @@ def footnoted(b, c, footnotes):
 CAS_RE = re.compile(r"\d{2,7}-\d{2}-\d")
 
 
+def label_names(b, c, annex):
+    """Each name of a glossary cell that lists several ("Sorbic acid, calcium sorbate, ..."), and in
+    Annex VI the INN/XAN printed after "/" in the name column ("...propane-1,3-dione/Avobenzone").
+    A label lists one name, so each must match on its own. "MEA- salicylate" is printed with a line-
+    break space and kept as "MEA-salicylate"."""
+    out = []
+    for line in c:
+        line = TRAILING_MARKS_RE.sub("", line).strip()
+        if ", " in line and "(and)" not in line:
+            out += [re.sub(r"(?<=\b[A-Z]{3})- (?=[a-z])", "-", p).strip() for p in re.split(r",\s+", line)]
+    if annex == "VI":
+        for line in b:
+            line = TRAILING_MARKS_RE.sub("", line).strip()
+            if "/" in line:
+                inn = re.sub(r"\s*\((?:USAN|BAN)[^)]*\)?\s*$", "", line.rsplit("/", 1)[1]).strip()
+                if re.fullmatch(r"[A-Z][a-z]+(?: [A-Za-z]+)?", inn):
+                    out.append(inn)
+    return [x for x in out if x]
+
+
 def annex_v_vi(rows, annex, kind, report, colorant_cas=frozenset()):
     data, footnotes = entries(rows, 9)
     cards = []
@@ -299,6 +343,7 @@ def annex_v_vi(rows, annex, kind, report, colorant_cas=frozenset()):
             report[f"{annex} deleted"].append(ref)
             continue
         names = A4.expand_aliases(names_of(b, c))
+        names += [x for x in label_names(b, c, annex) if x not in names]
         if not names:
             report[f"{annex} no name"].append(ref)
             continue
@@ -360,6 +405,74 @@ CONTRACT_NOTES = """
   no card of its own; it is an alias of II/344 (citation II/344, should be II/345).
 """
 
+def upcoming_refs(rows, ncols):
+    """{ref: (ISO date, footnote sentence)} for entries footnoted with a placing-on-market date after
+    the consolidation date."""
+    data, footnotes = entries(rows, ncols)
+    out = {}
+    for ref, cols in data.items():
+        for mark in FOOTNOTE_MARK_RE.findall(" ".join(x for col in cols[1:4] for x in col)):
+            m = PLACING_FROM_RE.match(footnotes.get(mark, ""))
+            if m:
+                iso = f"{m.group(3)}-{MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+                if iso > EFFECTIVE_DATE:
+                    out[ref] = (iso, m.group(0))
+    return out
+
+
+def annex_tables(tables):
+    ii = next(r for r in tables if len(r) > 1000)  # Annex II: the only table this long
+    iii = next(r for r in tables if len(r) > 3 and "Name of Common Ingredients Glossary" in " ".join(t(c) for c in r[1])
+               and len(r) > 500)
+    iv = next(r for r in tables if len(r) > 3 and "Colour index Number" in " ".join(t(c) for c in r[1]))
+    v = next(r for r in tables if len(r) > 3 and t(r[3][1]).startswith("Benzoic acid"))
+    vi = next(r for r in tables if len(r) > 3 and "INN/XAN" in " ".join(t(c) for c in r[1]))
+    return {"II": (ii, 4), "III": (iii, 9), "IV": (iv, 9), "V": (v, 9), "VI": (vi, 9)}
+
+
+def apply_upcoming(cards_by_annex, rows_by_annex, prev_cards, report):
+    """Future-dated entries: the new card waits for its date; a rewritten entry's previous wording
+    stays in force until then."""
+    for annex, cards in cards_by_annex.items():
+        rows, ncols = rows_by_annex[annex]
+        dated = upcoming_refs(rows, ncols)
+        out = []
+        for card in cards:
+            ref = card["citation"].rsplit("/", 1)[1]
+            if ref not in dated:
+                out.append(card)
+                continue
+            iso, sentence = dated[ref]
+            old = prev_cards.get(card["id"])
+            if old and (old["text"], old.get("limits")) != (card["text"], card.get("limits")):
+                # Same entry, same substance: it also answers to the names the current text prints
+                # (the 2026-05-01 text prints "Diethylamino Hydroxy benzoyl Hexyl Benzoate", VI/28).
+                names = [card["target"], *card["aliases"]]
+                old = {**old, "aliases": [*old["aliases"], *(n for n in names if n not in old["aliases"] and n != old["target"])],
+                       "id": f"{old['id']}-until-{iso}", "sourceUrl": SOURCE_URL.replace(CELEX, PREVIOUS["celex"]),
+                       "effectiveDate": PREVIOUS["effectiveDate"], "supersededOn": iso}
+                out.append(old)
+                card = {**card, "citation": f"{card['citation']} (from {iso})"}
+                report["Rewritten, new wording from a future date (previous wording until then)"].append(f"{annex}/{ref}: {iso}")
+            else:
+                report["New, in force from a future date"].append(f"{annex}/{ref}: {iso}")
+            card = {**card, "effectiveDate": iso, "text": f"{card['text']} {sentence}",
+                    "sourceQuotes": [*card["sourceQuotes"], sentence]}
+            out.append(card)
+        cards[:] = out
+
+
+def build(tables, report, colorant_cas=None):
+    rows = annex_tables(tables)
+    ii = annex_ii(rows["II"][0], report)
+    iii = annex_iii(rows["III"][0], report)
+    iv = annex_iv(rows["IV"][0], report)
+    iv_cas = frozenset(CAS_RE.findall(" ".join(t(r[3]) for r in rows["IV"][0][3:])))
+    v = annex_v_vi(rows["V"][0], "V", "preservative", report)
+    vi = annex_v_vi(rows["VI"][0], "VI", "UV filter", report, iv_cas)
+    return {"II": ii, "III": iii, "IV": iv, "V": v, "VI": vi}, rows
+
+
 def main(src, out_dir):
     tables = eu_tables.load_tables(src)
     report = {k: [] for k in [
@@ -368,14 +481,14 @@ def main(src, out_dir):
         "V purpose-dependent (no cap)", "VI purpose-dependent (no cap)",
         "V also a colorant (cap in sunscreens only)", "VI also a colorant (cap in sunscreens only)",
         "V limit kept as text", "VI limit kept as text"]}
-    ii = annex_ii(next(r for r in tables if len(r) > 1000), report)  # Annex II: the only table this long
-    iii = annex_iii(next(r for r in tables if len(r) > 3 and "Name of Common Ingredients Glossary" in " ".join(t(c) for c in r[1])
-                         and len(r) > 500), report)
-    iv_rows = next(r for r in tables if len(r) > 3 and "Colour index Number" in " ".join(t(c) for c in r[1]))
-    iv = annex_iv(iv_rows, report)
-    iv_cas = frozenset(CAS_RE.findall(" ".join(t(r[3]) for r in iv_rows[3:])))
-    v = annex_v_vi(next(r for r in tables if len(r) > 3 and t(r[3][1]).startswith("Benzoic acid")), "V", "preservative", report)
-    vi = annex_v_vi(next(r for r in tables if len(r) > 3 and "INN/XAN" in " ".join(t(c) for c in r[1])), "VI", "UV filter", report, iv_cas)
+    report["New, in force from a future date"] = []
+    report["Rewritten, new wording from a future date (previous wording until then)"] = []
+    by_annex, rows = build(tables, report)
+    prev_tables = eu_tables.load_tables(os.path.join(os.path.dirname(src), PREVIOUS["file"]))
+    prev_by_annex, _ = build(prev_tables, collections.defaultdict(list))  # its parse report is not written
+    prev_cards = {c["id"]: c for cards in prev_by_annex.values() for c in cards}
+    apply_upcoming(by_annex, rows, prev_cards, report)
+    ii, iii, iv, v, vi = (by_annex[k] for k in ("II", "III", "IV", "V", "VI"))
     total = 0
     for name, cards in (("ii", ii), ("iii", iii), ("iv", iv), ("v", v), ("vi", vi)):
         ids = [c["id"] for c in cards]

@@ -36,7 +36,19 @@
   "kind": "INGREDIENT",
   "target": "Ammonium benzoate, calcium benzoate, potassium benzoate, magnesium benzoate, MEA-benzoate, methyl benzoate, ethyl benzoate, propyl benzoate, butyl benzoate, isobutyl benzoate, isopropyl benzoate, phenyl benzoate",
   "aliases": [
-   "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid"
+   "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid",
+   "Ammonium benzoate",
+   "calcium benzoate",
+   "potassium benzoate",
+   "magnesium benzoate",
+   "MEA-benzoate",
+   "methyl benzoate",
+   "ethyl benzoate",
+   "propyl benzoate",
+   "butyl benzoate",
+   "isobutyl benzoate",
+   "isopropyl benzoate",
+   "phenyl benzoate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/1a",
@@ -63,7 +75,12 @@
   "target": "Propionic acid, ammonium propionate, calcium propionate, magnesium propionate, potassium propionate, sodium propionate",
   "aliases": [
    "Propionic acid and its salts",
-   "Propionic acid"
+   "Propionic acid",
+   "ammonium propionate",
+   "calcium propionate",
+   "magnesium propionate",
+   "potassium propionate",
+   "sodium propionate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/2",
@@ -91,7 +108,13 @@
   "aliases": [
    "Calcium salicylate, magnesium salicylate, MEA- salicylate, sodium salicylate, potassium salicylate, TEA- salicylate",
    "Salicylic acid (1) and its salts",
-   "Salicylic acid (1)"
+   "Salicylic acid (1)",
+   "Calcium salicylate",
+   "magnesium salicylate",
+   "MEA-salicylate",
+   "sodium salicylate",
+   "potassium salicylate",
+   "TEA-salicylate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/3",
@@ -113,7 +136,11 @@
   "target": "Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate",
   "aliases": [
    "Hexa-2,4-dienoic acid and its salts",
-   "Hexa-2,4-dienoic acid"
+   "Hexa-2,4-dienoic acid",
+   "Sorbic acid",
+   "calcium sorbate",
+   "sodium sorbate",
+   "potassium sorbate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/4",
@@ -165,7 +192,15 @@
   "kind": "INGREDIENT",
   "target": "Sodium sulfite, ammonium bisulfite, ammonium sulfite, potassium sulfite, potassium hydrogen sulfite, sodium bisulfite, sodium metabisulfite, potassium metabisulfite",
   "aliases": [
-   "Inorganic sulphites and hydrogen- sulphites"
+   "Inorganic sulphites and hydrogen- sulphites",
+   "Sodium sulfite",
+   "ammonium bisulfite",
+   "ammonium sulfite",
+   "potassium sulfite",
+   "potassium hydrogen sulfite",
+   "sodium bisulfite",
+   "sodium metabisulfite",
+   "potassium metabisulfite"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/9",
@@ -272,7 +307,9 @@
   "target": "Dehydroacetic acid, sodium dehydroacetate",
   "aliases": [
    "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
-   "3-Acetyl-6-methylpyran-2,4 (3H)-dione"
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione",
+   "Dehydroacetic acid",
+   "sodium dehydroacetate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/13",
@@ -299,7 +336,8 @@
   "target": "Formic acid, sodium formate",
   "aliases": [
    "Formic acid and its sodium salt",
-   "Formic acid"
+   "Formic acid",
+   "sodium formate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/14",
@@ -402,7 +440,13 @@
   "target": "Undecylenic acid, potassium undecylenate, sodium undecylenate, calcium undecylenate, TEA-undecylenate, MEA-undecylenate",
   "aliases": [
    "Undec-10-enoic acid and its salts",
-   "Undec-10-enoic acid"
+   "Undec-10-enoic acid",
+   "Undecylenic acid",
+   "potassium undecylenate",
+   "sodium undecylenate",
+   "calcium undecylenate",
+   "TEA-undecylenate",
+   "MEA-undecylenate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/18",
@@ -1220,7 +1264,10 @@
   "kind": "INGREDIENT",
   "target": "Benzalkonium chloride, benzalkonium bromide, benzalkonium saccharinate",
   "aliases": [
-   "Benzalkonium chloride, bromide and saccharinate"
+   "Benzalkonium chloride, bromide and saccharinate",
+   "Benzalkonium chloride",
+   "benzalkonium bromide",
+   "benzalkonium saccharinate"
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "EU 1223/2009 Annex V/54",

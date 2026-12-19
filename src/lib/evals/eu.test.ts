@@ -1,9 +1,11 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { evaluateCompliance } from "@/lib/ai/evaluate";
 import { EU_ANNEX_CASES } from "@/lib/evals/eu.cases";
 import { runEvals } from "@/lib/evals/run";
 
 const SOURCE = "data/sources/eu/reg-1223-2009-consolidated-2026-05-18.xhtml";
+// The previous consolidated version: wording still in force until a rewritten entry's new date.
+const PREVIOUS = "data/sources/eu/reg-1223-2009-consolidated-2026-05-01.xhtml";
 
 describe("EU Annexes II–VI: golden cases", () => {
   it("passes every EU annex case with the exact citation", async () => {
@@ -18,7 +20,7 @@ describe("EU Annexes II–VI: provenance and lookalikes", () => {
     return loadAllRuleCards().filter((c) => c.markets.includes("EU_1223") && c.citation.startsWith("EU 1223/2009 Annex"));
   };
 
-  it("every card quotes the saved consolidated text (18 May 2026)", async () => {
+  it("every card quotes the saved consolidated text (18 May 2026; 1 May 2026 for wording in force until a later date)", async () => {
     const { readFileSync } = await import("node:fs");
     // Tags are stripped from the source only: a quote may itself contain "<" and ">".
     const norm = (t: string) => t.normalize("NFKC").replace(/\s+/g, "");
@@ -37,11 +39,14 @@ describe("EU Annexes II–VI: provenance and lookalikes", () => {
         .normalize("NFKC")
         .replace(/\s+/g, "");
     const source = flat(readFileSync(SOURCE, "utf8"));
+    const previous = flat(readFileSync(PREVIOUS, "utf8"));
     const cards = await euCards();
     const byAnnex = (a: string) => cards.filter((c) => c.citation.startsWith(`EU 1223/2009 Annex ${a}/`)).length;
-    expect([byAnnex("II"), byAnnex("III"), byAnnex("IV"), byAnnex("V"), byAnnex("VI")]).toEqual([1733, 372, 154, 55, 33]);
+    expect([byAnnex("II"), byAnnex("III"), byAnnex("IV"), byAnnex("V"), byAnnex("VI")]).toEqual([1733, 375, 154, 55, 34]);
     expect(cards.filter((c) => c.sourceQuotes.length === 0).map((c) => c.id)).toEqual([]);
-    const missing = cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(norm(q))).map((q) => `${c.id}: ${q}`));
+    const missing = cards.flatMap((c) =>
+      c.sourceQuotes.filter((q) => !(c.supersededOn ? previous : source).includes(norm(q))).map((q) => `${c.id}: ${q}`),
+    );
     expect(missing).toEqual([]);
   });
 
@@ -76,5 +81,43 @@ describe("EU Annexes II–VI: provenance and lookalikes", () => {
   it("Piroctone Olamine matches its preservative entry (V/35) by INCI name", async () => {
     const v = await check("Piroctone Olamine", { productType: "RINSE_OFF", productCategory: "HAIR_CARE" });
     expect(v.findings.map((f) => f.citation)).toContain("EU 1223/2009 Annex V/35");
+  });
+});
+
+// Regulation (EU) 2026/909 entries footnoted "From 1 January 2027 ... shall not be placed on the Union market":
+// new entries wait for that date; rewritten ones keep the 1 May 2026 wording until then. Dates pinned.
+describe("EU entries in force from a later date", () => {
+  afterEach(() => vi.useRealTimers());
+  const at = async (day: string, name: string, pct = 1) => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(`${day}T12:00:00Z`));
+    return evaluateCompliance({
+      productName: "Dated",
+      market: "EU_1223",
+      productCategory: "SKIN_CARE",
+      productType: "LEAVE_ON",
+      ingredients: [{ name, concentrationPct: pct }],
+    } as never);
+  };
+
+  it("Triphenyl Phosphate (new II/1767) is WARN 'not yet in force' before 2027-01-01 and FAIL from then", async () => {
+    const before = await at("2026-12-18", "Triphenyl Phosphate");
+    expect(before.status).toBe("WARN");
+    expect(before.findings.find((f) => f.citation === "EU 1223/2009 Annex II/1767")?.warnReason).toBe("UPCOMING_RULE");
+    expect((await at("2027-01-01", "Triphenyl Phosphate")).status).toBe("FAIL");
+  });
+
+  it("Benzyl Salicylate (rewritten III/75): the 2026 wording applies now, the new caps from 2027-01-01", async () => {
+    const before = (await at("2026-12-18", "Benzyl Salicylate")).findings.map((f) => f.citation);
+    expect(before).toContain("EU 1223/2009 Annex III/75");
+    expect(before).toContain("EU 1223/2009 Annex III/75 (from 2027-01-01)");
+    const after = (await at("2027-01-01", "Benzyl Salicylate")).findings.map((f) => f.citation);
+    expect(after).not.toContain("EU 1223/2009 Annex III/75");
+    expect(after).toContain("EU 1223/2009 Annex III/75 (from 2027-01-01)");
+  });
+
+  it("DHHB keeps its 10% cap on both sides of the date", async () => {
+    expect((await at("2026-12-18", "Diethylamino Hydroxybenzoyl Hexyl Benzoate", 12)).status).toBe("FAIL");
+    expect((await at("2027-01-01", "Diethylamino Hydroxybenzoyl Hexyl Benzoate", 12)).status).toBe("FAIL");
   });
 });

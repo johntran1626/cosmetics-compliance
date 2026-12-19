@@ -1,11 +1,11 @@
 # EU 1223/2009 Annexes II-VI parse report (consolidated 2026-05-18, 02009R1223-20260518)
 
-Cards: II 1733, III 372, IV 154, V 55, VI 33 (total 2347).
+Cards: II 1733, III 375, IV 154, V 55, VI 34 (total 2351).
 
 - IV ALLOWED (no column limits it): 45
 - IV with a structured cap: 4
 - V with a structured cap: 37
-- VI with a structured cap: 33
+- VI with a structured cap: 34
 
 ## Rule contract (src/lib/evals/contract/markets/eu.ts)
 
@@ -206,6 +206,19 @@ Cards: II 1733, III 372, IV 154, V 55, VI 33 (total 2347).
 
 ## VI limit kept as text (0)
 
+
+## New, in force from a future date (3)
+
+- II/1767: 2027-01-01
+- III/381: 2027-01-01
+- III/382: 2027-01-01
+
+## Rewritten, new wording from a future date (previous wording until then) (4)
+
+- III/24: 2027-01-01
+- III/70: 2027-01-01
+- III/75: 2027-01-01
+- VI/28: 2027-01-01
 
 ## II conditional (WARN) (530)
 

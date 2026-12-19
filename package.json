@@ -6,6 +6,7 @@
     "dev": "next dev",
     "decisions": "(sleep 6 && open http://localhost:3000/decisions) & next dev",
     "contract:report": "vite-node --config vitest.config.ts scripts/contract/report.ts",
+    "sources:report": "vite-node --config vitest.config.ts scripts/sources/report.ts",
     "decisions:status": "vite-node --config vitest.config.ts scripts/decisions/cli.ts status",
     "decisions:applied": "vite-node --config vitest.config.ts scripts/decisions/cli.ts applied",
     "decisions:build-near-limit": "vite-node --config vitest.config.ts scripts/decisions/near-limit-conditions.ts",
