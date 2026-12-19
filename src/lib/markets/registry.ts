@@ -188,7 +188,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     id: "JP_MHLW",
     name: "Japan (MHLW Standards for Cosmetics)",
     region: "EAST_ASIA",
-    status: "PLANNED",
+    status: "ACTIVE",
+    launchedAt: "2026-12-19T02:06:41Z",
     unlistedIngredient: "PASS",
     notCovered: [
       "Marketing authorization holder license and product notification",

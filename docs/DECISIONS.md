@@ -75,7 +75,7 @@ Sources: Safety and Technical Standards for Cosmetics (STSC 2015, as amended), I
 
 ---
 
-## Japan — PLANNED (loaded and approved; not yet switched on)
+## Japan — ACTIVE (switched on 2026-12-18, under the standing "switch on when complete" rule)
 
 Sources: Standards for Cosmetics (MHLW), Tar Color Ordinance, efficacy range notice 2011 (56 efficacies), Proper Advertising Standards 2017 and notes.
 

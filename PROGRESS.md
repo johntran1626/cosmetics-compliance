@@ -124,7 +124,7 @@ Decision log: every approved interpretive decision, by country, in plain English
   - Sources saved (`data/sources/india/`): Cosmetics Rules 2020 (G.S.R. 763(E), 2020-12-15) and Cosmetics (Amendment) Rules 2025 (G.S.R. 513(E), 2025-07-29; no ingredient-rule changes)
   - Rules-text cards (`data/rules/india/rules-2020.json`, `scripts/build_india_rules.py`): 6 cards: hexachlorophene (rule 39(4), soap proviso WARN), mercury (39(5): 0.007% eye, 0.0001% otherwise), lead and arsenic compounds for colouring (39(6), WARN), PPD hair-dye legend (37), toothpaste fluoride (38); 7 golden cases + provenance test (approved 2026-12-18)
   - Blocked: IS 4707 Parts 1–4 (2025) + Amendment No. 1 from BIS (user to download into `data/sources/india/bis/`, git-ignored: copyrighted); rule 39(2)-(3) incorporate them
-  - Japan and Korea → ACTIVE when approved
+  - JP_MHLW switched to ACTIVE 2026-12-18 (complete: golden cases and provenance pass, no open questions; standing rule). Korea → ACTIVE once its near-limit question is decided
 
 ### Cross-cutting
 - [x] 2026-12-18: Decisions page and review workflow (approved 2026-12-18)
