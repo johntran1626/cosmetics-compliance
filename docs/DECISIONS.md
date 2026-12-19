@@ -39,6 +39,20 @@ How to read it:
 
 ---
 
+## EU — ACTIVE (full annexes loaded 2026-12-18)
+
+Source: Regulation (EC) No 1223/2009, consolidated text of 18 May 2026 (CELEX 02009R1223-20260518), saved in `data/sources/eu/`. 2,346 rule cards: Annex II 1,732, III 372, IV 154, V 55, VI 33. Parse report: `data/rules/eu/review.md`.
+
+| Decision | Detail | Date |
+|---|---|---|
+| Read the EU annexes the same way as the ASEAN ones you approved | The ASEAN annexes are built on the EU's and use the same wording: bans with an exception WARN; structured % limits only when unambiguous; colorant "not in eye products" / "not on mucous membranes" / "rinse-off products" mapped as for ASEAN; the highest plain % is a preservative or UV-filter cap; entries footnoted to another annex for other uses get no cap. | 2026-12-18 |
+| Colorants not in Annex IV FAIL, except in hair dyes | Article 14(1)(c) says so in those words. | 2026-12-18 |
+| Zinc oxide and titanium dioxide UV-filter caps (25%) apply in sunscreens only | Both are also colorants (Annex IV/143, 144), as approved for ASEAN. Zinc oxide is linked to its colorant entry by CAS number, because the EU text has no footnote for it. | 2026-12-18 |
+| The 2 sample EU cards were replaced by the full annexes | Same citations (Annex II/1339, III/98). The hydroquinone sample case now says it is a leave-on skin cream; with no category, hydroquinone WARNs, because Annex III/14 allows it in artificial nail systems. | 2026-12-18 |
+| Not checked: petroleum/coal-tar contaminant entries (Annex II/1539–1542) and nanomaterial specifications | Listed under "Not checked for this market". | 2026-12-18 |
+
+---
+
 ## ASEAN (10 countries) — ACTIVE
 
 Source: ASEAN Cosmetic Directive annexes v2026-1 (22 June 2026) and the ASEAN claims guideline.

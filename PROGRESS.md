@@ -133,7 +133,8 @@ Decision log: every approved interpretive decision, by country, in plain English
   - Checker: verdicts stay PASS / WARN / FAIL; a rule still under review shows users WARN "Not yet verified" (worded by its likely outcome, likely bans listed first); every WARN carries a reason; near-limit = 80% of the cap (below → PASS); 10 golden cases WARN → PASS (citations unchanged). NEEDS REVIEW exists only on the decisions page
   - Claude's side: `npm run decisions:status` (what was decided, rejection reasons, what's waiting) and `npm run decisions:applied -- <id> "<note>"`; launch-gate test uses each ACTIVE market's `launchedAt`
   - First batch `near-limit-conditions` (scripts/decisions/near-limit-conditions.ts): pending your review
-- [ ] Load the full FDA MoCRA / EU 1223/2009 annexes (carried over from the old plan; ASEAN diffs depend on the EU set being complete)
+- [x] 2026-12-18: EU 1223/2009 Annexes II–VI loaded from the consolidated text of 18 May 2026 (`data/sources/eu/`, `scripts/eu_tables.py` + `scripts/ingest_eu_annexes.py` → `data/rules/eu/annex-ii…vi.json`, `review.md`): 2,346 cards (II 1,732 incl. 530 conditional WARN; III 372, 27 structured; IV 154, 45 ALLOWED, positive list with hair-dye exemption; V 55, 36 capped; VI 33). Reuses the ASEAN readings (helpers imported from the ASEAN scripts; ASEAN output re-checked identical). 28 golden cases (`src/lib/evals/eu.cases.ts`), provenance (every card quotes the saved text) and lookalikes in `src/lib/evals/eu.test.ts`. The 2 EU seed cards were replaced (same citations)
+- [ ] Load the full FDA MoCRA list (US)
 - [ ] Real-LLM eval run across all markets (evals currently only exercise `evaluateFromRules`) 🔒 costs money
 - [ ] Freshness: report of cards past a `lastVerified` threshold; re-run ingest when annexes update
 - [ ] UI: market picker grouped by region; show `notCovered` and citations per finding

@@ -244,8 +244,11 @@ def split_parts(text: str):
 
 def structured_limits(row):
     """Only unambiguous cases; anything else returns [] and the conditions stay as text."""
-    c_text = join_text(column_lines(row, "C"))
-    d_text = join_text(column_lines(row, "D"))
+    return limits_from_text(join_text(column_lines(row, "C")), join_text(column_lines(row, "D")))
+
+
+def limits_from_text(c_text: str, d_text: str):
+    """Field of application (C) and maximum concentration (D) as text -> structured limits or []."""
     if not PCT_RE.search(d_text):
         return []
     # "• Prohibited in X" bullets narrow the field further; they don't change the limit.

@@ -39,6 +39,9 @@ export const GOLDEN_CASES: GoldenEvalCase[] = [
     input: {
       productName: "Brightening Night Cream",
       market: "EU_1223",
+      // Category added 2026-12-18 with the full annexes: hydroquinone is allowed in artificial nail systems (III/14).
+      productCategory: "SKIN_CARE",
+      productType: "LEAVE_ON",
       ingredients: ["Aqua", "Glycerin", "Hydroquinone"],
       claims: [],
     },
