@@ -173,10 +173,19 @@ describe("Market registry", () => {
   it("rejects markets without verified rule data", () => {
     const result = ComplianceCheckInputSchema.safeParse({
       productName: "Cream",
-      market: "JP_MHLW",
+      market: "IN_CDSCO",
       ingredients: ["Glycerin"],
     });
     expect(result.success).toBe(false);
+  });
+
+  it("accepts Japan since it went live (2026-12-18)", () => {
+    const result = ComplianceCheckInputSchema.safeParse({
+      productName: "Cream",
+      market: "JP_MHLW",
+      ingredients: ["Glycerin"],
+    });
+    expect(result.success).toBe(true);
   });
 
   it("accepts ingredients as strings or objects with concentration", () => {
