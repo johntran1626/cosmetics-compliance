@@ -231,7 +231,7 @@ Sources: Cosmetics Rules 2020 (G.S.R. 763(E)) and the 2025 amendment (G.S.R. 513
 |---|---|---|
 | Colourants with only a purity requirement WARN (`in-is4707-p1-q-purity-criteria`) | 50 colourants (e.g. titanium dioxide "Purity criteria as set out in Commission Directive 95/45/EC") WARN: check the supplier's spec. Unlike US certified colors, nothing guarantees the purity. | 2026-12-20 |
 | Ingredients of human origin WARN (`in-is4707-p2a-q-human-origin`) | Banned, but the Central Licensing Authority may allow them case by case. "Human Oligopeptide-1" and other synthetic peptides don't match. | 2026-12-20 |
-| Sodium perborate FAILs everywhere (`in-is4707-p2a-q-perborate`) | The powder hair-dye allowance ended 31 August 2025. Matched on the BIS names only; the INCI name "Sodium Perborate" is not matched yet. | 2026-12-20 |
+| Sodium perborate FAILs everywhere (`in-is4707-p2a-q-perborate`) | The powder hair-dye allowance ended 31 August 2025. Matched on the BIS names and, since 2026-12-20, the INCI name "Sodium Perborate" (CosIng record with CAS 11138-47-9). | 2026-12-20 |
 | 9 hair dyes that are also permitted colourants WARN outside hair dyes (`in-is4707-p2b-q-colourant-overlap`) | E.g. Acid Red 33 in a lipstick; Part 1 allows them. Hair dyes keep the 0.5% cap. | 2026-12-20 |
 | 19 hair-dye substances WARN in eye products (`in-is4707-p2b-q-eyelash-eye-products`) | Also allowed in professional eyelash tints, which the checker can't tell from mascara. | 2026-12-20 |
 | 10 restricted entries for non-preservative use WARN (`in-is4707-p2b-q-preservative-footnote`) | Their limits apply only when the ingredient is not the preservative; Part 3 checks preservative use. | 2026-12-20 |

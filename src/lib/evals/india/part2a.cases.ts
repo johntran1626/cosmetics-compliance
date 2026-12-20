@@ -81,6 +81,13 @@ export const CASES: GoldenEvalCase[] = [
     expectedCitation: `${A}/40`,
   },
   {
+    id: "in-p2a-sodium-perborate-inci",
+    description: "The INCI label name Sodium Perborate (CosIng, CAS 11138-47-9) matches Annex A/1403: FAIL in a powder hair dye (decision in-is4707-p2a-q-perborate, 2026-12-20)",
+    input: { productName: "India test", market: "IN_CDSCO", productCategory: "HAIR_DYE_OXIDATIVE", productType: "RINSE_OFF", ingredients: ["Sodium Perborate"] },
+    expectedStatus: "FAIL",
+    expectedCitation: `${A}/1403`,
+  },
+  {
     id: "in-p2a-perborate-expired-exception",
     description: "Sodium perborate in a powder hair dye: footnote 6 allowed it only until August 2025 (Annex A/1403)",
     input: { productName: "India test", market: "IN_CDSCO", productCategory: "HAIR_DYE_OXIDATIVE", productType: "RINSE_OFF", ingredients: ["Perboric acid, sodium salt, monohydrate"] },

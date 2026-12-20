@@ -19,7 +19,7 @@
 - [x] Engine fix: an "otherwise" limit no longer overrides a matching rinse-off/leave-on limit (`applicableLimit`)
 - [x] Turkey (TR_TITCK, ACTIVE 2026-12-20): Annexes II-VI, 2,288 cards from the 2023 Regulation as amended 2024-03-05; 21 golden cases; 4 decisions approved 2026-12-20 (CI 42045 read as "not on mucous membranes")
 - [x] Saudi Arabia (SA_SFDA, ACTIVE 2026-12-20): SFDA prohibited, restricted, colorant, preservative and UV-filter lists, 2,325 cards; 5 decisions approved 2026-12-20. New: a positive list can WARN instead of FAIL (`outcome`), used for SFDA's allowed colorants
-- [x] India (IN_CDSCO, ACTIVE 2026-12-20): Cosmetics Rules 2020 + BIS IS 4707 Parts 1-4; 17 decisions approved 2026-12-20 (14 IS 4707 + 3 Rules-vs-BIS); all golden cases pass. Open: INCI name "Sodium Perborate" not matched (needs CosIng check)
+- [x] India (IN_CDSCO, ACTIVE 2026-12-20): Cosmetics Rules 2020 + BIS IS 4707 Parts 1-4; 17 decisions approved 2026-12-20 (14 IS 4707 + 3 Rules-vs-BIS); all golden cases pass. INCI name "Sodium Perborate" added 2026-12-20 (CosIng, CAS 11138-47-9)
 - [x] Korea, Taiwan and India Part 2b rebuilt after ASEAN/China: no verdict changes. India Part 2b now reads names from a fixed market list (Turkey's names had changed 19 targets)
 - [x] ESLint (eslint-config-next) and ruff added to `check.sh`
 - [x] Fix (all markets): group entries ("Mercury and its compounds", "Salicylic acid and its salts") now also match the substance named first (`groupBaseName` in ingest.ts; 379 names). Plain "Mercury" was a silent PASS in ASEAN, EU and Turkey. Test: `src/lib/evals/group-names.test.ts`
