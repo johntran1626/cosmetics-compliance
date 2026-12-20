@@ -358,13 +358,24 @@ export function evaluateFromRules(
     const list = positiveLists.find((l) => l.namePattern.test(name.trim()));
     if (!list) continue;
     if (input.productCategory && list.exemptCategories?.includes(input.productCategory)) continue;
-    scored.push({
-      status: "FAIL",
-      severity: "CRITICAL",
-      target: name,
-      message: `${name} is not in ${list.description}, so it may not be used.`,
-      citation: list.citation,
-    });
+    scored.push(
+      list.outcome === "WARN"
+        ? {
+            status: "WARN",
+            severity: "WARNING",
+            warnReason: "UNLISTED",
+            target: name,
+            message: `${name} is not on ${list.description}; ${list.warnAdvice ?? "check whether it may be used."}`,
+            citation: list.citation,
+          }
+        : {
+            status: "FAIL",
+            severity: "CRITICAL",
+            target: name,
+            message: `${name} is not in ${list.description}, so it may not be used.`,
+            citation: list.citation,
+          }
+    );
   }
 
   if (market.unlistedIngredient !== "PASS") {

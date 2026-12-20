@@ -1463,13 +1463,18 @@
   ],
   "ruleStatus": "RESTRICTED",
   "citation": "Turkey Cosmetics Regulation Annex IV/59",
-  "text": "CI 42045 (Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfobenziliden)-2,5-sikloheksadien- 1-iliden)dietil-,hidroksit, monosodyum tuzu; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: uygulanan ürünlerde kullanılmamalıdır. Not read from the EU (different field of application): field wording read from the Turkish text; other conditions are shown, not checked. Turkey Cosmetics Regulation Annex IV/59.",
+  "text": "CI 42045 (Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfobenziliden)-2,5-sikloheksadien- 1-iliden)dietil-,hidroksit, monosodyum tuzu; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: uygulanan ürünlerde kullanılmamalıdır. Read as \"not to be used in products applied on mucous membranes\" (decisions page tr-q-iv-59-mucous-wording): the printed wording leaves out where. Not read from the EU (different field of application): field wording read from the Turkish text; other conditions are shown, not checked. Turkey Cosmetics Regulation Annex IV/59.",
   "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
   "effectiveDate": "2024-03-05",
   "lastVerified": "2026-12-18",
   "sourceQuotes": [
    "Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfobenziliden)-2,5-sikloheksadien- 1-iliden)dietil-,hidroksit, monosodyum tuzu",
    "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
   ]
  },
  {

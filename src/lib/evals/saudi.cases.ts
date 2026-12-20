@@ -3,7 +3,7 @@ import type { GoldenEvalCase } from "./run";
 /**
  * Saudi Arabia: SFDA's cosmetic ingredient lists (Implementing Regulation of the Cosmetic Products Law,
  * Article Four), as published on 18 December 2026 (data/sources/saudi/). Every expectation comes from
- * the SFDA list text. Saudi Arabia is PLANNED: runEvals checks planned markets too.
+ * the SFDA list text. Saudi Arabia went ACTIVE on 2026-12-20.
  */
 const PRO = "Saudi Arabia SFDA Prohibited Ingredients List";
 const RES = "Saudi Arabia SFDA Restricted Substances List";
@@ -46,6 +46,7 @@ export const SAUDI_CASES: GoldenEvalCase[] = [
   // Colorants
   sa("sa-ultramarines-mascara", "CI 77007 (ultramarines) has no condition: PASS in mascara", ["CI 77007"], "PASS", `${COL}/120`, EYE),
   sa("sa-ci-10316-eye", "CI 10316 is \"Not to be used in eye products\": FAIL in mascara", ["CI 10316"], "FAIL", `${COL}/3`, EYE),
+  sa("sa-ci-unlisted-lipstick", "A CI number not on SFDA's allowed colorants list WARNs (no readable text bans it; decision sa-q-colorant-positive-list, 2026-12-20)", ["CI 12100"], "WARN", `${COL} (not listed)`, { productCategory: "LIP_PRODUCT", productType: "LEAVE_ON" }),
   sa("sa-ci-10006-leave-on", "CI 10006 is for \"Rinse-off product\" only: FAIL in a leave-on cream", ["CI 10006"], "FAIL", `${COL}/1`, SKIN),
   // Preservatives
   sa("sa-phenoxyethanol-within", "Phenoxyethanol 0.5% is half of the 1.0% cap: PASS", [{ name: "Phenoxyethanol", concentrationPct: 0.5 }], "PASS", `${PRE}/29`, SKIN),

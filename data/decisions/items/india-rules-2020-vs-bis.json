@@ -1,0 +1,100 @@
+{
+ "batch": "india-rules-2020-vs-bis",
+ "title": "India: Cosmetics Rules 2020 and the BIS lists",
+ "items": [
+  {
+   "id": "in-rules-q-hexachlorophene-soap",
+   "market": "IN_CDSCO",
+   "subject": "Hexachlorophene: Rules 2020 soap exception vs the BIS ban",
+   "question": "Cosmetics Rules 2020 rule 39(4) bars hexachlorophene but lets soaps made in India contain up to 1% (with the warning \"Contains hexachlorophene - not to be used on babies\"). BIS IS 4707 Part 2 Annex A/368, which rule 39(2)-(3) also makes binding, bans it with no exception. The checker has no soap category, so it can't tell a soap from a body wash. Should hexachlorophene FAIL in every product, with the soap exception named in the message?",
+   "lawSays": [
+    {
+     "quote": "No cosmetic containing hexachlorophene shall be manufactured",
+     "citation": "India Cosmetics Rules 2020 Rule 39(4)"
+    },
+    {
+     "quote": "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane (hexachlorophene (*)) (CAS No. 70-30-",
+     "citation": "India IS 4707 Part 2 Annex A/368"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "Both texts bar it; only the Rules carve out soaps, and the binding BIS list does not. The strictest rule wins (approved for all markets), and the checker can't recognise a soap. The message names the soap exception so a soap maker can confirm it with CDSCO.",
+    "userMessage": "Hexachlorophene is banned in India (IS 4707 Part 2 Annex A/368). Cosmetics Rules 2020 rule 39(4) allows up to 1% in soaps made in India; confirm with CDSCO before relying on it."
+   },
+   "ifApproved": "Hexachlorophene FAILs in every product in India (as it does today). The golden case for a skin cream changes from WARN to FAIL.",
+   "example": {
+    "product": "Skin cream with 0.5% hexachlorophene",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "in-rule-39-4-hexachlorophene",
+    "in-is4707-p2a-368"
+   ],
+   "createdAt": "2026-12-20T22:30:00.000Z"
+  },
+  {
+   "id": "in-rules-q-mercury-eye",
+   "market": "IN_CDSCO",
+   "subject": "Mercury in eye products",
+   "question": "Rule 39(5) allows mercury up to 70 ppm (0.007%, as the metal) in eye-area products, as a preservative. The BIS list bans \"mercury and its compounds\" except the Part 3 preservatives (thiomersal and phenylmercuric salts, eye products only, 0.007% as Hg). Both texts agree; the question is a label that says just \"Mercury\". The checker can't tell which compound it is, so today it WARNs (banned unless an exception applies). Should it stay WARN rather than PASS?",
+   "lawSays": [
+    {
+     "quote": "in cosmetics intended for use only in the area of eye, the level of mercury not exceeding seventy parts per million (0.007 per cent.) of mercury, calculated as the metal, as a preservative",
+     "citation": "India Cosmetics Rules 2020 Rule 39(5)"
+    },
+    {
+     "quote": "Mercury and its compounds, except those special cases included in Part 3 of this standard (CAS No.",
+     "citation": "India IS 4707 Part 2 Annex A/219"
+    }
+   ],
+   "suggestion": {
+    "verdict": "WARN",
+    "warnReason": "BANNED_WITH_EXCEPTION",
+    "because": "The allowance is only for the listed mercury preservatives in eye products. Plain \"Mercury\" on a label is not one of them, so PASS would overstate it; WARN shows the exception to check.",
+    "userMessage": "Mercury is banned in India except the eye-product preservatives in IS 4707 Part 3 (thiomersal, phenylmercuric salts), up to 0.007% as mercury. Confirm the compound."
+   },
+   "ifApproved": "No change to the rules (WARN today). The golden case for mercury 0.005% in an eye product changes from PASS to WARN; over 0.007% still FAILs.",
+   "example": {
+    "product": "Mascara with 0.005% mercury",
+    "result": "WARN · Banned with exception"
+   },
+   "cardIds": [
+    "in-rule-39-5-mercury",
+    "in-is4707-p2a-219"
+   ],
+   "createdAt": "2026-12-20T22:30:00.000Z"
+  },
+  {
+   "id": "in-rules-q-lead-hair-dye",
+   "market": "IN_CDSCO",
+   "subject": "Lead acetate in hair dyes",
+   "question": "Rule 39(6) bans lead compounds \"for the purpose of colouring cosmetics\", and BIS Annex A/287 bans lead and its compounds outright. A hair dye is a colouring product, so both texts ban lead acetate in it. Today the BIS entry gives FAIL; the old golden case expected WARN (written before the BIS lists were loaded). Should lead acetate FAIL?",
+   "lawSays": [
+    {
+     "quote": "The use of lead and arsenic compounds for the purpose of colouring cosmetics is prohibited.",
+     "citation": "India Cosmetics Rules 2020 Rule 39(6)"
+    },
+    {
+     "quote": "Lead and its compounds (CAS No. 7439-92-1)",
+     "citation": "India IS 4707 Part 2 Annex A/287"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "Both texts ban it in a colouring product, and BIS bans lead compounds in every cosmetic.",
+    "userMessage": "Lead and its compounds are banned in cosmetics in India (IS 4707 Part 2 Annex A/287; Cosmetics Rules 2020 rule 39(6) for colouring)."
+   },
+   "ifApproved": "No change to the rules (FAIL today). The golden case for lead acetate in a hair dye changes from WARN to FAIL.",
+   "example": {
+    "product": "Hair dye with 0.5% lead acetate",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "in-rule-39-6-lead",
+    "in-is4707-p2a-287"
+   ],
+   "createdAt": "2026-12-20T22:30:00.000Z"
+  }
+ ]
+}

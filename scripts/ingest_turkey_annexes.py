@@ -88,6 +88,11 @@ IV_EXCLUDED = {
     "not to be used in eye products": ["EYE_PRODUCT"],
     "not to be used in products applied on mucous membranes": ["LIP_PRODUCT", "EYE_PRODUCT", "ORAL_HYGIENE"],
 }
+# Annex IV entries whose printed field wording is incomplete, read as decided on the decisions page.
+IV_DECIDED_FIELD = {
+    # Prints only "uygulanan ürünlerde kullanılmamalıdır"; "Mukoz membrana" is missing (approved 2026-12-20).
+    "59": ("not to be used in products applied on mucous membranes", "tr-q-iv-59-mucous-wording"),
+}
 KIND = {"V": "preservative", "VI": "UV filter"}
 
 
@@ -539,6 +544,9 @@ class Build:
                 self.report["IV read as the EU entry"].append(ref)
             else:
                 key = iv_field_key(g) if g else None
+                if key is None and ref in IV_DECIDED_FIELD:
+                    key, item_id = IV_DECIDED_FIELD[ref]
+                    parts.append(f"Read as \"{key}\" (decisions page {item_id}): the printed wording leaves out where.")
                 if key == "rinse-off products":
                     card["productTypes"] = ["RINSE_OFF"]
                 elif key in IV_EXCLUDED:

@@ -65,6 +65,9 @@ Source: eCFR Title 21, version 2026-12-17 (XML saved in `data/sources/us/`). 78 
 | Mercury: 0.0065% in eye products, 0.0001% elsewhere; hexachlorophene 0.1%, not in lip or oral products | Both quoted from 700.13(d)(2) and 250.250(e). Both WARN within the limit because of their other conditions (preservative only, no alternative available). | 2026-12-18 |
 | Aerosol-only bans (vinyl chloride, zirconium, CFC propellants) WARN | The checker can't see the product form. | 2026-12-18 |
 | Not yet built: colors not listed in Parts 73/74 FAIL (positive list) | Waiting for your answer. | 2026-12-18 |
+| Bithionol and vinyl chloride are bans despite softer wording (`us-cfr-q-weak-ban-wording`) | 700.11 says proceedings "may be initiated", 700.14 "subject to regulatory action". Bithionol FAILs; vinyl chloride WARNs because the ban covers aerosols only. | 2026-12-20 |
+| Certified (Part 74) colors PASS where listed (`us-cfr-q-certified-colors-pass`) | 39 colors. Batch certification can't be seen from a label, so the PASS message says each batch must be FDA-certified. Not listed for the product type = FAIL. | 2026-12-20 |
+| Colors limited to named uses FAIL outside them (`us-cfr-q-specific-use-categories`) | Henna: hair dyes and hair care. Disodium EDTA-copper: hair care. D&C Black No. 2 and 3: eye, lip, makeup, nail. Luminescent zinc sulfide: makeup, nail. Silver nitrate: eye products. | 2026-12-20 |
 
 ---
 
@@ -84,6 +87,8 @@ Source: ASEAN Cosmetic Directive annexes v2026-1 (22 June 2026) and the ASEAN cl
 | Laos: formaldehyde only in nail hardeners up to 2.2% | National exception recorded in `member-exceptions.json`. | 2026-12-18 |
 | Malaysia: exempt from the phenacetin ban | National exception recorded in `member-exceptions.json`. | 2026-12-18 |
 | Indonesian hair-dye "after mixing" limits match ASEAN, so no overlay needed | BPOM Lampiran I gives 2.5% (III/253), 0.5% (III/256), 0.1% (III/259) and 0.1% (III/265). These equal the ASEAN figure or ASEAN's own "Indonesia only" figure, which the card text already shows. A test pins all four. | 2026-12-18 |
+| Ingredients with a % limit plus another rule WARN at any % up to the limit (decisions page `asean-near-limit-conditions`) | 25 ingredients also carry a rule the checker can't see from an ingredient list (label warning, purity, not in sprays). Below 80% of the cap they WARN (Conditions of use) instead of PASS, so the extra rule isn't hidden. Ingredients with no extra rule still PASS below 80%. | 2026-12-20 |
+| Thailand: 4-methylbenzylidene camphor and homosalate follow the Thai sunscreen list (`th-q-sunscreens-asean-ahead`) | ASEAN's June 2026 annexes ban 4-MBC and cap homosalate at 7.34% in face products; Thailand's B.E. 2562 list still allows 4% and 10%. In Thailand they WARN up to those limits ("ASEAN has moved, plan to reformulate") and FAIL above. | 2026-12-20 |
 
 ---
 
@@ -101,6 +106,7 @@ Sources: Safety and Technical Standards for Cosmetics (STSC 2015, as amended), I
 | AHA entry gets no glycolic/lactic/mandelic aliases | Decided not to add them. | 2026-12-18 |
 | Claims: whitening/brightening, sunscreen, hair dye, perm, anti-hair-loss and pregnancy claims WARN (special-cosmetic registration) | These are allowed only as registered "special cosmetics". [claims-review.md] | 2026-12-18 |
 | Claims that FAIL: acne scars, absolute words ("best", "No.1", "100%…"), anti-allergy/anti-itch, "cosmeceutical/药妆", dermatologist-recommended/approved/developed, "no irritation" | "Dermatologist tested" passes; "100% natural" is not flagged; pigment marks WARN. No softening in China. | 2026-12-18 |
+| Ingredients with a % limit plus another rule WARN at any % up to the limit (decisions page `china-near-limit-conditions`) | 41 ingredients also carry a rule the checker can't see from an ingredient list (label warning, purity, not in sprays). Below 80% of the cap they WARN (Conditions of use) instead of PASS, so the extra rule isn't hidden. Ingredients with no extra rule still PASS below 80%. | 2026-12-20 |
 
 ---
 
@@ -121,7 +127,7 @@ Sources: Standards for Cosmetics (MHLW), Tar Color Ordinance, efficacy range not
 
 ---
 
-## Korea — PLANNED (loaded and approved; not yet switched on)
+## Korea — ACTIVE (switched on 2026-12-20, under the standing "switch on when complete" rule)
 
 Sources: MFDS cosmetic safety standards Notice 2026-19 (Annex 1 banned, Annex 2 restricted), colorant Notice 2023-61, Enforcement Rule Art.2 (functional cosmetics), MFDS advertising guideline 2026.
 
@@ -132,6 +138,7 @@ Sources: MFDS cosmetic safety standards Notice 2026-19 (Annex 1 banned, Annex 2 
 | Annex 1 entries allowed only as hair dyes FAIL outside hair dyes | 62 entries. | 2026-12-18 |
 | Zinc oxide / titanium dioxide UV caps WARN only | Both are also colorants. | 2026-12-18 |
 | Colorants are a positive list; only names printed in Annex 1 are used (no translations) | An unlisted Korean colorant name or CI number FAILs. English tar numbers ("Red 202") pass unchecked. [colorants-review.md] | 2026-12-18 |
+| Ingredients with a % limit plus another rule WARN at any % up to the limit (decisions page `korea-near-limit-conditions`) | 57 ingredients also carry a rule the checker can't see from an ingredient list. Below 80% of the cap they WARN (Conditions of use) instead of PASS. Same as ASEAN, China and Taiwan. | 2026-12-20 |
 | Lakes: the listed metal lakes are allowed; starred entries exclude barium, strontium and zirconium lakes | As Art.4 and the Annex 1 note say. | 2026-12-18 |
 | Functional claims (whitening, wrinkle, UV, hair dye, hair loss, acne-prone skin, etc.) WARN | The product needs MFDS functional-cosmetic review or report. [claims-review.md] | 2026-12-18 |
 | Prohibited expressions FAIL (atopy, anti-inflammatory, detox, hair growth, "medicine/drug", hospital-only, doctor-developed, etc.) | 3 kept as conditions: antibacterial (body cleansers with data), collagen increase (wrinkle functional only), MFDS-approval wording. | 2026-12-18 |
@@ -163,6 +170,7 @@ Sources: TFDA prohibited list, restricted list (2024, and the 2025 amendment in 
 | CI salts ("CI 15850:1") match their colorant entry | Note 1 allows lakes and salts. Lakes named in words ("Red 7 Lake") don't match. | 2026-12-18 |
 | ppm caps, lip-only caps and nano-grade conditions on colorants are text | Carbon black's 10% applies to the nano grade only. | 2026-12-18 |
 | 16 hair-dye restricted entries that are also permitted colorants cap hair dyes only and WARN elsewhere | Fixes a real conflict: Acid Red 33 in a lipstick was failing although the colorant list allows it everywhere. | 2026-12-18 |
+| Ingredients with a % limit plus another rule WARN at any % up to the limit (decisions page `taiwan-near-limit-conditions`) | 79 ingredients also carry a rule the checker can't see from an ingredient list (label warning, purity, not in sprays). Below 80% of the cap they WARN (Conditions of use) instead of PASS, so the extra rule isn't hidden. Ingredients with no extra rule still PASS below 80%. | 2026-12-20 |
 
 ### Claims
 
@@ -178,14 +186,63 @@ Sources: TFDA prohibited list, restricted list (2024, and the 2025 amendment in 
 
 ---
 
-## India — PLANNED (in progress)
+## Turkey — ACTIVE (switched on 2026-12-20, under the standing "switch on when complete" rule)
+
+Source: Kozmetik Ürünler Yönetmeliği (RG 8/5/2023 No. 32184), annexes as amended by RG 5/3/2024 No. 32480 (consolidated Word file on mevzuat.gov.tr, saved in `data/sources/turkey/`). 2,288 rule cards, Annexes II-VI. Parse report: `data/rules/turkey/review.md`.
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Colorants not in Annex IV FAIL, except in hair dyes (`tr-q-colorant-positive-list`) | Article 17(1)(c) says so in plain words, as EU Article 14(1)(c). An unlisted CI number in a lipstick FAILs. | 2026-12-20 |
+| Preservatives and UV filters not in Annexes V and VI are not checked (`tr-q-preservative-uv-positive-lists`) | The rule depends on why an ingredient is used, which a label doesn't say. Listed under "Not checked"; the Annex V and VI caps still apply. | 2026-12-20 |
+| Turkey's own text wins over newer EU bans (`tr-q-eu-changes-not-adopted`) | 4-methylbenzylidene camphor (VI/18, 4%), boric acid and borates (III/1a, 1b) and TPO (III/311, artificial nails) stay allowed within Turkey's limits. "Not checked" warns that newer EU bans are not yet in Turkey's text. | 2026-12-20 |
+| CI 42045 (IV/59) read as "not on mucous membranes" (`tr-q-iv-59-mucous-wording`) | The annex prints only "uygulanan ürünlerde kullanılmamalıdır"; every other entry with this wording names mucous membranes, and the EU entry does too. FAIL in lip, eye and oral products, WARN elsewhere. Pinned by two golden cases. | 2026-12-20 |
+
+---
+
+## Saudi Arabia — ACTIVE (switched on 2026-12-20, under the standing "switch on when complete" rule)
+
+Source: SFDA's cosmetic ingredient lists under the Implementing Regulation of the Cosmetic Products Law, Article Four (prohibited, restricted, allowed colorants, preservatives and UV filters), as published 18 December 2026, saved in `data/sources/saudi/`. 2,325 rule cards. SFDA.CO/GSO 1943 is a paid standard and was not used. Review notes: `data/rules/saudi/review.md`.
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Maxima printed as a bare number stay WARN (`sa-q-bare-number-limits`) | 25 entries print e.g. "0.05" where the EU says 5%. No unit is printed, so the checker shows SFDA's figure and says to confirm with SFDA; it never passes or fails on the %. | 2026-12-20 |
+| Colorants not on SFDA's allowed list WARN (`sa-q-colorant-positive-list`) | The list is titled "allowed" but no Saudi text we can read bans unlisted colorants. An unlisted CI number WARNs ("check with SFDA"), never FAILs. | 2026-12-20 |
+| Preservatives and UV filters not on SFDA's lists are not checked (`sa-q-preservative-uv-positive-lists`) | A label doesn't say why an ingredient is used. Listed under "Not checked". | 2026-12-20 |
+| A ban outranks an older allowed entry (`sa-q-prohibited-and-allowed`) | 4-methylbenzylidene camphor is prohibited (1730) and still on the UV list (18). The ban is the later entry, so it FAILs. | 2026-12-20 |
+| Haram animal-derived substances (prohibited 1752) are not checked (`sa-q-haram-animal-substances`) | Ingredient names don't show the source animal (collagen, gelatin, keratin can be plant or animal). Listed under "Not checked: check supplier certificates". The planned halal badge would build on this. | 2026-12-20 |
+
+---
+
+## India — ACTIVE (switched on 2026-12-20, under the standing "switch on when complete" rule)
 
 Sources: Cosmetics Rules 2020 (G.S.R. 763(E)) and the 2025 amendment (G.S.R. 513(E)), saved in `data/sources/india/`. The main ingredient lists are in the BIS standard IS 4707, which the Rules adopt "as amended from time to time".
 
 | Decision | What it means in practice | Approved |
 |---|---|---|
 | Use the current BIS IS 4707 (Part 1: 2020 + Amd. 1: 2023, colourants; Part 2: 2025 + Amd. 1: 2026, GNRAS and restricted ingredients; Part 3: 2025, preservatives; Part 4: 2022, UV filters), not the free 2017 copy | The 2017 edition is out of date and could ban or allow the wrong things. BIS standards are copyrighted, so the PDFs stay in `data/sources/india/bis/` (git-ignored) and only the derived rule cards are committed. | 2026-12-18 |
-| Hexachlorophene WARNs (soaps may contain up to 1% with a warning) | The checker can't tell a soap from other products, so it shows the exception. | 2026-12-18 |
+| ~~Hexachlorophene WARNs (soaps may contain up to 1% with a warning)~~ Replaced 2026-12-20, see below | The checker can't tell a soap from other products, so it shows the exception. | 2026-12-18 |
 | Mercury: FAIL over 0.007% in eye products (as a preservative) or over 0.0001% elsewhere | Straight from rule 39(5). Mercury compounds count as the metal, so their % isn't checked. | 2026-12-18 |
-| Lead and arsenic compounds WARN ("not for colouring") | The ban covers colouring use only; matched on names starting "Lead"/"Arsenic" ("Lead-free" doesn't match). | 2026-12-18 |
+| Lead and arsenic compounds WARN ("not for colouring") under rule 39(6); the BIS list bans lead compounds outright, so lead FAILs (2026-12-20, below) | The ban covers colouring use only; matched on names starting "Lead"/"Arsenic" ("Lead-free" doesn't match). | 2026-12-18 |
 | PPD hair dyes WARN with the required caution legend; toothpaste fluoride WARNs (max 1000 ppm, stated on the pack) | Fluoride matched on names ending "fluoride" or "monofluorophosphate" (my reading; the rule names no compounds). | 2026-12-18 |
+
+### IS 4707 lists and the Rules 2020 (decided 2026-12-20 on the decisions page)
+
+| Decision | What it means in practice | Approved |
+|---|---|---|
+| Colourants with only a purity requirement WARN (`in-is4707-p1-q-purity-criteria`) | 50 colourants (e.g. titanium dioxide "Purity criteria as set out in Commission Directive 95/45/EC") WARN: check the supplier's spec. Unlike US certified colors, nothing guarantees the purity. | 2026-12-20 |
+| Ingredients of human origin WARN (`in-is4707-p2a-q-human-origin`) | Banned, but the Central Licensing Authority may allow them case by case. "Human Oligopeptide-1" and other synthetic peptides don't match. | 2026-12-20 |
+| Sodium perborate FAILs everywhere (`in-is4707-p2a-q-perborate`) | The powder hair-dye allowance ended 31 August 2025. Matched on the BIS names only; the INCI name "Sodium Perborate" is not matched yet. | 2026-12-20 |
+| 9 hair dyes that are also permitted colourants WARN outside hair dyes (`in-is4707-p2b-q-colourant-overlap`) | E.g. Acid Red 33 in a lipstick; Part 1 allows them. Hair dyes keep the 0.5% cap. | 2026-12-20 |
+| 19 hair-dye substances WARN in eye products (`in-is4707-p2b-q-eyelash-eye-products`) | Also allowed in professional eyelash tints, which the checker can't tell from mascara. | 2026-12-20 |
+| 10 restricted entries for non-preservative use WARN (`in-is4707-p2b-q-preservative-footnote`) | Their limits apply only when the ingredient is not the preservative; Part 3 checks preservative use. | 2026-12-20 |
+| Preservatives not on Part 3 are not checked (`in-is4707-p3-q-positive-list`) | The standard never says others are banned, and a label doesn't say which ingredient preserves. | 2026-12-20 |
+| 10 dual-use preservatives (*) WARN, never FAIL on the % (`in-is4707-p3-q-dual-use`) | E.g. salicylic acid for anti-dandruff. Same as Taiwan. | 2026-12-20 |
+| Limits counted "as acid", "as Hg", "as chlorhexidine": % checked only for the free acid; salts and esters WARN (`in-is4707-p3-q-counted-as`) | 0.5% sodium benzoate is about 0.42% benzoic acid; paraben limits are totals. Same as Taiwan. | 2026-12-20 |
+| Product words read as categories (`in-is4707-p3-q-categories`) | "Mucous membranes" = eye, lip, oral; "oral" = toothpaste and mouthwash; Methylchloroisothiazolinone alone matches the MCI/MIT mixture entry. | 2026-12-20 |
+| UV filters not on Part 4 are not checked (`in-is4707-p4-q-positive-list`) | No reliable way to spot an unlisted UV filter by name. | 2026-12-20 |
+| Zinc oxide and titanium dioxide: 25% cap only in sunscreens (`in-is4707-p4-q-zno-tio2`) | Other products WARN; same as ASEAN. | 2026-12-20 |
+| "(as acid)" UV limits: acids and octocrylene checked by %, salts WARN (`in-is4707-p4-q-as-acid`) | Octocrylene is checked as 10% of itself, the stricter reading. | 2026-12-20 |
+| Nano forms match the normal entry and cap (`in-is4707-p4-q-nano`) | "Zinc Oxide (nano)", "Titanium Dioxide (nano)" and MBBT (nano), in `data/rules/india/curated-aliases.json`; note 3 treats the nano form as the same entry. | 2026-12-20 |
+| Hexachlorophene FAILs everywhere (`in-rules-q-hexachlorophene-soap`) | Rule 39(4) allows soaps made in India up to 1%; the BIS list bans it with no exception and the checker has no soap category. Strictest wins; the soap exception is shown. Replaces the 2026-12-18 WARN. | 2026-12-20 |
+| Plain "Mercury" in an eye product WARNs (`in-rules-q-mercury-eye`) | Only the Part 3 mercury preservatives (thiomersal, phenylmercuric salts) are allowed, up to 0.007% as Hg. Over that, FAIL. | 2026-12-20 |
+| Lead acetate in a hair dye FAILs (`in-rules-q-lead-hair-dye`) | Rule 39(6) bans lead for colouring; BIS bans lead compounds in every cosmetic. | 2026-12-20 |

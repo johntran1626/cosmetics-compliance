@@ -12,7 +12,7 @@ const VERDICT_STYLE: Record<Verdict | "NEEDS_REVIEW", { bg: string; border: stri
   PASS: { bg: "#dcfce7", border: "#16a34a", text: "#14532d", label: "PASS" },
   WARN: { bg: "#fef9c3", border: "#ca8a04", text: "#713f12", label: "WARN" },
   FAIL: { bg: "#fee2e2", border: "#dc2626", text: "#7f1d1d", label: "FAIL" },
-  NEEDS_REVIEW: { bg: "#ede9fe", border: "#7c3aed", text: "#4c1d95", label: "NEEDS REVIEW" },
+  NEEDS_REVIEW: { bg: "#f1f5f9", border: "#94a3b8", text: "#334155", label: "Needs review" },
   NOT_CHECKED: { bg: "#f1f5f9", border: "#64748b", text: "#334155", label: "DON'T CHECK" },
 };
 
@@ -25,9 +25,9 @@ function Badge({ verdict, reason }: { verdict: Verdict | "NEEDS_REVIEW"; reason?
       style={{
         display: "inline-block",
         padding: "2px 8px",
-        borderRadius: 999,
-        fontSize: 12,
-        fontWeight: 700,
+        borderRadius: 4,
+        fontSize: 13,
+        fontWeight: 600,
         background: s.bg,
         color: s.text,
         border: `1px solid ${s.border}`,
@@ -35,7 +35,7 @@ function Badge({ verdict, reason }: { verdict: Verdict | "NEEDS_REVIEW"; reason?
       }}
     >
       {s.label}
-      {verdict === "WARN" && reason ? ` · ${WARN_REASON_LABELS[reason]}` : ""}
+      {verdict === "WARN" && reason ? <span style={{ fontWeight: 400 }}> {WARN_REASON_LABELS[reason]}</span> : null}
     </span>
   );
 }
@@ -44,21 +44,19 @@ const card: CSSProperties = {
   background: "#fff",
   border: "1px solid #e2e8f0",
   borderRadius: 12,
-  padding: 20,
+  padding: 24,
   marginBottom: 16,
 };
 const label: CSSProperties = {
-  fontSize: 11,
-  fontWeight: 700,
-  letterSpacing: 0.6,
+  fontSize: 13,
+  fontWeight: 600,
   color: "#64748b",
-  textTransform: "uppercase",
   margin: "16px 0 4px",
 };
 const button = (kind: "primary" | "plain" | "danger"): CSSProperties => ({
-  padding: "8px 14px",
+  padding: "8px 16px",
   borderRadius: 8,
-  fontSize: 14,
+  fontSize: 15,
   fontWeight: 600,
   cursor: "pointer",
   border: kind === "plain" ? "1px solid #cbd5e1" : "1px solid transparent",
@@ -72,7 +70,7 @@ const field: CSSProperties = {
   borderRadius: 8,
   border: "1px solid #cbd5e1",
   fontFamily: "inherit",
-  fontSize: 14,
+  fontSize: 15,
 };
 
 function date(at: string): string {
@@ -148,7 +146,6 @@ export default function DecisionsClient() {
             onClick={() => setTab(id)}
             style={{
               ...button(tab === id ? "primary" : "plain"),
-              borderRadius: 999,
             }}
           >
             {name}
@@ -156,9 +153,9 @@ export default function DecisionsClient() {
           </button>
         ))}
         <span style={{ flex: 1 }} />
-        <label style={{ fontSize: 14 }}>
+        <label style={{ fontSize: 15 }}>
           Country:{" "}
-          <select value={market} onChange={(e) => setMarket(e.target.value)} style={{ ...field, width: "auto" }}>
+          <select value={market} onChange={(e) => setMarket(e.target.value)} style={{ ...field, width: "auto", maxWidth: 240 }}>
             <option value="ALL">All</option>
             {usedMarkets.map((id) => (
               <option key={id} value={id}>
@@ -188,11 +185,11 @@ interface Ctx {
 
 function Shell({ children }: { children: ReactNode }) {
   return (
-    <main style={{ maxWidth: 900, margin: "0 auto", padding: "32px 20px 64px" }}>
-      <h1 style={{ marginBottom: 4 }}>Decisions</h1>
-      <p style={{ marginTop: 0, color: "#475569" }}>
-        Questions that need your call. Only you see <Badge verdict="NEEDS_REVIEW" />. Until you decide, users
-        of the checker see the affected results as <Badge verdict="WARN" reason="NOT_YET_VERIFIED" />.
+    <main style={{ maxWidth: 900, margin: "0 auto", padding: "32px 24px 64px", fontSize: 15, lineHeight: 1.5 }}>
+      <h1 style={{ margin: "0 0 4px", fontSize: 24 }}>Decisions</h1>
+      <p style={{ margin: "0 0 24px", color: "#475569" }}>
+        Until you decide, checker users see the affected results as{" "}
+        <Badge verdict="WARN" reason="NOT_YET_VERIFIED" />.
       </p>
       {children}
     </main>
@@ -212,7 +209,7 @@ function Empty({ text }: { text: string }) {
 // ---------- Needs review ----------
 
 function ReviewTab({ items, ctx }: { items: ItemView[]; ctx: Ctx }) {
-  if (items.length === 0) return <Empty text="Nothing needs review. 🎉" />;
+  if (items.length === 0) return <Empty text="Nothing needs review." />;
   const batches = [...new Set(items.map((s) => s.batch.batch))];
   return (
     <>
@@ -279,24 +276,19 @@ function ReviewCard({ s, ctx }: { s: ItemView; ctx: Ctx }) {
   const { item } = s;
   const sug = item.suggestion;
   return (
-    <article style={{ ...card, borderLeft: `4px solid ${VERDICT_STYLE.NEEDS_REVIEW.border}` }}>
-      <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
-        <Badge verdict="NEEDS_REVIEW" />
-        <strong>
-          {ctx.marketName(item.market)} · {item.subject}
-        </strong>
+    <article style={card}>
+      <h3 style={{ margin: 0, fontSize: 18 }}>{item.subject}</h3>
+      <div style={{ marginTop: 4, fontSize: 13, color: "#64748b" }}>
+        {ctx.marketName(item.market)}.{" "}
+        {ctx.snap.markets.find((m) => m.id === item.market)?.status === "ACTIVE" ? (
+          <>
+            Users currently see <Badge verdict="WARN" reason="NOT_YET_VERIFIED" />
+            {item.scope === "CONDITIONS_BELOW_NEAR_LIMIT" ? " (only below 80% of the limit)" : ""}
+          </>
+        ) : (
+          "Not live yet, so users don't see this."
+        )}
       </div>
-
-      {ctx.snap.markets.find((m) => m.id === item.market)?.status === "ACTIVE" ? (
-        <div style={{ marginTop: 8, fontSize: 13, color: "#475569" }}>
-          Users currently see: <Badge verdict="WARN" reason="NOT_YET_VERIFIED" />
-          {item.scope === "CONDITIONS_BELOW_NEAR_LIMIT" ? " (only below 80% of the limit)" : ""}
-        </div>
-      ) : (
-        <div style={{ marginTop: 8, fontSize: 13, color: "#475569" }}>
-          This country isn&apos;t live yet, so users don&apos;t see anything from it.
-        </div>
-      )}
 
       {s.state === "STALE" && <WhatChanged s={s} ctx={ctx} />}
 
@@ -305,7 +297,7 @@ function ReviewCard({ s, ctx }: { s: ItemView; ctx: Ctx }) {
 
       <div style={label}>What the law says</div>
       {item.lawSays.map((q, n) => (
-        <div key={n} style={{ marginBottom: 10, paddingLeft: 12, borderLeft: "3px solid #e2e8f0" }}>
+        <div key={n} style={{ marginBottom: 8, paddingLeft: 12, borderLeft: "2px solid #e2e8f0" }}>
           {q.english ? (
             <>
               <div>“{q.english}”</div>
@@ -320,12 +312,9 @@ function ReviewCard({ s, ctx }: { s: ItemView; ctx: Ctx }) {
           <div style={{ fontSize: 13, color: "#475569" }}>
             {q.citation}
             {q.url && (
-              <>
-                {" · "}
-                <a href={q.url} target="_blank" rel="noreferrer">
-                  view source ↗
-                </a>
-              </>
+              <a href={q.url} target="_blank" rel="noreferrer" style={{ marginLeft: 12 }}>
+                View source
+              </a>
             )}
           </div>
         </div>
@@ -347,7 +336,7 @@ function ReviewCard({ s, ctx }: { s: ItemView; ctx: Ctx }) {
 
       <div style={label}>Example</div>
       <div>
-        {item.example.product} → <strong>{item.example.result}</strong>
+        {item.example.product}: <strong>{item.example.result}</strong>
       </div>
 
       <Rules ids={item.cardIds} ctx={ctx} />
@@ -359,13 +348,13 @@ function ReviewCard({ s, ctx }: { s: ItemView; ctx: Ctx }) {
             disabled={ctx.busy}
             onClick={() => ctx.send({ action: "approve", itemId: item.id })}
           >
-            ✓ Approve {VERDICT_STYLE[sug.verdict].label}
+            Approve {VERDICT_STYLE[sug.verdict].label}
           </button>
           <button style={button("plain")} onClick={() => setMode("as")}>
-            Approve as… ▾
+            Approve a different verdict
           </button>
           <button style={button("danger")} onClick={() => setMode("reject")}>
-            ✕ Reject
+            Reject
           </button>
         </div>
       )}
@@ -373,7 +362,7 @@ function ReviewCard({ s, ctx }: { s: ItemView; ctx: Ctx }) {
       {mode === "reject" && (
         <ReasonForm
           prompt="Why are you rejecting this? I'll come back with a new suggestion."
-          action="✕ Reject"
+          action="Reject"
           ctx={ctx}
           onCancel={() => setMode("none")}
           onSubmit={(reason) => ctx.send({ action: "reject", itemId: item.id, reason })}
@@ -389,13 +378,13 @@ function WhatChanged({ s, ctx }: { s: ItemView; ctx: Ctx }) {
   return (
     <div style={{ marginTop: 12, padding: 12, borderRadius: 8, background: "#fff7ed", border: "1px solid #fdba74" }}>
       <strong>This came back because something changed since your last decision.</strong>
-      <ul style={{ margin: "6px 0 0", paddingLeft: 20 }}>
+      <ul style={{ margin: "8px 0 0", paddingLeft: 20 }}>
         {c?.question && <li>The question or my suggestion was reworded.</li>}
         {c && c.cardsChanged.length > 0 && <li>Rules updated: {c.cardsChanged.map(name).join(", ")}</li>}
         {c && c.cardsAdded.length > 0 && <li>Rules added: {c.cardsAdded.map(name).join(", ")}</li>}
         {c && c.cardsRemoved.length > 0 && <li>Rules removed: {c.cardsRemoved.join(", ")}</li>}
       </ul>
-      <div style={{ fontSize: 13, marginTop: 6 }}>
+      <div style={{ fontSize: 13, marginTop: 8 }}>
         If nothing important changed, approving keeps the result as it was.
       </div>
     </div>
@@ -495,7 +484,7 @@ function ReasonForm({
   const [why, setWhy] = useState("");
   return (
     <div style={{ marginTop: 16, padding: 12, borderRadius: 8, background: "#f8fafc", border: "1px solid #e2e8f0" }}>
-      <div style={{ marginBottom: 6 }}>{prompt}</div>
+      <div style={{ marginBottom: 8 }}>{prompt}</div>
       <textarea
         style={{ ...field, minHeight: 60 }}
         placeholder="Reason (required)"
@@ -537,19 +526,18 @@ function ApprovedTab({ items, ctx }: { items: ItemView[]; ctx: Ctx }) {
           <article key={s.item.id} style={card}>
             <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
               {d && <Badge verdict={d.verdict} reason={d.warnReason} />}
-              <strong>
-                {ctx.marketName(s.item.market)} · {s.item.subject}
-              </strong>
+              <strong>{s.item.subject}</strong>
+              <span style={{ fontSize: 13, color: "#64748b" }}>{ctx.marketName(s.item.market)}</span>
               {s.state === "WAITING_FOR_CLAUDE" && (
-                <span style={{ fontSize: 12, color: "#9a3412" }}>Waiting for Claude to apply</span>
+                <span style={{ fontSize: 13, color: "#9a3412" }}>Waiting for Claude to apply</span>
               )}
             </div>
-            <div style={{ fontSize: 14, color: "#475569", marginTop: 6 }}>
+            <div style={{ fontSize: 13, color: "#475569", marginTop: 8 }}>
               {d?.asSuggested ? "Approved as suggested" : `Approved as ${d?.verdict} instead of ${s.item.suggestion.verdict}`}
               {e ? ` on ${date(e.at)}` : ""}
               {e?.reason ? `: “${e.reason}”` : ""}
             </div>
-            <details style={{ marginTop: 8, fontSize: 14 }}>
+            <details style={{ marginTop: 8 }}>
               <summary style={{ cursor: "pointer" }}>Question</summary>
               <p>{s.item.question}</p>
               <Rules ids={s.item.cardIds} ctx={ctx} />
@@ -580,12 +568,11 @@ function RejectedTab({ items, ctx }: { items: ItemView[]; ctx: Ctx }) {
         return (
           <article key={s.item.id} style={card}>
             <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
-              <strong>
-                {ctx.marketName(s.item.market)} · {s.item.subject}
-              </strong>
-              <span style={{ fontSize: 12, color: "#475569" }}>{status}</span>
+              <strong>{s.item.subject}</strong>
+              <span style={{ fontSize: 13, color: "#64748b" }}>{ctx.marketName(s.item.market)}</span>
+              <span style={{ fontSize: 13, color: "#475569" }}>{status}</span>
             </div>
-            <div style={{ fontSize: 14, marginTop: 6 }}>
+            <div style={{ marginTop: 8 }}>
               My suggestion was <Badge verdict={s.item.suggestion.verdict} reason={s.item.suggestion.warnReason} />.
               Rejected{e ? ` on ${date(e.at)}` : ""}: “{e?.reason}”
             </div>
@@ -624,7 +611,7 @@ function describe(e: DecisionEvent, s: ItemView): string {
     case "approved":
       return `Approved ${VERDICT_STYLE[s.item.suggestion.verdict].label} (as suggested)`;
     case "approved_as":
-      return `Approved as ${e.verdict}${e.warnReason ? ` · ${WARN_REASON_LABELS[e.warnReason]}` : ""} instead of ${s.item.suggestion.verdict}`;
+      return `Approved as ${e.verdict}${e.warnReason ? ` (${WARN_REASON_LABELS[e.warnReason]})` : ""} instead of ${s.item.suggestion.verdict}`;
     case "rejected":
       return "Rejected";
     case "reopened":
@@ -649,7 +636,7 @@ function HistoryTab({ items, ctx }: { items: ItemView[]; ctx: Ctx }) {
       {rows.length === 0 ? (
         <Empty text="No decisions recorded yet." />
       ) : (
-        <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 14, background: "#fff" }}>
+        <table style={{ width: "100%", borderCollapse: "collapse", background: "#fff" }}>
           <thead>
             <tr style={{ textAlign: "left", color: "#64748b" }}>
               {["When", "Country", "Question", "Decision", "Reason / note"].map((h) => (

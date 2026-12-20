@@ -1,7 +1,7 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active:** Asia + Southeast Asia expansion. Phase 1 (ASEAN) and Phase 2 (China) live 2026-12-18; Phase 3 Japan and Korea loaded and approved (PLANNED); Phase 4.1 Taiwan prohibited list approved; restricted list approved; preservative list built, awaiting review
+- **Active (2026-12-20):** every market is live except the UAE (blocked: lists only in the paid GSO 1943). Live: US, EU, ASEAN + 10 members, China, Japan, Taiwan, Korea, Turkey, Saudi Arabia, India. All decisions-page questions decided; `./scripts/check.sh` fully green (618 tests)
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 - **Decisions page live (2026-12-18):** interpretive questions now go to `npm run decisions` (http://localhost:3000/decisions) instead of review lists in chat. First batch waiting: "near the limit: ingredients that also have other rules" (ASEAN 25, China 41, Taiwan 79, Korea 57 rules)
 
@@ -17,7 +17,9 @@
 ## 2026-12-18: rule contract, agent retrofit, Turkey, lint
 - [x] Shared rule contract written; agents retrofitted ASEAN, China, EU, India, Japan, Korea, Taiwan, US to it. Every rule file passes except one ASEAN Annex IV name (stearates, text from another column printed inside it), listed as a gap
 - [x] Engine fix: an "otherwise" limit no longer overrides a matching rinse-off/leave-on limit (`applicableLimit`)
-- [x] Turkey (TR_TITCK, PLANNED): Annexes II-VI, 2,288 cards from the 2023 Regulation as amended 2024-03-05; 19 golden cases; 4 questions on the decisions page
+- [x] Turkey (TR_TITCK, ACTIVE 2026-12-20): Annexes II-VI, 2,288 cards from the 2023 Regulation as amended 2024-03-05; 21 golden cases; 4 decisions approved 2026-12-20 (CI 42045 read as "not on mucous membranes")
+- [x] Saudi Arabia (SA_SFDA, ACTIVE 2026-12-20): SFDA prohibited, restricted, colorant, preservative and UV-filter lists, 2,325 cards; 5 decisions approved 2026-12-20. New: a positive list can WARN instead of FAIL (`outcome`), used for SFDA's allowed colorants
+- [x] India (IN_CDSCO, ACTIVE 2026-12-20): Cosmetics Rules 2020 + BIS IS 4707 Parts 1-4; 17 decisions approved 2026-12-20 (14 IS 4707 + 3 Rules-vs-BIS); all golden cases pass. Open: INCI name "Sodium Perborate" not matched (needs CosIng check)
 - [x] Korea, Taiwan and India Part 2b rebuilt after ASEAN/China: no verdict changes. India Part 2b now reads names from a fixed market list (Turkey's names had changed 19 targets)
 - [x] ESLint (eslint-config-next) and ruff added to `check.sh`
 - [x] Fix (all markets): group entries ("Mercury and its compounds", "Salicylic acid and its salts") now also match the substance named first (`groupBaseName` in ingest.ts; 379 names). Plain "Mercury" was a silent PASS in ASEAN, EU and Turkey. Test: `src/lib/evals/group-names.test.ts`
@@ -143,7 +145,7 @@ Decision log: every approved interpretive decision, by country, in plain English
   - Sources saved (`data/sources/india/`): Cosmetics Rules 2020 (G.S.R. 763(E), 2020-12-15) and Cosmetics (Amendment) Rules 2025 (G.S.R. 513(E), 2025-07-29; no ingredient-rule changes)
   - Rules-text cards (`data/rules/india/rules-2020.json`, `scripts/build_india_rules.py`): 6 cards: hexachlorophene (rule 39(4), soap proviso WARN), mercury (39(5): 0.007% eye, 0.0001% otherwise), lead and arsenic compounds for colouring (39(6), WARN), PPD hair-dye legend (37), toothpaste fluoride (38); 7 golden cases + provenance test (approved 2026-12-18)
   - Downloaded 2026-12-18 into `data/sources/india/bis/` (git-ignored: copyrighted; PDFs carry a personal watermark, never quote it): IS 4707 Part 1: 2020 + Amd. 1: 2023 (colourants), Part 2: 2025 + Amd. 1: 2026 (GNRAS and restricted), Part 3: 2025 (preservatives), Part 4: 2022 (UV filters). Next: build rule cards from them; rule 39(2)-(3) incorporate them
-  - JP_MHLW switched to ACTIVE 2026-12-18 (complete: golden cases and provenance pass, no open questions; standing rule). Korea → ACTIVE once its near-limit question is decided
+  - JP_MHLW switched to ACTIVE 2026-12-18 (complete: golden cases and provenance pass, no open questions; standing rule). Korea → ACTIVE once its near-limit question is decided. KR_MFDS switched to ACTIVE 2026-12-20 (near-limit approved; standing rule)
 
 ### Cross-cutting
 - [x] 2026-12-18: Decisions page and review workflow (approved 2026-12-18)
@@ -152,12 +154,14 @@ Decision log: every approved interpretive decision, by country, in plain English
   - Checker: verdicts stay PASS / WARN / FAIL; a rule still under review shows users WARN "Not yet verified" (worded by its likely outcome, likely bans listed first); every WARN carries a reason; near-limit = 80% of the cap (below → PASS); 10 golden cases WARN → PASS (citations unchanged). NEEDS REVIEW exists only on the decisions page
   - Claude's side: `npm run decisions:status` (what was decided, rejection reasons, what's waiting) and `npm run decisions:applied -- <id> "<note>"`; launch-gate test uses each ACTIVE market's `launchedAt`
   - First batch `near-limit-conditions` (scripts/decisions/near-limit-conditions.ts): pending your review
+  - 2026-12-20: page restyled (unslop skill test, kept): no repeated purple badge or uppercase labels, no symbol icons, 4 type sizes, 4/8 spacing. Screenshots in `docs/screenshots/` for the README
 - [x] 2026-12-18: EU 1223/2009 Annexes II–VI loaded from the consolidated text of 18 May 2026 (`data/sources/eu/`, `scripts/eu_tables.py` + `scripts/ingest_eu_annexes.py` → `data/rules/eu/annex-ii…vi.json`, `review.md`): 2,346 cards (II 1,732 incl. 530 conditional WARN; III 372, 27 structured; IV 154, 45 ALLOWED, positive list with hair-dye exemption; V 55, 36 capped; VI 33). Reuses the ASEAN readings (helpers imported from the ASEAN scripts; ASEAN output re-checked identical). 28 golden cases (`src/lib/evals/eu.cases.ts`), provenance (every card quotes the saved text) and lookalikes in `src/lib/evals/eu.test.ts`. The 2 EU seed cards were replaced (same citations)
 - [x] 2026-12-18: US 21 CFR rules loaded from eCFR XML version 2026-12-17 (`data/sources/us/`, `scripts/ingest_us_cfr.py` → `data/rules/us/cfr-prohibited-restricted.json`, `color-additives.json`, `review.md`). 78 cards: Part 700 bans, mercury, hexachlorophene, and 68 color additives (Part 73 exempt, Part 74 certified, lakes via Part 82 naming, field mapping via 70.3(v) and 70.5(a)). 29 golden cases (`src/lib/evals/us.cases.ts`); provenance and lookalikes in `src/lib/evals/us.test.ts`. The TiO2 seed card was replaced (same citation). 3 questions in decisions batch `us-cfr`
 - [x] 2026-12-18: Rule contract (`src/lib/evals/contract/`): one check for every rule file of every market: STRUCTURE always; QUOTES (verbatim in saved sources), LIMIT_IN_QUOTE (each % limit stated in the card's own quote), NAMES_IN_SOURCE (names in sources, documented `nameForms`, or CosIng-verified curated files). Open gaps listed per file in `markets/<market>.ts`; `npm run contract:report`. It found an engine bug (fixed): an "other products" limit overrode a matching rinse-off limit (Korea benzalkonium, Taiwan restricted #180, preservative #38)
 - [x] 2026-12-18: EU Annex II/345 (Pyrethrum album) was merged into II/344 because the source prints "345."; now its own card (EU 2,347 cards, II 1,733)
-- [ ] Contract gaps being closed by one agent per market (ASEAN, China, EU, Japan, Korea, Taiwan, India, US); Turkey (TR_TITCK, PLANNED) being built
+- [ ] Contract gaps being closed by one agent per market (ASEAN, China, EU, Japan, Korea, Taiwan, India, US); Turkey (TR_TITCK) live 2026-12-20
 - [ ] US: colors not in Parts 73/74 FAIL? (positive list, waiting on you); sunscreen actives (OTC monograph M020) not covered
 - [ ] Real-LLM eval run across all markets (evals currently only exercise `evaluateFromRules`) 🔒 costs money
 - [ ] Freshness: report of cards past a `lastVerified` threshold; re-run ingest when annexes update
 - [ ] UI: market picker grouped by region; show `notCovered` and citations per finding
+- [ ] At project finish: split agent rules. Shared `CLAUDE.md` (committed: project facts, pipeline, rule contract, how to verify) for anyone who clones the repo; personal rules (get-it-done mode, approvals, handoff, no co-author line) move to gitignored `CLAUDE.local.md`. Until then all agent files stay gitignored

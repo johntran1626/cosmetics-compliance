@@ -72,7 +72,8 @@ export interface MarketDefinition {
   notCovered: string[];
   /**
    * Positive lists for one kind of ingredient inside a negative-list market: an ingredient
-   * whose name has this form but matches no rule card FAILs. Inherited by member markets.
+   * whose name has this form but matches no rule card FAILs (or WARNs, see `outcome`).
+   * Inherited by member markets.
    */
   positiveLists?: PositiveList[];
 }
@@ -85,6 +86,13 @@ export interface PositiveList {
   citation: string;
   /** Product categories the list does not apply to (e.g. Japan: hair dyes may use any tar color). */
   exemptCategories?: ProductCategory[];
+  /**
+   * FAIL (default) when the law says in plain words that unlisted ones are banned. WARN when the
+   * list is called "allowed" but no readable text bans the rest (Saudi Arabia, decided 2026-12-20).
+   */
+  outcome?: "FAIL" | "WARN";
+  /** For WARN: what the user should do, appended to the finding message. */
+  warnAdvice?: string;
 }
 
 const ASEAN_NOT_COVERED = [
@@ -239,7 +247,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     id: "KR_MFDS",
     name: "South Korea (MFDS Cosmetics Act)",
     region: "EAST_ASIA",
-    status: "PLANNED",
+    status: "ACTIVE",
+    launchedAt: "2026-12-20T21:00:26Z",
     unlistedIngredient: "PASS",
     positiveLists: [
       {
@@ -290,12 +299,14 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     id: "IN_CDSCO",
     name: "India (CDSCO Cosmetics Rules 2020)",
     region: "SOUTH_ASIA",
-    status: "PLANNED",
+    status: "ACTIVE",
+    launchedAt: "2026-12-20T21:54:17Z",
     unlistedIngredient: "PASS",
     notCovered: [
       "Import registration or manufacturing license",
       "BIS standard conformity and labeling",
-      "IS 4707 lists (Part 1 colourants; Part 2 prohibited and restricted ingredients, preservatives, UV filters), incorporated by Cosmetics Rules 2020 rule 39(2)-(3): not loaded yet (needs the BIS 2025 edition)",
+      "Preservatives not on IS 4707 Part 3 and UV filters not on IS 4707 Part 4 Table 1: the label does not say which ingredient is used for that purpose, and the standard does not say in words that others are banned",
+      "Purity of raw materials (colourant purity criteria, impurity caps): check the supplier's specification",
       "Animal testing bans (rules 18(4), 39(7)), heavy-metal limits in colours (rule 39(3)), soap colours (Tenth Schedule Part II), country-of-origin standards for products outside the Ninth Schedule (rule 39(1))",
       "Mercury and fluoride limits are counted as the metal or fluoride: a compound's % is not checked against them",
     ],
@@ -305,7 +316,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     id: "TR_TITCK",
     name: "Turkey (TİTCK Cosmetic Products Regulation)",
     region: "EUROPE",
-    status: "PLANNED",
+    status: "ACTIVE",
+    launchedAt: "2026-12-20T21:06:36Z",
     unlistedIngredient: "PASS",
     notCovered: [
       "Product notification (ÜTS) and responsible person",
@@ -331,16 +343,28 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     id: "SA_SFDA",
     name: "Saudi Arabia (SFDA)",
     region: "MIDDLE_EAST",
-    status: "PLANNED",
+    status: "ACTIVE",
+    launchedAt: "2026-12-20T21:13:12Z",
     unlistedIngredient: "PASS",
     notCovered: [
       "Product notification and listing with SFDA before sale, and the local representative",
       "Labeling requirements, including Arabic labeling",
       "Halal requirements: ingredients derived from animals that are Haram (SFDA prohibited list 1752) can't be told from ingredient names (check supplier certificates)",
       "SFDA.CO/GSO 1943 (safety requirements of cosmetics) and SFDA circulars beyond the published ingredient lists",
-      "Colorants, preservatives and UV filters that are not on SFDA's allowed lists (whether they are banned is still a decision item)",
+      "Preservatives and UV filters that are not on SFDA's allowed lists: the label does not say which ingredient is used for that purpose (unlisted colorants WARN)",
       "Petroleum, coal, tar and natural-gas derived ingredients: benzene, 1,3-butadiene and benzo[a]pyrene contaminant limits, prohibited list 1539-1542 (check supplier certificates)",
       "Limits SFDA prints as a bare number with no unit (e.g. \"0.06\"): shown, not checked",
+    ],
+    positiveLists: [
+      {
+        // The list is titled "allowed", but no Saudi text we can read bans unlisted colorants
+        // (GSO 1943 may; it is a paid standard). Decided 2026-12-20: WARN, not FAIL.
+        namePattern: /^ci ?\d{5}$/i,
+        description: "SFDA's list of allowed colorants",
+        citation: "Saudi Arabia SFDA Allowed Colorants List (not listed)",
+        outcome: "WARN",
+        warnAdvice: "check with SFDA whether it may be used.",
+      },
     ],
   },
   AE_MOIAT: {
