@@ -134,6 +134,24 @@ describe("Decisions: states", () => {
     expect(one(dir).state).toBe("APPROVED");
   });
 
+  it("an approved suggestion that needs a rebuild goes stale, then counts as approved once marked applied", () => {
+    const dir = folder([item("a")]);
+    act(dir, { action: "approve", itemId: "a" });
+    const rebuilt = new Map(cards);
+    rebuilt.set("tw-prohibited-6", { ...cards.get("tw-prohibited-6")!, text: "Rebuilt as approved." });
+    expect(one(dir, "a", rebuilt).state).toBe("STALE");
+    appendEvents([markApplied(one(dir, "a", rebuilt), "rebuilt the card")], dir);
+    expect(one(dir, "a", rebuilt)).toMatchObject({ state: "APPROVED", decided: { asSuggested: true } });
+  });
+
+  it("a stale rejection can't be marked applied", () => {
+    const dir = folder([item("a")]);
+    act(dir, { action: "reject", itemId: "a", reason: "Wrong reading" });
+    const changed = new Map(cards);
+    changed.set("tw-prohibited-6", { ...cards.get("tw-prohibited-6")!, text: "Amended." });
+    expect(() => markApplied(one(dir, "a", changed), "x")).toThrow();
+  });
+
   it("a rejection stays open until its fix is approved, then shows Replaced or Dropped", () => {
     const dir = folder([item("a"), item("b", { replaces: "a" }), item("c"), item("d", { replaces: "c", suggestion: { verdict: "NOT_CHECKED", because: "b", userMessage: "u" } })]);
     act(dir, { action: "reject", itemId: "a", reason: "Wrong reading" });

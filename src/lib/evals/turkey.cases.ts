@@ -4,7 +4,7 @@ import type { GoldenEvalCase } from "./run";
  * Turkey: Kozmetik Ürünler Yönetmeliği (RG 8/5/2023, No. 32184 Mükerrer) Annexes II-VI, as amended
  * by RG 5/3/2024 No. 32480 (consolidated annex file 7.5.40405-Ek.docx on mevzuat.gov.tr).
  * Written before the cards (2026-12-18); every expectation comes from the Turkish annex text.
- * Turkey is PLANNED: runEvals checks planned markets too.
+ * Turkey went ACTIVE on 2026-12-20.
  */
 const II = "Turkey Cosmetics Regulation Annex II";
 const III = "Turkey Cosmetics Regulation Annex III";
@@ -31,6 +31,7 @@ const SKIN = { productCategory: "SKIN_CARE", productType: "LEAVE_ON" } as const;
 const EYE = { productCategory: "EYE_PRODUCT", productType: "LEAVE_ON" } as const;
 const SUN = { productCategory: "SUNSCREEN", productType: "LEAVE_ON" } as const;
 const NAILS = { productCategory: "ARTIFICIAL_NAIL_SYSTEM", productType: "LEAVE_ON" } as const;
+const LIP = { productCategory: "LIP_PRODUCT", productType: "LEAVE_ON" } as const;
 
 export const TURKEY_CASES: GoldenEvalCase[] = [
   // Annex II (prohibited)
@@ -48,6 +49,8 @@ export const TURKEY_CASES: GoldenEvalCase[] = [
   tr("tr-iron-oxide-purity", "CI 77491 carries a purity condition ('E 172(*)', column i): WARN, as in the EU", ["CI 77491"], "WARN", `${IV}/135`, EYE),
   tr("tr-ci-10316-eye", "CI 10316 'Göz ürünlerinde kullanılmamalıdır' (not in eye products): FAIL in mascara", ["CI 10316"], "FAIL", `${IV}/3`, EYE),
   tr("tr-ci-10006-leave-on", "CI 10006 is for 'Durulanan ürünler' (rinse-off products) only: FAIL in a leave-on cream", ["CI 10006"], "FAIL", `${IV}/1`, SKIN),
+  tr("tr-ci-42045-lipstick", "CI 42045 prints only 'uygulanan ürünlerde kullanılmamalıdır'; read as 'not on mucous membranes' (decision tr-q-iv-59-mucous-wording, 2026-12-20): FAIL in a lipstick", ["CI 42045"], "FAIL", `${IV}/59`, LIP),
+  tr("tr-ci-42045-skin", "CI 42045 outside lip, eye and oral products keeps its condition: WARN in a skin cream", ["CI 42045"], "WARN", `${IV}/59`, SKIN),
   tr("tr-ci-unlisted", "A colour index number not in Annex IV is not allowed (Article 17(1)(c)): FAIL", ["CI 12100"], "FAIL", `${IV} (not listed)`, SKIN),
   // Annex V (preservatives)
   tr("tr-phenoxyethanol-within", "Phenoxyethanol 0.5% is half of the 1% cap: PASS", [{ name: "Phenoxyethanol", concentrationPct: 0.5 }], "PASS", `${V}/29`, SKIN),

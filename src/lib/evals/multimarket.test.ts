@@ -170,10 +170,10 @@ describe("Market registry", () => {
     expect(marketLineage("EU_1223")).toEqual(["EU_1223"]);
   });
 
-  it("rejects markets without verified rule data", () => {
+  it("rejects markets without verified rule data (the UAE, blocked: lists only in a paid standard)", () => {
     const result = ComplianceCheckInputSchema.safeParse({
       productName: "Cream",
-      market: "IN_CDSCO",
+      market: "AE_MOIAT",
       ingredients: ["Glycerin"],
     });
     expect(result.success).toBe(false);

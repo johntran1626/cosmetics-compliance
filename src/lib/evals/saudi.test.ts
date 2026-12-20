@@ -10,8 +10,8 @@ const saudiCards = async () => {
 };
 
 describe("Saudi Arabia SFDA ingredient lists: golden cases", () => {
-  it("is still PLANNED (not selectable in the app)", () => {
-    expect(MARKETS.SA_SFDA.status).toBe("PLANNED");
+  it("is ACTIVE (switched on 2026-12-20 with no open questions)", () => {
+    expect(MARKETS.SA_SFDA.status).toBe("ACTIVE");
   });
 
   it("passes every Saudi case with the exact citation", async () => {
@@ -71,9 +71,10 @@ describe("Saudi Arabia SFDA ingredient lists: cards", () => {
     expect((await check(name)).findings).toEqual([]);
   });
 
-  it("a colour index number not on SFDA's allowed list raises nothing until the positive-list question is decided", async () => {
+  it("a colour index number not on SFDA's allowed list WARNs (decided 2026-12-20), never FAILs", async () => {
     const v = await check("CI 12100", { productCategory: "LIP_PRODUCT" });
-    expect(v.findings).toEqual([]);
+    expect(v.status).toBe("WARN");
+    expect(v.findings).toMatchObject([{ warnReason: "UNLISTED", citation: "Saudi Arabia SFDA Allowed Colorants List (not listed)" }]);
   });
 
   it("4-methylbenzylidene camphor shows both SFDA entries: the 2025 ban and the old UV-filter entry", async () => {

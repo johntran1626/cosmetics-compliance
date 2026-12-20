@@ -10,8 +10,8 @@ const turkeyCards = async () => {
 };
 
 describe("Turkey Cosmetic Products Regulation: golden cases", () => {
-  it("is still PLANNED (not selectable in the app)", () => {
-    expect(MARKETS.TR_TITCK.status).toBe("PLANNED");
+  it("is ACTIVE (switched on 2026-12-20 with no open questions)", () => {
+    expect(MARKETS.TR_TITCK.status).toBe("ACTIVE");
   });
 
   it("passes every Turkey case with the exact citation", async () => {

@@ -2391,9 +2391,9 @@ const IN_RULES = "India Cosmetics Rules 2020";
 export const INDIA_GOLDEN_CASES: GoldenEvalCase[] = [
   {
     id: "in-hexachlorophene",
-    description: "Hexachlorophene is barred except in soaps up to 1% (rule 39(4)): WARN with the proviso",
+    description: "Hexachlorophene: rule 39(4) allows only soaps up to 1%, and BIS IS 4707 Part 2 Annex A/368 bans it outright: FAIL in a skin cream (decision in-rules-q-hexachlorophene-soap, 2026-12-20)",
     input: { productName: "India test", market: "IN_CDSCO", productCategory: "SKIN_CARE", productType: "LEAVE_ON", ingredients: [{ name: "Hexachlorophene", concentrationPct: 0.5 }] },
-    expectedStatus: "WARN",
+    expectedStatus: "FAIL",
     expectedCitation: `${IN_RULES} Rule 39(4)`,
   },
   {
@@ -2405,9 +2405,9 @@ export const INDIA_GOLDEN_CASES: GoldenEvalCase[] = [
   },
   {
     id: "in-mercury-eye-within",
-    description: "Mercury 0.005% in an eye product is within 70 ppm (rule 39(5))",
+    description: "Mercury 0.005% in an eye product is within 70 ppm (rule 39(5)), but only the IS 4707 Part 3 mercury preservatives are allowed: WARN, confirm the compound (decision in-rules-q-mercury-eye, 2026-12-20)",
     input: { productName: "India test", market: "IN_CDSCO", productCategory: "EYE_PRODUCT", productType: "LEAVE_ON", ingredients: [{ name: "Mercury", concentrationPct: 0.005 }] },
-    expectedStatus: "PASS" /* under 80% of the cap: PASS since 2026-12-18 (was WARN) */,
+    expectedStatus: "WARN",
     expectedCitation: `${IN_RULES} Rule 39(5)`,
   },
   {
@@ -2419,9 +2419,9 @@ export const INDIA_GOLDEN_CASES: GoldenEvalCase[] = [
   },
   {
     id: "in-lead-acetate-dye",
-    description: "Lead acetate as a hair colourant: lead compounds barred for colouring (rule 39(6))",
+    description: "Lead acetate as a hair colourant: lead compounds barred for colouring (rule 39(6)) and in every cosmetic (BIS Annex A/287): FAIL (decision in-rules-q-lead-hair-dye, 2026-12-20)",
     input: { productName: "India test", market: "IN_CDSCO", productCategory: "HAIR_DYE_NON_OXIDATIVE", productType: "RINSE_OFF", ingredients: [{ name: "Lead Acetate", concentrationPct: 0.5 }] },
-    expectedStatus: "WARN",
+    expectedStatus: "FAIL",
     expectedCitation: `${IN_RULES} Rule 39(6)`,
   },
   {

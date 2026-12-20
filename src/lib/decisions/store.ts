@@ -159,7 +159,8 @@ export function computeStatuses(
           state = "WAITING_FOR_CLAUDE";
           decided = { verdict: e.verdict, warnReason: e.warnReason, asSuggested: false };
           ref = undefined;
-        } else if (e.action === "applied" && state === "WAITING_FOR_CLAUDE") {
+        } else if (e.action === "applied" && (state === "WAITING_FOR_CLAUDE" || state === "APPROVED")) {
+          // Also an approved suggestion that needed a rebuild: the rebuilt rules become what was approved.
           state = "APPROVED";
           ref = e;
         } else if (e.action === "rejected") {
@@ -261,8 +262,12 @@ export function decide(
 }
 
 /** Claude records that the rules now match an "approved as" decision. */
+/**
+ * Claude rebuilt the rules for a decision: an "approve as" verdict, or an approved suggestion whose
+ * rule change made the approval stale. Not for a stale rejection: that needs the user again.
+ */
 export function markApplied(s: ItemStatus, note: string, now: Date = new Date()): DecisionEvent {
-  requireState(s, ["WAITING_FOR_CLAUDE"]);
+  if (!(s.state === "STALE" && s.decided)) requireState(s, ["WAITING_FOR_CLAUDE"]);
   return event(s, "applied", "claude", now, { reason: note });
 }
 

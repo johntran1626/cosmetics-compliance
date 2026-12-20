@@ -35,10 +35,17 @@ export const CASES: GoldenEvalCase[] = [
   },
   {
     id: "in-p4-titanium-dioxide-sunscreen",
-    description: "Sunscreen with Titanium Dioxide 10% (40% of the 25% cap, no other conditions): PASS",
+    description: "Sunscreen with Titanium Dioxide 10% (40% of the 25% cap): within the UV-filter cap, but the colourant entry (Part 1/144) carries a purity requirement, so WARN (decision in-is4707-p1-q-purity-criteria, 2026-12-20)",
     input: sunscreen("Titanium Dioxide", 10),
-    expectedStatus: "PASS",
+    expectedStatus: "WARN",
     expectedCitation: `${P4}/xxiv`,
+  },
+  {
+    id: "in-p4-zinc-oxide-nano-over",
+    description: "Sunscreen with Zinc Oxide (nano) 30%: the nano form is the same entry, over the 25% cap: FAIL (decision in-is4707-p4-q-nano, 2026-12-20)",
+    input: sunscreen("Zinc Oxide (nano)", 30),
+    expectedStatus: "FAIL",
+    expectedCitation: `${P4}/xxvi`,
   },
   {
     id: "in-p4-avobenzone-inn",

@@ -1,6 +1,6 @@
 # Saudi Arabia (SA_SFDA): SFDA cosmetic ingredient lists, review notes
 
-Status: PLANNED. Built 2026-12-18 by `scripts/ingest_saudi_rules.py` (+ `scripts/saudi_pdf_tables.py`;
+Status: ACTIVE (switched on 2026-12-20). Built 2026-12-18 by `scripts/ingest_saudi_rules.py` (+ `scripts/saudi_pdf_tables.py`;
 files downloaded by `scripts/saudi_fetch_lists.py`). Generated details are in `parse-report.md`.
 
 ## Source (official, saved in `data/sources/saudi/`)
@@ -58,7 +58,7 @@ the bridged EU entry's names. Saudi-only adjustments (each listed in parse-repor
   hexyl salicylate, aluminium, acetylated vetiver, HC Blue 18, hydroxypropyl-p-phenylenediamine, HC Yellow 16,
   HC Red 18); Annex V/61.
 - 4-methylbenzylidene camphor: banned (prohibited 1730) and still an allowed UV filter at 4% (UV 18); both
-  findings show, the product FAILs (decision item). TPO (1731) has no restricted entry left, as in the EU.
+  findings show, the product FAILs (decided 2026-12-20: the later ban applies; UV 18 is superseded by 1730). TPO (1731) has no restricted entry left, as in the EU.
 - Silver zinc zeolite (1597) is a plain ban: the EU's exception points to Annex V/61, which SFDA does not have.
 - Perboric acid salts 1398-1399 are still prohibited by SFDA (no current EU entry with these numbers).
 - 25 bare-number maxima (above) where the EU has a % cap; restricted 323 prints "(a) 0,1 (b) 0,2 %" (no unit on
@@ -81,10 +81,10 @@ find in the saved sources are dropped (66). No curated aliases.
 the SFDA files only by the build script. Name forms (saudi.ts): the EU's "(INN)"/"(ISO)" and "; " forms, and the
 bare CI number.
 
-## Decision items (data/decisions/items/saudi.json)
+## Decision items (data/decisions/items/saudi.json), all approved as suggested 2026-12-20
 
-- `sa-q-bare-number-limits`: read "0.06" as 6% (EU value) or keep WARN? (25 cards)
-- `sa-q-colorant-positive-list`: should unlisted CI numbers FAIL? (no plain-words Saudi text; suggestion WARN)
-- `sa-q-preservative-uv-positive-lists`: unlisted preservatives/UV filters stay "Not checked"?
-- `sa-q-prohibited-and-allowed`: 4-MBC banned (1730) and allowed (UV 18): ban applies?
-- `sa-q-haram-animal-substances`: leave prohibited 1752 to manual review ("Not checked")?
+- `sa-q-bare-number-limits`: bare-number maxima stay WARN with SFDA's printed figure (25 cards).
+- `sa-q-colorant-positive-list`: unlisted CI numbers WARN ("check with SFDA"); `positiveLists` outcome WARN.
+- `sa-q-preservative-uv-positive-lists`: unlisted preservatives/UV filters stay "Not checked".
+- `sa-q-prohibited-and-allowed`: 4-MBC FAILs: prohibited 1730 is later and supersedes UV 18.
+- `sa-q-haram-animal-substances`: prohibited 1752 stays "Not checked" (check supplier certificates).
