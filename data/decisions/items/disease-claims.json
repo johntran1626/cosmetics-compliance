@@ -1,0 +1,154 @@
+{
+ "batch": "disease-claims",
+ "title": "Disease and treatment claims (ASEAN, EU, Turkey, Saudi Arabia, India)",
+ "items": [
+  {
+   "id": "asean-q-disease-claims",
+   "market": "ASEAN_ACD",
+   "subject": "Claims to treat, cure or prevent a disease (all 11 ASEAN markets)",
+   "question": "The ASEAN Claim Guideline says a cosmetic should not be presented as treating or preventing disease, and that its 20 example claims are not an exhaustive list. Today only those 20 are matched, so \"Cures eczema\" gets no finding. Should a claim that pairs treat / cure / heal / prevent / relieve + a named disease (eczema, psoriasis, dermatitis, rosacea, infection, fungal infection, warts, cold sores, and similar from a fixed list), or \"anti-eczema\" / \"antifungal\"-style words. \"Eczema-prone skin\" and \"prone to\" are never matched FAIL? Softened wording (\"helps relieve eczema\") would WARN, as for ASEAN's other claims.",
+   "lawSays": [
+    {
+     "quote": "The product should not be presented as treating or preventing disease in human beings",
+     "citation": "ASEAN Cosmetic Claim Guideline §2(d)"
+    },
+    {
+     "quote": "it is not an exhaustive list",
+     "citation": "ASEAN Cosmetic Claim Guideline §2(d)"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "The guideline states the principle in plain words and marks its examples as non-exhaustive. A fixed disease list keeps matching predictable.",
+    "userMessage": "Cosmetics must not be presented as treating or preventing disease in ASEAN (Claim Guideline §2(d)). A claim like this can make the product a drug."
+   },
+   "ifApproved": "\"Cures eczema\" FAILs in all ASEAN markets; \"helps relieve eczema\" WARNs. The not-covered line about the 20 example claims is reworded.",
+   "example": {
+    "product": "Body lotion claiming \"Cures eczema\"",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "asean-disease-claim"
+   ],
+   "createdAt": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "eu-q-disease-claims",
+   "market": "EU_1223",
+   "subject": "Claims to treat, cure or prevent a disease",
+   "question": "The EU defines a cosmetic by its purposes (cleaning, perfuming, appearance, protection, good condition, body odour) and bans claims implying functions a product doesn't have. Neither text names diseases. Should a claim that pairs treat / cure / heal / prevent / relieve + a named disease (eczema, psoriasis, dermatitis, rosacea, infection, fungal infection, warts, cold sores, and similar from a fixed list), or \"anti-eczema\" / \"antifungal\"-style words. \"Eczema-prone skin\" and \"prone to\" are never matched FAIL, softened wording included (\"helps relieve eczema\" is still a disease claim)?",
+   "lawSays": [
+    {
+     "quote": "text, names, trade marks, pictures and figurative or other signs shall not be used to imply that these products have characteristics or functions which they do not have",
+     "citation": "EU 1223/2009 Article 20(1) and Article 2(1)(a)"
+    },
+    {
+     "quote": "with a view exclusively or mainly to cleaning them, perfuming them, changing their appearance, protecting them, keeping them in good condition or correcting body odours",
+     "citation": "EU 1223/2009 Article 20(1) and Article 2(1)(a)"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "Treating disease is outside the cosmetic purposes Article 2(1)(a) lists, so such a claim implies a function a cosmetic cannot have (Article 20(1)). In practice it can make the product a medicinal product.",
+    "userMessage": "A cosmetic may not claim to treat or prevent disease in the EU (Regulation 1223/2009 Articles 2(1)(a) and 20(1)). This claim can make the product a medicinal product."
+   },
+   "ifApproved": "\"Cures eczema\" and \"helps relieve eczema\" FAIL in the EU. The EU not-covered line says other claims (Regulation 655/2013 common criteria) are not checked.",
+   "example": {
+    "product": "Body lotion claiming \"Cures eczema\"",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "eu-disease-claim"
+   ],
+   "createdAt": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "tr-q-disease-claims",
+   "market": "TR_TITCK",
+   "subject": "Claims to treat, cure or prevent a disease",
+   "question": "Turkey's regulation copies the EU wording: a cosmetic's purposes (Article 4(1)(ö)) and no claims implying functions it doesn't have (Article 23(1)). Should a claim that pairs treat / cure / heal / prevent / relieve + a named disease (eczema, psoriasis, dermatitis, rosacea, infection, fungal infection, warts, cold sores, and similar from a fixed list), or \"anti-eczema\" / \"antifungal\"-style words. \"Eczema-prone skin\" and \"prone to\" are never matched FAIL, softened wording included?",
+   "lawSays": [
+    {
+     "quote": "bu ürünlerin sahip olmadığı özellikler veya fonksiyonların bulunduğunu ima eden metinler, adlar, ticari markalar, tescilli ticari markalar, resimler ve figüratif veya diğer işaretler kullanılamaz",
+     "citation": "Turkey Cosmetics Regulation Article 23(1) and Article 4(1)(ö)",
+     "english": "texts, names, trade marks, registered trade marks, pictures and figurative or other signs implying that these products have characteristics or functions which they do not have shall not be used"
+    },
+    {
+     "quote": "temel amacı bu kısımları temizlemek, koku vermek, görünümünü değiştirmek, bunları korumak, iyi bir durumda tutmak veya vücut kokularını düzeltmek",
+     "citation": "Turkey Cosmetics Regulation Article 23(1) and Article 4(1)(ö)",
+     "english": "whose sole or main purpose is cleaning these parts, perfuming them, changing their appearance, protecting them, keeping them in good condition or correcting body odours"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "Same reading as the EU: treating disease is outside the purposes the definition lists.",
+    "userMessage": "A cosmetic may not claim to treat or prevent disease in Turkey (Cosmetics Regulation Articles 4(1)(ö) and 23(1))."
+   },
+   "ifApproved": "\"Cures eczema\" and \"helps relieve eczema\" FAIL in Turkey.",
+   "example": {
+    "product": "Body lotion claiming \"Cures eczema\"",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "tr-disease-claim"
+   ],
+   "createdAt": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "sa-q-disease-claims",
+   "market": "SA_SFDA",
+   "subject": "Claims to treat, cure or prevent a disease",
+   "question": "SFDA defines a cosmetic by its purposes (Article 1(6)) and bars advertising that misleads the consumer (Article 21, 21-1-L/6). Neither text names diseases. Should a claim that pairs treat / cure / heal / prevent / relieve + a named disease (eczema, psoriasis, dermatitis, rosacea, infection, fungal infection, warts, cold sores, and similar from a fixed list), or \"anti-eczema\" / \"antifungal\"-style words. \"Eczema-prone skin\" and \"prone to\" are never matched FAIL, softened wording included?",
+   "lawSays": [
+    {
+     "quote": "for cleaning, perfuming, protection, to keep it in a good shape, change its appearance, improve it or change the body odour",
+     "citation": "Saudi Arabia Cosmetic Products Law Implementing Regulation Article 1(6) and Article 21 (21-1-L/6)"
+    },
+    {
+     "quote": "The advertisement shall not carry written information, images, scenes or any other form that would mislead the consumer",
+     "citation": "Saudi Arabia Cosmetic Products Law Implementing Regulation Article 1(6) and Article 21 (21-1-L/6)"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "Treating disease is outside the purposes the definition lists, so presenting a cosmetic that way misleads the consumer.",
+    "userMessage": "A cosmetic may not claim to treat or prevent disease in Saudi Arabia (SFDA Implementing Regulation Articles 1(6) and 21)."
+   },
+   "ifApproved": "\"Cures eczema\" and \"helps relieve eczema\" FAIL in Saudi Arabia.",
+   "example": {
+    "product": "Body lotion claiming \"Cures eczema\"",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "sa-disease-claim"
+   ],
+   "createdAt": "2026-12-21T12:00:00.000Z"
+  },
+  {
+   "id": "in-q-disease-claims",
+   "market": "IN_CDSCO",
+   "subject": "Claims to treat, cure or prevent a disease",
+   "question": "Cosmetics Rules 2020 rule 36 bars any false or misleading idea; it names no diseases. Should a claim that pairs treat / cure / heal / prevent / relieve + a named disease (eczema, psoriasis, dermatitis, rosacea, infection, fungal infection, warts, cold sores, and similar from a fixed list), or \"anti-eczema\" / \"antifungal\"-style words. \"Eczema-prone skin\" and \"prone to\" are never matched FAIL, softened wording included?",
+   "lawSays": [
+    {
+     "quote": "No cosmetic may purport or claim to purport or convey any idea which is false or misleading to the intending user",
+     "citation": "India Cosmetics Rules 2020 Rule 36"
+    }
+   ],
+   "suggestion": {
+    "verdict": "FAIL",
+    "because": "A cosmetic that claims to cure a disease conveys a misleading idea of what a cosmetic does. The Drugs and Magic Remedies Act 1954 may also apply but is not loaded.",
+    "userMessage": "A cosmetic may not claim to treat or prevent disease in India (Cosmetics Rules 2020, rule 36)."
+   },
+   "ifApproved": "\"Cures eczema\" and \"helps relieve eczema\" FAIL in India.",
+   "example": {
+    "product": "Body lotion claiming \"Cures eczema\"",
+    "result": "FAIL"
+   },
+   "cardIds": [
+    "in-disease-claim"
+   ],
+   "createdAt": "2026-12-21T12:00:00.000Z"
+  }
+ ]
+}

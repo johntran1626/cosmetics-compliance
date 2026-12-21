@@ -1,0 +1,24 @@
+[
+ {
+  "id": "in-disease-claim",
+  "markets": [
+   "IN_CDSCO"
+  ],
+  "kind": "CLAIM",
+  "target": "false or misleading to the intending user",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(cur(e|es|ed|ing)|treat(s|ed|ing|ment|ments)?|heal(s|ed|ing)?|prevent(s|ed|ing|ion)?|reliev(e|es|ed|ing)|remed(y|ies)|therap(y|ies|eutic)|clears? up|gets? rid of|fights?|combats?|eliminat\\w*)\\b)(?=.*\\b(eczema|psoriasis|dermatitis|rosacea|vitiligo|infections?|fungal|ringworm|athlete'?s foot|warts?|cold sores?|herpes|impetigo|scabies|lice|shingles|hives|urticaria|cancer|tumou?rs?|diabetes|arthritis|lupus|leprosy|leucoderma|keratosis|diseases?|disorders?)\\b)(?!.*\\b(eczema|psoriasis|dermatitis|rosacea|acne)-prone\\b)(?!.*\\bprone to\\b)",
+   "^(?=.*\\banti-?(eczema|psoriasis|dermatitis|rosacea|fungal|viral|infective)\\b)(?!.*\\b(eczema|psoriasis|dermatitis|rosacea|acne)-prone\\b)(?!.*\\bprone to\\b)"
+  ],
+  "citation": "India Cosmetics Rules 2020 Rule 36: disease or treatment claim",
+  "text": "A claim to treat, cure or prevent a disease (e.g. \"cures eczema\", \"treats psoriasis\", \"prevents infection\"). No cosmetic may purport or claim to convey any idea which is false or misleading to the intending user (Cosmetics Rules 2020, rule 36).",
+  "sourceQuotes": [
+   "No cosmetic may purport or claim to purport or convey any idea which is false or misleading to the intending user"
+  ],
+  "sourceUrl": "https://thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf",
+  "lastVerified": "2026-12-21",
+  "effectiveDate": "2020-12-15",
+  "noSoftening": true
+ }
+]

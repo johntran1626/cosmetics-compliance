@@ -398,7 +398,7 @@ describe("India golden cases (Phase 4)", () => {
     const { loadAllRuleCards } = await import("@/lib/rag/ingest");
     // IS 4707 cards have their own provenance tests (src/lib/evals/india-*.test.ts).
     const cards = loadAllRuleCards().filter((c) => c.markets.includes("IN_CDSCO") && c.citation.startsWith("India Cosmetics Rules 2020"));
-    expect(cards).toHaveLength(6);
+    expect(cards).toHaveLength(7); // 6 rule cards + the rule 36 disease-claim card (2026-12-21)
     expect(cards.flatMap((c) => c.sourceQuotes.filter((q) => !source.includes(flat(q))).map((q) => `${c.id}: ${q}`))).toEqual([]);
   });
 });

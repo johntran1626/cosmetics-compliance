@@ -10,8 +10,10 @@ import {
   ComplianceCheckInputSchema,
   ComplianceCheckAnyMarketSchema,
   ComplianceVerdictSchema,
+  CERTIFICATE_TYPE_LABELS,
   NEAR_LIMIT_SHARE,
   PRODUCT_CATEGORY_LABELS,
+  type Certificate,
   type ComplianceCheckInput,
   type ComplianceFinding,
   type ComplianceVerdict,
@@ -342,6 +344,69 @@ function displayRank(f: ScoredFinding): number {
   return f.status === "WARN" ? 2 : 3;
 }
 
+/**
+ * Certificates: in a market that requires one, a certificate entered gives PASS and is shown in the
+ * result; none gives WARN; one past its expiry date gives WARN. In other markets an entered
+ * certificate is shown for reference only.
+ */
+export function certificateFindings(input: ComplianceCheckInput): ScoredFinding[] {
+  const market = getMarket(input.market);
+  const required = market.requiredCertificates ?? [];
+  const findings: ScoredFinding[] = [];
+  const describe = (c: Certificate) =>
+    [`issued by ${c.issuer}`, c.number && `no. ${c.number}`, c.validUntil && `valid until ${c.validUntil}`]
+      .filter(Boolean)
+      .join(", ");
+
+  for (const req of required) {
+    const label = CERTIFICATE_TYPE_LABELS[req.type];
+    const target = `${label} certificate`;
+    const certs = (input.certificates ?? []).filter((c) => c.type === req.type);
+    const current = certs.find((c) => !c.validUntil || c.validUntil >= todayISO());
+    if (current) {
+      findings.push({
+        status: "PASS",
+        severity: "INFO",
+        target,
+        message: `${label} certificate on file (${describe(current)}). ${req.requirement}. The checker does not verify the certificate with the issuer.`,
+        citation: req.citation,
+      });
+    } else if (certs.length > 0) {
+      const expired = certs[0]!;
+      findings.push({
+        status: "WARN",
+        severity: "WARNING",
+        warnReason: "CERT_EXPIRED",
+        target,
+        message: `The ${label.toLowerCase()} certificate entered expired on ${expired.validUntil} (${describe(expired)}). ${req.requirement}.`,
+        citation: req.citation,
+      });
+    } else {
+      findings.push({
+        status: "WARN",
+        severity: "WARNING",
+        warnReason: "CERT_MISSING",
+        target,
+        message: `No ${label.toLowerCase()} certificate entered. ${req.requirement}.`,
+        citation: req.citation,
+      });
+    }
+  }
+
+  for (const c of input.certificates ?? []) {
+    if (required.some((r) => r.type === c.type)) continue;
+    const label = CERTIFICATE_TYPE_LABELS[c.type];
+    findings.push({
+      status: "PASS",
+      severity: "INFO",
+      target: `${label} certificate`,
+      message: `${label} certificate on file (${describe(c)}). ${market.name} does not require one for cosmetics; shown for reference.`,
+      citation: `${market.name}: ${label.toLowerCase()} certificate entered by the user`,
+    });
+  }
+  return findings;
+}
+
 /** Deterministic rule-grounded evaluator: used without an LLM, and as the floor under LLM verdicts. */
 export function evaluateFromRules(
   input: ComplianceCheckInput,
@@ -377,6 +442,8 @@ export function evaluateFromRules(
           }
     );
   }
+
+  scored.push(...certificateFindings(input));
 
   if (market.unlistedIngredient !== "PASS") {
     const status = market.unlistedIngredient;
@@ -475,7 +542,11 @@ function enforceGrounding(
   if (STATUS_RANK[llmVerdict.status] < STATUS_RANK[ruleVerdict.status]) {
     return { ...ruleVerdict, summary: `${ruleVerdict.summary} (Rule-based result kept: the model's verdict was milder than the rules allow.)` };
   }
-  return { ...llmVerdict, notCovered: ruleVerdict.notCovered };
+  // Certificate findings come from the user's input, not the rules: always keep them.
+  const certificates = ruleVerdict.findings.filter(
+    (f) => f.target.endsWith(" certificate") && !llmVerdict.findings.some((l) => l.citation === f.citation)
+  );
+  return { ...llmVerdict, findings: [...llmVerdict.findings, ...certificates], notCovered: ruleVerdict.notCovered };
 }
 
 /**

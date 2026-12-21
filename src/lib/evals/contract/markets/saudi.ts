@@ -35,6 +35,7 @@ export const contract: MarketContract = {
   market: "SA_SFDA",
   curatedAliasFiles: ["data/rules/saudi/curated-aliases.json"],
   entries: [
+    { file: "data/rules/saudi/disease-claims.json", markets: ["SA_SFDA"], sources: ["data/sources/saudi"], citationPrefixes: ["Saudi Arabia Cosmetic Products Law Implementing Regulation"], gaps: [] },
     {
       file: "data/rules/saudi/rules.json",
       markets: ["SA_SFDA"],

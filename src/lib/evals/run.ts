@@ -115,6 +115,9 @@ const BPOM_25 = "BPOM Reg. 25/2025";
  * ASEAN golden cases, written before the data was loaded. Expected answers come
  * straight from the official annexes (version 2026-1, 22 June 2026).
  */
+/** Indonesia requires halal certification (Law 33/2014 Art. 4): ingredient cases that expect PASS carry one. */
+const ID_HALAL_CERT = { type: "HALAL" as const, issuer: "BPJPH (test fixture)", number: "ID-TEST-0001" };
+
 export const ASEAN_GOLDEN_CASES: GoldenEvalCase[] = [
   {
     id: "asean-banned-methylene-chloride",
@@ -617,7 +620,7 @@ export const ASEAN_GOLDEN_CASES: GoldenEvalCase[] = [
   {
     id: "id-wheat-protein-exception",
     description: "Hydrolyzed wheat protein: the ASEAN limit is marked 'Except Indonesia', so it passes in Indonesia",
-    input: { productName: "Shampoo", market: "ID_BPOM", ingredients: ["Aqua", "Hydrolyzed wheat protein"] },
+    input: { productName: "Shampoo", market: "ID_BPOM", ingredients: ["Aqua", "Hydrolyzed wheat protein"], certificates: [ID_HALAL_CERT] },
     expectedStatus: "PASS",
     expectedCitation: `${ASEAN_III}/323 (Except Indonesia)`,
   },
@@ -631,7 +634,7 @@ export const ASEAN_GOLDEN_CASES: GoldenEvalCase[] = [
   {
     id: "id-peanut-oil-exception",
     description: "Arachis Hypogaea Oil: the ASEAN peanut-protein limit does not apply in Indonesia",
-    input: { productName: "Body Oil", market: "ID_BPOM", ingredients: ["Arachis Hypogaea Oil"] },
+    input: { productName: "Body Oil", market: "ID_BPOM", ingredients: ["Arachis Hypogaea Oil"], certificates: [ID_HALAL_CERT] },
     expectedStatus: "PASS",
     expectedCitation: `${ASEAN_III}/322 (Except Indonesia)`,
   },

@@ -34,13 +34,15 @@ describe("Saudi Arabia SFDA ingredient lists: cards", () => {
   });
 
   it("every card cites its list entry at the end of its text, with source and dates", async () => {
+    // Annex/list cards only: the disease-claim card cites the regulation's articles (disease-claims.test.ts).
     const bad = (await saudiCards()).filter(
       (c) =>
-        !c.text.endsWith(`${c.citation}.`) ||
+        c.kind === "INGREDIENT" &&
+        (!c.text.endsWith(`${c.citation}.`) ||
         c.effectiveDate !== "2026-12-18" ||
         c.lastVerified !== "2026-12-18" ||
         !c.sourceUrl?.startsWith("https://oldsfda.sfda.gov.sa/file/") ||
-        c.sourceQuotes.length === 0,
+        c.sourceQuotes.length === 0),
     );
     expect(bad.map((c) => c.id)).toEqual([]);
   });

@@ -5,6 +5,7 @@ export const contract: MarketContract = {
   market: "EU_1223",
   curatedAliasFiles: ["data/rules/eu/curated-aliases.json"],
   entries: [
+    { file: "data/rules/eu/disease-claims.json", markets: ["EU_1223"], sources: ["data/sources/eu"], citationPrefixes: ["EU 1223/2009 Article"], gaps: [] },
     {
       file: "data/rules/eu/annex-ii.json", markets: ["EU_1223"], sources: ["data/sources/eu"], citationPrefixes: ["EU 1223/2009 Annex II/"], gaps: [],
       // The Annex II build (ASEAN helper aliases_for) drops the "(INN)" / "(ISO)" markers from a printed

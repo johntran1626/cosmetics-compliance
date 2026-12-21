@@ -80,6 +80,10 @@ export const WarnReasonSchema = z.enum([
   "UNLISTED",
   /** The rule is still under review on the decisions page. */
   "NOT_YET_VERIFIED",
+  /** The market requires a certificate (e.g. halal) and none was entered. */
+  "CERT_MISSING",
+  /** The certificate entered has passed its expiry date. */
+  "CERT_EXPIRED",
 ]);
 
 /** Plain-English labels shown next to a WARN. */
@@ -94,6 +98,8 @@ export const WARN_REASON_LABELS: Record<z.infer<typeof WarnReasonSchema>, string
   NEAR_LIMIT: "Near limit",
   UNLISTED: "Not in rule set",
   NOT_YET_VERIFIED: "Not yet verified",
+  CERT_MISSING: "Certificate missing",
+  CERT_EXPIRED: "Certificate expired",
 };
 
 /** A concentration at or above this share of its limit is "near the limit" (WARN). 80% since 2026-12-18 (was 70%). */
@@ -115,6 +121,25 @@ const IngredientInputSchema = z.union([
   IngredientSchema,
 ]);
 
+/** Kinds of certificate a user can enter. Only halal for now. */
+export const CertificateTypeSchema = z.enum(["HALAL"]);
+
+export const CERTIFICATE_TYPE_LABELS: Record<z.infer<typeof CertificateTypeSchema>, string> = {
+  HALAL: "Halal",
+};
+
+/** A certificate the product holds, as the user enters it. The checker does not verify it with the issuer. */
+export const CertificateSchema = z.object({
+  type: CertificateTypeSchema,
+  issuer: z.string().trim().min(1),
+  number: z.string().trim().min(1).optional(),
+  /** Expiry date, YYYY-MM-DD. */
+  validUntil: z
+    .string()
+    .regex(/^\d{4}-\d{2}-\d{2}$/, "Use YYYY-MM-DD")
+    .optional(),
+});
+
 /** Input contract: what a user or API caller submits for a compliance check. */
 export const ComplianceCheckInputSchema = z.object({
   productName: z.string().trim().min(1),
@@ -123,6 +148,7 @@ export const ComplianceCheckInputSchema = z.object({
   productCategory: ProductCategorySchema.optional(),
   ingredients: z.array(IngredientInputSchema).min(1),
   claims: z.array(z.string().trim().min(1)).default([]),
+  certificates: z.array(CertificateSchema).optional(),
 });
 
 /** Same input with any known market; for evals of markets that aren't live yet. */
@@ -157,6 +183,8 @@ export type VerdictStatus = z.infer<typeof VerdictStatusSchema>;
 export type FindingSeverity = z.infer<typeof FindingSeveritySchema>;
 export type WarnReason = z.infer<typeof WarnReasonSchema>;
 export type ComplianceCheckInput = z.infer<typeof ComplianceCheckInputSchema>;
+export type Certificate = z.infer<typeof CertificateSchema>;
+export type CertificateType = z.infer<typeof CertificateTypeSchema>;
 /** What callers may send: ingredients as strings or objects, claims optional. */
 export type ComplianceCheckRequest = z.input<typeof ComplianceCheckInputSchema>;
 export type ComplianceFinding = z.infer<typeof ComplianceFindingSchema>;
