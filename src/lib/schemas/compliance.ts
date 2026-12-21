@@ -164,6 +164,8 @@ export const ComplianceFindingSchema = z.object({
   target: z.string().trim().min(1),
   message: z.string().trim().min(1),
   citation: z.string().trim().min(1),
+  /** Claim rules: the official source's own words, verbatim (the card's sourceQuotes). */
+  officialQuotes: z.array(z.string().trim().min(1)).optional(),
 });
 
 /** Output contract: the structured JSON verdict the evaluator must return. */

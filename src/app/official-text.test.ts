@@ -44,3 +44,25 @@ describe("Plain intro sentences the checker adds are dropped", () => {
     expect(officialText(f)).toBe("Maximum authorized concentration: 1.0%.");
   });
 });
+
+describe("Claim rows show the law's own words", () => {
+  it("a disease claim shows the verbatim guideline text, not the checker's summary", () => {
+    const f = findings({ market: "ID_BPOM", ingredients: ["Aqua"], claims: ["Cures eczema"], certificates: [{ type: "HALAL", issuer: "BPJPH" }] }).find((x) => x.target === "Cures eczema")!;
+    expect(officialText(f)).toBe('"The product should not be presented as treating or preventing disease in human beings" … "it is not an exhaustive list"');
+  });
+
+  it("every claim quote shown is one of the card's saved source quotes", () => {
+    const f = findings({ market: "EU_1223", ingredients: ["Aqua"], claims: ["Treats psoriasis"] }).find((x) => x.target === "Treats psoriasis")!;
+    expect(officialText(f)).toContain('"text, names, trade marks, pictures and figurative or other signs shall not be used');
+    expect(officialText(f)).not.toContain("A claim to treat");
+  });
+});
+
+describe("Quotes split at PDF line breaks", () => {
+  it("Japanese fragments of one sentence are joined; separate quotes stay apart", () => {
+    const f = findings({ market: "JP_MHLW", ingredients: ["Aqua"], claims: ["Cures eczema"] }).find((x) => x.target === "Cures eczema")!;
+    const t = officialText(f)!;
+    expect(t).toContain("平成23年７月21日");
+    expect(t).toContain("範囲をこえてはならない。\" … \"よる効能効果");
+  });
+});

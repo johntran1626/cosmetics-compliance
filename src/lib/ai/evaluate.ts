@@ -151,7 +151,11 @@ type ScoredFinding = ComplianceFinding & {
 
 function findingFor(rule: RetrievedRule, input: ComplianceCheckInput): ScoredFinding {
   const { card, matchedQuery, ingredient } = rule;
-  const base = { target: matchedQuery, citation: card.citation };
+  const base = {
+    target: matchedQuery,
+    citation: card.citation,
+    ...(card.kind === "CLAIM" && card.sourceQuotes.length > 0 ? { officialQuotes: card.sourceQuotes } : {}),
+  };
   const make = (status: VerdictStatus, severity: FindingSeverity, message: string): ScoredFinding => ({
     ...base,
     status,
