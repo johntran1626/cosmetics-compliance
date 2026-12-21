@@ -2,7 +2,7 @@
 
 Check a cosmetic product's ingredient list and marketing claims against the official cosmetic regulations of 20 markets. Every finding cites the exact rule it came from.
 
-![Checker result for a night cream in Indonesia: phenoxyethanol over its limit, an unconfirmed disease claim, hydroquinone and a missing halal certificate, each with one plain sentence, the official rule and its source](docs/screenshots/checker-fail.jpg)
+![Checker result for a night cream in Indonesia: a disease claim and phenoxyethanol over its limit, hydroquinone and a missing halal certificate to check, each with one plain sentence, the official rule and its source](docs/screenshots/checker-fail.jpg)
 
 ## What it does
 
@@ -39,9 +39,9 @@ Every result is one of three: **Pass**, **Check** (needs a closer look) or **Not
 
 ![Check: three items need a closer look](docs/screenshots/checker-check.jpg)
 
-**Not allowed:** phenoxyethanol at 1.5% is over the 1% limit.
+**Not allowed:** "Cures eczema" is a disease claim, and phenoxyethanol at 1.5% is over the 1% limit.
 
-![Not allowed: phenoxyethanol over its limit, with the official rule and source](docs/screenshots/checker-fail.jpg)
+![Not allowed: a disease claim and phenoxyethanol over its limit, each with its rule and source](docs/screenshots/checker-fail.jpg)
 
 **Korean:** the same result with the KR toggle. Official rule text stays in its original language.
 
