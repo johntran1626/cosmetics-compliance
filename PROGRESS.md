@@ -1,7 +1,7 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active (2026-12-20):** every market is live except the UAE (blocked: lists only in the paid GSO 1943). Live: US, EU, ASEAN + 10 members, China, Japan, Taiwan, Korea, Turkey, Saudi Arabia, India. 5 disease-claim questions waiting on the decisions page; `./scripts/check.sh` fully green (711 tests)
+- **Active (2026-12-20):** every market is live except the UAE (blocked: lists only in the paid GSO 1943). Live: US, EU, ASEAN + 10 members, China, Japan, Taiwan, Korea, Turkey, Saudi Arabia, India. All 39 decisions approved (disease claims 2026-12-21); `./scripts/check.sh` fully green (711 tests)
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 - **Decisions page live (2026-12-18):** interpretive questions now go to `npm run decisions` (http://localhost:3000/decisions) instead of review lists in chat. First batch waiting: "near the limit: ingredients that also have other rules" (ASEAN 25, China 41, Taiwan 79, Korea 57 rules)
 
@@ -13,7 +13,7 @@
 - [x] Claims never pass silently: EU, Turkey, Saudi Arabia and India (no claim rules loaded) and ASEAN and the US (example claims only) now say so in `notCovered`; `src/lib/evals/claims-coverage.test.ts` requires every live market to flag "Cures eczema" or say how far claims are checked
 - [x] FEATURE_MAP corrected: no vector search or embeddings; exact/alias matching; LLM optional
 - [x] Disease and treatment claims: one card per market for ASEAN (Claim Guideline §2(d)/(e)), EU (Art. 2(1)(a), 20(1)), Turkey (Art. 4(1)(ö), 23(1)), Saudi Arabia (Implementing Regulation Art. 1(6), 21-1-L/6), India (Rules 2020 rule 36); quotes from the saved sources, passing the rule contract (`scripts/build_disease_claims.py`). Fixed disease list + treatment verbs; "-prone" and "prone to" never match. EU/TR/SA/IN don't soften; ASEAN softened → WARN. Tests: `src/lib/evals/disease-claims.test.ts` (8 claims, 10 lookalikes per market)
-- [ ] Waiting on decisions: batch `disease-claims` (5 questions, suggested FAIL). Until decided, users see WARN "Not yet verified". Not loaded: EU Regulation 655/2013 common criteria; India Drugs and Magic Remedies Act 1954
+- [x] Decided 2026-12-21: batch `disease-claims` (5 questions) approved as suggested; disease claims FAIL in ASEAN, EU, Turkey, Saudi Arabia, India (ASEAN softened wording WARNs). Not loaded: EU Regulation 655/2013 common criteria; India Drugs and Magic Remedies Act 1954
 
 ## 2026-12-18: label names, dated EU rules, CI numbers, source report
 - [x] EU INCI names: each name in a glossary cell that lists several ("Sorbic acid, calcium sorbate, ...", Annex V) and the INN after "/" in Annex VI (Avobenzone, Oxybenzone, Octinoxate, ...) now match on their own; II/143, 1371, 1657 bracket names split as for ASEAN. Curated (CosIng CAS match): Methylchloroisothiazolinone (V/39), Quaternium-15 (II/1385), p-Phenylenediamine / p-Methylaminophenol Sulfate, Picramic Acid, Sodium Picramate. Turkey and Saudi pick up the same names (rebuilt, 0 verdict-field changes). Test: `src/lib/evals/label-names.test.ts`

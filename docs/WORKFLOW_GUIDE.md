@@ -70,7 +70,12 @@ Four lines before you hit enter:
 | **Golden cases** | 5 cases with known answers, at least one per verdict and per market | Write them now, not at the end. They're your target. | They exist and fail, because nothing is built yet |
 | **Thin slice** | Those 5 cases pass end to end using 5 hand-picked rule cards | `ingest.ts` → `retrieve.ts` → `evaluate.ts`, one file per prompt | `check.sh` after each file |
 | **Expose** | POST returns 400 on bad input and 200 with a valid verdict | `src/app/api/check/route.ts`, then `src/app/page.tsx` | `curl` smoke test, then the UI |
-| **Scale** (next) | Same evals still pass with the full regulation lists | Swap in pgvector, then load the real data | Evals plus new edge-case tests |
+| **Scale** | Same evals still pass with the full regulation lists | One build script per official source, writing rule cards with exact quotes | A **rule contract** test: every quote, limit and name must appear in the saved official source |
+| **Judgement calls** | No reading of the law ships as a verdict until a person approves it | Each unclear case becomes a question on a local decisions page, with the quote and a suggested answer | Undecided rules show as "not yet verified"; approved ones are logged in `docs/DECISIONS.md` |
+| **Markets** | A market goes live only when its questions are decided | One market (or one agent) at a time, same contract | `verdict_diff.py` shows no unintended verdict changes after every rebuild |
+| **Plain results** | A non-expert understands each line without opening anything | One plain sentence per item, then the official rule and source; EN/KR | Click through a pass, a check and a fail in the browser, in both languages |
+
+Retrieval stayed a simple keyword and name match: with exact ingredient names it was enough, so pgvector was never needed.
 
 Notice the golden cases come **before** the build. Tests you write after the code tend to check what the code already does, not what it should do.
 
