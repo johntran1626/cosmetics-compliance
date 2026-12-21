@@ -99,6 +99,7 @@ const ASEAN_NOT_COVERED = [
   "Product notification to the national regulator before sale",
   "Product Information File (PIF) held by the local responsible person",
   "Labeling content and language requirements",
+  "Marketing claims: only the 20 example claims in the ASEAN Cosmetic Claim Guideline §3 are matched; the guideline says that list is not exhaustive, so other disease or treatment claims (e.g. eczema, psoriasis) need manual review",
   "Petroleum, coal-tar and natural-gas derived ingredients: benzene (0.1%) and benzo[a]pyrene (0.005%) contaminant limits, ASEAN Annex II 1539–1542 (check supplier certificates)",
 ];
 
@@ -133,6 +134,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "Labeling requirements (21 CFR 701)",
       "Sunscreen products are OTC drugs (monograph M020): active ingredient limits not checked",
       "Color additive purity specifications and FDA batch certification",
+      "Marketing claims: only a few drug-claim examples are matched (e.g. \"cures eczema\"); other treatment or prevention claims need manual review",
     ],
   },
   EU_1223: {
@@ -146,6 +148,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "CPNP notification and EU Responsible Person",
       "Cosmetic Product Safety Report and Product Information File",
       "Labeling requirements (Article 19)",
+      "Marketing claims: none are checked for this market (no claim rules loaded from Article 20 or the common criteria of Regulation 655/2013); review any claims manually",
       "Petroleum, coal, tar and natural-gas derived ingredients: benzene and benzo[a]pyrene contaminant limits, Annex II 1539–1542 (check supplier certificates)",
       "Nanomaterial characteristics required for (nano) UV filters and colorants (Annex IV/VI conditions are shown, not checked)",
     ],
@@ -305,6 +308,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Import registration or manufacturing license",
       "BIS standard conformity and labeling",
+      "Marketing claims: none are checked for this market (no claim rules loaded); review any claims manually",
       "Preservatives not on IS 4707 Part 3 and UV filters not on IS 4707 Part 4 Table 1: the label does not say which ingredient is used for that purpose, and the standard does not say in words that others are banned",
       "Purity of raw materials (colourant purity criteria, impurity caps): check the supplier's specification",
       "Animal testing bans (rules 18(4), 39(7)), heavy-metal limits in colours (rule 39(3)), soap colours (Tenth Schedule Part II), country-of-origin standards for products outside the Ninth Schedule (rule 39(1))",
@@ -323,6 +327,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "Product notification (ÜTS) and responsible person",
       "Product safety report and product information file",
       "Labeling requirements (Article 22), including fragrance allergen labeling",
+      "Marketing claims: none are checked for this market (no claim rules loaded); review any claims manually",
       "EU changes since July 2023 that Turkey has not adopted (its annexes were last amended on 5 March 2024): newer EU bans and limits (e.g. 4-methylbenzylidene camphor, retinol, alpha-arbutin, triclosan) are not applied unless Turkey's own text has them",
       "Petroleum, coal-tar and natural-gas derived ingredients: benzene and benzo[a]pyrene contaminant limits, Annex II 1539–1542 (check supplier certificates)",
       "Preservatives and UV filters not in Annexes V and VI (Article 17(1)(ç), (d)): the label does not say which ingredient is used for that purpose",
@@ -349,6 +354,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Product notification and listing with SFDA before sale, and the local representative",
       "Labeling requirements, including Arabic labeling",
+      "Marketing claims: none are checked for this market (no claim rules loaded); review any claims manually",
       "Halal requirements: ingredients derived from animals that are Haram (SFDA prohibited list 1752) can't be told from ingredient names (check supplier certificates)",
       "SFDA.CO/GSO 1943 (safety requirements of cosmetics) and SFDA circulars beyond the published ingredient lists",
       "Preservatives and UV filters that are not on SFDA's allowed lists: the label does not say which ingredient is used for that purpose (unlisted colorants WARN)",

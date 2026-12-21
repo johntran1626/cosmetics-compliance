@@ -1,9 +1,15 @@
 # Progress Log — Cosmetics Compliance v2
 
 ## Current Step
-- **Active (2026-12-20):** every market is live except the UAE (blocked: lists only in the paid GSO 1943). Live: US, EU, ASEAN + 10 members, China, Japan, Taiwan, Korea, Turkey, Saudi Arabia, India. All decisions-page questions decided; `./scripts/check.sh` fully green (618 tests)
+- **Active (2026-12-20):** every market is live except the UAE (blocked: lists only in the paid GSO 1943). Live: US, EU, ASEAN + 10 members, China, Japan, Taiwan, Korea, Turkey, Saudi Arabia, India. All decisions-page questions decided; `./scripts/check.sh` fully green (658 tests)
 - **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
 - **Decisions page live (2026-12-18):** interpretive questions now go to `npm run decisions` (http://localhost:3000/decisions) instead of review lists in chat. First batch waiting: "near the limit: ingredients that also have other rules" (ASEAN 25, China 41, Taiwan 79, Korea 57 rules)
+
+## 2026-12-21: README, claims disclosure
+- [x] `README.md` for GitHub readers, with checker and decisions-page screenshots
+- [x] Claims never pass silently: EU, Turkey, Saudi Arabia and India (no claim rules loaded) and ASEAN and the US (example claims only) now say so in `notCovered`; `src/lib/evals/claims-coverage.test.ts` requires every live market to flag "Cures eczema" or say how far claims are checked
+- [x] FEATURE_MAP corrected: no vector search or embeddings; exact/alias matching; LLM optional
+- [ ] Open (full claims fix, needs decisions): ASEAN general disease-claim rule (Claim Guideline §2(d): "should not be presented as treating or preventing disease"; examples "not an exhaustive list"); claim rules for EU (Art. 20, Reg. 655/2013), Turkey, Saudi Arabia, India. Decision items must quote a rule card, so the source cards come first
 
 ## 2026-12-18: label names, dated EU rules, CI numbers, source report
 - [x] EU INCI names: each name in a glossary cell that lists several ("Sorbic acid, calcium sorbate, ...", Annex V) and the INN after "/" in Annex VI (Avobenzone, Oxybenzone, Octinoxate, ...) now match on their own; II/143, 1371, 1657 bracket names split as for ASEAN. Curated (CosIng CAS match): Methylchloroisothiazolinone (V/39), Quaternium-15 (II/1385), p-Phenylenediamine / p-Methylaminophenol Sulfate, Picramic Acid, Sodium Picramate. Turkey and Saudi pick up the same names (rebuilt, 0 verdict-field changes). Test: `src/lib/evals/label-names.test.ts`
