@@ -2,7 +2,7 @@
 
 ## Current Step
 - **Active (2026-12-20):** every market is live except the UAE (blocked: lists only in the paid GSO 1943). Live: US, EU, ASEAN + 10 members, China, Japan, Taiwan, Korea, Turkey, Saudi Arabia, India. All 39 decisions approved (disease claims 2026-12-21); `./scripts/check.sh` fully green (714 tests)
-- **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md`)
+- **Mode:** delivery. Approval gates are marked 🔒 (rules in `CLAUDE.md` and the private `CLAUDE.local.md`)
 - **Decisions page live (2026-12-18):** interpretive questions now go to `npm run decisions` (http://localhost:3000/decisions) instead of review lists in chat. First batch waiting: "near the limit: ingredients that also have other rules" (ASEAN 25, China 41, Taiwan 79, Korea 57 rules)
 
 ## 2026-12-21: README, claims disclosure
@@ -174,4 +174,4 @@ Decision log: every approved interpretive decision, by country, in plain English
 - [ ] Real-LLM eval run across all markets (evals currently only exercise `evaluateFromRules`) 🔒 costs money
 - [ ] Freshness: report of cards past a `lastVerified` threshold; re-run ingest when annexes update
 - [ ] UI: market picker grouped by region; show `notCovered` and citations per finding
-- [ ] At project finish: split agent rules. Shared `CLAUDE.md` (committed: project facts, pipeline, rule contract, how to verify) for anyone who clones the repo; personal rules (get-it-done mode, approvals, handoff, no co-author line) move to gitignored `CLAUDE.local.md`. Until then all agent files stay gitignored
+- [x] 2026-12-21: split agent rules. Shared `CLAUDE.md` (committed: project facts, pipeline, rule contract, how to verify) for anyone who clones the repo; personal rules (get-it-done mode, approvals, handoff, no co-author line) move to gitignored `CLAUDE.local.md`. GEMINI.md, AGENTS.md, `.agents/` and `.claude/` stay gitignored
