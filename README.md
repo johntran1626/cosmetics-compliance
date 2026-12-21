@@ -101,4 +101,5 @@ Next.js (App Router), strict TypeScript, Zod, Vitest. The rule builders in `scri
 
 - This is a screening tool, not legal advice. A qualified regulatory reviewer should confirm results before a product ships.
 - It checks ingredients and claims only. Registration, notification, labelling language, packaging and halal status are outside its scope and are listed on each verdict.
-- Ingredient matching is by exact INCI name or known alias. An unknown spelling is flagged, not guessed.
+- Claims are checked against each market's published claim rules where they are loaded (ASEAN, China, Japan, Korea, Taiwan, and a few US examples). The EU, Turkey, Saudi Arabia and India don't check claims yet, and every verdict says how far claims were checked.
+- Ingredient matching is by exact INCI name or known alias, with no fuzzy guessing. A misspelled or unknown name gets no finding (except in China, which flags ingredients missing from its inventory), so use INCI names.
