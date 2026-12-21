@@ -1,0 +1,24 @@
+[
+ {
+  "id": "sa-disease-claim",
+  "markets": [
+   "SA_SFDA"
+  ],
+  "kind": "CLAIM",
+  "target": "would mislead the consumer",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(cur(e|es|ed|ing)|treat(s|ed|ing|ment|ments)?|heal(s|ed|ing)?|prevent(s|ed|ing|ion)?|reliev(e|es|ed|ing)|remed(y|ies)|therap(y|ies|eutic)|clears? up|gets? rid of|fights?|combats?|eliminat\\w*)\\b)(?=.*\\b(eczema|psoriasis|dermatitis|rosacea|vitiligo|infections?|fungal|ringworm|athlete'?s foot|warts?|cold sores?|herpes|impetigo|scabies|lice|shingles|hives|urticaria|cancer|tumou?rs?|diabetes|arthritis|lupus|leprosy|leucoderma|keratosis|diseases?|disorders?)\\b)(?!.*\\b(eczema|psoriasis|dermatitis|rosacea|acne)-prone\\b)(?!.*\\bprone to\\b)",
+   "^(?=.*\\banti-?(eczema|psoriasis|dermatitis|rosacea|fungal|viral|infective)\\b)(?!.*\\b(eczema|psoriasis|dermatitis|rosacea|acne)-prone\\b)(?!.*\\bprone to\\b)"
+  ],
+  "citation": "Saudi Arabia Cosmetic Products Law Implementing Regulation Article 1(6) and Article 21 (21-1-L/6): disease or treatment claim",
+  "text": "A claim to treat, cure or prevent a disease (e.g. \"cures eczema\", \"treats psoriasis\", \"prevents infection\"). A cosmetic product is for cleaning, perfuming, protection, keeping in good shape, changing or improving appearance or changing body odour (Article 1(6)); advertising must not mislead the consumer (Article 21, 21-1-L/6).",
+  "sourceQuotes": [
+   "for cleaning, perfuming, protection, to keep it in a good shape, change its appearance, improve it or change the body odour",
+   "The advertisement shall not carry written information, images, scenes or any other form that would mislead the consumer"
+  ],
+  "sourceUrl": "https://www.sfda.gov.sa/en/regulations",
+  "lastVerified": "2026-12-21",
+  "noSoftening": true
+ }
+]

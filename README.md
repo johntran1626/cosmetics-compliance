@@ -2,7 +2,7 @@
 
 Check a cosmetic product's ingredient list and marketing claims against the official cosmetic regulations of 20 markets. Every finding cites the exact rule it came from.
 
-![Checker result for a night cream in the EU: FAIL on hydroquinone, with the Annex III/14 citation](docs/screenshots/checker-verdict.jpg)
+![Checker result for a night cream in Indonesia: phenoxyethanol over its limit, an unconfirmed disease claim, hydroquinone and a missing halal certificate, each with one plain sentence, the official rule and its source](docs/screenshots/checker-fail.jpg)
 
 ## What it does
 
@@ -11,6 +11,7 @@ You enter a product: its target market, the ingredients (with percentages if kno
 - **PASS, WARN or FAIL** for the product, and for each ingredient or claim that a rule covers.
 - **The rule behind each finding**, cited down to the annex and entry number (for example "EU 1223/2009 Annex III/14"), with the official conditions of use.
 - **A reason for every WARN**, so a warning is actionable: near the limit (80% of the cap), percentage missing, banned unless an exception applies, conditions the checker can't verify, a rule not yet in force, and so on.
+- **Certificates.** Enter a halal certificate (issuer, number, expiry) and it is shown in the result. Where the law requires one (Indonesia), the product passes that check with it and gets a warning without it.
 - **What the check doesn't cover** (notification, labelling language, product information file), so a PASS isn't read as full clearance.
 
 ## Markets
@@ -25,6 +26,26 @@ You enter a product: its target market, the ingredients (with percentages if kno
 | Middle East | Turkey, Saudi Arabia | TİTCK Cosmetic Products Regulation annexes, SFDA ingredient lists |
 
 The UAE is registered but not live: its ingredient lists are only published in a paid standard (GSO 1943), and the project uses free official sources only.
+
+Each ingredient, claim or certificate gets one plain sentence saying what's wrong, then the official rule text and its source. The page switches between English and Korean.
+
+Every result is one of three: **Pass**, **Check** (needs a closer look) or **Not allowed**.
+
+**Pass:** everything within its limits, halal certificate on file.
+
+![Pass: phenoxyethanol at 0.5% is under the 1% limit, and the halal certificate entered is shown back](docs/screenshots/checker-pass.jpg)
+
+**Check:** hydroquinone is banned except in one use, phenoxyethanol has a limit but no percentage was given, and no halal certificate was entered.
+
+![Check: three items need a closer look](docs/screenshots/checker-check.jpg)
+
+**Not allowed:** phenoxyethanol at 1.5% is over the 1% limit.
+
+![Not allowed: phenoxyethanol over its limit, with the official rule and source](docs/screenshots/checker-fail.jpg)
+
+**Korean:** the same result with the KR toggle. Official rule text stays in its original language.
+
+![The not-allowed result in Korean](docs/screenshots/checker-verdict-ko.jpg)
 
 ## How a check works
 
@@ -100,6 +121,6 @@ Next.js (App Router), strict TypeScript, Zod, Vitest. The rule builders in `scri
 ## Limitations
 
 - This is a screening tool, not legal advice. A qualified regulatory reviewer should confirm results before a product ships.
-- It checks ingredients and claims only. Registration, notification, labelling language, packaging and halal status are outside its scope and are listed on each verdict.
-- Claims are checked against each market's published claim rules where they are loaded (ASEAN, China, Japan, Korea, Taiwan, and a few US examples). The EU, Turkey, Saudi Arabia and India don't check claims yet, and every verdict says how far claims were checked.
+- It checks ingredients and claims only. Registration, notification, labelling language and packaging are outside its scope and are listed on each verdict. Certificates are taken as entered, not verified with the issuer.
+- Claims are checked against each market's published claim rules (ASEAN, China, Japan, Korea, Taiwan, and a few US examples). In the EU, Turkey, Saudi Arabia and India only claims to treat, cure or prevent a disease are matched. Every verdict says how far claims were checked.
 - Ingredient matching is by exact INCI name or known alias, with no fuzzy guessing. A misspelled or unknown name gets no finding (except in China, which flags ingredients missing from its inventory), so use INCI names.

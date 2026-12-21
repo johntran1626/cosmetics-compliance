@@ -25,3 +25,7 @@ data/sources/india/bis/
 # 30 MB scanned original of the Thai 2023 prohibited-substances notification; the searchable annex
 # (prohibited-2566-annex-searchable.pdf) is committed. Re-download: see data/rules/thailand/review.md.
 data/sources/thailand/prohibited-2566.pdf
+
+# Local handoff between chats (not part of the project)
+docs/HANDOFF.md
+docs/handoff/

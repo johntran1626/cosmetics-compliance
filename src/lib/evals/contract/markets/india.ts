@@ -5,6 +5,7 @@ export const contract: MarketContract = {
   market: "IN_CDSCO",
   curatedAliasFiles: ["data/rules/india/curated-aliases.json"],
   entries: [
+    { file: "data/rules/india/disease-claims.json", markets: ["IN_CDSCO"], sources: ["data/sources/india"], citationPrefixes: ["India Cosmetics Rules 2020 Rule"], gaps: [] },
     {
       file: "data/rules/india/rules-2020.json",
       markets: ["IN_CDSCO"],

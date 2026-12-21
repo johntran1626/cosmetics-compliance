@@ -35,6 +35,7 @@ export const contract: MarketContract = {
   market: "TR_TITCK",
   curatedAliasFiles: ["data/rules/turkey/curated-aliases.json"],
   entries: [
+    { file: "data/rules/turkey/disease-claims.json", markets: ["TR_TITCK"], sources: ["data/sources/turkey"], citationPrefixes: ["Turkey Cosmetics Regulation Article"], gaps: [] },
     { file: "data/rules/turkey/annex-ii.json", markets: ["TR_TITCK"], sources: SOURCES, citationPrefixes: ["Turkey Cosmetics Regulation Annex II/"], gaps: [], nameForms: EU_BRIDGED_FORMS },
     { file: "data/rules/turkey/annex-iii.json", markets: ["TR_TITCK"], sources: SOURCES, citationPrefixes: ["Turkey Cosmetics Regulation Annex III/"], gaps: [], nameForms: EU_BRIDGED_FORMS },
     { file: "data/rules/turkey/annex-iv.json", markets: ["TR_TITCK"], sources: SOURCES, citationPrefixes: ["Turkey Cosmetics Regulation Annex IV/"], gaps: [], nameForms: [CI_FORM, ...EU_BRIDGED_FORMS] },

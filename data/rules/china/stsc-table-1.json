@@ -279,12 +279,16 @@
   ],
   "kind": "INGREDIENT",
   "target": "1,2-苯基二羧酸支链和直链二戊基酯, 正戊基异戊基邻苯二甲酸酯, 双正戊基邻苯二甲酸酯, 双异戊基邻苯二甲酸酯",
-  "aliases": [],
+  "aliases": [
+   "di-n-Pentyl phthalate",
+   "Diisopentylphthalate",
+   "n-Pentyl-isopentylphthalate"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/14",
   "text": "1,2-Benzenedicarboxylic acid, dipentylester, branched and linear (CAS No. 84777-06-0),n-Pentyl-isopentylphthalate,di-n-Pentyl phthalate (CAS No. 131-18-0), Diisopentylphthalate (CAS No. 605-50-5) must not be used in cosmetics in China (STSC 2015 Table 1 #14; Chinese name: 1,2-苯基二羧酸支链和直链二戊基酯, 正戊基异戊基邻苯二甲酸酯, 双正戊基邻苯二甲酸酯, 双异戊基邻苯二甲酸酯).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "1,2-苯基二羧酸支链和直链二戊基酯,  正戊基异戊基邻苯二甲酸酯, 双正戊基邻苯二甲酸酯,  双异戊基邻苯二甲酸酯",
    "1,2-Benzenedicarboxylic acid, dipentylester, branched and linear （CAS No. 84777-06-0）,n-Pentyl-isopentylphthalate,di-n-Pentyl phthalate （CAS No. 131-18-0）, Diisopentylphthalate （CAS No. 605-50-5）"
@@ -531,13 +535,14 @@
   "kind": "INGREDIENT",
   "target": "1,3-二甲基戊胺及其盐类",
   "aliases": [
+   "1,3-Dimethylpentylamine",
    "1,3-二甲基戊胺"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/26",
   "text": "1,3-Dimethylpentylamine (CAS No. 105-41-9)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #26; Chinese name: 1,3-二甲基戊胺及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "1,3-二甲基戊胺及其盐类",
    "1,3-Dimethylpentylamine （CAS No. 105-41-9）and its salts"
@@ -1766,12 +1771,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "2,4,5-三甲基苯胺; 2,4,5-三甲基苯胺盐酸盐",
-  "aliases": [],
+  "aliases": [
+   "2,4,5-Trimethylaniline",
+   "2,4,5-Trimethylaniline hydrochloride"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/84",
   "text": "2,4,5-Trimethylaniline (CAS No. 137-17-7),2,4,5-Trimethylaniline hydrochloride (CAS No. 21436-97-5) must not be used in cosmetics in China (STSC 2015 Table 1 #84; Chinese name: 2,4,5-三甲基苯胺; 2,4,5-三甲基苯胺盐酸盐).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "2,4,5-三甲基苯胺; 2,4,5-三甲基苯胺盐酸盐",
    "2,4,5-Trimethylaniline （CAS No. 137-17-7）,2,4,5-Trimethylaniline hydrochloride （CAS No. 21436-97-5）"
@@ -3298,12 +3306,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "3,5-二溴-4-羟基苄腈（溴苯腈）; 溴苯腈庚酸酯",
-  "aliases": [],
+  "aliases": [
+   "Bromoxynil heptanoate"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/157",
   "text": "(3,5-Dibromo-4-hydroxybenzonitrile) Bromoxynil (ISO) and Bromoxynil heptanoate (ISO) (CAS No .1689-84-5 / CAS No. 56634-95-8) must not be used in cosmetics in China (STSC 2015 Table 1 #157; Chinese name: 3,5-二溴-4-羟基苄腈（溴苯腈）; 溴苯腈庚酸酯).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "3,5-二溴-4-羟基苄腈（溴苯腈）;  溴苯腈庚酸酯",
    "（3,5-Dibromo-4-hydroxybenzonitrile） Bromoxynil （ISO） and Bromoxynil heptanoate （ISO） （CAS No .1689-84-5 / CAS No. 56634-95-8）"
@@ -3993,13 +4003,14 @@
   "kind": "INGREDIENT",
   "target": "4,4'-二氨基二苯胺及其盐类",
   "aliases": [
+   "4,4'-Diaminodiphenylamine",
    "4,4'-二氨基二苯胺"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/190",
   "text": "4,4'-Diaminodiphenylamine(CAS No. 537-65-5) and its saltss must not be used in cosmetics in China (STSC 2015 Table 1 #190; Chinese name: 4,4'-二氨基二苯胺及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "4,4'-二氨基二苯胺及其盐类",
    "4,4'-Diaminodiphenylamine（CAS No. 537-65-5） and its saltss"
@@ -4197,13 +4208,14 @@
   "kind": "INGREDIENT",
   "target": "带游离氨基的 4-氨基苯甲酸及其酯类",
   "aliases": [
+   "4-Aminobenzoic acid",
    "带游离氨基的 4-氨基苯甲酸"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/200",
   "text": "4-Aminobenzoic acid (CAS No. 150-13-0) and its esters, with the free amino group must not be used in cosmetics in China (STSC 2015 Table 1 #200; Chinese name: 带游离氨基的 4-氨基苯甲酸及其酯类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "带游离氨基的 4-氨基苯甲酸及其酯类",
    "4-Aminobenzoic acid （CAS No. 150-13-0） and its esters, with the free amino group"
@@ -4382,12 +4394,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "4-甲氧基甲苯-2,5-二胺及其盐酸盐",
-  "aliases": [],
+  "aliases": [
+   "4-Methoxytoluene-2,5-Diamine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/209",
   "text": "4-Methoxytoluene-2,5-Diamine (CAS No. 56496-88-9) and its HCl salt must not be used in cosmetics in China (STSC 2015 Table 1 #209; Chinese name: 4-甲氧基甲苯-2,5-二胺及其盐酸盐).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "4-甲氧基甲苯-2,5-二胺及其盐酸盐",
    "4-Methoxytoluene-2,5-Diamine （CAS No. 56496-88-9） and its HCl salt"
@@ -4907,12 +4921,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "5-硝基邻甲苯胺, 5-硝基邻甲苯胺盐酸盐",
-  "aliases": [],
+  "aliases": [
+   "5-Nitro-o-toluidine",
+   "5-Nitro-o-toluidine hydrochloride"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/234",
   "text": "5-Nitro-o-toluidine (CAS No. 99-55-8),5-Nitro-o-toluidine hydrochloride (CAS No. 51085-52-0) must not be used in cosmetics in China (STSC 2015 Table 1 #234; Chinese name: 5-硝基邻甲苯胺, 5-硝基邻甲苯胺盐酸盐).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "5-硝基邻甲苯胺, 5-硝基邻甲苯胺盐酸盐",
    "5-Nitro-o-toluidine （CAS No. 99-55-8）,5-Nitro-o-toluidine hydrochloride （CAS No. 51085-52-0）"
@@ -5119,12 +5136,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "6-甲氧基-2,3-二氨基吡啶及其盐酸盐",
-  "aliases": [],
+  "aliases": [
+   "6-Methoxy-2,3-Pyridinediamine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/244",
   "text": "6-Methoxy-2,3-Pyridinediamine (CAS No. 94166-62-8) and its HCl salt must not be used in cosmetics in China (STSC 2015 Table 1 #244; Chinese name: 6-甲氧基-2,3-二氨基吡啶及其盐酸盐).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "6-甲氧基-2,3-二氨基吡啶及其盐酸盐",
    "6-Methoxy-2,3-Pyridinediamine （CAS No. 94166-62-8） and its HCl salt"
@@ -6489,12 +6508,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "阿托品及其盐类和衍生物",
-  "aliases": [],
+  "aliases": [
+   "Atropine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/310",
   "text": "Atropine (CAS No. 51-55-8), its salts and derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #310; Chinese name: 阿托品及其盐类和衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "阿托品及其盐类和衍生物",
    "Atropine （CAS No. 51-55-8）, its salts and derivatives"
@@ -6676,12 +6697,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "苄氟噻嗪及其衍生物",
-  "aliases": [],
+  "aliases": [
+   "Bendroflumethiazide"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/319",
   "text": "Bendroflumethiazide (INN) (CAS No. 73-48-3) and its derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #319; Chinese name: 苄氟噻嗪及其衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "苄氟噻嗪及其衍生物",
    "Bendroflumethiazide （INN） （CAS No. 73-48-3） and its derivatives"
@@ -6757,13 +6780,14 @@
   "kind": "INGREDIENT",
   "target": "苯扎托品及其盐类",
   "aliases": [
+   "Benzatropine",
    "苯扎托品"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/323",
   "text": "Benzatropine (INN) (CAS No. 86-13-5)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #323; Chinese name: 苯扎托品及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "苯扎托品及其盐类",
    "Benzatropine （INN） （CAS No. 86-13-5）and its salts"
@@ -8626,12 +8650,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "辛可芬及其盐类, 衍生物以及衍生物的盐类",
-  "aliases": [],
+  "aliases": [
+   "Cinchophen"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/414",
   "text": "Cinchophen (INN) (CAS No. 132-60-5), its salts, derivatives and salts of these derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #414; Chinese name: 辛可芬及其盐类, 衍生物以及衍生物的盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "辛可芬及其盐类,  衍生物以及衍生物的盐类",
    "Cinchophen （INN） （CAS No. 132-60-5）, its salts, derivatives and salts of these derivatives"
@@ -9015,12 +9041,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "着色剂 CI 42555, 着色剂 CI 42555:1, 着色剂",
-  "aliases": [],
+  "aliases": [
+   "Colouring agent CI 42555:1",
+   "Colouring agent CI 42555:2"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/433",
   "text": "CI 42555:2 Colouring agent CI 42555 (Basic Violet 3) (CAS No. 548-62-9 / CAS No. 467-63-0 ),Colouring agent CI 42555:1,Colouring agent CI 42555:2 must not be used in cosmetics in China (STSC 2015 Table 1 #433; Chinese name: 着色剂 CI 42555, 着色剂 CI 42555:1, 着色剂).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "着色剂 CI 42555,  着色剂 CI 42555:1,  着色剂 CI 42555:2",
    "Colouring agent CI 42555 （Basic Violet 3） （CAS No. 548-62-9 / CAS No. 467-63-0 ）,Colouring agent CI 42555:1,Colouring agent CI 42555:2"
@@ -9321,12 +9350,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "箭毒和箭毒碱",
-  "aliases": [],
+  "aliases": [
+   "Curare",
+   "curarine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/448",
   "text": "Curare (CAS No. 8063-06-7) and curarine (CAS No. 22260-42-0) must not be used in cosmetics in China (STSC 2015 Table 1 #448; Chinese name: 箭毒和箭毒碱).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "箭毒和箭毒碱",
    "Curare （CAS No. 8063-06-7） and curarine （CAS No. 22260-42-0）"
@@ -10137,12 +10169,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "地乐酚（2-（1-甲基正丙基）-4,6-二硝基苯酚）及其盐类和酯类, 在规范别处规定的除外",
-  "aliases": [],
+  "aliases": [
+   "Dinoseb"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/488",
   "text": "Dinoseb (CAS No. 88-85-7),its salts and esters with the exception of those specified elsewhere in the Standard must not be used in cosmetics in China (STSC 2015 Table 1 #488; Chinese name: 地乐酚（2-（1-甲基正丙基）-4,6-二硝基苯酚）及其盐类和酯类, 在规范别处规定的除外).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "condition": "地乐酚（2-（1-甲基正丙基）-4,6-二硝基苯酚）及其盐类和酯类, 在规范别处规定的除外 / Dinoseb (CAS No. 88-85-7),its salts and esters with the exception of those specified elsewhere in the Standard",
   "sourceQuotes": [
    "地乐酚（2-（1-甲基正丙基）-4,6-二硝基苯酚）及其盐类和酯类,  在规范别处规定的除外",
@@ -10157,6 +10191,7 @@
   "kind": "INGREDIENT",
   "target": "地乐硝酚及其盐类和酯类",
   "aliases": [
+   "Dinoterb",
    "地乐硝酚",
    "地乐硝酚及其盐类"
   ],
@@ -10164,7 +10199,7 @@
   "citation": "China STSC 2015 Table 1/489",
   "text": "Dinoterb (CAS No.1420-07-1),its salts and esters must not be used in cosmetics in China (STSC 2015 Table 1 #489; Chinese name: 地乐硝酚及其盐类和酯类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "地乐硝酚及其盐类和酯类",
    "Dinoterb （CAS No.1420-07-1）,its salts and esters"
@@ -12306,12 +12341,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "依米丁及其盐类和衍生物",
-  "aliases": [],
+  "aliases": [
+   "Emetine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/589",
   "text": "Emetine(CAS No. 483-18-1), its salts and derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #589; Chinese name: 依米丁及其盐类和衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "依米丁及其盐类和衍生物",
    "Emetine（CAS No. 483-18-1）, its salts and derivatives"
@@ -16666,12 +16703,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "北美黄连碱和北美黄连次碱以及它们的盐类",
-  "aliases": [],
+  "aliases": [
+   "Hydrastine",
+   "hydrastinine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/793",
   "text": "Hydrastine (CAS No 118-08-1), hydrastinine (CAS No. 6592-85-4) and their salts must not be used in cosmetics in China (STSC 2015 Table 1 #793; Chinese name: 北美黄连碱和北美黄连次碱以及它们的盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "北美黄连碱和北美黄连次碱以及它们的盐类",
    "Hydrastine （CAS No 118-08-1）, hydrastinine （CAS No. 6592-85-4） and their salts"
@@ -16704,12 +16744,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "肼, 肼的衍生物以及它们的盐类",
-  "aliases": [],
+  "aliases": [
+   "Hydrazine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/795",
   "text": "Hydrazine (CAS No. 302-01-2), its derivatives and their salts must not be used in cosmetics in China (STSC 2015 Table 1 #795; Chinese name: 肼, 肼的衍生物以及它们的盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "肼,  肼的衍生物以及它们的盐类",
    "Hydrazine （CAS No. 302-01-2）, its derivatives and their salts"
@@ -17475,12 +17517,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "氢氟酸及其正盐, 配合物以及氢氟化物",
-  "aliases": [],
+  "aliases": [
+   "Hydrofluoric acid"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/832",
   "text": "Hydrofluoric acid (CAS No. 7664-39-3), its normal salts, its complexes and hydrofluorides must not be used in cosmetics in China (STSC 2015 Table 1 #832; Chinese name: 氢氟酸及其正盐, 配合物以及氢氟化物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "氢氟酸及其正盐,  配合物以及氢氟化物",
    "Hydrofluoric acid （CAS No. 7664-39-3）, its normal salts, its complexes and hydrofluorides"
@@ -17515,13 +17559,14 @@
   "kind": "INGREDIENT",
   "target": "8-羟基喹啉及其硫酸盐（化妆品限用组分中的8-羟基喹啉硫酸盐除外）",
   "aliases": [
-   "8-羟基喹啉及其硫酸盐"
+   "8-羟基喹啉及其硫酸盐",
+   "Hydroxy-8-quinoline"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/834",
   "text": "Hydroxy-8-quinoline (CAS No. 148-24-3) and its sulfate (CAS No. 134-31-6), except for the uses of the sulphate provided in restricted substances in cosmetics products must not be used in cosmetics in China (STSC 2015 Table 1 #834; Chinese name: 8-羟基喹啉及其硫酸盐（化妆品限用组分中的8-羟基喹啉硫酸盐除外）).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "condition": "8-羟基喹啉及其硫酸盐（化妆品限用组分中的8-羟基喹啉硫酸盐除外） / Hydroxy-8-quinoline (CAS No. 148-24-3) and its sulfate (CAS No. 134-31-6), except for the uses of the sulphate provided in restricted substances in cosmetics products",
   "sourceQuotes": [
    "8-羟基喹啉及其硫酸盐（化妆品限用组分中的8-羟基喹啉硫酸盐除外）",
@@ -17578,13 +17623,14 @@
   "kind": "INGREDIENT",
   "target": "羟吡啶酮及其盐类",
   "aliases": [
+   "Hydroxypyridinone",
    "羟吡啶酮"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/837",
   "text": "Hydroxypyridinone (CAS No. 822-89-9)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #837; Chinese name: 羟吡啶酮及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "羟吡啶酮及其盐类",
    "Hydroxypyridinone （CAS No. 822-89-9）and its salts"
@@ -17597,12 +17643,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "东莨菪碱及其盐类和衍生物",
-  "aliases": [],
+  "aliases": [
+   "Hyoscine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/838",
   "text": "Hyoscine (CAS No. 51-34-3), its salts and derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #838; Chinese name: 东莨菪碱及其盐类和衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "东莨菪碱及其盐类和衍生物",
    "Hyoscine （CAS No. 51-34-3）, its salts and derivatives"
@@ -17615,12 +17663,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "莨菪碱及其盐类和衍生物",
-  "aliases": [],
+  "aliases": [
+   "Hyoscyamine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/839",
   "text": "Hyoscyamine (CAS No. 101-31-5), its salts and derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #839; Chinese name: 莨菪碱及其盐类和衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "莨菪碱及其盐类和衍生物",
    "Hyoscyamine （CAS No. 101-31-5）, its salts and derivatives"
@@ -18494,12 +18544,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "孔雀石绿的盐酸盐和草酸盐",
-  "aliases": [],
+  "aliases": [
+   "Malachite green hydrochloride",
+   "Malachite green oxalate"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/880",
   "text": "Malachite green hydrochloride (CAS No. 569-64-2),Malachite green oxalate (CAS No. 18015-76-4) must not be used in cosmetics in China (STSC 2015 Table 1 #880; Chinese name: 孔雀石绿的盐酸盐和草酸盐).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "孔雀石绿的盐酸盐和草酸盐",
    "Malachite green hydrochloride （CAS No. 569-64-2）,Malachite green oxalate （CAS No. 18015-76-4）"
@@ -18698,13 +18751,14 @@
   "kind": "INGREDIENT",
   "target": "甲胺苯丙酮及其盐类",
   "aliases": [
+   "Metamfepramone",
    "甲胺苯丙酮"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/890",
   "text": "Metamfepramone (INN) (CAS No. 15351-09-4)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #890; Chinese name: 甲胺苯丙酮及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "甲胺苯丙酮及其盐类",
    "Metamfepramone （INN） （CAS No. 15351-09-4）and its salts"
@@ -18718,13 +18772,14 @@
   "kind": "INGREDIENT",
   "target": "美索庚嗪及其盐类",
   "aliases": [
+   "Metethoheptazine",
    "美索庚嗪"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/891",
   "text": "Metethoheptazine (INN) (CAS No. 509-84-2)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #891; Chinese name: 美索庚嗪及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "美索庚嗪及其盐类",
    "Metethoheptazine （INN） （CAS No. 509-84-2）and its salts"
@@ -18800,13 +18855,14 @@
   "kind": "INGREDIENT",
   "target": "美庚嗪及其盐类",
   "aliases": [
+   "Metheptazine",
    "美庚嗪"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/895",
   "text": "Metheptazine (INN) (CAS No. 469-78-3)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #895; Chinese name: 美庚嗪及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "美庚嗪及其盐类",
    "Metheptazine （INN） （CAS No. 469-78-3）and its salts"
@@ -19333,12 +19389,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "腈菌唑, 2-（4-氯苯基）-2-（1H-1,2,4-三唑-1-基甲基）己腈",
-  "aliases": [],
+  "aliases": [
+   "Myclobutanil"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/921",
   "text": "Myclobutanil (ISO), 2-(4-chlorophenyl)-2-(1H-1,2,4-triazol-1-ylmethyl) hexanenitrile (CAS No. 88671-89-0) must not be used in cosmetics in China (STSC 2015 Table 1 #921; Chinese name: 腈菌唑, 2-（4-氯苯基）-2-（1H-1,2,4-三唑-1-基甲基）己腈).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "腈菌唑, 2-（4-氯苯基）-2-（1H-1,2,4-三唑-1-基甲基）己腈",
    "Myclobutanil （ISO）, 2-（4-chlorophenyl）-2-（1H-1,2,4-triazol-1-ylmethyl） hexanenitrile （CAS No. 88671-89-0）"
@@ -19913,12 +19971,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "烯丙吗啡及其盐类和醚类",
-  "aliases": [],
+  "aliases": [
+   "Nalorphine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/949",
   "text": "Nalorphine (INN) (CAS No. 62-67-9), its salts and ethers must not be used in cosmetics in China (STSC 2015 Table 1 #949; Chinese name: 烯丙吗啡及其盐类和醚类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "烯丙吗啡及其盐类和醚类",
    "Nalorphine （INN） （CAS No. 62-67-9）, its salts and ethers"
@@ -20372,12 +20432,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "硝基甲酚类及其碱金属盐",
-  "aliases": [],
+  "aliases": [
+   "Nitrocresols"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/971",
   "text": "Nitrocresols(CAS No. 12167-20-3) and their alkali metal salts must not be used in cosmetics in China (STSC 2015 Table 1 #971; Chinese name: 硝基甲酚类及其碱金属盐).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "硝基甲酚类及其碱金属盐",
    "Nitrocresols（CAS No. 12167-20-3） and their alkali metal salts"
@@ -20600,12 +20662,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "壬基苯酚, 支链 4-壬基苯酚",
-  "aliases": [],
+  "aliases": [
+   "4-nonylphenol, branched",
+   "Nonylphenol"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/982",
   "text": "Nonylphenol (CAS No. 25154-52-3),4-nonylphenol, branched (CAS No .84852-15-3) must not be used in cosmetics in China (STSC 2015 Table 1 #982; Chinese name: 壬基苯酚, 支链 4-壬基苯酚).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "壬基苯酚,  支链 4-壬基苯酚",
    "Nonylphenol （CAS No. 25154-52-3）,4-nonylphenol, branched （CAS No .84852-15-3）"
@@ -20889,12 +20954,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "奥沙那胺及其衍生物",
-  "aliases": [],
+  "aliases": [
+   "Oxanamide"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/996",
   "text": "Oxanamide (INN) (CAS No. 126-93-2) and its derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #996; Chinese name: 奥沙那胺及其衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "奥沙那胺及其衍生物",
    "Oxanamide （INN） （CAS No. 126-93-2） and its derivatives"
@@ -21143,13 +21210,14 @@
   "kind": "INGREDIENT",
   "target": "对乙氧卡因及其盐类",
   "aliases": [
+   "Parethoxycaine",
    "对乙氧卡因"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1008",
   "text": "Parethoxycaine (INN) (CAS No. 94-23-5)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #1008; Chinese name: 对乙氧卡因及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "对乙氧卡因及其盐类",
    "Parethoxycaine （INN） （CAS No. 94-23-5）and its salts"
@@ -21677,12 +21745,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "芬美曲秦及其衍生物和盐类",
-  "aliases": [],
+  "aliases": [
+   "Phenmetrazine"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1034",
   "text": "Phenmetrazine (INN) (CAS No. 134-49-6), its derivatives and salts must not be used in cosmetics in China (STSC 2015 Table 1 #1034; Chinese name: 芬美曲秦及其衍生物和盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "芬美曲秦及其衍生物和盐类",
    "Phenmetrazine （INN） （CAS No. 134-49-6）, its derivatives and salts"
@@ -21882,12 +21952,15 @@
   ],
   "kind": "INGREDIENT",
   "target": "磷及金属磷化物",
-  "aliases": [],
+  "aliases": [
+   "metal phosphides",
+   "Phosphorus"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1044",
   "text": "Phosphorus (CAS No. 7723-14-0) and metal phosphides must not be used in cosmetics in China (STSC 2015 Table 1 #1044; Chinese name: 磷及金属磷化物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "磷及金属磷化物",
    "Phosphorus （CAS No. 7723-14-0） and metal phosphides"
@@ -22297,12 +22370,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "普鲁卡因胺及其盐类和衍生物",
-  "aliases": [],
+  "aliases": [
+   "Procainamide"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1064",
   "text": "Procainamide (INN) (CAS No. 51-06-9), its salts and derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #1064; Chinese name: 普鲁卡因胺及其盐类和衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "普鲁卡因胺及其盐类和衍生物",
    "Procainamide （INN） （CAS No. 51-06-9）, its salts and derivatives"
@@ -23955,13 +24030,14 @@
   "kind": "INGREDIENT",
   "target": "司巴丁及其盐类",
   "aliases": [
+   "Sparteine",
    "司巴丁"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1142",
   "text": "Sparteine (INN) (CAS No. 90-39-1)and its salts must not be used in cosmetics in China (STSC 2015 Table 1 #1142; Chinese name: 司巴丁及其盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "司巴丁及其盐类",
    "Sparteine （INN） （CAS No. 90-39-1）and its salts"
@@ -24054,12 +24130,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "羊角拗质素及其糖苷配基以及相应的衍生物",
-  "aliases": [],
+  "aliases": [
+   "Strophantines"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1147",
   "text": "Strophantines (CAS No. 11005-63-3), their aglucones and their respective derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #1147; Chinese name: 羊角拗质素及其糖苷配基以及相应的衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "羊角拗质素及其糖苷配基以及相应的衍生物",
    "Strophantines （CAS No. 11005-63-3）, their aglucones and their respective derivatives"
@@ -25300,13 +25378,14 @@
   "kind": "INGREDIENT",
   "target": "硫脲及其衍生物（化妆品限用组分中限用的除外）",
   "aliases": [
+   "Thiourea",
    "硫脲及其衍生物"
   ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1207",
   "text": "Thiourea (CAS No. 62-56-6) and its derivatives, with the exception of the one listed in restricted substances in cosmetics products must not be used in cosmetics in China (STSC 2015 Table 1 #1207; Chinese name: 硫脲及其衍生物（化妆品限用组分中限用的除外）).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "condition": "硫脲及其衍生物（化妆品限用组分中限用的除外） / Thiourea (CAS No. 62-56-6) and its derivatives, with the exception of the one listed in restricted substances in cosmetics products",
   "sourceQuotes": [
    "硫脲及其衍生物（化妆品限用组分中限用的除外）",
@@ -25483,12 +25562,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "甲苯胺类及其同分异构体,盐类以及卤化和磺化衍生物",
-  "aliases": [],
+  "aliases": [
+   "Toluidines"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1216",
   "text": "Toluidines(CAS No. 26915-12-8), their isomers, salts and halogenated and sulfonated derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #1216; Chinese name: 甲苯胺类及其同分异构体,盐类以及卤化和磺化衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "甲苯胺类及其同分异构体,盐类以及卤化和磺化衍生物",
    "Toluidines（CAS No. 26915-12-8）, their isomers, salts and halogenated and sulfonated derivatives"
@@ -26060,12 +26141,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "异庚胺及其同分异构体和盐类",
-  "aliases": [],
+  "aliases": [
+   "Tuaminoheptane"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1244",
   "text": "Tuaminoheptane (INN) (CAS No. 123-82-0), its isomers and salts must not be used in cosmetics in China (STSC 2015 Table 1 #1244; Chinese name: 异庚胺及其同分异构体和盐类).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "异庚胺及其同分异构体和盐类",
    "Tuaminoheptane （INN） （CAS No. 123-82-0）, its isomers and salts"
@@ -26284,12 +26367,14 @@
   ],
   "kind": "INGREDIENT",
   "target": "二甲苯胺类及它们的同分异构体, 盐类以及卤化的和磺化的衍生物",
-  "aliases": [],
+  "aliases": [
+   "Xylidines"
+  ],
   "ruleStatus": "BANNED",
   "citation": "China STSC 2015 Table 1/1255",
   "text": "Xylidines(CAS No. 1300-73-8), their isomers, salts and halogenated and sulfonated derivatives must not be used in cosmetics in China (STSC 2015 Table 1 #1255; Chinese name: 二甲苯胺类及它们的同分异构体, 盐类以及卤化的和磺化的衍生物).",
   "sourceUrl": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1622194813433069540.doc",
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-21",
   "sourceQuotes": [
    "二甲苯胺类及它们的同分异构体,  盐类以及卤化的和磺化的衍生物",
    "Xylidines（CAS No. 1300-73-8）, their isomers, salts and halogenated and sulfonated derivatives"

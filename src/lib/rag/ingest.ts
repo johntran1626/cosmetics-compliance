@@ -11,6 +11,11 @@ import aseanAnnexVI from "../../../data/rules/asean/annex-vi.json";
 import aseanAnnexVII from "../../../data/rules/asean/annex-vii.json";
 import aseanCuratedAliases from "../../../data/rules/asean/curated-aliases.json";
 import aseanClaims from "../../../data/rules/asean/claims.json";
+import aseanDiseaseClaims from "../../../data/rules/asean/disease-claims.json";
+import euDiseaseClaims from "../../../data/rules/eu/disease-claims.json";
+import turkeyDiseaseClaims from "../../../data/rules/turkey/disease-claims.json";
+import saudiDiseaseClaims from "../../../data/rules/saudi/disease-claims.json";
+import indiaDiseaseClaims from "../../../data/rules/india/disease-claims.json";
 import indonesiaOverlay from "../../../data/rules/indonesia/overlay.json";
 import aseanMemberExceptions from "../../../data/rules/asean/member-exceptions.json";
 import chinaIecic from "../../../data/rules/china/iecic.json";
@@ -259,6 +264,11 @@ export function loadSeedRuleCards(): RegulatoryRuleCard[] {
  * Regenerate with the matching script; never edit these files by hand.
  */
 const PARSED_RULE_FILES: unknown[][] = [
+  aseanDiseaseClaims,
+  euDiseaseClaims,
+  turkeyDiseaseClaims,
+  saudiDiseaseClaims,
+  indiaDiseaseClaims,
   aseanAnnexII,
   aseanAnnexIII,
   aseanAnnexIV,

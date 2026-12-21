@@ -182,6 +182,8 @@ def main():
         c["sourceQuotes"] = c["sourceQuotes"] + [q for q in quotes if q not in c["sourceQuotes"]]
         review["unquoted"] += [(c["id"], p) for p in missing]
         printed_aliases(c, index, review["dropped"])
+        # A country note from the ASEAN bridge, not a name (user decision 2026-12-21).
+        c["aliases"] = [a for a in c.get("aliases", []) if not a.startswith("Singapore:")]
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "preservatives.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
     lines = [

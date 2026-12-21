@@ -5,6 +5,7 @@ export const contract: MarketContract = {
   market: "ASEAN_ACD",
   curatedAliasFiles: ["data/rules/asean/curated-aliases.json"],
   entries: [
+    { file: "data/rules/asean/disease-claims.json", markets: ["ASEAN_ACD"], sources: ["data/sources/asean"], citationPrefixes: ["ASEAN Cosmetic Claim Guideline"], gaps: [] },
     { file: "data/rules/asean/annex-ii.json", markets: ["ASEAN_ACD"], sources: ["data/sources/asean"], citationPrefixes: ["ASEAN Cosmetic Directive Annex II"], gaps: [] },
     { file: "data/rules/asean/annex-iii.json", markets: ["ASEAN_ACD"], sources: ["data/sources/asean"], citationPrefixes: ["ASEAN Cosmetic Directive Annex III"], gaps: [] },
     { file: "data/rules/asean/annex-iv.json", markets: ["ASEAN_ACD"], sources: ["data/sources/asean"], citationPrefixes: ["ASEAN Cosmetic Directive Annex IV"],

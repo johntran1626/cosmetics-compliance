@@ -6,7 +6,7 @@
  * data yet, so checking against it would return a false PASS.
  */
 
-import type { ProductCategory } from "@/lib/schemas/compliance";
+import type { CertificateType, ProductCategory } from "@/lib/schemas/compliance";
 
 export const MARKET_IDS = [
   "US_FDA",
@@ -76,6 +76,19 @@ export interface MarketDefinition {
    * Inherited by member markets.
    */
   positiveLists?: PositiveList[];
+  /**
+   * Certificates the law requires for every cosmetic sold here (e.g. halal in Indonesia).
+   * Not inherited. With a certificate entered: PASS, shown in the result; without one: WARN.
+   */
+  requiredCertificates?: RequiredCertificate[];
+}
+
+export interface RequiredCertificate {
+  type: CertificateType;
+  /** Exact citation of the requirement. */
+  citation: string;
+  /** Plain-English statement of the requirement, shown when no certificate is entered. */
+  requirement: string;
 }
 
 export interface PositiveList {
@@ -99,7 +112,8 @@ const ASEAN_NOT_COVERED = [
   "Product notification to the national regulator before sale",
   "Product Information File (PIF) held by the local responsible person",
   "Labeling content and language requirements",
-  "Marketing claims: only the 20 example claims in the ASEAN Cosmetic Claim Guideline §3 are matched; the guideline says that list is not exhaustive, so other disease or treatment claims (e.g. eczema, psoriasis) need manual review",
+  "Sodium and potassium hydroxide: the limits by use and pH in ASEAN Annex III/15a (cuticle solvent, hair straightener, depilatory, pH adjuster) are not checked; potassium hydroxide is matched only to the callosity-remover entry 15d",
+  "Marketing claims: the 20 example claims in the ASEAN Cosmetic Claim Guideline §3 and claims to treat, cure or prevent a named disease are matched; other claims need manual review",
   "Petroleum, coal-tar and natural-gas derived ingredients: benzene (0.1%) and benzo[a]pyrene (0.005%) contaminant limits, ASEAN Annex II 1539–1542 (check supplier certificates)",
 ];
 
@@ -148,7 +162,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "CPNP notification and EU Responsible Person",
       "Cosmetic Product Safety Report and Product Information File",
       "Labeling requirements (Article 19)",
-      "Marketing claims: none are checked for this market (no claim rules loaded from Article 20 or the common criteria of Regulation 655/2013); review any claims manually",
+      "Sodium and potassium hydroxide: the limits by use and pH in Annex III/15a (cuticle solvent, hair straightener, depilatory, pH adjuster) are not checked; potassium hydroxide is matched only to the callosity-remover entry 15d",
+      "Marketing claims: only claims to treat, cure or prevent a named disease are matched; other claims (Article 20 and the common criteria of Regulation 655/2013) need manual review",
       "Petroleum, coal, tar and natural-gas derived ingredients: benzene and benzo[a]pyrene contaminant limits, Annex II 1539–1542 (check supplier certificates)",
       "Nanomaterial characteristics required for (nano) UV filters and colorants (Annex IV/VI conditions are shown, not checked)",
     ],
@@ -186,9 +201,22 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     "Thai rules on alcohol hand-sanitising cosmetics (MoPH notification B.E. 2563)",
     "Plastic microbeads are only detected when listed by name, not from polymer INCI names",
   ]),
-  ID_BPOM: aseanMember("ID_BPOM", "Indonesia (BPOM)", [
-    "Halal certification and labeling (BPJPH)",
-  ]),
+  ID_BPOM: {
+    ...aseanMember("ID_BPOM", "Indonesia (BPOM)", [
+      "Halal: the certificate entered is not verified with BPJPH; the halal label and the phase-in dates for cosmetics (Government Regulation 42/2024 as amended by 40/2026) are not checked. Products made from haram materials are exempt from certification but must say they are not halal (Law 33/2014 Art. 26)",
+    ]),
+    // Law 33/2014 Art. 1(1): "Produk" includes cosmetics ("kosmetik"); Art. 4: "Produk yang masuk,
+    // beredar, dan diperdagangkan di wilayah Indonesia wajib bersertifikat halal." Source saved in
+    // data/sources/indonesia/halal/. Behaviour (certificate entered → PASS, none → WARN) set by the user 2026-12-21.
+    requiredCertificates: [
+      {
+        type: "HALAL",
+        citation: "Indonesia Law 33/2014 on Halal Product Assurance Art. 4",
+        requirement:
+          "Products, including cosmetics, that enter, circulate and are traded in Indonesia must be halal certified",
+      },
+    ],
+  },
   PH_FDA: aseanMember("PH_FDA", "Philippines (FDA)"),
   VN_DAV: aseanMember("VN_DAV", "Vietnam (DAV)"),
   BN_MOH: aseanMember("BN_MOH", "Brunei (MOH)"),
@@ -308,7 +336,7 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Import registration or manufacturing license",
       "BIS standard conformity and labeling",
-      "Marketing claims: none are checked for this market (no claim rules loaded); review any claims manually",
+      "Marketing claims: only claims to treat, cure or prevent a named disease are matched; other claims need manual review",
       "Preservatives not on IS 4707 Part 3 and UV filters not on IS 4707 Part 4 Table 1: the label does not say which ingredient is used for that purpose, and the standard does not say in words that others are banned",
       "Purity of raw materials (colourant purity criteria, impurity caps): check the supplier's specification",
       "Animal testing bans (rules 18(4), 39(7)), heavy-metal limits in colours (rule 39(3)), soap colours (Tenth Schedule Part II), country-of-origin standards for products outside the Ninth Schedule (rule 39(1))",
@@ -327,7 +355,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
       "Product notification (ÜTS) and responsible person",
       "Product safety report and product information file",
       "Labeling requirements (Article 22), including fragrance allergen labeling",
-      "Marketing claims: none are checked for this market (no claim rules loaded); review any claims manually",
+      "Sodium and potassium hydroxide: the limits by use and pH in Annex III/15a (cuticle solvent, hair straightener, depilatory, pH adjuster) are not checked; potassium hydroxide is matched only to the callosity-remover entry 15d",
+      "Marketing claims: only claims to treat, cure or prevent a named disease are matched; other claims need manual review",
       "EU changes since July 2023 that Turkey has not adopted (its annexes were last amended on 5 March 2024): newer EU bans and limits (e.g. 4-methylbenzylidene camphor, retinol, alpha-arbutin, triclosan) are not applied unless Turkey's own text has them",
       "Petroleum, coal-tar and natural-gas derived ingredients: benzene and benzo[a]pyrene contaminant limits, Annex II 1539–1542 (check supplier certificates)",
       "Preservatives and UV filters not in Annexes V and VI (Article 17(1)(ç), (d)): the label does not say which ingredient is used for that purpose",
@@ -354,7 +383,8 @@ export const MARKETS: Record<MarketId, MarketDefinition> = {
     notCovered: [
       "Product notification and listing with SFDA before sale, and the local representative",
       "Labeling requirements, including Arabic labeling",
-      "Marketing claims: none are checked for this market (no claim rules loaded); review any claims manually",
+      "Sodium and potassium hydroxide: the limits by use and pH in restricted list entry 15a (cuticle solvent, hair straightener, depilatory, pH adjuster) are not checked; potassium hydroxide is matched only to the callosity-remover entry 15d",
+      "Marketing claims: only claims to treat, cure or prevent a named disease are matched; other claims need manual review",
       "Halal requirements: ingredients derived from animals that are Haram (SFDA prohibited list 1752) can't be told from ingredient names (check supplier certificates)",
       "SFDA.CO/GSO 1943 (safety requirements of cosmetics) and SFDA circulars beyond the published ingredient lists",
       "Preservatives and UV filters that are not on SFDA's allowed lists: the label does not say which ingredient is used for that purpose (unlisted colorants WARN)",

@@ -28,13 +28,15 @@ describe("Turkey Cosmetic Products Regulation: cards", () => {
   });
 
   it("every card cites its annex entry at the end of its text, with source and dates", async () => {
+    // Annex/list cards only: the disease-claim card cites the regulation's articles (disease-claims.test.ts).
     const bad = (await turkeyCards()).filter(
       (c) =>
-        !c.text.endsWith(`${c.citation}.`) ||
+        c.kind === "INGREDIENT" &&
+        (!c.text.endsWith(`${c.citation}.`) ||
         c.effectiveDate !== "2024-03-05" ||
         c.lastVerified !== "2026-12-18" ||
         !c.sourceUrl?.startsWith("https://www.mevzuat.gov.tr/") ||
-        c.sourceQuotes.length === 0,
+        c.sourceQuotes.length === 0),
     );
     expect(bad.map((c) => c.id)).toEqual([]);
   });

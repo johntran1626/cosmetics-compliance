@@ -381,7 +381,13 @@ def parse_limit(limit: str, remark: str, section: str = ""):
     return out
 
 
+# Fragments of a printed name that are not names on their own (user decision 2026-12-21): "(ISO)" marker,
+# "알킬" (alkyl) cut from "알킬(C12-C22)...".
+JUNK_ALIASES = {"ISO", "알킬"}
+
+
 def card(cid, name, aliases, status, citation, text, quotes, **extra):
+    aliases = {a for a in aliases if a not in JUNK_ALIASES}
     c = {
         "id": cid,
         "markets": ["KR_MFDS"],

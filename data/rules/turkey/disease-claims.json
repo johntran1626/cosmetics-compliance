@@ -1,0 +1,25 @@
+[
+ {
+  "id": "tr-disease-claim",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "CLAIM",
+  "target": "sahip olmadığı özellikler veya fonksiyonların bulunduğunu ima eden",
+  "ruleStatus": "BANNED",
+  "claimPatterns": [
+   "^(?=.*\\b(cur(e|es|ed|ing)|treat(s|ed|ing|ment|ments)?|heal(s|ed|ing)?|prevent(s|ed|ing|ion)?|reliev(e|es|ed|ing)|remed(y|ies)|therap(y|ies|eutic)|clears? up|gets? rid of|fights?|combats?|eliminat\\w*)\\b)(?=.*\\b(eczema|psoriasis|dermatitis|rosacea|vitiligo|infections?|fungal|ringworm|athlete'?s foot|warts?|cold sores?|herpes|impetigo|scabies|lice|shingles|hives|urticaria|cancer|tumou?rs?|diabetes|arthritis|lupus|leprosy|leucoderma|keratosis|diseases?|disorders?)\\b)(?!.*\\b(eczema|psoriasis|dermatitis|rosacea|acne)-prone\\b)(?!.*\\bprone to\\b)",
+   "^(?=.*\\banti-?(eczema|psoriasis|dermatitis|rosacea|fungal|viral|infective)\\b)(?!.*\\b(eczema|psoriasis|dermatitis|rosacea|acne)-prone\\b)(?!.*\\bprone to\\b)"
+  ],
+  "citation": "Turkey Cosmetics Regulation Article 23(1) and Article 4(1)(ö): disease or treatment claim",
+  "text": "A claim to treat, cure or prevent a disease (e.g. \"cures eczema\", \"treats psoriasis\", \"prevents infection\"). A cosmetic product's purpose is cleaning, perfuming, changing appearance, protecting, keeping in good condition or correcting body odours (Article 4(1)(ö)); labelling and advertising must not imply characteristics or functions the product does not have (Article 23(1)).",
+  "sourceQuotes": [
+   "bu ürünlerin sahip olmadığı özellikler veya fonksiyonların bulunduğunu ima eden metinler, adlar, ticari markalar, tescilli ticari markalar, resimler ve figüratif veya diğer işaretler kullanılamaz",
+   "temel amacı bu kısımları temizlemek, koku vermek, görünümünü değiştirmek, bunları korumak, iyi bir durumda tutmak veya vücut kokularını düzeltmek"
+  ],
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "lastVerified": "2026-12-21",
+  "effectiveDate": "2023-07-11",
+  "noSoftening": true
+ }
+]
