@@ -5,7 +5,6 @@ Rules for anyone (person or AI agent) changing this project. Personal workflow n
 
 ## Verify every change
 - Run `./scripts/check.sh` (typecheck, ESLint with zero warnings, ruff, Vitest) and fix failures before calling anything done.
-- Keep `PROGRESS.md` and `FEATURE_MAP.md` current.
 
 ## Project facts
 - Stack: Next.js App Router, strict TypeScript, Zod, Vitest; Python scripts build the rule files.

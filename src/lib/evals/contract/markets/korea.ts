@@ -1,6 +1,6 @@
 import type { MarketContract } from "../types";
 
-// English names on Annex 1/2 cards come from the CAS bridge (PROGRESS.md "CAS bridge"): names of
+// English names on Annex 1/2 cards come from the CAS bridge: names of
 // ASEAN Annex II/III/VI/VII and China STSC Table 1 cards with the same CAS numbers, so those saved
 // sources are listed too. Curated (CosIng-verified) names are in curated-aliases.json.
 const BRIDGE = ["data/sources/korea", "data/sources/asean", "data/sources/china"];

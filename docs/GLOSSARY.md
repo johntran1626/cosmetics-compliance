@@ -48,7 +48,7 @@ A living cheat sheet of every technical and AI term we use in this project, writ
 
 ## How We Work: Done → Delegate → Check
 
-One loop for a whole project, a single feature, or one prompt (full guide: `docs/WORKFLOW_GUIDE.md`):
+One loop for a whole project, a single feature, or one prompt:
 
 - **Done:** Decide what finished looks like *before* opening the AI: the input/output schema plus golden cases, or for one prompt, a "Done when" line.
 - **Delegate:** Hand the AI one small step + the files it should read + what it must not change.
