@@ -1,0 +1,3736 @@
+[
+  {
+    "id": "kr-color-1",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "녹색 204 호 (피라닌콘크, Pyranine Conc)",
+    "aliases": [
+      "CI 59040",
+      "Pyranine Conc",
+      "녹색 204 호",
+      "피라닌콘크"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/1",
+    "text": "녹색 204 호 (피라닌콘크, Pyranine Conc) (CI 59040) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; limit 0.01%; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.1).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "녹색 204 호 (피라닌콘크, Pyranine Conc)* CI 59040",
+      "눈 주위 및 입술에 사용할 수 없음",
+      "◎ 사용한도 0.01%"
+    ],
+    "namePatterns": [
+      "^녹색\\s*204\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?59040$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.01
+      }
+    ]
+  },
+  {
+    "id": "kr-color-2",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "녹색 401 호 (나프톨그린 B, Naphthol Green B)",
+    "aliases": [
+      "CI 10020",
+      "Naphthol Green B",
+      "나프톨그린 B",
+      "녹색 401 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/2",
+    "text": "녹색 401 호 (나프톨그린 B, Naphthol Green B) (CI 10020) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.2).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "녹색 401 호 (나프톨그린 B, Naphthol Green B)* CI 10020",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^녹색\\s*401\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?10020$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-3",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "등색 206 호 (디요오드플루오레세인, Diiodofluorescein)",
+    "aliases": [
+      "CI 45425:1",
+      "Diiodofluorescein",
+      "등색 206 호",
+      "디요오드플루오레세인"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/3",
+    "text": "등색 206 호 (디요오드플루오레세인, Diiodofluorescein) (CI 45425:1) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.3).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "등색 206 호 (디요오드플루오레세인, Diiodofluorescein)* CI 45425:1",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^등색\\s*206\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45425:1$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-4",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "등색 207 호 (에리트로신 옐로위쉬 NA, Erythrosine Yellowish NA)",
+    "aliases": [
+      "CI 45425",
+      "Erythrosine Yellowish NA",
+      "등색 207 호",
+      "에리트로신 옐로위쉬 NA"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/4",
+    "text": "등색 207 호 (에리트로신 옐로위쉬 NA, Erythrosine Yellowish NA) (CI 45425) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.4).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "등색 207 호 (에리트로신 옐로위쉬 NA, Erythrosine Yellowish NA)* CI 45425",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^등색\\s*207\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45425$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-5",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "자색 401 호 (알리주롤퍼플, Alizurol Purple)",
+    "aliases": [
+      "Alizurol Purple",
+      "CI 60730",
+      "알리주롤퍼플",
+      "자색 401 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/5",
+    "text": "자색 401 호 (알리주롤퍼플, Alizurol Purple) (CI 60730) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.5).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "자색 401 호 (알리주롤퍼플, Alizurol Purple)* CI 60730",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^자색\\s*401\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?60730$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-6",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 205 호 (리톨레드, Lithol Red)",
+    "aliases": [
+      "CI 15630",
+      "Lithol Red",
+      "리톨레드",
+      "적색 205 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/6",
+    "text": "적색 205 호 (리톨레드, Lithol Red) (CI 15630) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; limit 3%; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.6).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 205 호 (리톨레드, Lithol Red)* CI 15630",
+      "눈 주위 및 입술에 사용할 수 없음",
+      "◎ 사용한도 3%"
+    ],
+    "namePatterns": [
+      "^적색\\s*205\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15630$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-7",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 206 호 (리톨레드 CA, Lithol Red CA)",
+    "aliases": [
+      "CI 15630:2",
+      "Lithol Red CA",
+      "리톨레드 CA",
+      "적색 206 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/7",
+    "text": "적색 206 호 (리톨레드 CA, Lithol Red CA) (CI 15630:2) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; limit 3%; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.7).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 206 호 (리톨레드 CA, Lithol Red CA)* CI 15630:2",
+      "눈 주위 및 입술에 사용할 수 없음",
+      "◎ 사용한도 3%"
+    ],
+    "namePatterns": [
+      "^적색\\s*206\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15630:2$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-8",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 207 호 (리톨레드 BA, Lithol Red BA)",
+    "aliases": [
+      "CI 15630:1",
+      "Lithol Red BA",
+      "리톨레드 BA",
+      "적색 207 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/8",
+    "text": "적색 207 호 (리톨레드 BA, Lithol Red BA) (CI 15630:1) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; limit 3%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.8).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 207 호 (리톨레드 BA, Lithol Red BA) CI 15630:1",
+      "눈 주위 및 입술에 사용할 수 없음",
+      "◎ 사용한도 3%"
+    ],
+    "namePatterns": [
+      "^적색\\s*207\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15630:1$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-9",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 208 호 (리톨레드 SR, Lithol Red SR)",
+    "aliases": [
+      "CI 15630:3",
+      "Lithol Red SR",
+      "리톨레드 SR",
+      "적색 208 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/9",
+    "text": "적색 208 호 (리톨레드 SR, Lithol Red SR) (CI 15630:3) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; limit 3%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.9).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 208 호 (리톨레드 SR, Lithol Red SR) CI 15630:3",
+      "눈 주위 및 입술에 사용할 수 없음",
+      "◎ 사용한도 3%"
+    ],
+    "namePatterns": [
+      "^적색\\s*208\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15630:3$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-10",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 219 호 (브릴리안트레이크레드 R, Brilliant Lake Red R)",
+    "aliases": [
+      "Brilliant Lake Red R",
+      "CI 15800",
+      "브릴리안트레이크레드 R",
+      "적색 219 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/10",
+    "text": "적색 219 호 (브릴리안트레이크레드 R, Brilliant Lake Red R) (CI 15800) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.10).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 219 호 (브릴리안트레이크레드 R, Brilliant Lake Red R)* CI 15800",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*219\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15800$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-11",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 225 호 (수단 III, Sudan III)",
+    "aliases": [
+      "CI 26100",
+      "Sudan III",
+      "수단 III",
+      "적색 225 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/11",
+    "text": "적색 225 호 (수단 III, Sudan III) (CI 26100) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.11).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 225 호 (수단 III, Sudan III)* CI 26100",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*225\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?26100$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-12",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 405 호 (퍼머넌트레드 F5R, Permanent Red F5R)",
+    "aliases": [
+      "CI 15865:2",
+      "Permanent Red F5R",
+      "적색 405 호",
+      "퍼머넌트레드 F5R"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/12",
+    "text": "적색 405 호 (퍼머넌트레드 F5R, Permanent Red F5R) (CI 15865:2) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.12).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 405 호 (퍼머넌트레드 F5R, Permanent Red F5R) CI 15865:2",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*405\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15865:2$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-13",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 504 호 (폰소 SX, Ponceau SX)",
+    "aliases": [
+      "CI 14700",
+      "Ponceau SX",
+      "적색 504 호",
+      "폰소 SX"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/13",
+    "text": "적색 504 호 (폰소 SX, Ponceau SX) (CI 14700) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.13).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 504 호 (폰소 SX, Ponceau SX)* CI 14700",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*504\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?14700$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-14",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "청색 404 호 (프탈로시아닌블루, Phthalocyanine Blue)",
+    "aliases": [
+      "CI 74160",
+      "Phthalocyanine Blue",
+      "청색 404 호",
+      "프탈로시아닌블루"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/14",
+    "text": "청색 404 호 (프탈로시아닌블루, Phthalocyanine Blue) (CI 74160) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.14).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "청색 404 호 (프탈로시아닌블루, Phthalocyanine Blue)* CI 74160",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^청색\\s*404\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?74160$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-15",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 202 호의 (2) (우라닌 K, Uranine K)",
+    "aliases": [
+      "CI 45350",
+      "Uranine K",
+      "우라닌 K",
+      "황색 202 호의 (2)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/15",
+    "text": "황색 202 호의 (2) (우라닌 K, Uranine K) (CI 45350) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; limit 6%; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.15).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 202 호의 (2) (우라닌 K, Uranine K)* CI 45350",
+      "눈 주위 및 입술에 사용할 수 없음",
+      "◎ 사용한도 6%"
+    ],
+    "namePatterns": [
+      "^황색\\s*202\\s*호\\s*의?\\s*\\(2\\)(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45350$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-16",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 204 호 (퀴놀린옐로우 SS, Quinoline Yellow SS)",
+    "aliases": [
+      "CI 47000",
+      "Quinoline Yellow SS",
+      "퀴놀린옐로우 SS",
+      "황색 204 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/16",
+    "text": "황색 204 호 (퀴놀린옐로우 SS, Quinoline Yellow SS) (CI 47000) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.16).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 204 호 (퀴놀린옐로우 SS, Quinoline Yellow SS)* CI 47000",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^황색\\s*204\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?47000$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-17",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 401 호 (한자옐로우, Hanza Yellow)",
+    "aliases": [
+      "CI 11680",
+      "Hanza Yellow",
+      "한자옐로우",
+      "황색 401 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/17",
+    "text": "황색 401 호 (한자옐로우, Hanza Yellow) (CI 11680) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.17).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 401 호 (한자옐로우, Hanza Yellow)* CI 11680",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^황색\\s*401\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?11680$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-18",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 403 호의 (1) (나프톨옐로우 S, Naphthol Yellow S)",
+    "aliases": [
+      "CI 10316",
+      "Naphthol Yellow S",
+      "나프톨옐로우 S",
+      "황색 403 호의 (1)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/18",
+    "text": "황색 403 호의 (1) (나프톨옐로우 S, Naphthol Yellow S) (CI 10316) is a permitted cosmetic colorant in Korea: not around the eyes or on the lips; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.18).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 403 호의 (1) (나프톨옐로우 S, Naphthol Yellow S) CI 10316",
+      "눈 주위 및 입술에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^황색\\s*403\\s*호\\s*의?\\s*\\(1\\)(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?10316$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-19",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "등색 205 호 (오렌지II, Orange II)",
+    "aliases": [
+      "CI 15510",
+      "Orange II",
+      "등색 205 호",
+      "오렌지II"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/19",
+    "text": "등색 205 호 (오렌지II, Orange II) (CI 15510) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.19).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "등색 205 호 (오렌지II, Orange II) CI 15510",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^등색\\s*205\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15510$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-20",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 203 호 (퀴놀린옐로우 WS, Quinoline Yellow WS)",
+    "aliases": [
+      "CI 47005",
+      "Quinoline Yellow WS",
+      "퀴놀린옐로우 WS",
+      "황색 203 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/20",
+    "text": "황색 203 호 (퀴놀린옐로우 WS, Quinoline Yellow WS) (CI 47005) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.20).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 203 호 (퀴놀린옐로우 WS, Quinoline Yellow WS) CI 47005",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^황색\\s*203\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?47005$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-21",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "녹색 3 호 (패스트그린 FCF, Fast Green FCF)",
+    "aliases": [
+      "CI 42053",
+      "Fast Green FCF",
+      "녹색 3 호",
+      "패스트그린 FCF"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/21",
+    "text": "녹색 3 호 (패스트그린 FCF, Fast Green FCF) (CI 42053) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.21).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "녹색 3 호 (패스트그린 FCF, Fast Green FCF) CI 42053"
+    ],
+    "namePatterns": [
+      "^녹색\\s*3\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?42053$"
+    ]
+  },
+  {
+    "id": "kr-color-22",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "녹색 201 호 (알리자린시아닌그린 F, Alizarine Cyanine Green F)",
+    "aliases": [
+      "Alizarine Cyanine Green F",
+      "CI 61570",
+      "녹색 201 호",
+      "알리자린시아닌그린 F"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/22",
+    "text": "녹색 201 호 (알리자린시아닌그린 F, Alizarine Cyanine Green F) (CI 61570) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.22).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "녹색 201 호 (알리자린시아닌그린 F, Alizarine Cyanine Green F)* CI 61570"
+    ],
+    "namePatterns": [
+      "^녹색\\s*201\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?61570$"
+    ]
+  },
+  {
+    "id": "kr-color-23",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "녹색 202 호 (퀴니자린그린 SS, Quinizarine Green SS)",
+    "aliases": [
+      "CI 61565",
+      "Quinizarine Green SS",
+      "녹색 202 호",
+      "퀴니자린그린 SS"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/23",
+    "text": "녹색 202 호 (퀴니자린그린 SS, Quinizarine Green SS) (CI 61565) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.23).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "녹색 202 호 (퀴니자린그린 SS, Quinizarine Green SS)* CI 61565"
+    ],
+    "namePatterns": [
+      "^녹색\\s*202\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?61565$"
+    ]
+  },
+  {
+    "id": "kr-color-24",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "등색 201 호 (디브로모플루오레세인, Dibromofluorescein)",
+    "aliases": [
+      "CI 45370",
+      "Dibromofluorescein",
+      "등색 201 호",
+      "디브로모플루오레세인"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/24",
+    "text": "등색 201 호 (디브로모플루오레세인, Dibromofluorescein) (CI 45370) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.24).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "등색 201 호 (디브로모플루오레세인, Dibromofluorescein) CI 45370",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^등색\\s*201\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45370$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-25",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "자색 201 호 (알리주린퍼플 SS, Alizurine Purple SS)",
+    "aliases": [
+      "Alizurine Purple SS",
+      "CI 60725",
+      "알리주린퍼플 SS",
+      "자색 201 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/25",
+    "text": "자색 201 호 (알리주린퍼플 SS, Alizurine Purple SS) (CI 60725) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.25).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "자색 201 호 (알리주린퍼플 SS, Alizurine Purple SS)* CI 60725"
+    ],
+    "namePatterns": [
+      "^자색\\s*201\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?60725$"
+    ]
+  },
+  {
+    "id": "kr-color-26",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 2 호 (아마란트, Amaranth)",
+    "aliases": [
+      "Amaranth",
+      "CI 16185",
+      "아마란트",
+      "적색 2 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/26",
+    "text": "적색 2 호 (아마란트, Amaranth) (CI 16185) is a permitted cosmetic colorant in Korea: not in products for infants or labelled for children aged 13 or under; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.26).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 2 호 (아마란트, Amaranth) CI 16185",
+      "영유아용 제품류 또는 만 13세 이하 어린이가 사용할 수 있음을 특정하여 표시하는 제품에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*2\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?16185$"
+    ]
+  },
+  {
+    "id": "kr-color-27",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 40 호 (알루라레드 AC, Allura Red AC)",
+    "aliases": [
+      "Allura Red AC",
+      "CI 16035",
+      "알루라레드 AC",
+      "적색 40 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/27",
+    "text": "적색 40 호 (알루라레드 AC, Allura Red AC) (CI 16035) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.27).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 40 호 (알루라레드 AC, Allura Red AC) CI 16035"
+    ],
+    "namePatterns": [
+      "^적색\\s*40\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?16035$"
+    ]
+  },
+  {
+    "id": "kr-color-28",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 102 호 (뉴콕신, New Coccine)",
+    "aliases": [
+      "CI 16255",
+      "New Coccine",
+      "뉴콕신",
+      "적색 102 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/28",
+    "text": "적색 102 호 (뉴콕신, New Coccine) (CI 16255) is a permitted cosmetic colorant in Korea: not in products for infants or labelled for children aged 13 or under; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.28).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 102 호 (뉴콕신, New Coccine) CI 16255",
+      "영유아용 제품류 또는 만 13세 이하 어린이가 사용할 수 있음을 특정하여 표시하는 제품에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*102\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?16255$"
+    ]
+  },
+  {
+    "id": "kr-color-29",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 103 호의 (1) (에오신 YS, Eosine YS)",
+    "aliases": [
+      "CI 45380",
+      "Eosine YS",
+      "에오신 YS",
+      "적색 103 호의 (1)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/29",
+    "text": "적색 103 호의 (1) (에오신 YS, Eosine YS) (CI 45380) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.29).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 103 호의 (1) (에오신 YS, Eosine YS) CI 45380",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*103\\s*호\\s*의?\\s*\\(1\\)(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45380$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-30",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 104 호의 (1) (플록신 B, Phloxine B)",
+    "aliases": [
+      "CI 45410",
+      "Phloxine B",
+      "적색 104 호의 (1)",
+      "플록신 B"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/30",
+    "text": "적색 104 호의 (1) (플록신 B, Phloxine B) (CI 45410) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.30).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 104 호의 (1) (플록신 B, Phloxine B) CI 45410",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*104\\s*호\\s*의?\\s*\\(1\\)(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45410$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-31",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 104 호의 (2) (플록신 BK, Phloxine BK)",
+    "aliases": [
+      "CI 45410",
+      "Phloxine BK",
+      "적색 104 호의 (2)",
+      "플록신 BK"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/31",
+    "text": "적색 104 호의 (2) (플록신 BK, Phloxine BK) (CI 45410) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.31).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 104 호의 (2) (플록신 BK, Phloxine BK) CI 45410",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*104\\s*호\\s*의?\\s*\\(2\\)(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45410$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-32",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 201 호 (리톨루빈 B, Lithol Rubine B)",
+    "aliases": [
+      "CI 15850",
+      "Lithol Rubine B",
+      "리톨루빈 B",
+      "적색 201 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/32",
+    "text": "적색 201 호 (리톨루빈 B, Lithol Rubine B) (CI 15850) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.32).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 201 호 (리톨루빈 B, Lithol Rubine B) CI 15850"
+    ],
+    "namePatterns": [
+      "^적색\\s*201\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15850$"
+    ]
+  },
+  {
+    "id": "kr-color-33",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 202 호 (리톨루빈 BCA, Lithol Rubine BCA)",
+    "aliases": [
+      "CI 15850:1",
+      "Lithol Rubine BCA",
+      "리톨루빈 BCA",
+      "적색 202 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/33",
+    "text": "적색 202 호 (리톨루빈 BCA, Lithol Rubine BCA) (CI 15850:1) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.33).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 202 호 (리톨루빈 BCA, Lithol Rubine BCA) CI 15850:1"
+    ],
+    "namePatterns": [
+      "^적색\\s*202\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15850:1$"
+    ]
+  },
+  {
+    "id": "kr-color-34",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 218 호 (테트라클로로테트라브로모플루오레세인, Tetrachlorotetrabromofluorescein)",
+    "aliases": [
+      "CI 45410:1",
+      "Tetrachlorotetrabromofluorescein",
+      "적색 218 호",
+      "테트라클로로테트라브로모플루오레세인"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/34",
+    "text": "적색 218 호 (테트라클로로테트라브로모플루오레세인, Tetrachlorotetrabromofluorescein) (CI 45410:1) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.34).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 218 호 (테트라클로로테트라브로모플루오레세인, Tetrachlorotetrabromofluorescein) CI 45410:1",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*218\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45410:1$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-35",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 220 호 (디프마룬, Deep Maroon)",
+    "aliases": [
+      "CI 15880:1",
+      "Deep Maroon",
+      "디프마룬",
+      "적색 220 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/35",
+    "text": "적색 220 호 (디프마룬, Deep Maroon) (CI 15880:1) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.35).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 220 호 (디프마룬, Deep Maroon)* CI 15880:1"
+    ],
+    "namePatterns": [
+      "^적색\\s*220\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15880:1$"
+    ]
+  },
+  {
+    "id": "kr-color-36",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 223 호 (테트라브로모플루오레세인, Tetrabromofluorescein)",
+    "aliases": [
+      "CI 45380:2",
+      "Tetrabromofluorescein",
+      "적색 223 호",
+      "테트라브로모플루오레세인"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/36",
+    "text": "적색 223 호 (테트라브로모플루오레세인, Tetrabromofluorescein) (CI 45380:2) is a permitted cosmetic colorant in Korea: not around the eyes; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.36).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 223 호 (테트라브로모플루오레세인, Tetrabromofluorescein) CI 45380:2",
+      "눈 주위에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^적색\\s*223\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45380:2$"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "id": "kr-color-37",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 226 호 (헬린돈핑크 CN, Helindone Pink CN)",
+    "aliases": [
+      "CI 73360",
+      "Helindone Pink CN",
+      "적색 226 호",
+      "헬린돈핑크 CN"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/37",
+    "text": "적색 226 호 (헬린돈핑크 CN, Helindone Pink CN) (CI 73360) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.37).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 226 호 (헬린돈핑크 CN, Helindone Pink CN)* CI 73360"
+    ],
+    "namePatterns": [
+      "^적색\\s*226\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?73360$"
+    ]
+  },
+  {
+    "id": "kr-color-38",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 227 호 (패스트애시드마겐타, Fast Acid Magenta)",
+    "aliases": [
+      "CI 17200",
+      "Fast Acid Magenta",
+      "적색 227 호",
+      "패스트애시드마겐타"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/38",
+    "text": "적색 227 호 (패스트애시드마겐타, Fast Acid Magenta) (CI 17200) is a permitted cosmetic colorant in Korea: limit 3% in lip products; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.38).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 227 호 (패스트애시드마겐타, Fast Acid Magenta)* CI 17200",
+      "◎ 입술에 적용을 목적으로 하는 화장품의 경우만 사용한도 3%"
+    ],
+    "namePatterns": [
+      "^적색\\s*227\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?17200$"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0,
+        "whenCategory": "LIP_PRODUCT"
+      }
+    ]
+  },
+  {
+    "id": "kr-color-39",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 228 호 (퍼마톤레드, Permaton Red)",
+    "aliases": [
+      "CI 12085",
+      "Permaton Red",
+      "적색 228 호",
+      "퍼마톤레드"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/39",
+    "text": "적색 228 호 (퍼마톤레드, Permaton Red) (CI 12085) is a permitted cosmetic colorant in Korea: limit 3%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.39).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 228 호 (퍼마톤레드, Permaton Red) CI 12085",
+      "◎ 사용한도 3%"
+    ],
+    "namePatterns": [
+      "^적색\\s*228\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?12085$"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-40",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 230 호의 (2) (에오신 YSK, Eosine YSK)",
+    "aliases": [
+      "CI 45380",
+      "Eosine YSK",
+      "에오신 YSK",
+      "적색 230 호의 (2)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/40",
+    "text": "적색 230 호의 (2) (에오신 YSK, Eosine YSK) (CI 45380) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.40).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 230 호의 (2) (에오신 YSK, Eosine YSK) CI 45380"
+    ],
+    "namePatterns": [
+      "^적색\\s*230\\s*호\\s*의?\\s*\\(2\\)(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45380$"
+    ]
+  },
+  {
+    "id": "kr-color-41",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "청색 1 호 (브릴리안트블루 FCF, Brilliant Blue FCF)",
+    "aliases": [
+      "Brilliant Blue FCF",
+      "CI 42090",
+      "브릴리안트블루 FCF",
+      "청색 1 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/41",
+    "text": "청색 1 호 (브릴리안트블루 FCF, Brilliant Blue FCF) (CI 42090) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.41).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "청색 1 호 (브릴리안트블루 FCF, Brilliant Blue FCF) CI 42090"
+    ],
+    "namePatterns": [
+      "^청색\\s*1\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?42090$"
+    ]
+  },
+  {
+    "id": "kr-color-42",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "청색 2 호 (인디고카르민, Indigo Carmine)",
+    "aliases": [
+      "CI 73015",
+      "Indigo Carmine",
+      "인디고카르민",
+      "청색 2 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/42",
+    "text": "청색 2 호 (인디고카르민, Indigo Carmine) (CI 73015) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.42).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "청색 2 호 (인디고카르민, Indigo Carmine) CI 73015"
+    ],
+    "namePatterns": [
+      "^청색\\s*2\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?73015$"
+    ]
+  },
+  {
+    "id": "kr-color-43",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "청색 201 호 (인디고, Indigo)",
+    "aliases": [
+      "CI 73000",
+      "Indigo",
+      "인디고",
+      "청색 201 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/43",
+    "text": "청색 201 호 (인디고, Indigo) (CI 73000) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.43).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "청색 201 호 (인디고, Indigo)* CI 73000"
+    ],
+    "namePatterns": [
+      "^청색\\s*201\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?73000$"
+    ]
+  },
+  {
+    "id": "kr-color-44",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "청색 204 호 (카르반트렌블루, Carbanthrene Blue)",
+    "aliases": [
+      "Carbanthrene Blue",
+      "CI 69825",
+      "청색 204 호",
+      "카르반트렌블루"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/44",
+    "text": "청색 204 호 (카르반트렌블루, Carbanthrene Blue) (CI 69825) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.44).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "청색 204 호 (카르반트렌블루, Carbanthrene Blue)* CI 69825"
+    ],
+    "namePatterns": [
+      "^청색\\s*204\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?69825$"
+    ]
+  },
+  {
+    "id": "kr-color-45",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "청색 205 호 (알파주린 FG, Alphazurine FG)",
+    "aliases": [
+      "Alphazurine FG",
+      "CI 42090",
+      "알파주린 FG",
+      "청색 205 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/45",
+    "text": "청색 205 호 (알파주린 FG, Alphazurine FG) (CI 42090) is a permitted cosmetic colorant in Korea: sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.45).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "청색 205 호 (알파주린 FG, Alphazurine FG)* CI 42090"
+    ],
+    "namePatterns": [
+      "^청색\\s*205\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?42090$"
+    ]
+  },
+  {
+    "id": "kr-color-46",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 4 호 (타르트라진, Tartrazine)",
+    "aliases": [
+      "CI 19140",
+      "Tartrazine",
+      "타르트라진",
+      "황색 4 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/46",
+    "text": "황색 4 호 (타르트라진, Tartrazine) (CI 19140) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.46).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 4 호 (타르트라진, Tartrazine) CI 19140"
+    ],
+    "namePatterns": [
+      "^황색\\s*4\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?19140$"
+    ]
+  },
+  {
+    "id": "kr-color-47",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 5 호 (선셋옐로우 FCF, Sunset Yellow FCF)",
+    "aliases": [
+      "CI 15985",
+      "Sunset Yellow FCF",
+      "선셋옐로우 FCF",
+      "황색 5 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/47",
+    "text": "황색 5 호 (선셋옐로우 FCF, Sunset Yellow FCF) (CI 15985) is a permitted cosmetic colorant in Korea: its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.47).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 5 호 (선셋옐로우 FCF, Sunset Yellow FCF) CI 15985"
+    ],
+    "namePatterns": [
+      "^황색\\s*5\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15985$"
+    ]
+  },
+  {
+    "id": "kr-color-48",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 201 호 (플루오레세인, Fluorescein)",
+    "aliases": [
+      "CI 45350:1",
+      "Fluorescein",
+      "플루오레세인",
+      "황색 201 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/48",
+    "text": "황색 201 호 (플루오레세인, Fluorescein) (CI 45350:1) is a permitted cosmetic colorant in Korea: limit 6%; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.48).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 201 호 (플루오레세인, Fluorescein)* CI 45350:1",
+      "◎ 사용한도 6%"
+    ],
+    "namePatterns": [
+      "^황색\\s*201\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45350:1$"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-49",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 202 호의 (1) (우라닌, Uranine)",
+    "aliases": [
+      "CI 45350",
+      "Uranine",
+      "우라닌",
+      "황색 202 호의 (1)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/49",
+    "text": "황색 202 호의 (1) (우라닌, Uranine) (CI 45350) is a permitted cosmetic colorant in Korea: limit 6%; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.49).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 202 호의 (1) (우라닌, Uranine)* CI 45350",
+      "◎ 사용한도 6%"
+    ],
+    "namePatterns": [
+      "^황색\\s*202\\s*호\\s*의?\\s*\\(1\\)(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45350$"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-50",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "등색 204 호 (벤지딘오렌지 G, Benzidine Orange G)",
+    "aliases": [
+      "Benzidine Orange G",
+      "CI 21110",
+      "등색 204 호",
+      "벤지딘오렌지 G"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/50",
+    "text": "등색 204 호 (벤지딘오렌지 G, Benzidine Orange G) (CI 21110) is a permitted cosmetic colorant in Korea: rinse-off products and hair dyes only; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.50).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "등색 204 호 (벤지딘오렌지 G, Benzidine Orange G)* CI 21110",
+      "적용 후 바로 씻어내는 제품 및 염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^등색\\s*204\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?21110$"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "kr-color-51",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 106 호 (애시드레드, Acid Red)",
+    "aliases": [
+      "Acid Red",
+      "CI 45100",
+      "애시드레드",
+      "적색 106 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/51",
+    "text": "적색 106 호 (애시드레드, Acid Red) (CI 45100) is a permitted cosmetic colorant in Korea: rinse-off products and hair dyes only; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.51).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 106 호 (애시드레드, Acid Red)* CI 45100",
+      "적용 후 바로 씻어내는 제품 및 염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^적색\\s*106\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45100$"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "kr-color-52",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 221 호 (톨루이딘레드, Toluidine Red)",
+    "aliases": [
+      "CI 12120",
+      "Toluidine Red",
+      "적색 221 호",
+      "톨루이딘레드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/52",
+    "text": "적색 221 호 (톨루이딘레드, Toluidine Red) (CI 12120) is a permitted cosmetic colorant in Korea: rinse-off products and hair dyes only; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.52).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 221 호 (톨루이딘레드, Toluidine Red)* CI 12120",
+      "적용 후 바로 씻어내는 제품 및 염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^적색\\s*221\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?12120$"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "kr-color-53",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 401 호 (비올라민 R, Violamine R)",
+    "aliases": [
+      "CI 45190",
+      "Violamine R",
+      "비올라민 R",
+      "적색 401 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/53",
+    "text": "적색 401 호 (비올라민 R, Violamine R) (CI 45190) is a permitted cosmetic colorant in Korea: rinse-off products and hair dyes only; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.53).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 401 호 (비올라민 R, Violamine R) CI 45190",
+      "적용 후 바로 씻어내는 제품 및 염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^적색\\s*401\\s*호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?45190$"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "kr-color-54",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색 506 호 (패스트레드 S, Fast Red S)",
+    "aliases": [
+      "CI 15620",
+      "Fast Red S",
+      "적색 506 호",
+      "패스트레드 S"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/54",
+    "text": "적색 506 호 (패스트레드 S, Fast Red S) (CI 15620) is a permitted cosmetic colorant in Korea: rinse-off products and hair dyes only; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.54).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색 506 호 (패스트레드 S, Fast Red S)* CI 15620",
+      "적용 후 바로 씻어내는 제품 및 염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^적색\\s*506\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?15620$"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "kr-color-55",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색 407 호 (패스트라이트옐로우 3G, Fast Light Yellow 3G)",
+    "aliases": [
+      "CI 18820",
+      "Fast Light Yellow 3G",
+      "패스트라이트옐로우 3G",
+      "황색 407 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/55",
+    "text": "황색 407 호 (패스트라이트옐로우 3G, Fast Light Yellow 3G) (CI 18820) is a permitted cosmetic colorant in Korea: rinse-off products and hair dyes only; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.55).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색 407 호 (패스트라이트옐로우 3G, Fast Light Yellow 3G)* CI 18820",
+      "적용 후 바로 씻어내는 제품 및 염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^황색\\s*407\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?18820$"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "kr-color-56",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "흑색 401 호 (나프톨블루블랙, Naphthol Blue Black)",
+    "aliases": [
+      "CI 20470",
+      "Naphthol Blue Black",
+      "나프톨블루블랙",
+      "흑색 401 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/56",
+    "text": "흑색 401 호 (나프톨블루블랙, Naphthol Blue Black) (CI 20470) is a permitted cosmetic colorant in Korea: rinse-off products and hair dyes only; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.56).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "흑색 401 호 (나프톨블루블랙, Naphthol Blue Black)* CI 20470",
+      "적용 후 바로 씻어내는 제품 및 염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^흑색\\s*401\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?20470$"
+    ],
+    "productTypes": [
+      "RINSE_OFF"
+    ]
+  },
+  {
+    "id": "kr-color-57",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "등색 401 호(오렌지 401, Orange no. 401)",
+    "aliases": [
+      "CI 11725",
+      "Orange no. 401",
+      "등색 401 호",
+      "오렌지 401"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/57",
+    "text": "등색 401 호(오렌지 401, Orange no. 401) (CI 11725) is a permitted cosmetic colorant in Korea: not on mucous membranes; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.57).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "등색 401 호(오렌지 401, Orange no. 401)* CI 11725",
+      "점막에 사용할 수 없음"
+    ],
+    "namePatterns": [
+      "^등색\\s*401\\s*호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?11725$"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "kr-color-58",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "안나토 (Annatto)",
+    "aliases": [
+      "Annatto",
+      "CI 75120",
+      "안나토"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/58",
+    "text": "안나토 (Annatto) (CI 75120) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.58).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "안나토 (Annatto) CI 75120"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?75120$"
+    ]
+  },
+  {
+    "id": "kr-color-59",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "라이코펜 (Lycopene)",
+    "aliases": [
+      "CI 75125",
+      "Lycopene",
+      "라이코펜"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/59",
+    "text": "라이코펜 (Lycopene) (CI 75125) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.59).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "라이코펜 (Lycopene) CI 75125"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?75125$"
+    ]
+  },
+  {
+    "id": "kr-color-60",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "베타카로틴 (Beta-Carotene)",
+    "aliases": [
+      "Beta-Carotene",
+      "CI 40800",
+      "CI 75130",
+      "베타카로틴"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/60",
+    "text": "베타카로틴 (Beta-Carotene) (CI 40800, CI 75130) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.60).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "베타카로틴 (Beta-Carotene) CI 40800, CI 75130"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?40800$",
+      "^c\\.?\\s?i\\.?\\s?75130$"
+    ]
+  },
+  {
+    "id": "kr-color-61",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "구아닌 (2-아미노-1,7-디하이드로-6H-퓨린-6-온, Guanine, 2-Amino- 1,7-dihydro-6H- purin-6-one)",
+    "aliases": [
+      "2-Amino- 1,7-dihydro-6H- purin-6-one",
+      "2-아미노-1,7-디하이드로-6H-퓨린-6-온",
+      "CI 75170",
+      "Guanine",
+      "구아닌"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/61",
+    "text": "구아닌 (2-아미노-1,7-디하이드로-6H-퓨린-6-온, Guanine, 2-Amino- 1,7-dihydro-6H- purin-6-one) (CI 75170) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.61).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "구아닌 (2-아미노-1,7-디하이드로-6H-퓨린-6-온, Guanine, 2-Amino- 1,7-dihydro-6H- purin-6-one) CI 75170"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?75170$"
+    ]
+  },
+  {
+    "id": "kr-color-62",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "커큐민 (Curcumin)",
+    "aliases": [
+      "CI 75300",
+      "Curcumin",
+      "커큐민"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/62",
+    "text": "커큐민 (Curcumin) (CI 75300) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.62).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "커큐민 (Curcumin) CI 75300"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?75300$"
+    ]
+  },
+  {
+    "id": "kr-color-63",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "카민류 (Carmines)",
+    "aliases": [
+      "Carmines",
+      "CI 75470",
+      "카민류"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/63",
+    "text": "카민류 (Carmines) (CI 75470) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.63).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "카민류 (Carmines) CI 75470"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?75470$"
+    ]
+  },
+  {
+    "id": "kr-color-64",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "클로로필류 (Chlorophylls)",
+    "aliases": [
+      "Chlorophylls",
+      "CI 75810",
+      "클로로필류"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/64",
+    "text": "클로로필류 (Chlorophylls) (CI 75810) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.64).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "클로로필류 (Chlorophylls) CI 75810"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?75810$"
+    ]
+  },
+  {
+    "id": "kr-color-65",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "알루미늄 (Aluminum)",
+    "aliases": [
+      "Aluminum",
+      "CI 77000",
+      "알루미늄"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/65",
+    "text": "알루미늄 (Aluminum) (CI 77000) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.65).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "알루미늄 (Aluminum) CI 77000"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77000$"
+    ]
+  },
+  {
+    "id": "kr-color-66",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "벤토나이트 (Bentonite)",
+    "aliases": [
+      "Bentonite",
+      "CI 77004",
+      "벤토나이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/66",
+    "text": "벤토나이트 (Bentonite) (CI 77004) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.66).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "벤토나이트 (Bentonite) CI 77004"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77004$"
+    ]
+  },
+  {
+    "id": "kr-color-67",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "울트라마린 (Ultramarines)",
+    "aliases": [
+      "CI 77007",
+      "Ultramarines",
+      "울트라마린"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/67",
+    "text": "울트라마린 (Ultramarines) (CI 77007) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.67).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "울트라마린 (Ultramarines) CI 77007"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77007$"
+    ]
+  },
+  {
+    "id": "kr-color-68",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "바륨설페이트 (Barium Sulfate)",
+    "aliases": [
+      "Barium Sulfate",
+      "CI 77120",
+      "바륨설페이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/68",
+    "text": "바륨설페이트 (Barium Sulfate) (CI 77120) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.68).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "바륨설페이트 (Barium Sulfate) CI 77120"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77120$"
+    ]
+  },
+  {
+    "id": "kr-color-69",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "비스머스옥시클로라이드 (Bismuth Oxychloride)",
+    "aliases": [
+      "Bismuth Oxychloride",
+      "CI 77163",
+      "비스머스옥시클로라이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/69",
+    "text": "비스머스옥시클로라이드 (Bismuth Oxychloride) (CI 77163) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.69).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "비스머스옥시클로라이드 (Bismuth Oxychloride) CI 77163"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77163$"
+    ]
+  },
+  {
+    "id": "kr-color-70",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "칼슘카보네이트 (Calcium Carbonate)",
+    "aliases": [
+      "Calcium Carbonate",
+      "CI 77220",
+      "칼슘카보네이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/70",
+    "text": "칼슘카보네이트 (Calcium Carbonate) (CI 77220) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.70).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "칼슘카보네이트 (Calcium Carbonate) CI 77220"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77220$"
+    ]
+  },
+  {
+    "id": "kr-color-71",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "칼슘설페이트 (Calcium Sulfate)",
+    "aliases": [
+      "Calcium Sulfate",
+      "CI 77231",
+      "칼슘설페이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/71",
+    "text": "칼슘설페이트 (Calcium Sulfate) (CI 77231) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.71).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "칼슘설페이트 (Calcium Sulfate) CI 77231"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77231$"
+    ]
+  },
+  {
+    "id": "kr-color-72",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "카본블랙 (Carbon black)",
+    "aliases": [
+      "Carbon black",
+      "CI 77266",
+      "카본블랙"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/72",
+    "text": "카본블랙 (Carbon black) (CI 77266) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.72).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "카본블랙 (Carbon black) CI 77266"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77266$"
+    ]
+  },
+  {
+    "id": "kr-color-73",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "본블랙, 본챠콜 (본차콜, Bone black, Bone Charcoal)",
+    "aliases": [
+      "Bone black",
+      "Bone Charcoal",
+      "CI 77267",
+      "본블랙, 본챠콜",
+      "본차콜"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/73",
+    "text": "본블랙, 본챠콜 (본차콜, Bone black, Bone Charcoal) (CI 77267) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.73).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "본블랙, 본챠콜 (본차콜, Bone black, Bone Charcoal) CI 77267"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77267$"
+    ]
+  },
+  {
+    "id": "kr-color-74",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "베지터블카본 (코크블랙, Vegetable Carbon, Coke Black)",
+    "aliases": [
+      "CI 77268:1",
+      "Coke Black",
+      "Vegetable Carbon",
+      "베지터블카본",
+      "코크블랙"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/74",
+    "text": "베지터블카본 (코크블랙, Vegetable Carbon, Coke Black) (CI 77268:1) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.74).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "베지터블카본 (코크블랙, Vegetable Carbon, Coke Black) CI 77268:1"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77268:1$"
+    ]
+  },
+  {
+    "id": "kr-color-75",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "크로뮴옥사이드그린 (크롬(III) 옥사이드, Chromium Oxide Greens)",
+    "aliases": [
+      "Chromium Oxide Greens",
+      "CI 77288",
+      "크로뮴옥사이드그린",
+      "크롬(III) 옥사이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/75",
+    "text": "크로뮴옥사이드그린 (크롬(III) 옥사이드, Chromium Oxide Greens) (CI 77288) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.75).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "크로뮴옥사이드그린 (크롬(III) 옥사이드, Chromium Oxide Greens) CI 77288"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77288$"
+    ]
+  },
+  {
+    "id": "kr-color-76",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "크로뮴하이드로사이드그린 (크롬(III) 하이드록사이드, Chromium Hydroxide Green)",
+    "aliases": [
+      "Chromium Hydroxide Green",
+      "CI 77289",
+      "크로뮴하이드로사이드그린",
+      "크롬(III) 하이드록사이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/76",
+    "text": "크로뮴하이드로사이드그린 (크롬(III) 하이드록사이드, Chromium Hydroxide Green) (CI 77289) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.76).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "크로뮴하이드로사이드그린 (크롬(III) 하이드록사이드, Chromium Hydroxide Green) CI 77289"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77289$"
+    ]
+  },
+  {
+    "id": "kr-color-77",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "코발트알루미늄옥사이드 (Cobalt Aluminum Oxide)",
+    "aliases": [
+      "CI 77346",
+      "Cobalt Aluminum Oxide",
+      "코발트알루미늄옥사이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/77",
+    "text": "코발트알루미늄옥사이드 (Cobalt Aluminum Oxide) (CI 77346) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.77).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "코발트알루미늄옥사이드 (Cobalt Aluminum Oxide) CI 77346"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77346$"
+    ]
+  },
+  {
+    "id": "kr-color-78",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "구리 (카퍼, Copper)",
+    "aliases": [
+      "CI 77400",
+      "Copper",
+      "구리",
+      "카퍼"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/78",
+    "text": "구리 (카퍼, Copper) (CI 77400) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.78).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "구리 (카퍼, Copper) CI 77400"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77400$"
+    ]
+  },
+  {
+    "id": "kr-color-79",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "금 (Gold)",
+    "aliases": [
+      "CI 77480",
+      "Gold",
+      "금"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/79",
+    "text": "금 (Gold) (CI 77480) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.79).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "금 (Gold) CI 77480"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77480$"
+    ]
+  },
+  {
+    "id": "kr-color-80",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "페러스옥사이드 (Ferrous oxide, Iron Oxide)",
+    "aliases": [
+      "CI 77489",
+      "Ferrous oxide",
+      "Iron Oxide",
+      "페러스옥사이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/80",
+    "text": "페러스옥사이드 (Ferrous oxide, Iron Oxide) (CI 77489) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.80).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "페러스옥사이드 (Ferrous oxide, Iron Oxide) CI 77489"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77489$"
+    ]
+  },
+  {
+    "id": "kr-color-81",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "적색산화철 (아이런옥사이드레드, Iron Oxide Red, Ferric Oxide)",
+    "aliases": [
+      "CI 77491",
+      "Ferric Oxide",
+      "Iron Oxide Red",
+      "아이런옥사이드레드",
+      "적색산화철"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/81",
+    "text": "적색산화철 (아이런옥사이드레드, Iron Oxide Red, Ferric Oxide) (CI 77491) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.81).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "적색산화철 (아이런옥사이드레드, Iron Oxide Red, Ferric Oxide) CI 77491"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77491$"
+    ]
+  },
+  {
+    "id": "kr-color-82",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "황색산화철 (아이런옥사이드옐로우, Iron Oxide Yellow, Hydrated Ferric Oxide)",
+    "aliases": [
+      "CI 77492",
+      "Hydrated Ferric Oxide",
+      "Iron Oxide Yellow",
+      "아이런옥사이드옐로우",
+      "황색산화철"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/82",
+    "text": "황색산화철 (아이런옥사이드옐로우, Iron Oxide Yellow, Hydrated Ferric Oxide) (CI 77492) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.82).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "황색산화철 (아이런옥사이드옐로우, Iron Oxide Yellow, Hydrated Ferric Oxide) CI 77492"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77492$"
+    ]
+  },
+  {
+    "id": "kr-color-83",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "흑색산화철 (아이런옥사이드블랙, Iron Oxide Black, Ferrous-Ferric Oxide)",
+    "aliases": [
+      "CI 77499",
+      "Ferrous-Ferric Oxide",
+      "Iron Oxide Black",
+      "아이런옥사이드블랙",
+      "흑색산화철"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/83",
+    "text": "흑색산화철 (아이런옥사이드블랙, Iron Oxide Black, Ferrous-Ferric Oxide) (CI 77499) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.83).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "흑색산화철 (아이런옥사이드블랙, Iron Oxide Black, Ferrous-Ferric Oxide) CI 77499"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77499$"
+    ]
+  },
+  {
+    "id": "kr-color-84",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "페릭암모늄페로시아나이드 (Ferric Ammonium Ferrocyanide)",
+    "aliases": [
+      "CI 77510",
+      "Ferric Ammonium Ferrocyanide",
+      "페릭암모늄페로시아나이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/84",
+    "text": "페릭암모늄페로시아나이드 (Ferric Ammonium Ferrocyanide) (CI 77510) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.84).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "페릭암모늄페로시아나이드 (Ferric Ammonium Ferrocyanide) CI 77510"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77510$"
+    ]
+  },
+  {
+    "id": "kr-color-85",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "페릭페로시아나이드 (Ferric Ferrocyanide)",
+    "aliases": [
+      "CI 77510",
+      "Ferric Ferrocyanide",
+      "페릭페로시아나이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/85",
+    "text": "페릭페로시아나이드 (Ferric Ferrocyanide) (CI 77510) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.85).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "페릭페로시아나이드 (Ferric Ferrocyanide) CI 77510"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77510$"
+    ]
+  },
+  {
+    "id": "kr-color-86",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "마그네슘카보네이트 (Magnesium Carbonate)",
+    "aliases": [
+      "CI 77713",
+      "Magnesium Carbonate",
+      "마그네슘카보네이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/86",
+    "text": "마그네슘카보네이트 (Magnesium Carbonate) (CI 77713) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.86).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "마그네슘카보네이트 (Magnesium Carbonate) CI 77713"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77713$"
+    ]
+  },
+  {
+    "id": "kr-color-87",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "망가니즈바이올렛 (암모늄망가니즈(3+) 디포스페이트, Manganese Violet, Ammonium Manganese(3+) Diphosphate)",
+    "aliases": [
+      "Ammonium Manganese(3+) Diphosphate",
+      "CI 77742",
+      "Manganese Violet",
+      "망가니즈바이올렛",
+      "암모늄망가니즈(3+) 디포스페이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/87",
+    "text": "망가니즈바이올렛 (암모늄망가니즈(3+) 디포스페이트, Manganese Violet, Ammonium Manganese(3+) Diphosphate) (CI 77742) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.87).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "망가니즈바이올렛 (암모늄망가니즈(3+) 디포스페이트, Manganese Violet, Ammonium Manganese(3+) Diphosphate) CI 77742"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77742$"
+    ]
+  },
+  {
+    "id": "kr-color-88",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "실버 (Silver)",
+    "aliases": [
+      "CI 77820",
+      "Silver",
+      "실버"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/88",
+    "text": "실버 (Silver) (CI 77820) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.88).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "실버 (Silver) CI 77820"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77820$"
+    ]
+  },
+  {
+    "id": "kr-color-89",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "티타늄디옥사이드 (Titanium Dioxide)",
+    "aliases": [
+      "CI 77891",
+      "Titanium Dioxide",
+      "티타늄디옥사이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/89",
+    "text": "티타늄디옥사이드 (Titanium Dioxide) (CI 77891) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.89).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "티타늄디옥사이드 (Titanium Dioxide) CI 77891"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77891$"
+    ]
+  },
+  {
+    "id": "kr-color-90",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "징크옥사이드 (Zinc Oxide)",
+    "aliases": [
+      "CI 77947",
+      "Zinc Oxide",
+      "징크옥사이드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/90",
+    "text": "징크옥사이드 (Zinc Oxide) (CI 77947) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.90).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "징크옥사이드 (Zinc Oxide) CI 77947"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77947$"
+    ]
+  },
+  {
+    "id": "kr-color-91",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "리보플라빈 (락토플라빈, Riboflavin, Lactoflavin)",
+    "aliases": [
+      "Lactoflavin",
+      "Riboflavin",
+      "락토플라빈",
+      "리보플라빈"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/91",
+    "text": "리보플라빈 (락토플라빈, Riboflavin, Lactoflavin) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.91).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "리보플라빈 (락토플라빈, Riboflavin, Lactoflavin)"
+    ]
+  },
+  {
+    "id": "kr-color-92",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "카라멜 (Caramel)",
+    "aliases": [
+      "Caramel",
+      "카라멜"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/92",
+    "text": "카라멜 (Caramel) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.92).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "카라멜 (Caramel)"
+    ]
+  },
+  {
+    "id": "kr-color-93",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "파프리카추출물, 캡산틴/캡소루빈 (Paprika Extract Capsanthin/ Capsorubin)",
+    "aliases": [
+      "Capsorubin",
+      "Paprika Extract Capsanthin",
+      "파프리카추출물, 캡산틴/캡소루빈"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/93",
+    "text": "파프리카추출물, 캡산틴/캡소루빈 (Paprika Extract Capsanthin/ Capsorubin) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.93).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "파프리카추출물, 캡산틴/캡소루빈 (Paprika Extract Capsanthin/ Capsorubin)"
+    ]
+  },
+  {
+    "id": "kr-color-94",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "비트루트레드 (Beetroot Red)",
+    "aliases": [
+      "Beetroot Red",
+      "비트루트레드"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/94",
+    "text": "비트루트레드 (Beetroot Red) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.94).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "비트루트레드 (Beetroot Red)"
+    ]
+  },
+  {
+    "id": "kr-color-95",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "안토시아닌류 (시아니딘, 페오니딘, 말비딘, 델피니딘, 페투니딘, 페라고니딘, Anthocyanins)",
+    "aliases": [
+      "Anthocyanins",
+      "델피니딘",
+      "말비딘",
+      "시아니딘",
+      "안토시아닌류",
+      "페라고니딘",
+      "페오니딘",
+      "페투니딘"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/95",
+    "text": "안토시아닌류 (시아니딘, 페오니딘, 말비딘, 델피니딘, 페투니딘, 페라고니딘, Anthocyanins) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.95).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "안토시아닌류 (시아니딘, 페오니딘, 말비딘, 델피니딘, 페투니딘, 페라고니딘, Anthocyanins)"
+    ]
+  },
+  {
+    "id": "kr-color-96",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "알루미늄스테아레이트/징크스테아레이트/마그네슘스테아레이트/칼슘스테아레이트 (Aluminum Stearate/Zinc Stearate/Magnesium Stearate/ Calcium Stearate)",
+    "aliases": [
+      "Aluminum Stearate",
+      "Calcium Stearate",
+      "Magnesium Stearate",
+      "Zinc Stearate",
+      "알루미늄스테아레이트/징크스테아레이트/마그네슘스테아레이트/칼슘스테아레이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/96",
+    "text": "알루미늄스테아레이트/징크스테아레이트/마그네슘스테아레이트/칼슘스테아레이트 (Aluminum Stearate/Zinc Stearate/Magnesium Stearate/ Calcium Stearate) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.96).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "알루미늄스테아레이트/징크스테아레이트/마그네슘스테아레이트/칼슘스테아레이트 (Aluminum Stearate/Zinc Stearate/Magnesium Stearate/ Calcium Stearate)"
+    ]
+  },
+  {
+    "id": "kr-color-97",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "디소듐이디티에이-카퍼 (Disodium EDTA-copper)",
+    "aliases": [
+      "Disodium EDTA-copper",
+      "디소듐이디티에이-카퍼"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/97",
+    "text": "디소듐이디티에이-카퍼 (Disodium EDTA-copper) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.97).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "디소듐이디티에이-카퍼 (Disodium EDTA-copper)"
+    ]
+  },
+  {
+    "id": "kr-color-98",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "디하이드록시아세톤 (Dihydroxyacetone)",
+    "aliases": [
+      "Dihydroxyacetone",
+      "디하이드록시아세톤"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/98",
+    "text": "디하이드록시아세톤 (Dihydroxyacetone) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.98).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "디하이드록시아세톤 (Dihydroxyacetone)"
+    ]
+  },
+  {
+    "id": "kr-color-99",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "구아이아줄렌 (Guaiazulene)",
+    "aliases": [
+      "Guaiazulene",
+      "구아이아줄렌"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/99",
+    "text": "구아이아줄렌 (Guaiazulene) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.99).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "구아이아줄렌 (Guaiazulene)"
+    ]
+  },
+  {
+    "id": "kr-color-100",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "피로필라이트 (Pyrophyllite)",
+    "aliases": [
+      "Pyrophyllite",
+      "피로필라이트"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/100",
+    "text": "피로필라이트 (Pyrophyllite) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.100).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피로필라이트 (Pyrophyllite)"
+    ]
+  },
+  {
+    "id": "kr-color-101",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "마이카 (Mica)",
+    "aliases": [
+      "CI 77019",
+      "Mica",
+      "마이카"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/101",
+    "text": "마이카 (Mica) (CI 77019) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.101).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "마이카 (Mica) CI 77019"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?77019$"
+    ]
+  },
+  {
+    "id": "kr-color-102",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "청동 (Bronze)",
+    "aliases": [
+      "Bronze",
+      "청동"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/102",
+    "text": "청동 (Bronze) is a permitted cosmetic colorant in Korea (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.102).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "청동 (Bronze)"
+    ]
+  },
+  {
+    "id": "kr-color-103",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성갈색 16 호 (Basic Brown 16)",
+    "aliases": [
+      "Basic Brown 16",
+      "CI 12250",
+      "염기성갈색 16 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/103",
+    "text": "염기성갈색 16 호 (Basic Brown 16) (CI 12250) is a permitted cosmetic colorant in Korea: hair dyes only; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.103).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성갈색 16 호 (Basic Brown 16) CI 12250",
+      "염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?12250$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ]
+  },
+  {
+    "id": "kr-color-104",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성청색 99 호 (Basic Blue 99)",
+    "aliases": [
+      "Basic Blue 99",
+      "CI 56059",
+      "염기성청색 99 호"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/104",
+    "text": "염기성청색 99 호 (Basic Blue 99) (CI 56059) is a permitted cosmetic colorant in Korea: hair dyes only; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.104).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성청색 99 호 (Basic Blue 99) CI 56059",
+      "염모용 화장품에만 사용"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?56059$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ]
+  },
+  {
+    "id": "kr-color-105",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성적색 76 호 (Basic Red 76)",
+    "aliases": [
+      "Basic Red 76",
+      "CI 12245",
+      "염기성적색 76 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/105",
+    "text": "염기성적색 76 호 (Basic Red 76) (CI 12245) is a permitted cosmetic colorant in Korea: hair dyes only; limit 2%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.105).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성적색 76 호 (Basic Red 76) CI 12245",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 2%"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?12245$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-106",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성갈색 17 호 (Basic Brown 17)",
+    "aliases": [
+      "Basic Brown 17",
+      "CI 12251",
+      "염기성갈색 17 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/106",
+    "text": "염기성갈색 17 호 (Basic Brown 17) (CI 12251) is a permitted cosmetic colorant in Korea: hair dyes only; limit 2%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.106).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성갈색 17 호 (Basic Brown 17) CI 12251",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 2%"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?12251$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-107",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성황색 87 호 (Basic Yellow 87)",
+    "aliases": [
+      "Basic Yellow 87",
+      "염기성황색 87 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/107",
+    "text": "염기성황색 87 호 (Basic Yellow 87) is a permitted cosmetic colorant in Korea: hair dyes only; limit 1%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.107).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성황색 87 호 (Basic Yellow 87)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 1%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-108",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성황색 57 호 (Basic Yellow 57)",
+    "aliases": [
+      "Basic Yellow 57",
+      "CI 12719",
+      "염기성황색 57 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/108",
+    "text": "염기성황색 57 호 (Basic Yellow 57) (CI 12719) is a permitted cosmetic colorant in Korea: hair dyes only; limit 2%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.108).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성황색 57 호 (Basic Yellow 57) CI 12719",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 2%"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?12719$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-109",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성적색 51 호 (Basic Red 51)",
+    "aliases": [
+      "Basic Red 51",
+      "염기성적색 51 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/109",
+    "text": "염기성적색 51 호 (Basic Red 51) is a permitted cosmetic colorant in Korea: hair dyes only; limit 1%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.109).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성적색 51 호 (Basic Red 51)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 1%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-110",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성등색 31 호 (Basic Orange 31)",
+    "aliases": [
+      "Basic Orange 31",
+      "염기성등색 31 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/110",
+    "text": "염기성등색 31 호 (Basic Orange 31) is a permitted cosmetic colorant in Korea: hair dyes only; limit 1%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.110).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성등색 31 호 (Basic Orange 31)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 1%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-111",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨청색 15 호 (HC Blue No. 15)",
+    "aliases": [
+      "HC Blue No. 15",
+      "에치씨청색 15 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/111",
+    "text": "에치씨청색 15 호 (HC Blue No. 15) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.2%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.111).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨청색 15 호 (HC Blue No. 15)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.2%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "kr-color-112",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨청색 16 호 (HC Blue No. 16)",
+    "aliases": [
+      "HC Blue No. 16",
+      "에치씨청색 16 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/112",
+    "text": "에치씨청색 16 호 (HC Blue No. 16) is a permitted cosmetic colorant in Korea: hair dyes only; limit 3%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.112).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨청색 16 호 (HC Blue No. 16)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 3%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-113",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "분산자색 1 호 (Disperse Violet 1)",
+    "aliases": [
+      "CI 61100",
+      "Disperse Violet 1",
+      "분산자색 1 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/113",
+    "text": "분산자색 1 호 (Disperse Violet 1) (CI 61100) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.5%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.113).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "분산자색 1 호 (Disperse Violet 1) CI 61100",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.5%"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?61100$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "kr-color-114",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨적색 1 호 (HC Red No. 1)",
+    "aliases": [
+      "HC Red No. 1",
+      "에치씨적색 1 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/114",
+    "text": "에치씨적색 1 호 (HC Red No. 1) is a permitted cosmetic colorant in Korea: hair dyes only; limit 1%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.114).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨적색 1 호 (HC Red No. 1)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 1%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-115",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "2-아미노-6-클로로-4-니트로페놀",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/115",
+    "text": "2-아미노-6-클로로-4-니트로페놀 is a permitted cosmetic colorant in Korea: hair dyes only; limit 2%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.115).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-아미노-6-클로로-4-니트로페놀",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 2%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-116",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "4-하이드록시프로필 아미노-3-니트로페놀",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/116",
+    "text": "4-하이드록시프로필 아미노-3-니트로페놀 is a permitted cosmetic colorant in Korea: hair dyes only; limit 2.6%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.116).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4-하이드록시프로필 아미노-3-니트로페놀",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 2.6%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.6
+      }
+    ]
+  },
+  {
+    "id": "kr-color-117",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "염기성자색 2 호 (Basic Violet 2)",
+    "aliases": [
+      "Basic Violet 2",
+      "CI 42520",
+      "염기성자색 2 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/117",
+    "text": "염기성자색 2 호 (Basic Violet 2) (CI 42520) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.5%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.117).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "염기성자색 2 호 (Basic Violet 2) CI 42520",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.5%"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?42520$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "kr-color-118",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "분산흑색 9 호 (Disperse Black 9)",
+    "aliases": [
+      "Disperse Black 9",
+      "분산흑색 9 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/118",
+    "text": "분산흑색 9 호 (Disperse Black 9) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.3%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.118).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "분산흑색 9 호 (Disperse Black 9)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.3%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "id": "kr-color-119",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨황색 7 호 (HC Yellow No. 7)",
+    "aliases": [
+      "HC Yellow No. 7",
+      "에치씨황색 7 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/119",
+    "text": "에치씨황색 7 호 (HC Yellow No. 7) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.25%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.119).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨황색 7 호 (HC Yellow No. 7)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.25%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.25
+      }
+    ]
+  },
+  {
+    "id": "kr-color-120",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "산성적색 52 호 (Acid Red 52)",
+    "aliases": [
+      "Acid Red 52",
+      "CI 45100",
+      "산성적색 52 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/120",
+    "text": "산성적색 52 호 (Acid Red 52) (CI 45100) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.6%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.120).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "산성적색 52 호 (Acid Red 52) CI 45100",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.6%"
+    ],
+    "namePatterns": [
+      "^c\\.?\\s?i\\.?\\s?45100$"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "id": "kr-color-121",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "산성적색 92 호 (Acid Red 92)",
+    "aliases": [
+      "Acid Red 92",
+      "산성적색 92 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/121",
+    "text": "산성적색 92 호 (Acid Red 92) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.4%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.121).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "산성적색 92 호 (Acid Red 92)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.4%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.4
+      }
+    ]
+  },
+  {
+    "id": "kr-color-122",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨청색 17 호 (HC Blue 17)",
+    "aliases": [
+      "HC Blue 17",
+      "에치씨청색 17 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/122",
+    "text": "에치씨청색 17 호 (HC Blue 17) is a permitted cosmetic colorant in Korea: hair dyes only; limit 2%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.122).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨청색 17 호 (HC Blue 17)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 2%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-123",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨등색 1 호 (HC Orange No. 1)",
+    "aliases": [
+      "HC Orange No. 1",
+      "에치씨등색 1 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/123",
+    "text": "에치씨등색 1 호 (HC Orange No. 1) is a permitted cosmetic colorant in Korea: hair dyes only; limit 1%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.123).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨등색 1 호 (HC Orange No. 1)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 1%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-124",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "분산청색 377 호 (Disperse Blue 377)",
+    "aliases": [
+      "Disperse Blue 377",
+      "분산청색 377 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/124",
+    "text": "분산청색 377 호 (Disperse Blue 377) is a permitted cosmetic colorant in Korea: hair dyes only; limit 2%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.124).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "분산청색 377 호 (Disperse Blue 377)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 2%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "id": "kr-color-125",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨청색 12 호 (HC Blue No. 12)",
+    "aliases": [
+      "HC Blue No. 12",
+      "에치씨청색 12 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/125",
+    "text": "에치씨청색 12 호 (HC Blue No. 12) is a permitted cosmetic colorant in Korea: hair dyes only; limit 1.5%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.125).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨청색 12 호 (HC Blue No. 12)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 1.5%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.5
+      }
+    ]
+  },
+  {
+    "id": "kr-color-126",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "에치씨황색 17 호 (HC Yellow No. 17)",
+    "aliases": [
+      "HC Yellow No. 17",
+      "에치씨황색 17 호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/126",
+    "text": "에치씨황색 17 호 (HC Yellow No. 17) is a permitted cosmetic colorant in Korea: hair dyes only; limit 0.5%; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.126).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "에치씨황색 17 호 (HC Yellow No. 17)",
+      "염모용 화장품에만 사용",
+      "◎ 사용한도 0.5%"
+    ],
+    "fields": [
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "id": "kr-color-127",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "피그먼트 적색 5호 (Pigment Red 5)",
+    "aliases": [
+      "CI 12490",
+      "Pigment Red 5",
+      "피그먼트 적색 5호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/127",
+    "text": "피그먼트 적색 5호 (Pigment Red 5) (CI 12490) is a permitted cosmetic colorant in Korea: cosmetic soap only; sodium, potassium, aluminum or calcium lakes also permitted; not its barium, strontium or zirconium lakes (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.127).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피그먼트 적색 5호 (Pigment Red 5)* CI 12490",
+      "화장 비누에만 사용"
+    ],
+    "namePatterns": [
+      "^피그먼트\\s*적색\\s*5호(\\s*(나트륨|칼륨|알루미늄|칼슘)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?12490$"
+    ]
+  },
+  {
+    "id": "kr-color-128",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "피그먼트 자색 23호 (Pigment Violet 23)",
+    "aliases": [
+      "CI 51319",
+      "Pigment Violet 23",
+      "피그먼트 자색 23호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/128",
+    "text": "피그먼트 자색 23호 (Pigment Violet 23) (CI 51319) is a permitted cosmetic colorant in Korea: cosmetic soap only; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.128).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피그먼트 자색 23호 (Pigment Violet 23) CI 51319",
+      "화장 비누에만 사용"
+    ],
+    "namePatterns": [
+      "^피그먼트\\s*자색\\s*23호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?51319$"
+    ]
+  },
+  {
+    "id": "kr-color-129",
+    "markets": [
+      "KR_MFDS"
+    ],
+    "kind": "INGREDIENT",
+    "target": "피그먼트 녹색 7호 (Pigment Green 7)",
+    "aliases": [
+      "CI 74260",
+      "Pigment Green 7",
+      "피그먼트 녹색 7호"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "Korea MFDS Colorant Notice Annex 1/129",
+    "text": "피그먼트 녹색 7호 (Pigment Green 7) (CI 74260) is a permitted cosmetic colorant in Korea: cosmetic soap only; its lakes (Art.4) also permitted (Korea MFDS Colorant Notice, MFDS Notice 2023-61, Annex 1 No.129).",
+    "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000229664",
+    "effectiveDate": "2023-09-21",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "피그먼트 녹색 7호 (Pigment Green 7) CI 74260",
+      "화장 비누에만 사용"
+    ],
+    "namePatterns": [
+      "^피그먼트\\s*녹색\\s*7호(\\s*(나트륨|칼륨|알루미늄|바륨|칼슘|스트론튬|지르코늄)\\s*레이크)?$",
+      "^c\\.?\\s?i\\.?\\s?74260$"
+    ]
+  }
+]

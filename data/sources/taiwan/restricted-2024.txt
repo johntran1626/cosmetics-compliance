@@ -1,0 +1,960 @@
+                                               化粧品成分使用限制表修正規定
+                                                              產品類型/
+編號 成分名                    INCI 名                   CAS No.              限量標準     限制規定   應刊載之注意事項
+                                                              使用範圍
+ 1 Allantoin              Allantoin            97-59-6                  0.5%
+ 2 Aluminum potassium Potassium alum           10043-67-1/              1%
+   bis(sulfate)                                7784-24-9
+ 3 Alcloxa                Alcloxa              1317-25-5                1%
+ 4 Bismuth nitrate, basic Bismuth subnitrate   1304-85-4                3%
+ 5 Urea                   Urea                 57-13-6        (a)染髮產品   10%
+                                                              (b)其他產品   5%
+ 6 Zinc 4-hydroxyben- Zinc phenolsulfonate     127-82-2                 2%
+   zene sulphonate
+ 7 Cantharides tincture/ -                     -              髮類產品      1%(總量)
+   Capsicum tincture/
+   Ginger tincture
+ 8 Ascorbic acid, mo- Magnesium ascorbyl       114040-31-2/             3%
+   noester with phos-    phosphate             113170-55-1
+   phoric acid, magne-
+   sium salt (2:3)
+ 9 5-Hydroxy-2-hy-       Kojic acid            501-30-4                 2%
+   droxymethyl-4-py-
+   rone
+10 2-O-alpha-D-Gluco- Ascorbyl glucoside       129499-78-1              2%
+   pyranosyl-L-ascorbic
+   acid
+11 4-Hydroxyphenyl-      Arbutin           497-76-7     7%     製品中所含之不純
+   beta-D-glucopyra-                                           物(Hydroquinone)應
+   noside                                                      在 20 ppm 以下。
+12 Sodium ascorbyl       Sodium ascorbyl   66170-10-3   3%
+   phosphate             phosphate
+13 2,3,7,8-Tetrahydroxy- Ellagic acid      476-66-4     0.5%
+   [1]-benzopy-
+   rano[5,4,3,-cde]-[1]-
+   benzopyran-5,10-di-
+   one
+14 Chamomile ET          -                 -            0.5%
+15 1,7,7-Trimethylbicy- Camphor            464-49-3/    3%                        可能使用於二歲以下
+   clo[2.2.1]-2-hep-                       76-22-2                                孩童之產品（立即沖
+   tanone;                                                                        洗產品得免刊載該注
+   Bornan-2-one                                                                   意事項）：二歲以下
+                                                                                  孩童使用前請諮詢醫
+                                                                                  師或藥師。
+16 Menthol              Menthol            -                                      可能使用於二歲以下
+                                                                                  孩童之產品（立即沖
+                                                                                  洗產品得免刊載該注
+                                                                                  意事項）：二歲以下
+                                                                                  孩童使用前請諮詢醫
+                                                                                  師或藥師。
+17 Methyl salicylate   Methyl salicylate   119-36-8             1%    注意事項（立即沖洗
+                                                                      產品得免刊載該注意
+                                                                      事項）   ：
+                                                                      1. 可能使用於二歲以
+                                                                        下孩童之產品：二
+                                                                        歲以下孩童使用前
+                                                                        請諮詢醫師或藥
+                                                                        師。
+                                                                      2. Methyl Salicylate
+                                                                        之每日用量不得超
+                                                                        過 1.8 gm，以免引
+                                                                        起水楊酸中毒症
+                                                                        狀，諸如呼吸困難
+                                                                        及其他中樞神經中
+                                                                        毒等症狀；對阿斯
+                                                                        匹靈或水楊酸有過
+                                                                        敏或敏感現象，使
+                                                                        用前請諮詢醫師或
+                                                                        藥師。
+18 Arylsulfonamide–for- Arylsulfonamide–for- -          指甲用產品   25%
+   maldehyde resin      maldehyde resin
+19 Benzene, methyl-     Toluene              108-88-3   指甲用產品   25%   避免兒童接觸。
+20 3-O-Ethyl ascorbic 3-O-Ethyl ascorbic     86404-04-8         2%
+   acid                 acid
+21 Cyclohexanecarbox- Tranexamic acid        1197-18-8          3%
+   ylic acid, 4-(ami-
+   nomethyl)-, trans-
+22 Benzoic acid, 2-hy- Potassium methoxysa- 152312-71-5         3%
+   droxy-4-methoxy-, licylate
+   monopotassium salt
+23 5,5'-Dipropyl-bi-     Tetrahydromagnolol   20601-85-8    0.5%
+   phenyl-2,2'-diol
+24 Cyclohexanecarbox-    Cetyl tranexamate    913541-96-5   3%
+   ylic acid, 4-(Ami-    HCl
+   nomethyl)-, hexa-
+   decyl ester, hydro-
+   chloride, trans-
+25 α-Hydroxy acids       -                    -             pH≧3.5;   有關 pH 值檢測方 1. α-Hydroxy acids 對
+   (AHA)                                                    惟使用後立即 式，依產品實際情 皮膚容易引起刺激
+                                                            沖洗之洗髮或 形，參照「     『中華民 性，消費者使用時
+                                                                                    應注意下列事項：
+                                                            潤髮等產品， 國標準』（CNS）化 (1) 皮膚敏感者，使
+                                                            其 AHA 含量 粧品 pH 值酸鹼性     用前請先作皮膚敏
+                                                            為 3%以下    試驗法（總號 9036 感性測試。
+                                                            時，其 pH 值 類號 S2073）」檢驗 (2) 皮膚有損傷、傷
+                                                            得為 3.2 以上 之。            口或紅腫時不得使
+                                                            至 3.5 以下。               用。
+                                                                                  (3) 嬰兒及孩童不宜
+                                                                                    使用本產品。
+                                                                                  (4) 使用時皮膚如有
+                                                                                    異常現象，請暫停
+                                                                                    使用。
+                                                                                  (5) 使用後皮膚如有
+                                                                                    持續紅腫或出現不
+                                                                                    適應症狀時，請立
+                                                                                    即就醫診治。
+                                                                                  (6) 本產品含α-
+                                                                                    Hydroxy acids 成
+                                                                                    分，可能增加皮膚
+                                                                                    對陽光敏感及曬傷
+                                                                                    可能性。
+                                                                                  (7) 使用本產品後必
+                                                                                    須使用防曬劑、穿
+                                                                                            著有保護衣物及一
+                                                                                            個星期內應避免陽
+                                                                                            光曝曬。
+                                                                                         2. 化粧品中含 α-
+                                                                                           Hydroxy acids 成
+                                                                                           分，其含量為 10%
+                                                                                           以下，且產品 pH
+                                                                                           值為 3.5 以上，作
+                                                                                           為 pH 值調整液
+                                                                                           時，其標籤、仿單
+                                                                                           或包裝，得免刊載
+                                                                                           前開注意事項。
+26 1-Phenoxypropan-2-       Phenoxyisopropanol   770-35-4      立即沖洗產品 2%
+      註
+   ol                                                          (口腔製劑除外)
+27 Benzalkonium chlo-       Benzalkonium bro-    91080-29-4/   立即沖洗之髮 3%(以 ben-          使用時避免接觸眼
+   ride, bromide and        mide/                63449-41-2/   用產品      zalkonium        睛。
+   saccharinate 註           Benzalkonium chlo-   68391-01-5/            chloride 計)
+                            ride/                68424-85-1/            Benzalkonium
+                            Benzalkonium sac-    85409-22-9/            chloride, bro-
+                            charinate            68989-01-5             mide 及 sac-
+                                                                        charinate 成分
+                                                                        之烷基鏈長為
+                                                                        C14 以下者，
+                                                                        其限量為
+                                                                        0.1%(以 ben-
+                                                                        zalkonium
+                                                                        chloride 計)
+28 Inorganic sulfites and                                      (a)氧化性染髮 (a)0.67%(以
+   bisulfites 註                                                產品       free SO2 計)
+                                                               (b)燙髮產品  (b)6.7%(以
+                                                                        free SO2 計)
+                     註
+29 Pyrithione zinc       Zinc pyrithione   13463-41-7   非立即沖洗之 0.1%
+                                                        髮用產品
+30 Ethyl-N-alphadodec- Ethyl Lauroyl Ar-   60372-77-2   (a)香皂     0.8%
+   anoyl-Larginatehy- ginate HCl                        (b)抗頭皮屑洗
+               註
+   drochloride                                          髮產品
+                                                        (c)制臭劑(噴霧
+                                                        劑型除外)
+31 C16-alkyltrime-    Cetrimonium chlo-    112-02-7/    (a)立即沖洗之 (a)2.5%(單一
+   thylammonium chlo- ride/                112-03-8     髮用產品      使用或混合使
+        註
+   ride /             Steartrimonium chlo-                        用
+   C18-alkyltrime-    ride                                        cetrimonium
+   thylammonium chlo-                                             chloride 及
+   ride 註                                                         steartrimonium
+                                                                  chloride )
+                                                        (b)非立即沖洗 (b)1%(單一使
+                                                        之髮用產品    用或混合使用
+                                                                 cetrimonium
+                                                                 chloride 及
+                                                                 steartrimonium
+                                                                 chloride)
+
+
+                                                        (c)非立即沖洗 (c)0.5%(單一
+                                                        之臉部產品    使用或混合使
+                                                                 用
+                                                                 cetrimonium
+                                                                 chloride 及
+                                                                 steartrimonium
+                                                                 chloride)
+32 C22-                  Behentrimonium    17301-53-0   (a)立即沖洗之 (a)5%(單一使
+alkyltrimethylammo- chloride   髮用產品     用或混合使用
+nium chloride
+              註                         cetrimonium
+                                        chloride, stear-
+                                        trimonium
+                                        chloride 及
+                                        behentrimo-
+                                        nium chlo-
+                                        ride)，惟 cetri-
+                                        monium chlo-
+                                        ride 及 steartri-
+                                        monium chlo-
+                                        ride 成分之限
+                                        量不得超過編
+                                        號 31 之規
+                                        定。
+                               (b)非立即沖洗 (b)3%(單一使
+                               之髮用產品    用或混合使用
+                                        cetrimonium
+                                        chloride, stear-
+                                        trimonium
+                                        chloride 及
+                                        behentrimo-
+                                        nium chlo-
+                                        ride)，惟 cetri-
+                                        monium chlo-
+                                        ride 及 steartri-
+                                        monium chlo-
+                                        ride 成分之限
+                                        量不得超過編
+                                        號 31 之規
+                                        定。
+                               (c)非立即沖洗 (c)3%(單一使
+                               之臉部產品    用或混合使用
+                                        cetrimonium
+                                        chloride,
+                                                                steartrimonium
+                                                                chloride 及
+                                                                behentrimo-
+                                                                nium chlo-
+                                                                ride)，惟 cetri-
+                                                                monium chlo-
+                                                                ride 及 steartri-
+                                                                monium chlo-
+                                                                ride 成分之限
+                                                                量不得超過編
+                                                                號 31 之規
+                                                                定。
+33 Thioglycolic acid and Thioglycolic acid   68-11-1   (a)燙髮產品  (a1)8%(以 thi- (a1)pH:7-9.5          (a)含 Thioglycolate。
+   its salts                                                    oglycolic acid
+                                                                計)
+                                                                (a2)11% (以       (a2) pH: 7-9.5；限
+                                                                thioglycolic     美髮專業技術人士
+                                                                acid 計)          使用
+                                                       (b)立即沖洗之 (b)2% (以 thio- (b)pH: 7-9.5         (b)含 thioglycolate;
+                                                       髮用產品     glycolic acid                       使用前請詳閱說明
+                                                                計)                                  書，並依據使用方法
+                                                                                                    正確使用;應放置於
+                                                                                                    孩童伸手不及之場所
+                                                                                                    儲存。
+34 Potassium or sodium Potassium hydroxide/ 1310-58-3/   (a)燙髮產品   (a1)2%     (a)Sodium hydrox- (a)含強鹼(alkali)、可
+   hydroxide           Sodium hydroxide     1310-73-2                         ide、Potassium hy- 能引起失明。
+                                                                              droxide 及 Lithium
+                                                                              hydroxide 之限量濃
+                                                                              度是以 Sodium hy-
+                                                                              droxide 之重量計。
+                                                                              倘添加上開混合之
+                                                                              成分，其總量不得
+                                                                              超過其限量規定。
+                                                                   (a2)4.5%   (a2)限美髮專業技
+                                                                              術人士使用
+                                                         (b)指甲角質劑 (b)5%                         (b)含強鹼(alkali);使
+                                                         (c)其他用途，             (c)pH<11          用時避免接觸眼睛，
+                                                         如 pH 調整液                               因可能引起失明，應
+                                                                                                放置於孩童伸手不及
+                                                                                                之場所儲存。
+35 Lithium hydroxide   Lithium hydroxide   1310-65-2   (a)燙髮產品     (a1)2%      (a)Sodium hydrox- (a)含強鹼(alkali)、可
+                                                                               ide 、 Potassium 能引起失明。
+                                                                               hydroxide 及 Lith-
+                                                                               ium hydroxide 之限
+                                                                               量濃度是以 So-
+                                                                               dium hydroxide 之
+                                                                               重量計。倘添加上
+                                                                               開混合之成分，其
+                                                                               總量不得超過其限
+                                                                               量規定。
+                                                                   (a2)4.5%    (a2)限美髮專業技
+                                                                               術人士使用
+                                                       (b)其他用途，                (b)pH<11
+                                                       如 pH 調整液
+                                                       (限立即沖洗產
+                                                       品)
+36 Calcium hydroxide   Calcium hydroxide   1305-62-0   (a)含氫氧化鈣 (a)7% (以 cal-                  (a)含強鹼(alkali)、可
+                                                       和胍鹽之燙髮 cium hydroxide                   能引起失明。
+                                                       劑          計)
+                                                       (b)其他用途，               (b)pH<11
+                                                       如 pH 調整液、
+                                                       加工助劑
+37 1,3-benzenediol     Resorcinol          108-46-3    (a)氧化性染髮 (a)1.25%
+                                                       產品
+                                                       (b)髮用乳(液)及 (b)0.5%                      (b)含 Resorcinol。
+                                                       洗髮產品
+38 Water-soluble zinc    Zinc acetate/        -                    1%(以 zinc 計)
+   salts with the excep- Zinc chloride/
+   tion of zinc 4-hy-    Zinc gluconate/
+   droxy-benzene sul- Zinc glutamate
+   phonate and zinc py-
+   rithione
+39 Verbena absolute      -                    8024-12-2            0.2%
+   (Lippia citriodora
+   Kunth.)
+40 Ammonium mono- Ammonium mono-              20859-38-5/   口腔製劑   0.15%(以 F 計) 倘混合使用其他我 1. 非藥用牙膏之氟含
+   fluorophosphate       fluorophosphate      66115-19-3                        國準用之氟化合     量達 0.1 至 0.15%
+41 Disodium fluoro-      Sodium monofluoro- 10163-15-2/     口腔製劑   0.15%(以 F 計) 物，其氟總量不得 者，倘未刊載禁止
+   phosphate             phosphate            7631-97-2                         超過 0.15%。   孩童使用之標示，
+                                                                                            則應刊載：六歲以
+42 Dipotassium fluoro- Potassium monofluor- 14104-28-0      口腔製劑   0.15%(以 F 計)
+                                                                                            下孩童之使用量約
+   phosphate             ophosphate
+                                                                                            為豌豆尺寸，且盡
+43 Calcium fluorophos- Calcium monofluoro- 7789-74-4        口腔製劑   0.15%(以 F 計)             量避免吞食。若以
+   phate                 phosphate                                                          其他途徑攝取氟化
+44 Calcium fluoride      Calcium fluoride     7789-75-5     口腔製劑   0.15%(以 F 計)             物者，應諮詢牙醫
+45 Sodium fluoride       Sodium fluoride      7681-49-4     口腔製劑   0.15%(以 F 計)             師或醫師。
+46 Potassium fluoride    Potassium fluoride   7789-23-3     口腔製劑   0.15%(以 F 計)           2. 非藥用牙膏含氟化
+                                                                                            合物者，應刊載其
+47 Ammonium fluoride Ammonium fluoride 12125-01-8           口腔製劑   0.15%(以 F 計)
+                                                                                            氟含量。
+48 Aluminium fluoride Aluminium fluoride 7784-18-1          口腔製劑   0.15%(以 F 計)
+49 Tin difluoride        Stannous fluoride    7783-47-3     口腔製劑   0.15%(以 F 計)
+50 Hexadecyl ammo-       Cetylamine hydroflu- 3151-59-5     口腔製劑   0.15%(以 F 計)
+   nium fluoride         oride
+51 9-Octadecen-1-amine Octadecenyl-ammo- 36505-83-6         口腔製劑   0.15%(以 F 計)
+   hydrofluoride         nium fluoride
+52 Disodium hex-        Sodium fluorosilicate 16893-85-9   口腔製劑   0.15%(以 F 計)
+   afluorosilicate
+53 Dipotassium hex-     Potassium fluorosili- 16871-90-2   口腔製劑   0.15%(以 F 計)
+   afluorosilicate      cate
+54 Ammonium hex-        Ammonium fluorosil- 16919-19-0     口腔製劑   0.15%(以 F 計)
+   afluorosilicate      icate
+55 Magnesium hex-       Magnesium fluorosili- 16949-65-8   口腔製劑   0.15%(以 F 計)
+   afluorosilicate      cate
+56 Magnesium fluoride Magnesium fluoride 7783-40-6         口腔製劑   0.15%(以 F 計)
+57 3-Pyridinemethanol Nicomethanol Hydro- 62756-44-9       口腔製劑   0.15%(以 F 計)
+   hydrofluoride        fluoride
+58 3-(N-Hexadecyl-N-2-                                     口腔製劑   0.15%(以 F 計)
+   hydroxy-
+   ethylammonio)propyl
+   bis(2-hydroxy-
+   ethyl)ammonium
+   difluoride
+59 N,N',N'-Tris(polyox-                                    口腔製劑   0.15%(以 F 計)
+   yethylene)-N-hexa-
+   decylpropylenedia-
+   mine dihydrofluoride
+60 Strontium chloride   Strontium chloride    10476-85-4   口腔製劑   3.5%(以 stron- 倘混合使用其他我 1. 含 strontium chlo-
+   hexahydrate                                                    tium 計)       國準用之 strontium    ride。
+                                                                                化合物，其          2. 不建議兒童頻繁使
+                                                                                strontium 總量不得    用。
+                                                                                超過 3.5%。
+61 Strontium acetate    Strontium acetate   543-94-2       口腔製劑         3.5%(以 stron- 倘混合使用其他我 1. 含 strontium chlo-
+   hemihydrate                                                          tium 計)       國準用之 strontium    ride。
+                                                                                      化合物，其          2. 不建議兒童頻繁使
+                                                                                      strontium 總量不得    用。
+                                                                                      超過 3.5%。
+62 Boric acid, borates   Boric acid          10043-35-3/   非藥用牙膏及       0.1%(以 boric 不得使用於三歲以 1. 不得吞食
+   and tetraborates with                     11113-50-1    漱口水          acid 計)       下孩童            2. 不得使用於三歲以
+   the exception of sub-                                                                                下孩童
+   stance N,N-Dime-
+   thylanilinium
+   tetrakis(pentafluoro-
+   phenyl)borate
+63 6-Methylcoumarin      6-Methylcoumarin    92-48-8       口腔製劑         0.003%
+64 Chlorates of alkali   Sodium chlorate/    7775-09-9/    非藥用牙膏        5%
+   metals                Potassium chlorate  3811-04-9
+65 p-Phenylenediamine p-Phenylenediamine/ 106-50-3/        氧 化 性 染 髮 產 2% ( 以 free
+   and its salts         p-Phenylenediamine 624-18-0/      品           base 計)
+                         HCl/                16245-77-5
+                         p-Phenylenediamine
+                         sulfate
+66 1,4-Benzenediamine, Toluene-2,5- diamine/ 95-70-5/      氧 化 性 染 髮 產 2% ( 以 free
+   2-methyl-/            Toluene-2,5-diamine 615-50-9      品           base 計)
+   2,5-Diamin-otoluene sulfate                                         3.6% ( 以 sul-
+   sulphate                                                            fate salt 計)
+67 5-Amino-o-cresol      4-Amino-2-hydroxy- 2835-95-2      氧 化 性 染 髮 產 1.5%
+                         toluene                           品
+68 m-Aminophenol and m-Aminophenol/     591-27-5/          氧 化 性 染 髮 產 1.2%
+   its salts         m-Aminophenol HCl/ 51-81-0/           品
+                     m-Aminophenol sul- 68239-81-6/
+                     fate               38171-54-9
+69 4-Aminophenol     p-Aminophenol      123-30-8           氧 化 性 染 髮 產 0.9%
+                                                           品
+70 1,4-Diaminoanthra- Disperse Violet 1      128-95-0      非 氧 化 性 染 髮 0.5%
+   quinone                                                 產品
+71 2,4-Diaminophenox- 2,4-Diaminophenoxy- 70643-19-5/      氧 化 性 染 髮 產 2% (以 hydro-
+   yethanol, its hydro- ethanol HCl/         66422-95-5/   品           chloride 計)
+   chloride and its sul- 2,4-Diaminophenoxy- 70643-20-8
+   phate                 ethanol sulfate
+72 Naphthalene-1,5-diol 1,5-Naphthalenediol 83-56-7        (a) 氧 化 性 染 髮 (a)1%
+                                                           產品
+                                                           (b) 非 氧 化 性 染 (b)1%
+                                                           髮產品
+73 Pyridine-2,6-diyldia- 2,6-Diaminopyridine 141-86-6      氧 化 性 染 髮 產 0.15%
+   mine                                                    品
+74 5-[(2-Hydroxy-        2-Methyl-5-hydroxy- 55302-96-0    氧 化 性 染 髮 產 1.5%           不得與亞硝基化劑
+   ethyl)amino]-o-cresol ethylaminophenol                  品                          一起使用;
+                                                                                      亞硝胺限量:50 mi-
+                                                                                      crogram/kg (ppb);
+                                                                                      應置於無亞硝基酸
+                                                                                      鹽之容器
+75 p-Methylaminophe-      p-Methylaminophe- 150-75-4/       氧 化 性 染 髮 產 0.68% (以 sul- 不得與亞硝基化劑
+   nol and its sulphate   nol/                55-55-0/      品           fate 計)       一起使用;
+                          p-Methylaminophenol 1936-57-8                               亞硝胺限量:50 mi-
+                          sulfate                                                     crogram/kg (ppb);
+                                                                                      應置於無亞硝基酸
+                                                                                      鹽之容器
+76 4-Nitro-1,2-phe-       4-Nitro-o-phenylene- 99-56-9      氧 化 性 染 髮 產 0.5%
+   nylenediamine          diamine                           品
+77 N-(4-aminophe-         N-Phenyl-p-phe-      101-54-2     氧 化 性 染 髮 產 3%
+   nyl)aniline            nylenediamine                     品
+78 N-Phenyl-p-phe-        ‐                    ‐            氧 化 性 染 髮 產 3%
+   nylenediamine ace-                                       品
+   tate
+79 N-phenylbenzene-p- N-phenyl-p-phe-          2198-59-6/   氧 化 性 染 髮 產 3%
+   diamine monohydro- nylenediamine HCl 56426-15-4          品
+   chloride
+   (CI 76085)
+80 2-Amino-4,6-dinitro- Picramic acid and so- 96-91-3/      (a) 氧 化 性 染 髮 (a)0.6%
+   phenol and 2-Amino- dium picramate          831-52-7     產品
+   4,6-dinitrophenol, so-                                   (b) 非 氧 化 性 染 (b)0.6%
+   dium salt                                                髮產品
+81 2-Amino-6-chloro-4- 2-Amino-6-chloro-4- 6358-09-4        (a) 氧 化 性 染 髮 (a)2%
+   nitrophenol            nitrophenol                       產品
+                                                            (b) 非 氧 化 性 染 (b)2%
+                                                            髮產品
+82 4-Amino-m-cresol       4-Amino-m-cresol    2835-99-6     氧 化 性 染 髮 產 1.5%
+                                                            品
+83 3-Amino-2,4-dichlo- 3-Amino-2,4-dichlo- 61693-42-3/       (a) 氧 化 性 染 髮 (a)1.5% (以
+   rophenol and its hy- rophenol/           61693-43-4       產品            hydrochloride
+   drochloride          3-Amino-2,4-dichlo-                                計)
+                        rophenol HCl                         (b) 非 氧 化 性 染 (b)1.5% (以
+                                                             髮產品           hydrochloride
+                                                                           計)
+84 2-[(3-Amino-4-meth- 2-Amino-4-hydroxy- 83763-47-7/        氧 化 性 染 髮 產 1.5%             不得與亞硝基化劑
+   oxyphenyl)amino]     ethylaminoanisole/     83763-48-8    品                            一起使用;
+   ethanol and its sul- 2-Amino-4-hydroxy-                                                亞硝胺限量:50 mi-
+   phate                ethylaminoanisole sul-                                            crogram/kg (ppb);
+                        fate                                                              應置於無亞硝基酸
+                                                                                          鹽之容器
+85 4-Amino-3-nitrophe- 4-Amino-3-nitrophe- 610-81-1          (a) 氧 化 性 染 髮 (a)1.5%
+   nol                 nol                                   產品
+                                                             (b) 非 氧 化 性 染 (b)1%
+                                                             髮產品
+86 4,4'-[1,3-Pro-        1,3-bis-(2,4-Diamino- 81892-72-0/   (a) 氧 化 性 染 髮 (a)1.2% ( 以
+   panediylbis(oxy)]bisb phenoxy) propane/     74918-21-1    產品            free base 計)
+   enzene-1,3-diamine 1,3-bis-(2,4-Diamino-                                1.8% (以 tetra-
+   and its tetrahydro- phenoxy)propane HCl                                 hydrochloride
+   chloride salt                                                           salt 計)
+                                                             (b) 非 氧 化 性 染 (b)1.2% ( 以
+                                                             髮產品           free base 計)
+                                                                           1.8% (以 tetra-
+                                                                           hydrochloride
+                                                                           salt 計)
+87 2,2'-[(4-Aminophe-    N,N-bis(2-Hydroxy- 54381-16-7      氧 化 性 染 髮 產 2.5% ( 以 sul- 不得與亞硝基化劑
+   nyl)imino]bis(etha-   ethyl)-p-phenylenedi-              品             fate 計)        一起使用;
+   nol) sulphate         amine sulfate                                                   亞硝胺限量:50 mi-
+                                                                                         crogram/kg (ppb);
+                                                                                         應置於無亞硝基酸
+                                                                                         鹽之容器
+88   Phenol, 2-chloro-6- 2-Chloro-6-ethyla-     131657-78-8 (a) 氧 化 性 染 髮 (a)1.5%        不得與亞硝基化劑
+     (ethylamino)-4-nitro- mino-4-nitrophenol               產品                           一起使用;
+                                                            (b) 非 氧 化 性 染 (b)3%          亞硝胺限量:50 mi-
+                                                            髮產品                          crogram/kg (ppb);
+                                                                                         應置於無亞硝基酸
+                                                                                         鹽之容器
+89   1,3-Benzenediol,4- 4-Chlororesorcinol      95-88-5     氧 化 性 染 髮 產 2.5%
+     chloro-                                                品
+90   6-Hydroxy-3,4-dime- 2,6-Dihydroxy-3,4-di- 84540-47-6 氧 化 性 染 髮 產 1%
+     thyl-2-pyridone        methylpyridine                  品
+91   2,6-Dimethoxy-3,5- 2,6-Dimethoxy-3,5- 56216-28-5/ 氧 化 性 染 髮 產 0.25% (以 hy-
+     pyridinediamine and pyridinediamine/       85679-78-3 品              drochloride 計)
+     its hydrochloride      2,6-Dimethoxy-3,5-
+                            pyridinediamine HCl
+92   Ethanol, 2,2'-[[4-[(4- Disperse Black 9    20721-50-0 非 氧 化 性 染 髮 0.3%              2,2'-[4-(4-amino-
+     aminophe-                                              產品                           pheny-lazo)pheny-
+     nyl)azo]phe-                                                                        limino]diethanol 與
+     nyl]imino]bis-                                                                      lignosulfate 混合比
+                                                                                         例為 1:1
+93 2,2'-[[4-[(2-Hydroxy- HC Blue No. 2     33229-34-4   非 氧 化 性 染 髮 2.8%            不得與亞硝基化劑
+   ethyl)amino]-3-nitro-                                產品                          一起使用;
+   phenyl]imino]biseth-                                                             亞硝胺限量:50 mi-
+   anol                                                                             crogram/kg (ppb);
+                                                                                    應置於無亞硝基酸
+                                                                                    鹽之容器
+94 1-[(2'-Methoxy-       HC Blue No. 11    23920-15-2 非 氧 化 性 染 髮 2%                不得與亞硝基化劑
+   ethyl)amino]-2-nitro-                                產品                          一起使用;
+   4-[di-(2'-hydroxy-                                                               亞硝胺限量：50
+   ethyl)amino]benzene                                                              microgram/kg (ppb);
+                                                                                    應置於無亞硝基酸
+                                                                                    鹽之容器
+95 1-(beta-Hydroxy-      HC Blue No. 12    104516-93-0/ (a) 氧 化 性 染 髮 (a)0.75% (以 不得與亞硝基化劑
+   ethyl)amino-2-nitro-                    132885-85-9 產品             hydrochloride 一起使用;
+   4-N-ethyl-N-(beta-                                                 計)            亞硝胺限量:50 mi-
+   hydroxyethyl)amino-                                  (b) 非 氧 化 性 染 (b)1.5% (以    crogram/kg (ppb);
+   benzene and its hy-                                  髮產品           hydrochloride 應置於無亞硝基酸
+   drochloride                                                        計)            鹽之容器
+96 4-[(2-Nitro-          HC Orange No. 1   54381-08-7 非 氧 化 性 染 髮 1%
+   phenyl)amino]phenol                                  產品
+97 1-(beta-Ami-          HC Orange No. 2   85765-48-6 非 氧 化 性 染 髮 1%                不得與亞硝基化劑
+   noethyl)amino-4-                                     產品                          一起使用;
+   (beta-hydroxy-                                                                   亞硝胺限量:50 mi-
+   ethyl)oxy-2-nitroben-                                                            crogram/kg (ppb);
+   zene and its salts                                                               應置於無亞硝基酸
+                                                                                    鹽之容器
+98 2-Nitro-N1-phenyl- HC Red No. 1         2784-89-6    非 氧 化 性 染 髮 1%
+   benzene-1,4-diamine                                  產品
+ 99 1-Amino-2-nitro-4- HC Red No. 10 +      95576-89-9 + (a) 氧 化 性 染 髮 (a)1%            不得與亞硝基化劑
+    (2', 3'-dihydroxypro- HC Red No. 11     95576-92-4 產品                               一起使用;
+    pyl)amino-5-chloro-                                  (b) 非 氧 化 性 染 (b)2%            亞硝胺限量:50 mi-
+    benzene +                                            髮產品                            crogram/kg (ppb);
+    1,4-bis-(2',3'-dihy-                                                                應置於無亞硝基酸
+    droxypropyl)amino-                                                                  鹽之容器
+    2-nitro-5-chloroben-
+    zene
+100 2,2'-[(4-Amino-3-ni- HC Red No. 13      29705-39-3/   (a) 氧 化 性 染 髮 (a)1.25% (以
+    trophenyl)imino]bi-                     94158-13-1    產品            hydrochloride
+    sethanol and its hy-                                                計)
+    drochloride                                           (b) 非 氧 化 性 染 (b)2.5% (以
+                                                          髮產品           hydrochloride
+                                                                        計)
+101 Ethanol, 2-[(4-amino- HC Violet No. 1   82576-75-8    (a) 氧 化 性 染 髮 (a)0.25%        不得與亞硝基化劑
+    2-methyl-5-nitro-                                     產品                            一起使用;
+    phenyl)amino]- and                                    (b) 非 氧 化 性 染 (b)0.28%        亞硝胺限量:50 mi-
+    its salts                                             髮產品                           crogram/kg (ppb);
+                                                                                        應置於無亞硝基酸
+                                                                                        鹽之容器
+102 1-Propanol, 3-[[4-    HC Violet No. 2   104226-19-9 非 氧 化 性 染 髮 2%                  不得與亞硝基化劑
+    [bis(2-hydroxy-                                     產品                              一起使用;
+    ethyl)amino]-2-nitro-                                                               亞硝胺限量:50 mi-
+    phenyl]amino]                                                                       crogram/kg (ppb);
+                                                                                        應置於無亞硝基酸
+                                                                                        鹽之容器
+103 2-[(2-Nitro-          HC Yellow No. 2    4926-55-0    (a) 氧 化 性 染 髮 (a)0.75%   不得與亞硝基化劑
+    phenyl)amino]etha-                                    產品                       一起使用;
+    nol                                                   (b) 非 氧 化 性 染 (b)1%      亞硝胺限量:50 mi-
+                                                          髮產品                      crogram/kg (ppb);
+                                                                                   應置於無亞硝基酸
+                                                                                   鹽之容器
+104 2-[bis(2-Hydroxy-      HC Yellow No. 4   59820-43-8   非 氧 化 性 染 髮 1.5%         不得與亞硝基化劑
+    ethyl)amino]- 5-nitro-                                產品                       一起使用;
+    phenol                                                                         亞硝胺限量:50 mi-
+                                                                                   crogram/kg (ppb);
+                                                                                   應置於無亞硝基酸
+                                                                                   鹽之容器
+105 1,5-Di-(beta-hydrox- HC Yellow No. 10    109023-83-8 非 氧 化 性 染 髮 0.1%          不得與亞硝基化劑
+    yethylamino)-2-nitro-                                產品                        一起使用;
+    4-chlorobenzene                                                                亞硝胺限量:50 mi-
+                                                                                   crogram/kg (ppb);
+                                                                                   應置於無亞硝基酸
+                                                                                   鹽之容器
+106 3,4-Dihydro-2H-1,4- Hydroxybenzomor-     26021-57-8   氧 化 性 染 髮 產 1%           不得與亞硝基化劑
+    benzoxazin-6-ol     pholine                           品                        一起使用;
+                                                                                   亞硝胺限量:50 mi-
+                                                                                   crogram/kg (ppb);
+                                                                                   應置於無亞硝基酸
+                                                                                   鹽之容器
+107 2-(4-Methyl-2-ni-     Hydroxyethyl-2-nitro- 100418-33-5 (a) 氧 化 性 染 髮 (a)1%    不得與亞硝基化劑
+    troanilino)ethanol    p-toluidine                       產品                     一起使用;
+                                                            (b) 非 氧 化 性 染 (b)1%    亞硝胺限量:50 mi-
+                                                            髮產品                    crogram/kg (ppb);
+                                                                                   應置於無亞硝基酸
+                                                                                   鹽之容器
+108 Hydroxyethyl-3,4-   Hydroxyethyl-3,4-    94158-14-2   氧 化 性 染 髮 產 1.5%              不得與亞硝基化劑
+    methylenedioxyani- methylenedioxyani-                 品                             一起使用;
+    line and its hydro- line HCl                                                        亞硝胺限量:50 mi-
+    chloride                                                                            crogram/kg (ppb);
+                                                                                        應置於無亞硝基酸
+                                                                                        鹽之容器
+109 Hydroxypro-            Hydroxypropyl bis(N- 128729-30-6/ 氧 化 性 染 髮 產 0.4% (以 tetra-
+    pyl bis(N-hydroxy- hydroxyethyl-p-phe- 128729-28-2 品                   hydrochloride
+    ethyl-p-phenylenedi- nylenediamine) HCl                                計)
+    amine)and its tetrahy-
+    drochloride
+110 2-[(2-methoxy-4-ni- 2-Hydroxyethyla-        66095-81-6 非 氧 化 性 染 髮 0.2%              不得與亞硝基化劑
+    trophenyl)amino]eth- mino-5-nitroanisole                 產品                          一起使用;
+    anol and its salts                                                                   亞硝胺限量:50 mi-
+                                                                                         crogram/kg (ppb);
+                                                                                         應置於無亞硝基酸
+                                                                                         鹽之容器
+111 1-Hydroxy- 2-beta- 2-Hydroxyethyl pic- 99610-72-7 (a) 氧 化 性 染 髮 (a)1.5%              不得與亞硝基化劑
+    hydroxyethylamino- ramic acid                            產品                          一起使用;
+    4,6-dinitrobenzene                                       (b) 非 氧 化 性 染 (b)2%         亞硝胺限量:50 mi-
+                                                             髮產品                         crogram/kg (ppb);
+                                                                                         應置於無亞硝基酸
+                                                                                         鹽之容器
+112 1-Hydroxy-3-nitro-4- 4-Hydroxypropyla-      92952-81-3 (a) 氧 化 性 染 髮 (a)2.6%         不得與亞硝基化劑
+    (3-hydroxypropyla- mino-3-nitrophenol                    產品                          一起使用;
+    mino)benzene                                             (b) 非 氧 化 性 染 (b)2.6%       亞硝胺限量:50 mi-
+                                                             髮產品                         crogram/kg (ppb);
+                                                                                         應置於無亞硝基酸
+                                                                                         鹽之容器
+113 1,3-Benzenediol,   2- 2-Methylresorcinol   608-25-3     (a) 氧 化 性 染 髮 (a)1.8%
+    methyl                                                  產品
+                                                            (b) 非 氧 化 性 染 (b)1.8%
+                                                            髮產品
+114 2-[3-(Methylamino)- 3-Methylamino-4-ni- 59820-63-2      非 氧 化 性 染 髮 0.15%        不得與亞硝基化劑
+    4-nitrophenoxy]etha- trophenoxyethanol                  產品                       一起使用;
+    nol                                                                              亞硝胺限量:50 mi-
+                                                                                     crogram/kg (ppb);
+                                                                                     應置於無亞硝基酸
+                                                                                     鹽之容器
+115 Naphthalene-2,7-diol 2,7-Naphthalenediol   582-17-2     (a) 氧 化 性 染 髮 (a)1%
+                                                            產品
+                                                            (b) 非 氧 化 性 染 (b)1%
+                                                            髮產品
+116 1-Naphthalenol        1-Naphthol           90-15-3      氧 化 性 染 髮 產 2%
+                                                            品
+117 4-[(2-Hydroxy-        3-Nitro-p-hydroxy-   65235-31-6   (a) 氧 化 性 染 髮 (a)3%      不得與亞硝基化劑
+    ethyl)amino]-3-nitro- ethylaminophenol                  產品                       一起使用;
+    phenol                                                  (b) 非 氧 化 性 染 (b)1.85%   亞硝胺限量:50 mi-
+                                                            髮產品                      crogram/kg (ppb);
+                                                                                     應置於無亞硝基酸
+                                                                                     鹽之容器
+118 1-(beta-             4-Nitrophenyl    ami- 27080-42-8   (a) 氧 化 性 染 髮 (a)0.25%   不得與亞硝基化劑
+    Ureidoethyl)amino-4- noethylurea                        產品                       一起使用;
+    nitrobenzene                                            (b) 非 氧 化 性 染 (b)0.5%    亞硝胺限量:50 mi-
+                                                            髮產品                      crogram/kg (ppb);
+                                                                                     應置於無亞硝基酸
+                                                                                     鹽之容器
+119 3-Methyl-1-phenyl-5- Phenyl methyl pyrazo- 89-25-8      氧 化 性 染 髮 產 0.25%
+    pyrazolone           lone                               品
+120 3-Amino-2-chloro-6- 5-Amino-6-chloro-o- 84540-50-1/     (a) 氧 化 性 染 髮 (a)1%
+    methylphenol/        cresol/               80419-48-3   產品
+    3-Amino-4-chloro-6- 5-Amino-6-chloro-o-                 (b) 非 氧 化 性 染 (b)0.5%
+    methylphenol HCl     cresol HCl                         髮產品
+121 2-Aminopyridin-3-ol 2-Amino-3-hydroxy- 16867-03-1       氧 化 性 染 髮 產 1%
+                         pyridine                           品
+122 2-[(4-Aminophe-      Basic Orange 31       97404-02-9   (a) 氧 化 性 染 髮 (a)0.5%
+    nyl)azo]-1,3-dime-                                      產品
+    thyl-1H-imidazolium                                     (b) 非 氧 化 性 染 (b)1%
+    chloride                                                髮產品
+123 2-[[4-(Dimethyla-    Basic Red 51          77061-58-6   (a) 氧 化 性 染 髮 (a)0.5%
+    mino) phenyl]azo]-                                      產品
+    1,3-dimethyl-1H-im-                                     (b) 非 氧 化 性 染 (b)1%
+    idazolium chloride                                      髮產品
+124 [7-Hydroxy-8-[(2-    Basic Red 76          68391-30-0   非 氧 化 性 染 髮 2%
+    methoxyphenyl) azo]-                                    產品
+    2-naphthyl]trime-
+    thylammonium chlo-
+    ride
+125 Pyridinium, 1-me-    Basic Yellow 87       68259-00-7   (a) 氧 化 性 染 髮 (a)1%
+    thyl-4-                                                 產品
+    [(methylphenylhydra-                                    (b) 非 氧 化 性 染 (b)1%
+    zono)methyl]-,methyl                                    髮產品
+    sulfate
+126 1-Methyl-2,6-bis(2- 2,6-Dihydroxyethyla- 149330-25-6 氧 化 性 染 髮 產 1%                 不得與亞硝基化劑
+    hydroxyethylamino)- minotoluene                      品                              一起使用;
+    benzene                                                                             亞硝胺限量:50 mi-
+                                                                                        crogram/kg (ppb);
+                                                                                        應置於無亞硝基酸
+                                                                                        鹽之容器
+127 Ethanol, 2-((4-amino- HC Red No. 3        2871-01-4    (a) 氧 化 性 染 髮 (a)0.45%       不得與亞硝基化劑
+    2-nitro-                                               產品                           一起使用;
+    phenyl)amino)-                                         (b) 非 氧 化 性 染 (b)3%          亞硝胺限量:50 mi-
+                                                           髮產品                          crogram/kg (ppb);
+                                                                                        應置於無亞硝基酸
+                                                                                        鹽之容器
+128 3-(2-Hydroxyethyl)- Hydroxyethyl-p-phe- 93841-25-9     氧 化 性 染 髮 產 2% (以 sulfate
+    p-phenylenediammo- nylenediamine sulfate               品           計)
+    nium sulphate
+129 6-Methoxy-N2-me- 6-Methoxy-2-methyl- 90817-34-8/       (a) 氧 化 性 染 髮 (a)0.68% (以    不得與亞硝基化劑
+    thyl-2,3-pyridinedia- amino-3-amino-     83732-72-3    產品            free base 計)   一起使用;
+    mine hydrochloride pyridine HCl                                                     亞硝胺限量:50 mi-
+    and dihydrochloride                                                  1% (以 dihy- crogram/kg (ppb);
+    salt                                                                 drochloride 計) 應置於無亞硝基酸
+                                                           (b) 非 氧 化 性 染 (b)0.68% (以 鹽之容器
+                                                           髮產品           free base 計)
+
+                                                                       1% (以 dihy-
+                                                                       drochloride 計)
+130 bis(N-phenylben-     N-Phenyl-p-phe-       4698-29-7   氧 化 性 染 髮 產 3% ( 以 free
+    zene-p-diamine) sul- nylenediamine sulfate             品           base 計)
+    phate
+131 Trisodium 5-hy-       Acid Yellow 23/  1934-21-0/   非 氧 化 性 染 髮 0.5%
+    droxy-1-(4-sulpho- Acid Yellow 23 Alu- 12225-21-7   產品
+    phenyl)- 4-(4-sulpho- minum lake
+    phenylazo)pyrazole-
+    3-carboxylate and al-
+    uminium lake
+    (CI 19140)
+132 Benzenemethanamin- Acid Blue 9/        3844-45-9/   非 氧 化 性 染 髮 0.5%
+    ium, N-ethyl-N-[4- Acid Blue 9 Ammo- 2650-18-2/     產品
+    [[4-[ethyl-[(3-sul-   nium salt/       68921-42-6
+    fophenyl)-methyl]- Acid Blue 9 Alumi-
+    amino]-phenyl](2-     num lake
+    sulfophenyl)meth-
+    ylene]-2,5-cyclohexa-
+    dien-1-ylidene]-3-
+    sulfo, inner
+    salts, disodium salt
+    and its ammonium
+    and aluminium salts
+    (CI 42090)
+133 Disodium 6-hydroxy- Curry Red          25956-17-6   非 氧 化 性 染 髮 0.4%
+    5-[(2-methoxy-4-sul-                                產品
+    phonato-m-
+    tolyl)azo]naphtha-
+    lene-2-sulphonate
+    (CI 16035)
+134 Trisodium 1-(1-naph- Acid Red 18/       2611-82-7/    非 氧 化 性 染 髮 0.5%
+    thylazo)-2-hy-       Acid Red 18 Alumi- 12227-64-4    產品
+    droxynaphthalene-    num lake
+    4',6,8-trisulphonate
+    and aluminium lake
+    (CI 16255)
+135 Hydrogen-3,6-bis(di- Acid Red 52        3520-42-1     (a) 氧 化 性 染 髮 (a)1.5%
+    ethylamino)-9-(2,4-                                   產品
+    disulphona-                                           (b) 非 氧 化 性 染 (b)0.6%
+    tophenyl)xanthylium,                                  髮產品
+     sodium salt
+    (CI 45100)
+136 Sodium 1-amino-4- Acid Blue 62            4368-56-3   非 氧 化 性 染 髮 0.5%        不得與亞硝基化劑
+    (cyclohexylamino)-                                    產品                      一起使用;
+    9,10-dihydro-9,10-di-                                                         亞硝胺限量:50 mi-
+    oxoanthracene-2-sul-                                                          crogram/kg (ppb);
+    phonate                                                                       應置於無亞硝基酸
+    (CI 62045)                                                                    鹽之容器
+137 2,3-Dihydro-1H-in- Dihydroxyindoline/     29539-03-5/ 非 氧 化 性 染 髮 2%
+    dole-5,6-diol and its Dihydroxyindoline   138937-28-7 產品
+    hydrobromide salt     HBr
+138 Disodium 5-amino-4- Acid Red 33           3567-66-6   非 氧 化 性 染 髮 0.5%
+    hydroxy-3-(phe-                                       產品
+    nylazo)naphathlene-
+    2, 7-disulphonate
+    (CI 17200)
+139 2,4,5,6-Tetraamino-   Tetraaminopyrimidine 5392-28-9  (a) 氧 化 性 染 髮 (a)3.4% (以
+    pyrimidine sulphate   sulfate                         產品            sulfate 計)
+                                                          (b) 非 氧 化 性 染 (b)3.4% (以
+                                                          髮產品           sulfate 計)
+140   1H-Indole-5,6-diol Dihydroxyindole      3131-52-0   (a) 氧 化 性 染 髮 (a)0.5%
+                                                          產品
+                                                          (b) 非 氧 化 性 染 (b)0.5%
+                                                          髮產品
+141   5-Amino-4-chloro-2- 5-Amino-4-Chloro-o- 110102-85-7 氧 化 性 染 髮 產 1.5% ( 以 hy-
+      methylphenol hydro- Cresol HCl                      品             drochloride 計)
+      chloride
+142   1H-Indole-2,3-Dione Isatin              91-56-5     非 氧 化 性 染 髮 1.6%
+                                                          產品
+143   2-Methyl-1-naphthyl 1-Acetoxy-2-methyl- 5697-02-9   氧 化 性 染 髮 產 2%
+      acetate               naphthalene                   品
+144   1-Hydroxy-2-methyl- 2-Methyl-1-naphthol 7469-77-4   氧 化 性 染 髮 產 2%
+      naphthalene                                         品
+145   Disodium 5,7-dinitro- Acid Yellow 1     846-70-8    (a) 氧 化 性 染 髮 (a)1%
+      8-oxido-2-naphtha-                                  產品
+      lenesulfonate                                       (b) 非 氧 化 性 染 (b)0.2%
+      (CI 10316)                                          髮產品
+146   1-Methoxy-3-(β-ami- HC Yellow No. 9     86419-69-4 非 氧 化 性 染 髮 0.5% ( 以 hy- 不得與亞硝基化劑
+      noethyl)amino-4-ni-                                 產品            drochloride 計) 一起使用;
+      trobenzene,   hydro-                                                             亞硝胺限量:50 mi-
+      chloride                                                                         crogram/kg (ppb);
+                                                                                       應置於無亞硝基酸
+                                                                                       鹽之容器
+147 1-(4’-Aminophe-      HC Yellow No. 7       104226-21-3 非 氧 化 性 染 髮 0.25%
+    nylazo)-2-methyl-4-                                    產品
+    (bis-2-hydroxy-
+    ethyl)aminobenzene
+148 Benzenaminium, 3- Basic Yellow 57          68391-31-1     非 氧 化 性 染 髮 2%
+    [(4,5-dihydro-3-me-                                       產品
+    thyl-5-oxo-1-phenyl-
+    1H-pyrazol-4-
+    yl)azo]-N,N,Ntrime-
+    thyl-, chloride
+149 9,10-Anthracenedi- HC Blue No. 14          99788-75-7     非 氧 化 性 染 髮 0.3%         不得與亞硝基化劑
+    one, 1,4-bis[(2,3-di-                                     產品                       一起使用;
+    hydroxypro-                                                                        亞硝胺限量:50 mi-
+    pyl)amino]-                                                                        crogram/kg (ppb);
+                                                                                       應置於無亞硝基酸
+                                                                                       鹽之容器
+150 4,5-Diamino-1-(2-hy- 1-Hydroxyethyl-4,5- 155601-30-2      氧 化 性 染 髮 產 3%
+    droxyethyl)-1H-pyra- diamino pyrazole sul-                品
+    zole sulfate (1:1)   fate
+151 Quinolinium, 4-      4-Formyl-1-            223398-02-5   氧 化 性 染 髮 產 2.5%
+    formyl-1-me-         methylquinolinium-p-                 品
+    thyl-, salt with 4- toluenesulfonate
+    methylbenzenesul-
+    fonic acid (1:1)
+152 2,6-Pyridinedia-     2,6-Diamino-3-((pyri- 28365-08-4     (a) 氧 化 性 染 髮 (a)0.25%
+    mine, 3-(3-pyridi-   dine-3-yl)azo)pyridine               產品
+    nylazo)                                                   (b) 非 氧 化 性 染 (b)0.25%
+                                                              髮產品
+153 4-((4-Amino-3-       Basic Violet 2        3248-91-7      (a) 氧 化 性 染 髮 (a)1%
+    methylphenyl)(4-                                       產品
+    imino-3-methyl-2,5-                                    (b) 非 氧 化 性 染 (b)0.5%
+    cyclohexadien-1-yli-                                   髮產品
+    dene)       methyl)-2-
+    methylphenylamine
+    monohydrochloride
+    (CI 42520)
+154 2,3-Diamino-6,7-di- 2,3-Diaminodihydro- 857035-95-1    氧 化 性 染 髮 產 2%
+    hydro-1H,5H-pyra- pyrazolopyrazolone                   品
+    zolo[1,2-a] Pyrazol-1- dimethosulfonate
+    one     dimethanesul-
+    fonate
+155 1-Methylamino-2-ni- 2-Nitro-5-glycerylme- 80062-31-3   (a) 氧 化 性 染 髮 (a)0.8%   不得與亞硝基化劑
+    tro-5-(2,3-dihydroxy- thylaniline                      產品                      一起使用;
+    propyloxy)-benzene                                     (b) 非 氧 化 性 染 (b)1%     亞硝胺限量:50 mi-
+                                                           髮產品                     crogram/kg (ppb);
+                                                                                   應置於無亞硝基酸
+                                                                                   鹽之容器
+156 1-Propanaminium, 3- HC Blue No. 16        502453-61-4 非 氧 化 性 染 髮 3%           不得與亞硝基化劑
+    [[9,10-dihydro-4-                                     產品                       一起使用;
+    (methylamino)-9,10-                                                            亞硝胺限量:50 mi-
+    dioxo-1-anthra-                                                                crogram/kg (ppb);
+    cenyl]amino]-N,N-di-                                                           應置於無亞硝基酸
+    methyl-N-propyl-,                                                              鹽之容器
+    bromide
+157 Phenol, 2,2'-meth-   2,2'-Methylenebis-4- 27311-52-0/ (a) 氧 化 性 染 髮 (a)1%
+    ylenebis[4-          aminophenol HCl      63969-46-0 產品
+    amino-], dihydro-                                     (b) 非 氧 化 性 染 (b)1%
+    chloride                                              髮產品
+158 Fluores-                 Acid Red 92            18472-87-2    (a) 氧 化 性 染 髮 (a)2%
+    cein, 2',4',5',7'-tetra-                                      產品
+    bromo-4,5,6,7-tetra-                                          (b) 非 氧 化 性 染 (b)0.4%
+    chloro-, disodium salt                                        髮產品
+    (CI 45410)
+159 Mixture of (1), (2) & Disperse Blue 377 is a 4471-41-4/       非 氧 化 性 染 髮 2%
+    (3) in        dispersing mixture of three dyes: 67674-26-4/   產品
+    agent (lignosulphate): (1) 1,4-Bis[(2-hydrox- 67701-36-4
+    (1) 9,10-Anthracene- yethyl)amino]anthra-
+    dione-1,4-bis[(2-Hy- 9, 10-quinone/
+    droxyethyl)amino]        (2) 1-[(2-hydroxy-
+    (2) 9,10-Anthracene- ethyl)amino]-4-[(3-
+    dione-1-[(2-Hydroxy- hydroxypro-
+    ethyl)amino]-4-[(3- pyl)amino]anthra-
+    Hydroxypro-              9,10-quinone/
+    pyl)amino]               (3) 1,4-bis[(3-hydrox-
+    (3) 9,10-anthracene- ypropyl)amino]an-
+    dione-1,4-bis[(3-hy- thra-9,10-quinone
+    droxypropyl)amino
+
+160 Sodium, 4- [(9,10-di- Acid Violet 43          4430-18-6       非 氧 化 性 染 髮 0.5%
+    hydro-4-hydroxy-                                              產品
+    9,10-dioxo-1-an-
+    thryl)amino]toluene-
+    3-sulphonate
+161 2-(4-Amino-3-ni-     HC Red No. 7         24905-87-1   非 氧 化 性 染 髮 1%               不得與亞硝基化劑
+    troanilino)ethanol                                     產品                           一起使用;
+                                                                                        亞硝胺限量:50 mi-
+                                                                                        crogram/kg (ppb);
+                                                                                        應置於無亞硝基酸
+                                                                                        鹽之容器
+162 Phosphoric acid com- HC Blue No. 15   74578-10-2       (a) 氧 化 性 染 髮 (a)0.2%
+    pound with 4-[(2,6-                                    產品
+    dichlorophenyl) (4-                                    (b) 非 氧 化 性 染 (b)0.2%
+    imino-3,5-dimethyl-                                    髮產品
+    2,5-cyclohexadien-1-
+    ylidene)methyl]-2,6-
+    dimethylaniline (1:1)
+163 Diammonium perox- Ammonium persulfate 7727-54-0        脫色、脫染產品 61.3%                限由領有男子理髮
+    odisulphate                                                                         或女子美髮技術士
+                                                                                        人員對消費者使用
+164 Dipotassium    perox- Potassium persulfate 7727-21-1   脫色、脫染產品 70%                  限由領有男子理髮
+    odisulphate                                                                         或女子美髮技術士
+                                                                                        人員對消費者使用
+165 Disodium peroxodi- Sodium persulfate      7775-27-1    脫色、脫染產品 47%                  限由領有男子理髮
+    sulphate                                                                            或女子美髮技術士
+                                                                                        人員對消費者使用
+166 Ammonia              Ammonia/         7664-41-7/                     6% (以 NH3 計)
+                         Ammonium hydrox- 1336-21-6
+                         ide
+167 Hydrogen peroxide, Hydrogen peroxide  7722-84-1        (a)染髮、燙髮產 (a)12% (40 vol-                        (b)
+    and other compounds                                    品             umes)( 含 釋 出                       1. 使用時牙齦或口腔
+    or mixtures that re-                                                 之 H2 O2 )                           若出現不適反應(如
+    lease       hydrogen                                   (b) 居 家 使 用 之 (b)6%( 含 釋 出                        紅、腫、疼痛等)，
+peroxide   牙 齒 美 白 劑 及 之 H2 O2 )    請即停止使用，並
+           牙膏                       諮詢牙醫師。
+                                   2. 使用時如有牙齒敏
+                                    感現象，請暫停使
+                                    用，並諮詢牙醫師。
+                                   3. 十二歲以下孩童、
+                                    孕婦或授乳期婦
+                                    女，不建議使用。
+                                   4. 牙齦組織或口腔有
+                                    病變，以及對本產
+                                    品之成分有過敏
+                                    者，請勿使用。
+                                   5. 避免不當吞食。
+                                   6. 使用時避免本產品
+                                    接觸眼睛，若不慎
+                                    觸及眼睛，請立即
+                                    用清水沖洗。
+                                   7. 使用牙齒美白劑期
+                                    間不宜抽煙或嚼檳
+                                    榔。
+                                   8. 使用時儘量避免讓
+                                    本產品直接接觸到
+                                    牙齦。(居家使用之
+                                    牙齒美白牙膏得免
+                                    刊載此項)
+                                   9. 使用超過十四天以
+                                    上，應依照牙醫師
+                                    指示使用。
+                                   10. 本產品需置於孩
+                                    童接觸不到之地方
+                                                                                                       及避免陽光直射。
+168 Thioglycolic acid es- -                  -              燙髮產品      (a)8% (以 thio- (a)pH：6.0-9.5     含 Thioglycolate。
+    ters                                                              glycolic acid
+                                                                      計)
+                                                                      (b)11% (以 thi- (b)pH：6.0-9.5；限
+                                                                      oglycolic acid 美髮專業技術人士
+                                                                      計)             使用
+169 L-Cysteine/         L-Cysteine/           52-90-4/      (a)燙髮產品-冷 (a)7.5% (以     (a)pH：8.0-9.5；
+    DL-Cysteine/        DL-Cysteine/          3374-22-9/    燙用        cysteine 計)    鹼度：每公撮消耗
+    L-Cysteine   hydro- L-Cysteine hydrochlo- 52-89-1/                               0.1N 鹽酸量 12 公
+    chloride/           ride/                 10318-18-0/                            撮以下。
+    DL-Cysteine hydro- DL-Cysteine hydro- 7048-04-6/        (b)燙髮產品-熱 (b)5.5% (以     (b)pH：4.0-9.5；
+    chloride/           chloride/             616-91-1      燙用        cysteine 計)    鹼度：每公撮消耗
+    L-Cysteine monohy- L-Cysteine monohy-                                            0.1N 鹽酸量 9 公撮
+    drochloride/        drochloride/                                                 以下。
+    N-Acetyl-L-Cysteine N-Acetyl-L-Cysteine
+170 Sodium bromate      Sodium bromate        7789-38-0     燙髮產品二劑      11.5%    pH：4.0-9.5
+171 Aluminum chlorohy- Aluminum Chlorohy- 12042-91-0        止汗制臭產品      25%(以無水物
+    drate               drate                                           計算)
+172 Aluminum zirconium -                      -             止汗制臭產品      20%(以無水物 不得使用於噴霧類
+    salts                                                               計算)      化粧品
+173 Aluminum chloride Aluminum Chloride 7446-70-0           止汗制臭產品      15%(以水溶液
+                                                                        計算)
+174 Aluminum      sesqui- -                  11089-92-2     止汗制臭產品      25%
+    chlorohydrate 及其衍
+    生物
+175 Ammonium        silver -                 -              抗菌制臭產品      10%                            不得使用於皮膚有破
+    zinc aluminum sili-                                                                                損或傷口部位。
+    cate
+176 Ascorbyl Tetraisopal- Ascorbyl Tetraisopal- -                        3.0%
+    mitate                mitate
+177 Sulfur                Sulfur                -                        2%
+
+                     註
+178 Salicylic acid        Salicylic acid        69-72-7                  2%         除洗髮產品外，不 不得使用於三歲以下
+                                                                                    得使用於三歲以下 孩童(洗髮產品得免
+                                                                                    孩童之產品。                 刊載該注意事項)。
+179 1-(4-Chlorophenyl)- Triclocarban            101-20-2   立即沖洗產品        1.5%       純度標準(Purity cri-
+    3-(3,4-dichloro-                                                                teria)：3,3',4,4'-Tet-
+    phenyl)urea 註                                                                   rachloroazobenzene
+                                                                                    < 1 ppm;
+                                                                                    3,3',4,4'-Tetrachloro-
+                                                                                    azoxybenzene
+                                                                                    < 1 ppm。
+180 Alkylisoquinolinium Lauryl isoquinolinium 93-23-2      (a) 立 即 沖 洗 產 (a)0.5%                           使用時避免接觸眼
+    bromide                bromide                         品                                               睛。
+    (Laurylisoquinolin-                                    (b)其他產品       (b)0.05%
+    ium bromide)
+    (2-Dodecyl isoquino-
+    linium bromide)
+181 1-(4-Chlorophenoxy)- Climbazole           38083-17-9                 0.5%
+    1-(imidazol-1-yl)-3,3-
+    dimethylbutan-2-one
+     註
+
+
+182 Halocarban            Cloflucarban          369-77-7                 0.3%
+
+183 Homosulfamine         ˗                     138-37-4                 1%
+184 Photosensitizing dyes Platonin                       0.001%
+                          Quaternium-73                  0.005%
+                          Quaternium-51                  0.005%
+                          Quaternium-45                  0.004%
+185 Selenium disulfide    Selenium sulfide   7488-56-4   0.5%     使用時避免接觸眼
+                                                                  睛。
+186 Sodium salt of sul-             2%                            使用時避免接觸眼
+    phosuccinic acid half                                         睛。
+    ester of undecylenic
+    acid monoethanola-
+    mide
+※ 染髮、脫色、脫染及燙髮產品之應刊載之注意事項，應依衛生福利部公告刊載之。
+※ 染髮產品之限量標準：係指該成分依產品使用說明書混合後之最高允許使用量。
+※ 化粧品之外包裝或容器，應明顯標示本表所列成分之注意事項。因外包裝或容器表面積過小或其他特殊情形致不能標示者，應於標
+   籤、仿單或以其他方式刊載之。
+※ 本表所稱之口腔製劑，包含非藥用牙膏、漱口水類及美白牙齒類等化粧品。
+※ 化粧品宣稱效能者，須符合化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則規定。
+註：該成分作為防腐劑用途時，應參照化粧品防腐劑成分名稱及使用限制表之規定。倘非防腐劑用途者，業者可自行依據產品屬性，
+    判斷是否需於產品外包裝標示其用途。惟倘產品因未刊載其用途，致生危害消費者身體、健康時，企業經營者應自負相關責任。
+

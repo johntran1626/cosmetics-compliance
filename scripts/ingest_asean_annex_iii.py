@@ -17,6 +17,7 @@ Only the Python standard library is used.
 """
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -62,6 +63,7 @@ def read_words(pdf: str):
         capture_output=True,
         text=True,
     ).stdout
+    in_footnotes = False
     for page_no, page in enumerate(PAGE_RE.findall(out), start=first):
         raw = [
             (*(float(m.group(i)) for i in range(1, 5)), html.unescape(m.group(5)))
@@ -75,9 +77,17 @@ def read_words(pdf: str):
                 by_y.setdefault(round(w[1]), set()).add(w[4])
         letter_rows = [y for y, letters in by_y.items() if len(letters) >= 4]
         header_bottom = (min(letter_rows) + 6) if letter_rows else TITLE_BOTTOM
+        # The annex's footnotes ("(1) These substances may be used singly...") follow the last
+        # row (page 257) and run on to the next page: they are not part of any row.
+        notes_top = next((w[1] for w in raw if w[4] == "(1)" and any(
+            v[4] == "These" and abs(v[1] - w[1]) < 1 and 0 < v[0] - w[2] < 40 for v in raw)), None)
+        if in_footnotes:
+            notes_top = header_bottom
+        if notes_top is not None:
+            in_footnotes = True
         words = []
         for x0, y0, x1, y1, text in raw:
-            if y0 < header_bottom or y0 > FOOTER_TOP:
+            if y0 < header_bottom or y0 > FOOTER_TOP or (notes_top is not None and y0 >= notes_top - 1):
                 continue
             words.append({"page": page_no, "x0": x0, "y0": y0, "x1": x1, "y1": y1,
                           "text": text, "col": column_of((x0 + x1) / 2)})
@@ -244,8 +254,11 @@ def split_parts(text: str):
 
 def structured_limits(row):
     """Only unambiguous cases; anything else returns [] and the conditions stay as text."""
-    c_text = join_text(column_lines(row, "C"))
-    d_text = join_text(column_lines(row, "D"))
+    return limits_from_text(join_text(column_lines(row, "C")), join_text(column_lines(row, "D")))
+
+
+def limits_from_text(c_text: str, d_text: str):
+    """Field of application (C) and maximum concentration (D) as text -> structured limits or []."""
     if not PCT_RE.search(d_text):
         return []
     # "• Prohibited in X" bullets narrow the field further; they don't change the limit.
@@ -312,7 +325,20 @@ def field_categories(c_text: str):
     return categories
 
 
+# Names whose parsed text is not what the source prints (checked against the PDF on every run):
+# III/50 prints its formula with subscripts (AlxZr (OH)yClz) that the line grouping split off.
+PRINTED_NAMES = {
+    "50": ("Aluminium zirconium chloride hydroxide complexes AlxZr (OH)yClz and the aluminium zirconium "
+           "chloride hydroxide glycine complexes"),
+}
+
+
 def main(pdf: str, out_path: str, review_path: str):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from ingest_asean_annex_ii import SourceText  # the rule contract's reading of the source
+
+    src = SourceText(pdf)
+    dropped_aliases, unsourced_targets = [], []
     rows = build_rows(pdf)
     cards, skipped, no_name, countries, seen, merged_suspects = [], [], [], [], set(), []
     structured = 0
@@ -348,15 +374,29 @@ def main(pdf: str, out_path: str, review_path: str):
             parts.append(f"Label warnings: {cols['F']}.")
         if notes:
             parts.append(f"Note in the source: {'; '.join(notes)}.")
+        target = clean_name(names[0])
+        aliases = [a for a in aliases_for(names) if a != target]
+        if row["ref"] in PRINTED_NAMES:
+            target = PRINTED_NAMES[row["ref"]]
+            if not src.has(target):
+                sys.exit(f"PRINTED_NAMES[{row['ref']!r}] is not in the source: {target}")
+            parts[0] = parts[0].replace(clean_name(names[0]), target, 1)
+        # Only names printed in the source (derived joins are listed in the review file).
+        dropped_aliases.extend((row["ref"], a) for a in aliases if not src.has(a))
+        aliases = [a for a in aliases if src.has(a)]
+        if not src.has(target):
+            unsourced_targets.append((row["ref"], target))
+        quotes = src.name_quotes(target) + (src.fragments(cols["D"], min_chars=2) if cols["D"] else [])
         card = {
             "id": f"asean-iii-{row['ref'].lower()}",
             "markets": ["ASEAN_ACD"],
             "kind": "INGREDIENT",
-            "target": clean_name(names[0]),
-            "aliases": [a for a in aliases_for(names) if a != clean_name(names[0])],
+            "target": target,
+            "aliases": aliases,
             "ruleStatus": "RESTRICTED",
             "citation": f"ASEAN Cosmetic Directive Annex III/{row['ref']}",
             "text": " ".join(parts),
+            "sourceQuotes": list(dict.fromkeys(quotes)),
             "sourceUrl": SOURCE_URL,
             "effectiveDate": EFFECTIVE_DATE,
             "lastVerified": date.today().isoformat(),
@@ -378,7 +418,14 @@ def main(pdf: str, out_path: str, review_path: str):
         f.write(f"- Blank/deleted refs skipped: {', '.join(skipped) or 'none'}\n")
         f.write(f"- Rows with no substance name: {', '.join(no_name) or 'none'}\n")
         f.write(f"- Rows that may be two rows merged (>2 CAS lines): {', '.join(merged_suspects) or 'none'}\n\n")
-        f.write("## Entries mentioning specific ASEAN countries (possible national differences)\n\n")
+        f.write("## Corrections (rule contract, 2026-12-18)\n\n")
+        f.writelines(f"- {r}: target printed as '{n}'\n" for r, n in PRINTED_NAMES.items())
+        f.write("- 346: the annex footnotes after the last row are no longer read into it (text and two junk aliases removed)\n\n")
+        f.write(f"## Names not printed in the source as parsed ({len(unsourced_targets)})\n\n")
+        f.writelines(f"- {r}: {n}\n" for r, n in unsourced_targets) if unsourced_targets else f.write("None.\n")
+        f.write(f"\n## Derived aliases dropped: not printed in the source ({len(dropped_aliases)})\n\n")
+        f.writelines(f"- {r}: {a}\n" for r, a in dropped_aliases) if dropped_aliases else f.write("None.\n")
+        f.write("\n## Entries mentioning specific ASEAN countries (possible national differences)\n\n")
         f.writelines(f"- {r}: {n} ({', '.join(sorted(set(c)))})\n" for r, n, c in countries)
     print(f"merged suspects: {merged_suspects}")
     print(f"fields recognised on {fields_count[True]} cards")

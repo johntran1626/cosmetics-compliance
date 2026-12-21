@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+  <script type="text/javascript">
+    $(document).ready(function(){
+        // 조 트리 1depth 호출
+        fSelectJoListTree('liBgcolorSpanJo', '999', "Y", '2100000229664');
+
+        fn_darkImage(document.body.classList.contains('dark'));
+    });
+
+    new MutationObserver(function(){
+        if (document.body.classList.contains('dark')) return;
+        $('iframe[src*="viewer/skin/"]').each(function (){
+            this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+        });
+    }).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script>  
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/lsw/commonForAdmrul.css" />
+ </head>
+ <body>
+  <input type="hidden" id="admRulSeq" name="admRulSeq" value="2100000229664" /> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="2100000229664" /> 
+  <input type="hidden" id="sideAdmRulSeq" value="2100000229664" /> 
+  <input type="hidden" id="admRulId" name="admRulId" value="38705" /> 
+  <input type="hidden" id="admNm" value="화장품의 색소 종류 및 기준" /> 
+  <input type="hidden" id="addressNm" value="화장품의 색소 종류 및 기준" /> 
+  <input type="hidden" id="prmlYd" name="prmlYd" value="20230921" /> 
+  <input type="hidden" id="prmlNo" name="prmlNo" value="2023-61" /> 
+  <input type="hidden" name="admRulJoTpYn" id="admRulJoTpYn" value="Y" /> 
+  <input type="hidden" id="lsNm" value="화장품의 색소 종류 및 기준" /> 
+  <input type="hidden" id="rrClsCd" value="200403" /> 
+  <input type="hidden" id="admRulKndCd" value="B0003" /> 
+  <input type="hidden" id="lsBdyChrCls" value="010202" /> 
+  <input type="hidden" id="isExistAdmrulLnkFlCvtYn" value="N" /> 
+  <input type="hidden" id="admRulBodyFileYn" value="N" /> 
+  <div id="admRulBodyFiles" hidden=""> 
+  </div> 
+  <div id="conTop"> 
+   <a id="top"></a> 
+   <!-- 조제목 영역 --> 
+   <h2>화장품의 색소 종류 및 기준</h2> 
+   <!-- 요약정보 영역 --> 
+   <div class="ct_sub"> 
+    <span> [시행 2023. 9. 21.] [식품의약품안전처고시 제2023-61호, 2023. 9. 21., 일부개정] </span> 
+   </div> 
+  </div> 
+  <div id="conScroll" style="overflow-y:auto;"> 
+   <!-- 소관부처 영역 --> 
+   <div class="cont_subtit"> 
+    <p> <span> 식품의약품안전처(화장품정책과), 043-719-3410 <br /><br /> </span> </p> 
+   </div> 
+   <!-- 조 표시 영역 --> 
+   <!-- 조문 --> 
+   <a name="J1-0:0" id="J1-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0001000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="1-0:0::0001000000:16384835" /> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0001000000">제1조(목적)</label> </span> <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품법', 'LN', '', '38705', 'true', '', '', 'Ls', '', '', '', '', '');" href="#AJAX">「화장품법」</a><a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품법', 'JO', '0008000000', '38705', 'true', '', '', 'Ls', '', '', '', '', '');" href="#AJAX">제8조제2항</a>에 따라 화장품에 사용할 수 있는 화장품의 색소 종류와 기준을 정함을 목적으로 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J2-0:0" id="J2-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0002000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="2-0:0::0002000000:16384837" /> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0002000000">제2조(용어의 정의)</label> </span> 이 고시에서 사용하는 용어의 뜻은 다음과 같다. <span class="sfon2"></span>   <span class="sfon2"></span> 
+      <!-- 호 표시 start --> </p>
+     <p class="pty1_de2h">1. "색소"라 함은 화장품이나 피부에 색을 띄게 하는 것을 주요 목적으로 하는 성분을 말한다.  <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">2. "타르색소"라 함은 제1호의 색소 중 콜타르, 그 중간생성물에서 유래되었거나 유기합성하여 얻은 색소 및 그 레이크, 염, 희석제와의 혼합물을 말한다.  <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">3. "순색소"라 함은 중간체, 희석제, 기질 등을 포함하지 아니한 순수한 색소를 말한다.  <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">4. "레이크"라 함은 타르색소를 기질에 흡착, 공침 또는 단순한 혼합이 아닌 화학적 결합에 의하여 확산시킨 색소를 말한다.  <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">5. "기질"이라 함은 레이크 제조 시 순색소를 확산시키는 목적으로 사용되는 물질을 말하며 알루미나, 브랭크휙스, 크레이, 이산화티탄, 산화아연, 탤크, 로진, 벤조산알루미늄, 탄산칼슘 등의 단일 또는 혼합물을 사용한다.  <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">6. "희석제"라 함은 색소를 용이하게 사용하기 위하여 혼합되는 성분을 말하며, <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품 안전기준 등에 관한 규정', 'LN', '', '38705', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">「화장품 안전기준 등에 관한 규정」</a>(식품의약품안전처 고시) <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품의 색소 종류 및 기준', 'BE', '000100', '38705', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표 1</a>의 원료는 사용할 수 없다.  <span class="sfon2"></span> </p> 
+     <p class="pty1_de2h">7. "눈 주위"라 함은 눈썹, 눈썹 아래쪽 피부, 눈꺼풀, 속눈썹 및 눈(안구, 결막낭, 윤문상 조직을 포함한다)을 둘러싼 뼈의 능선 주위를 말한다.  <span class="sfon2"></span> </p> 
+     <!-- 호 표시 end --> 
+     <!-- 항 표시 end --> 
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J3-0:0" id="J3-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0003000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="3-0:0::0003000000:16384839" /> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0003000000">제3조(화장품 색소의 종류)</label> </span> 화장품의 색소의 종류, 사용부위 및 사용한도는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품의 색소 종류 및 기준', 'BE', '000100', '38705', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표 1</a>과 같으며, 레이크는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품의 색소 종류 및 기준', 'JO', '0004000000', '38705', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제4조</a>에 정하는 바에 따른다. 다만, 특별한 경우에 한하여 그 사용을 제한할 수 있다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J4-0:0" id="J4-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0004000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="4-0:0::0004000000:16384841" /> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0004000000">제4조(레이크의 종류)</label> </span> <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품의 색소 종류 및 기준', 'JO', '0003000000', '38705', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">제3조</a>에 따른 레이크는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품의 색소 종류 및 기준', 'BE', '000100', '38705', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표 1</a> 중 타르 색소의 나트륨, 칼륨, 알루미늄, 바륨, 칼슘, 스트론튬 또는 지르코늄염(염이 아닌 것은 염으로 하여)을 기질에 확산시켜서 만든 레이크로 하며, 알루미늄레이크란 알루미늄이 결합하여 흡착시킨 색소를 말한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J5-0:0" id="J5-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0005000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="5-0:0::0005000000:16384843" /> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0005000000">제5조(기준)</label> </span> 색소의 기준은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('화장품의 색소 종류 및 기준', 'BE', '000200', '38705', 'true', '', '', 'Admrul', '', '', '', '', '200201');" href="#AJAX">별표 2</a>와 같다. 다만, 기준이 수재되어 있지 않거나 기타 과학적ㆍ합리적으로 타당성이 인정되는 경우 자사 기준으로 설정하여 시험할 수 있다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J6-0:0" id="J6-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0006000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="6-0:0::0006000000:16384845" /> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0006000000">제6조(규제의 재검토)</label> </span> 식품의약품안전처장은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('행정규제기본법', 'LN', '', '38705', 'true', '', '', 'Ls', '', '', '', '', '');" href="#AJAX">「행정규제기본법」</a>에 따라 이 고시에 대하여 2022년 7월 1일 기준으로 매3년이 되는 시점(매 3년째의 6월 30일까지를 말한다)마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조문 --> 
+   <a name="J7-0:0" id="J7-0:0"></a> 
+   <div class="pgroup"> 
+    <ul class="lawico01"></ul> 
+    <div class="lawcon"> 
+     <p class="pty1_p4"> <input name="joNoList" id="Y0007000000" type="checkbox" onclick="getJoSelectLayer(this, '');" value="7-0:0::0007000000:16384847" /> 
+      <!-- 전문 행정규칙인 경우 첫줄에 한칸 들여쓰기가 발생하는 현상 처리 #42164 --> <span class="bl"> <label for="Y0007000000">제7조(재검토기한)</label> </span> 식품의약품안전처장은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLawPop('훈령ㆍ예규 등의 발령 및 관리에 관한 규정', 'LN', '', '38705', 'true', '', '', 'Admrul', '', '', '', '', '');" href="#AJAX">「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」</a>에 따라 2022년 7월 1일 기준으로 매3년이 되는 시점(매 3년째의 6월 30일까지를 말한다)마다 관련 법령이나 현실 여건의 변화 등을 고려하여 이 고시의 폐지, 개정 등의 여부를 검토하여야 한다. <span class="sfon2"></span> 
+      <!-- 항 표시 end --> </p>
+    </div> 
+   </div> 
+   <!-- 조 표시 영역 --> 
+   <!-- 행정규칙 첨부파일 사이냅뷰어  --> 
+   <!-- 행정규칙 첨부파일 사이냅뷰어  --> 
+   <!-- 부칙 영역 --> 
+   <br /> 
+   <div id="arDivArea"> 
+    <a name="arArea"></a> 
+    <a name="ar"></a> 
+    <a id="J2055535"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055535', '<제2011-18호,2011.4.21.>');return false;" href="#AJAX"> <img id="ar2055535btn" style="vertical-align: middle;" alt="부칙<제2011-18호,2011.4.21.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055535" style="vertical-align: middle;" alt="부칙<제2011-18호,2011.4.21.>체크박스" value="2055535" /> <a class="nun" onclick="arView('ar2055535', '<제2011-18호,2011.4.21.>');return false;" href="#AJAX"> <label for="chk2055535"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2011-18호,2011. 4. 21.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조 (시행일)</span> 이 고시는 고시 후 6개월이 경과한 날부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 제조업자가 제조하거나 수입자가 수입하는 화장품부터 적용한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제3조(다른 고시의 개정)</span> 「의약품ㆍ의약외품 및 화장품용 타르색소 지정과 기준 및 시험방법」(식품의약품안전청 고시) 중 일부를 다음과 같이 개정한다.</p>
+     <p class="pty3_dep2">제명 "의약품ㆍ의약외품 및 화장품용 타르색소 지정과 기준 및 시험방법"을 "의약품등의 타르색소 지정과 기준 및 시험방법"으로 한다.</p>
+     <p class="pty3_dep2">제1조 중 "제66조 및 화장품법 제4조제3항, 제13조제7호의 규정에 의하여 의약품, 의약외품 및 화장품"을 "제66조에 따라 의약품, 의약외품(이하 "의약품등"이라 한다)"으로 한다.</p>
+     <p class="pty3_dep2">제2조제5호 중 "히드록시프로필셀룰로오스를, 화장품용 타르색소에는 장원기에 수재된 원료를 사용할 수 있다."를 "히드록시프로필셀룰로오스를 사용할 수 있다."로 한다.</p>
+     <p class="pty3_dep2">제3조의 제목 "(의약품, 의약외품 및 화장품용 타르색소지정)"을 "(의약품등의 타르색소 지정)"로 하고, 각 호 외의 부분 중 "의약품ㆍ의약외품 및 화장품용 타르색소는"을 "의약품등의 타르색소는"으로 한다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055537"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055537', '<제2013-13호,2013.3.20.>');return false;" href="#AJAX"> <img id="ar2055537btn" style="vertical-align: middle;" alt="부칙<제2013-13호,2013.3.20.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055537" style="vertical-align: middle;" alt="부칙<제2013-13호,2013.3.20.>체크박스" value="2055537" /> <a class="nun" onclick="arView('ar2055537', '<제2013-13호,2013.3.20.>');return false;" href="#AJAX"> <label for="chk2055537"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2013-13호,2013. 3. 20.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시 후 6개월이 경과한 날부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 최초로 화장품 제조업자 및 제조판매업자가 제조 또는 수입(통관일을 기준으로 한다)한 화장품부터 적용한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제3조(경과조치)</span> 이 고시 시행 당시 종전의 규정에 따라 제조 또는 수입(통관일을 기준으로 한다)된 화장품은 개정규정에 적합한 것으로 본다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055539"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055539', '(정부조직개편에 따른 소관명칭 변경을 위한 민원의 전자적 신청 및 처리에 관한 규정 등 일부개정)<제2013-27호,2013.4.5.>');return false;" href="#AJAX"> <img id="ar2055539btn" style="vertical-align: middle;" alt="부칙(정부조직개편에 따른 소관명칭 변경을 위한 민원의 전자적 신청 및 처리에 관한 규정 등 일부개정)<제2013-27호,2013.4.5.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055539" style="vertical-align: middle;" alt="부칙(정부조직개편에 따른 소관명칭 변경을 위한 민원의 전자적 신청 및 처리에 관한 규정 등 일부개정)<제2013-27호,2013.4.5.>체크박스" value="2055539" /> <a class="nun" onclick="arView('ar2055539', '(정부조직개편에 따른 소관명칭 변경을 위한 민원의 전자적 신청 및 처리에 관한 규정 등 일부개정)<제2013-27호,2013.4.5.>');return false;" href="#AJAX"> <label for="chk2055539"> <span class="bl">부      칙</span> </label> <span class="sfon">(정부조직개편에 따른 소관명칭 변경을 위한 민원의 전자적 신청 및 처리에 관한 규정 등 일부개정)&lt;제2013-27호,2013. 4. 5.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시한 날로부터 시행한다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055541"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <img id="ar2055541btn" style="vertical-align: middle;" alt="부칙<제2014-105호,2014.3.21.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input type="checkbox" name="arInf" id="chk2055541" style="vertical-align: middle;" alt="부칙<제2014-105호,2014.3.21.>체크박스" value="2055541" /> <a class="nun" onclick="arView('ar2055541', '<제2014-105호,2014.3.21.>');return false;" href="#AJAX"> <label for="chk2055541"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2014-105호,2014. 3. 21.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> 이 고시는 고시한 날로부터 시행한다. </p> 
+     <!-- 부칙 조번호 --> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055543"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055543', '<제2016-17호,2016.2.24.>');return false;" href="#AJAX"> <img id="ar2055543btn" style="vertical-align: middle;" alt="부칙<제2016-17호,2016.2.24.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055543" style="vertical-align: middle;" alt="부칙<제2016-17호,2016.2.24.>체크박스" value="2055543" /> <a class="nun" onclick="arView('ar2055543', '<제2016-17호,2016.2.24.>');return false;" href="#AJAX"> <label for="chk2055543"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2016-17호,2016. 2. 24.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시 후 1개월이 경과한 날부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 제조 또는 수입(통관일을 기준으로 한다)된 화장품부터 적용한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제3조(경과조치)</span> 이 고시 시행 당시 종전의 규정에 따라 제조 또는 수입(통관일을 기준으로 한다)된 화장품은 종전의 규정을 적용한다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055545"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055545', '<제2016-49호,2016.6.24.>');return false;" href="#AJAX"> <img id="ar2055545btn" style="vertical-align: middle;" alt="부칙<제2016-49호,2016.6.24.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055545" style="vertical-align: middle;" alt="부칙<제2016-49호,2016.6.24.>체크박스" value="2055545" /> <a class="nun" onclick="arView('ar2055545', '<제2016-49호,2016.6.24.>');return false;" href="#AJAX"> <label for="chk2055545"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2016-49호,2016. 6. 24.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시한 날로부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 제조 또는 수입(통관일을 기준으로 한다)된 화장품부터 적용한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제3조(경과조치)</span> 이 고시 시행 당시 종전의 규정에 따라 제조 또는 수입(통관일을 기준으로 한다)된 화장품은 종전의 규정을 적용한다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055547"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055547', '<제2019-73호,2019.8.29.>');return false;" href="#AJAX"> <img id="ar2055547btn" style="vertical-align: middle;" alt="부칙<제2019-73호,2019.8.29.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055547" style="vertical-align: middle;" alt="부칙<제2019-73호,2019.8.29.>체크박스" value="2055547" /> <a class="nun" onclick="arView('ar2055547', '<제2019-73호,2019.8.29.>');return false;" href="#AJAX"> <label for="chk2055547"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2019-73호,2019. 8. 29.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시 후 6개월이 경과한 날부터 시행한다. 다만, 별표 1의 제127호의 개정규정은 2019년 12월 31일부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 화장품 제조업자 및 책임판매업자가 제조(위탁제조를 포함한다) 또는 수입(통관일을 기준으로 한다)한 화장품부터 적용한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제3조(경과조치)</span> 이 고시 시행 전에 종전 규정에 따라 제조 또는 수입된 화장품은 고시 시행일로부터 2년이 되는 날까지 유통ㆍ판매할 수 있다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055549"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055549', '<제2020-64호,2020.7.20.>');return false;" href="#AJAX"> <img id="ar2055549btn" style="vertical-align: middle;" alt="부칙<제2020-64호,2020.7.20.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055549" style="vertical-align: middle;" alt="부칙<제2020-64호,2020.7.20.>체크박스" value="2055549" /> <a class="nun" onclick="arView('ar2055549', '<제2020-64호,2020.7.20.>');return false;" href="#AJAX"> <label for="chk2055549"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2020-64호,2020. 7. 20.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시한 날부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 화장품 제조업자 및 책임판매업자가 제조(위탁제조를 포함한다) 또는 수입(통관일을 기준으로 한다)한 화장품부터 적용한다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055551"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055551', '<제2020-133호,2020.12.30.>');return false;" href="#AJAX"> <img id="ar2055551btn" style="vertical-align: middle;" alt="부칙<제2020-133호,2020.12.30.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055551" style="vertical-align: middle;" alt="부칙<제2020-133호,2020.12.30.>체크박스" value="2055551" /> <a class="nun" onclick="arView('ar2055551', '<제2020-133호,2020.12.30.>');return false;" href="#AJAX"> <label for="chk2055551"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2020-133호,2020. 12. 30.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시한 날부터 시행한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 화장품 제조업자 및 책임판매업자가 제조(위탁제조를 포함한다) 또는 수입(통관일을 기준으로 한다)한 화장품부터 적용한다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055553"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <img id="ar2055553btn" style="vertical-align: middle;" alt="부칙<제2022-4호, 2022.01.14.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input type="checkbox" name="arInf" id="chk2055553" style="vertical-align: middle;" alt="부칙<제2022-4호, 2022.01.14.>체크박스" value="2055553" /> <a class="nun" onclick="arView('ar2055553', '<제2022-4호, 2022.01.14.>');return false;" href="#AJAX"> <label for="chk2055553"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2022-4호, 2022. 1. 14.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> 이 고시는 고시한 날부터 시행한다. </p> 
+     <!-- 부칙 조번호 --> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+    <a name="ar"></a> 
+    <a id="J2055555"></a> 
+    <div class="pgroup"> 
+     <p class="pty3"> <a class="nun" onclick="arView('ar2055555', '<제2023-61호, 2023.09.21.>');return false;" href="#AJAX"> <img id="ar2055555btn" style="vertical-align: middle;" alt="부칙<제2023-61호, 2023.09.21.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input type="checkbox" name="arInf" id="chk2055555" style="vertical-align: middle;" alt="부칙<제2023-61호, 2023.09.21.>체크박스" value="2055555" /> <a class="nun" onclick="arView('ar2055555', '<제2023-61호, 2023.09.21.>');return false;" href="#AJAX"> <label for="chk2055555"> <span class="bl">부      칙</span> </label> <span class="sfon">&lt;제2023-61호, 2023. 9. 21.&gt;</span> </a> </p> 
+     <p class="pty3_dep1"> </p> 
+     <!-- 부칙 조번호 --> 
+     <p class="pty3_dep1"> <span class="bl">제1조(시행일)</span> 이 고시는 고시한 날로부터 시행한다 </p> 
+     <p class="pty3_dep1"> <span class="bl">제2조(적용례)</span> 이 고시는 고시 시행 후 화장품 제조업자 또는 화장품책임판매업자가 제조(위탁제조를 포함한다) 또는 수입(통관일을 기준으로 한다)하는 화장품부터 적용한다. </p> 
+     <p class="pty3_dep1"> <span class="bl">제3조(다른 고시의 개정)</span> ①「기능성화장품 심사에 관한 규정」(식품의약품안전처 고시) 중 일부를 다음과 같이 개정한다.</p>
+     <p class="pty3_dep2">제10조제1항제3호나목(2) 중 "화장품 색소 종류와 기준 및 시험방법"을 "화장품의 색소 종류 및 기준"으로 한다.</p>
+     <p class="pty3_dep2">② 「화장품 원료 사용기준 지정 및 변경 심사에 관한 규정」(식품의약품안전처 고시) 중 일부를 다음과 같이 개정한다.</p>
+     <p class="pty3_dep2">제3조제2호 및 제3호 중 "화장품의 색소 종류와 기준 및 시험방법"을 각각 "화장품의 색소 종류 및 기준"으로 한다. </p> 
+     <!-- 부칙 조번호 --> 
+    </div> 
+   </div> 
+   <!-- 부칙 영역 끝 --> 
+   <!-- 별표 영역 --> 
+   <input type="hidden" id="bylLnkDpYn" value="0" /> 
+   <br /> 
+   <a name="byl"></a> 
+   <ul class="pconfile pb30 pcf_sec01" style="padding: 0px 0px 0px 23px;"> 
+    <li style="position: relative;"> <a id="J2660639"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000100"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('2660639');" href="#AJAX"> <img name="bylbtns" id="by2660639btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg" /> [별표 1] 화장품의 색소(제3조 관련) </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=133727263&amp;flNm=%5B%EB%B3%84%ED%91%9C+1%5D+%ED%99%94%EC%9E%A5%ED%92%88%EC%9D%98+%EC%83%89%EC%86%8C%28%EC%A0%9C3%EC%A1%B0+%EA%B4%80%EB%A0%A8%29&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=133727301&amp;flNm=%5B%EB%B3%84%ED%91%9C+1%5D+%ED%99%94%EC%9E%A5%ED%92%88%EC%9D%98+%EC%83%89%EC%86%8C%28%EC%A0%9C3%EC%A1%B0+%EA%B4%80%EB%A0%A8%29&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=2660639&amp;admRulSeq=2100000229664&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos" /> </a> 
+     <div class="d_cont_bx" id="byl2660639" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl2660639" name="133727301" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J2660641"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000200"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('2660641');" href="#AJAX"> <img name="bylbtns" id="by2660641btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg" /> [별표 2] 화장품 색소의 기준(제5조 관련) </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=133727309&amp;flNm=%5B%EB%B3%84%ED%91%9C+2%5D+%ED%99%94%EC%9E%A5%ED%92%88+%EC%83%89%EC%86%8C%EC%9D%98+%EA%B8%B0%EC%A4%80%28%EC%A0%9C5%EC%A1%B0+%EA%B4%80%EB%A0%A8%29&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=133727483&amp;flNm=%5B%EB%B3%84%ED%91%9C+2%5D+%ED%99%94%EC%9E%A5%ED%92%88+%EC%83%89%EC%86%8C%EC%9D%98+%EA%B8%B0%EC%A4%80%28%EC%A0%9C5%EC%A1%B0+%EA%B4%80%EB%A0%A8%29&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=2660641&amp;admRulSeq=2100000229664&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos" /> </a> 
+     <div class="d_cont_bx" id="byl2660641" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl2660641" name="133727483" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+    <li style="position: relative;"> <a id="J2660643"></a> 
+     <ul class="lawico02" id="autoModBylIcon_000300"> 
+      <li></li> 
+     </ul> <a class="blu" onclick="bylInfoDiv('2660643');" href="#AJAX"> <img name="bylbtns" id="by2660643btn" alt="펼침" src="/LSW/assets/images/viewer/btn-more.svg" /> [별표 3] 삭제 </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=133727487&amp;flNm=%5B%EB%B3%84%ED%91%9C+3%5D+%EC%82%AD%EC%A0%9C&amp;bylClsCd=200201"> <img alt="HWP파일 다운로드" src="/LSW/assets/images/viewer/ico-hwp.svg" /> </a> 
+     <drag id="dragsearch" style="position: absolute;"></drag> <a href="flDownload.do?flSeq=133727493&amp;flNm=%5B%EB%B3%84%ED%91%9C+3%5D+%EC%82%AD%EC%A0%9C&amp;bylClsCd=200201"> <img alt="PDF파일 다운로드" src="/LSW/assets/images/viewer/ico-pdf.svg" /> </a> <a href="javascript:;" onclick="window.open('admRulBylInfoPLinkR.do?bylSeq=2660643&amp;admRulSeq=2100000229664&amp;viewerPopYn=Y', '', 'width=1285, height=800')"> <img alt="행정규칙별표 한글주소" src="/LSW/assets/images/ico-view.svg" id="imgPos" /> </a> 
+     <div class="d_cont_bx" id="byl2660643" style="display: none;"> 
+      <p style="line-height: 0; padding-top: 17px; margin-left: 0px;"></p> 
+     </div> 
+     <div class="d_cont_bx" id="svByl2660643" name="133727493" style="display: none; overflow: auto; width: 926px; height: 470px;"></div> </li> 
+   </ul> 
+   <!-- 별표 영역 끝 --> 
+  </div> 
+  <script type="text/javascript">
+    (function () {
+        initEDotXPress('\uD654\uC7A5\uD488\uC758 \uC0C9\uC18C \uC885\uB958 \uBC0F \uAE30\uC900');
+    })();
+</script> 
+ </body>
+</html>

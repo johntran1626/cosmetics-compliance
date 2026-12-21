@@ -170,13 +170,22 @@ describe("Market registry", () => {
     expect(marketLineage("EU_1223")).toEqual(["EU_1223"]);
   });
 
-  it("rejects markets without verified rule data", () => {
+  it("rejects markets without verified rule data (the UAE, blocked: lists only in a paid standard)", () => {
+    const result = ComplianceCheckInputSchema.safeParse({
+      productName: "Cream",
+      market: "AE_MOIAT",
+      ingredients: ["Glycerin"],
+    });
+    expect(result.success).toBe(false);
+  });
+
+  it("accepts Japan since it went live (2026-12-18)", () => {
     const result = ComplianceCheckInputSchema.safeParse({
       productName: "Cream",
       market: "JP_MHLW",
       ingredients: ["Glycerin"],
     });
-    expect(result.success).toBe(false);
+    expect(result.success).toBe(true);
   });
 
   it("accepts ingredients as strings or objects with concentration", () => {
@@ -261,11 +270,32 @@ describe("Concentration limits", () => {
     expect(v.status).toBe("FAIL");
   });
 
-  it("warns when within the limit for the product type", () => {
+  it("passes well within the limit (under 80% of it), with the share shown", () => {
     const v = check(
       input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid(1) })
     );
+    expect(v.status).toBe("PASS");
+    expect(v.findings[0]?.message).toContain("50% of the 2% limit");
+  });
+
+  it("warns near the limit (80% of it or more) with the NEAR_LIMIT reason", () => {
+    for (const pct of [1.6, 2]) {
+      const v = check(
+        input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid(pct) })
+      );
+      expect(v.status).toBe("WARN");
+      expect(v.findings[0]?.warnReason).toBe("NEAR_LIMIT");
+    }
+    const below = check(
+      input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid(1.59) })
+    );
+    expect(below.status).toBe("PASS");
+  });
+
+  it("gives every rule-based WARN a reason", () => {
+    const v = check(input({ market: "ASEAN_ACD", productType: "RINSE_OFF", ingredients: acid() }));
     expect(v.status).toBe("WARN");
+    expect(v.findings[0]?.warnReason).toBe("PERCENT_MISSING");
   });
 
   it("uses the strictest limit when product type is unknown", () => {
@@ -386,11 +416,14 @@ describe("Verdict scope", () => {
 });
 
 describe("LLM output safety", () => {
+  // A leave-on skin cream: hydroquinone is allowed only in artificial nail systems (EU Annex III/14).
   const request = {
     productName: "Brightening Night Cream",
     market: "EU_1223",
+    productCategory: "SKIN_CARE",
+    productType: "LEAVE_ON",
     ingredients: ["Hydroquinone"],
-  };
+  } as const;
 
   it("rejects an LLM verdict citing a source that wasn't retrieved", async () => {
     await expect(

@@ -1,0 +1,1737 @@
+[
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/1",
+    "text": "Behentrimonium chloride (CAS 1119-94-4, 112-00-5, 112-02-7, 112-03-8, 1120-02-1, 17301-53-0, 57-09-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #1). 限量標準: 0.1 %. Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Alkyl (C12-22) trimethyl ammonium bromide and chloride"
+    ],
+    "id": "tw-preservative-1",
+    "target": "Behentrimonium chloride",
+    "aliases": [
+      "Alkyl (C12-22) trimethyl ammonium bromide and chloride",
+      "C16-alkyltrimethylammonium chloride",
+      "C18-alkyltrimethylammonium chloride",
+      "C22-alkyltrimethylammonium chloride",
+      "Cetrimonium bromide",
+      "cetrimonium bromide",
+      "Cetrimonium chloride",
+      "cetrimonium chloride",
+      "Laurtrimonium bromide",
+      "laurtrimonium bromide",
+      "laurtrimonium chloride",
+      "Laurtrimonium chloroide",
+      "Steartrimonium bromide",
+      "steartrimonium bromide",
+      "Steartrimonium chloride",
+      "steartrimonium chloride"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/2",
+    "text": "Benzalkonium chloride (CAS 61789-71-7, 63449-41-2, 68391-01-5, 68424-85-1, 68989-01-5, 8001-54-5, 85409-22-9, 91080-29-4) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #2). 限量標準: 0.1 % (以 benzalkonium chloride 計). 應刊載之注意事項 (required label warning): 使用時避免接觸眼睛。 Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzalkonium chloride, bro-mide and saccharinate (1)"
+    ],
+    "id": "tw-preservative-2",
+    "target": "Benzalkonium chloride",
+    "aliases": [
+      "Benzalkonium Bromide",
+      "Benzalkonium bromide",
+      "Benzalkonium chloride, bro-mide and saccharinate",
+      "Benzalkonium chloride, bromide and saccharinate",
+      "Benzalkonium saccharinate"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/3",
+    "text": "Benzethonium chloride (CAS 121-54-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #3). 產品類型/使用範圍: (a) 立即沖洗產品(b) 非 立 即 沖 洗 產 品(口腔製劑除外); 限量標準: 0.1 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1 ,3,3,-tetramethylbutyl)pheno-xy]ethoxy] ethyl]-, chloride",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-3",
+    "target": "Benzethonium chloride",
+    "aliases": [
+      "Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1 ,3,3,-tetramethylbutyl)pheno-xy]ethoxy] ethyl]-, chloride",
+      "Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1 ,3,3,-tetramethylbutyl)phenoxy]ethoxy] ethyl]-, chloride"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 0.1,
+        "appliesTo": "LEAVE_ON"
+      }
+    ],
+    "excludedFields": [
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/4",
+    "text": "Ammonium benzoate (CAS 1205-50-3, 136-60-7, 1863-63-4, 2090-05-3, 2315-68-6, 4337-66-0, 553-70-8, 582-25-2, 93-58-3, 93-89-0, 93-99-2, 939-48-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #4). 限量標準: 0.5 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Salts of benzoic acid and esters of benzoic acid"
+    ],
+    "id": "tw-preservative-4",
+    "target": "Ammonium benzoate",
+    "aliases": [
+      "Butyl benzoate",
+      "Calcium benzoate",
+      "Ethyl benzoate",
+      "Isobutyl benzoate",
+      "Isopropyl benzoate",
+      "Magnesium benzoate",
+      "MEA-benzoate",
+      "Methyl benzoate",
+      "Phenyl benzoate",
+      "Potassium benzoate",
+      "Propyl benzoate",
+      "Salts of benzoic acid and esters of benzoic acid"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/5",
+    "text": "Benzoic acid (CAS 532-32-1, 65-85-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #5). 產品類型/使用範圍: (a)立即沖洗產品(口腔製劑除外) (b)非立即沖洗產品(c)口腔製劑; 限量標準: (a) 2.5 % (以 acid 計) (b) 0.5 % (以 acid 計) (c) 1.7 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzoic acid and its sodium salt",
+      "(b) 0.5 % (以 acid 計)",
+      "(c) 1.7 % (以 acid 計)",
+      "(a) 2.5 % (以 acid 計)"
+    ],
+    "id": "tw-preservative-5",
+    "target": "Benzoic acid",
+    "aliases": [],
+    "limits": [
+      {
+        "maxPct": 2.5,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 0.5,
+        "appliesTo": "LEAVE_ON"
+      },
+      {
+        "maxPct": 1.7,
+        "whenCategory": "ORAL_HYGIENE"
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/5",
+    "text": "Benzoic acid (CAS 532-32-1, 65-85-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #5). 產品類型/使用範圍: (a)立即沖洗產品(口腔製劑除外) (b)非立即沖洗產品(c)口腔製劑; 限量標準: (a) 2.5 % (以 acid 計) (b) 0.5 % (以 acid 計) (c) 1.7 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzoic acid and its sodium salt"
+    ],
+    "id": "tw-preservative-5-salts",
+    "target": "Sodium benzoate",
+    "aliases": [
+      "Benzoic acid and its sodium salt"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/6",
+    "text": "Benzyl alcohol (CAS 100-51-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #6). 限量標準: 1 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzyl alcohol",
+      "1 %"
+    ],
+    "id": "tw-preservative-6",
+    "target": "Benzyl alcohol",
+    "aliases": [],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/7",
+    "text": "Chlorophene (CAS 120-32-1) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #7). 限量標準: 0.2 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Benzyl-4-chlorophenol",
+      "0.2 %"
+    ],
+    "id": "tw-preservative-7",
+    "target": "Chlorophene",
+    "aliases": [
+      "2-Benzyl-4-chlorophenol",
+      "2-benzyl-4-chlorophenol",
+      "Clorofene",
+      "Clorofene; chlorophene; 2-benzyl-4-chlorophenol"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/8",
+    "text": "Chloramine T (CAS 127-65-1) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #8). 限量標準: 0.2 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Tosylchloramide sodium",
+      "0.2 %"
+    ],
+    "id": "tw-preservative-8",
+    "target": "Chloramine T",
+    "aliases": [
+      "Chloramine-T",
+      "Tosylchloramide sodium",
+      "Tosylchloramide sodium (INN)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/9",
+    "text": "Chlorhexidine (CAS 18472-51-0, 3697-42-5, 55-56-1, 56-95-1) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #9). 限量標準: 0.3 % (以 chlorhexidine計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "N,N'-bis(4-chlorophenyl)-3,1 2-diimino-2,4,11,13-tetraazat-etradeca nediamidine and its digluconate, diacetate and dihydrochloride",
+      "0.3 % (以 chlorhexidine"
+    ],
+    "id": "tw-preservative-9",
+    "target": "Chlorhexidine",
+    "aliases": [
+      "Chlorhexidine diacetate",
+      "Chlorhexidine digluconate",
+      "Chlorhexidine digluconate, Chlorhexidine dihydrochloride",
+      "Chlorhexidine dihydrochlo-ride",
+      "Chlorhexidine dihydrochloride",
+      "N,N'-bis(4-chlorophenyl)-3,1 2-diimino-2,4,11,13-tetraazat-etradeca nediamidine and its digluconate, diacetate and dihydrochloride",
+      "N,N'-bis(4-chlorophenyl)-3,1 2-diimino-2,4,11,13-tetraazatetradeca nediamidine and its digluconate, diacetate and dihydrochloride"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/10",
+    "text": "Chlorobutanol (CAS 57-15-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #10). 限量標準: 0.5 %. 限制規定 (conditions): 不得使用於噴霧類產品。 應刊載之注意事項 (required label warning): 含 Chlorobutanol",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chlorobutanol",
+      "0.5 %"
+    ],
+    "id": "tw-preservative-10",
+    "target": "Chlorobutanol",
+    "aliases": [],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/11",
+    "text": "p-Chloro-m-cresol (CAS 59-50-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #11). 限量標準: 0.2 %. 限制規定 (conditions): 不得使用於接觸黏膜部位產品。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chlorocresol",
+      "0.2 %"
+    ],
+    "id": "tw-preservative-11",
+    "target": "p-Chloro-m-cresol",
+    "aliases": [
+      "4-Chloro-m-cresol",
+      "Chlorocresol"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/12",
+    "text": "Chloroxylenol (CAS 1321-23-9, 88-04-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #12). 限量標準: 0.5%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Chloroxylenol",
+      "0.5%"
+    ],
+    "id": "tw-preservative-12",
+    "target": "Chloroxylenol",
+    "aliases": [
+      "4-Chloro-3,5-xylenol"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/13",
+    "text": "Citric acid (and) Silver citrate is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #13). 限量標準: 0.2 % ( 相 當 於 silver 0.0024 %). 限制規定 (conditions): 不得使用於口腔與眼部產品。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohy-drate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate"
+    ],
+    "id": "tw-preservative-13",
+    "target": "Citric acid (and) Silver citrate",
+    "aliases": [
+      "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohy-drate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate",
+      "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate"
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/14",
+    "text": "Climbazole (CAS 38083-17-9) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #14). 限量標準: 0.5 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1-(4-Chlorophenoxy)-1-(imi-dazol-1-yl)-3,3-dimethylbutan -2-one",
+      "0.5 %"
+    ],
+    "id": "tw-preservative-14",
+    "target": "Climbazole",
+    "aliases": [
+      "1-(4-Chlorophenoxy)-1-(imi-dazol-1-yl)-3,3-dimethylbutan -2-one",
+      "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan -2-one",
+      "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/15",
+    "text": "Dehydroacetic acid (CAS 16807-48-0, 4418-26-2, 520-45-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #15). 限量標準: 0.6 % (以 acid 計). 限制規定 (conditions): 不得使用於噴霧類產品。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
+      "0.6 % (以 acid 計)"
+    ],
+    "id": "tw-preservative-15",
+    "target": "Dehydroacetic acid",
+    "aliases": [],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/15",
+    "text": "Dehydroacetic acid (CAS 16807-48-0, 4418-26-2, 520-45-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #15). 限量標準: 0.6 % (以 acid 計). 限制規定 (conditions): 不得使用於噴霧類產品。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts"
+    ],
+    "id": "tw-preservative-15-salts",
+    "target": "Sodium dehydroacetate",
+    "aliases": [
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione",
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid)",
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts",
+      "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/16",
+    "text": "Dimethyl oxazolidine (CAS 51200-87-4) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #16). 限量標準: 0.1 %. 限制規定 (conditions): pH>6",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4,4-Dimethyl-1,3-oxazolidine",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-16",
+    "target": "Dimethyl oxazolidine",
+    "aliases": [
+      "4,4-Dimethyl-1,3-oxazolidine"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/17",
+    "text": "Bromochlorophene (CAS 15435-29-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #17). 限量標準: 0.1 %. 限制規定 (conditions): pH>6",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,2'-Methylenebis(6-bromo-4-chlorophenol)",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-17",
+    "target": "Bromochlorophene",
+    "aliases": [
+      "2,2'-Methylenebis(6-bromo-4-chlorophenol)",
+      "Bromochlorophen"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/18",
+    "text": "Dibromohexamidine isethionate (CAS 93856-83-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #18). 限量標準: 0.1 %. 限制規定 (conditions): pH>6",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3,3'-Dibromo-4,4'-hexameth-ylene dioxydibenzamidine and its salts (including isethionate)",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-18",
+    "target": "Dibromohexamidine isethionate",
+    "aliases": [
+      "3,3'-Dibromo-4,4'-hexameth-ylene dioxydibenzamidine and its salts (including isethionate)",
+      "3,3'-Dibromo-4,4'-hexamethylene dioxydibenzamidine and its salts (including isethionate)",
+      "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine",
+      "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine)",
+      "Dibromohexamidine",
+      "Dibromohexamidine isethio-nate",
+      "including isethionate"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/19",
+    "text": "Dichlorobenzyl alcohol (CAS 1777-82-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #19). 限量標準: 0.15 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,4-Dichlorobenzyl alcohol",
+      "0.15 %"
+    ],
+    "id": "tw-preservative-19",
+    "target": "Dichlorobenzyl alcohol",
+    "aliases": [
+      "2,4-Dichlorobenzyl alcohol"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.15
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/20",
+    "text": "Ethyl lauroyl arginate HCl (CAS 60372-77-2) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #20). 產品類型/使用範圍: (a)漱口水產品(b)其他產品; 限量標準: (a) 0.15 % (b) 0.4 %. 限制規定 (conditions): (a)不得使用於 10 歲以下孩童之產品。 (b)不得使用於唇部、口腔( 漱 口 水 除 外 )及 噴 霧類產品。 應刊載之注意事項 (required label warning): (a)不得使用於 10 歲以下孩童。 Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride (1)"
+    ],
+    "id": "tw-preservative-20",
+    "target": "Ethyl lauroyl arginate HCl",
+    "aliases": [
+      "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride",
+      "Ethyl-N-alphadodecanoyl-L-arginate hydrochloride"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/21",
+    "text": "7-Ethylbicyclooxazolidine (CAS 7747-35-5) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #21). 限量標準: 0.3 %. 限制規定 (conditions): 不得使用於口腔及接觸黏膜部位產品。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "5-Ethyl-3,7-dioxa-1-azabicyc-lo [3.3.0] octane",
+      "0.3 %"
+    ],
+    "id": "tw-preservative-21",
+    "target": "7-Ethylbicyclooxazolidine",
+    "aliases": [
+      "5-Ethyl-3,7-dioxa-1-azabicyc-lo [3.3.0] octane",
+      "5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ],
+    "excludedFields": [
+      "EYE_PRODUCT",
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/22",
+    "text": "Formic acid (CAS 141-53-7, 64-18-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #22). 限量標準: 0.5 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Formic acid and its sodium salt",
+      "0.5 % (以 acid 計)"
+    ],
+    "id": "tw-preservative-22",
+    "target": "Formic acid",
+    "aliases": [],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/22",
+    "text": "Formic acid (CAS 141-53-7, 64-18-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #22). 限量標準: 0.5 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Formic acid and its sodium salt"
+    ],
+    "id": "tw-preservative-22-salts",
+    "target": "Sodium formate",
+    "aliases": [
+      "Formic acid and its sodium salt"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/23",
+    "text": "Glutaral (CAS 111-30-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #23). 限量標準: 0.1 %. 限制規定 (conditions): 不得使用於噴霧類產品。 應刊載之注意事項 (required label warning): 倘含量超過 0.05 %時,應刊載:含 Glutaral。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Glutaraldehyde (Pen-tane-1,5-dial)",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-23",
+    "target": "Glutaral",
+    "aliases": [
+      "Glutaraldehyde",
+      "Glutaraldehyde (Pen-tane-1,5-dial)",
+      "Glutaraldehyde (Pentane-1,5-dial)",
+      "Pentane-1,5-dial"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/24",
+    "text": "Hexamidine (CAS 3811-75-4, 659-40-5, 93841-83-9) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #24). 限量標準: 0.1 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts (in-cluding isethionate and p-hydroxybenzoate)",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-24",
+    "target": "Hexamidine",
+    "aliases": [
+      "1,6-Di(4-amidinophenoxy)-n-hexane",
+      "1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine)",
+      "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts (in-cluding isethionate and p-hydroxybenzoate)",
+      "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts (including isethionate and p-hydroxybenzoate)",
+      "Hexamidine diisethionate",
+      "Hexamidine paraben"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/25",
+    "text": "Hexetidine (CAS 141-94-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #25). 限量標準: 0.1 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "5-Pyrimidinamine, 1,3-bis (2-ethylhexyl) hexahy-dro-5-methyl",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-25",
+    "target": "Hexetidine",
+    "aliases": [
+      "5-Pyrimidinamine, 1,3-bis (2-ethylhexyl) hexahy-dro-5-methyl",
+      "5-Pyrimidinamine, 1,3-bis (2-ethylhexyl) hexahydro-5-methyl"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/26",
+    "text": "Sodium sulfite (CAS 10117-38-1, 10192-30-0, 10196-04-0, 16731-55-8, 7631-90-5, 7681-57-4, 7757-83-7, 7773-03-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #26). 限量標準: 0.2 % (以 free SO 計) 2. Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Inorganic sulphites and hy-drogensulphites (1)"
+    ],
+    "id": "tw-preservative-26",
+    "target": "Sodium sulfite",
+    "aliases": [
+      "Ammonium bisulfite",
+      "Ammonium sulfite",
+      "Inorganic sulphites and hy-drogensulphites",
+      "Inorganic sulphites and hydrogensulphites",
+      "Potassium metabisulfite",
+      "Potassium sulfite",
+      "Sodium bisulfite",
+      "Sodium metabisulfite"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/27",
+    "text": "Iodopropynyl butylcarbamate (CAS 55406-53-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #27). 產品類型/使用範圍: (a)立即沖洗產品(b)非立即沖洗產品(c)止汗劑及制臭劑; 限量標準: (a) 0.02 % (b) 0.01 % (c) 0.0075 %. 限制規定 (conditions): 不得使用於口腔與唇部產品。 (a) 不 得 使 用 於 三 歲 以 下孩童之產品,但沐浴和洗髮產品除外。 (b)不 得使 用於身 體乳液和身體乳霜產品。 (b)&(c)不得使用於三歲以下孩童之產品。 應刊載之注意事項 (required label warning): (a)不得使用於三歲以下孩童。(沐浴和洗髮產品得免刊載該注意事項) (b)&(c):不得使用於三歲以下孩童。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3-Iodo-2-propynylbutylcarba-mate ( 2 )",
+      "(c)止汗劑及制臭劑 (c) 0.0075 %",
+      "(b)非立即沖洗產品 (b) 0.01 %",
+      "(a)立即沖洗產品 (a) 0.02 %"
+    ],
+    "id": "tw-preservative-27",
+    "target": "Iodopropynyl butylcarbamate",
+    "aliases": [
+      "3-Iodo-2-propynylbutylcarba-mate",
+      "3-Iodo-2-propynylbutylcarbamate",
+      "Iodopropynyl butylcarbamate (IPBC)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.02,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 0.01,
+        "appliesTo": "LEAVE_ON"
+      },
+      {
+        "maxPct": 0.0075,
+        "whenCategory": "DEODORANT_ANTIPERSPIRANT"
+      }
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/28",
+    "text": "o-Cymen-5-ol (CAS 3228-02-2) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #28). 限量標準: 0.1 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4-Isopropyl-m-cresol",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-28",
+    "target": "o-Cymen-5-ol",
+    "aliases": [
+      "4-Isopropyl-m-cresol"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/29",
+    "text": "Methylisothiazolinone (CAS 2682-20-4) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #29). 產品類型/使用範圍: 立即沖洗產品; 限量標準: 0.0015 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Methyl-2H-isothiazol-3-one",
+      "立即沖洗產品 0.0015 %"
+    ],
+    "id": "tw-preservative-29",
+    "target": "Methylisothiazolinone",
+    "aliases": [
+      "2-Methyl-2H-isothiazol- 3-one",
+      "2-Methyl-2H-isothiazol-3-one"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.0015,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/30",
+    "text": "Methylchloroisothiazolinone and Methylisothiazolinone (CAS 26172-55-4, 2682-20-4, 55965-84-9) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #30). 產品類型/使用範圍: 立即沖洗產品; 限量標準: 0.0015 %. 限制規定 (conditions): 5-Chloro-2-methyl-isothia-zol-3(2H)-one 及2-Methylisothiazol-3(2H)-one 混合比例為 3:1",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one with magnesium chloride and magnesium nitrate",
+      "立即沖洗產品 0.0015 %"
+    ],
+    "id": "tw-preservative-30",
+    "target": "Methylchloroisothiazolinone and Methylisothiazolinone",
+    "aliases": [
+      "2-Methyl-2H-isothiazol- 3-one",
+      "Methylchloroisothiazolinone",
+      "Methylchloroisothiazolinone (and) Methylisothiazolinone",
+      "Methylisothiazolinone",
+      "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one with magnesium chloride and magnesium nitrate",
+      "Mixture of 5-Chloro-2-methylisothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one with magnesium chloride and magnesium nitrate"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.0015,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/31",
+    "text": "o-Phenylphenol (CAS 132-27-4, 13707-65-8, 84145-04-0, 90-43-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #31). 限量標準: 0.2 % (以 phenol 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Biphenyl-2-ol, and its salts",
+      "0.2 % (以 phenol 計)"
+    ],
+    "id": "tw-preservative-31",
+    "target": "Biphenyl-2-ol",
+    "aliases": [
+      "o-Phenylphenol"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/31",
+    "text": "o-Phenylphenol (CAS 132-27-4, 13707-65-8, 84145-04-0, 90-43-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #31). 限量標準: 0.2 % (以 phenol 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Biphenyl-2-ol, and its salts"
+    ],
+    "id": "tw-preservative-31-salts",
+    "target": "MEA o-phenylphenate",
+    "aliases": [
+      "Biphenyl-2-ol, and its salts",
+      "Potassium o-phenylphenate",
+      "Sodium o-phenylphenate"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/32",
+    "text": "Butylparaben (CAS 35285-69-9, 36457-20-2, 38566-94-8, 84930-16-5, 94-13-3, 94-26-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #32). 限量標準: (a) 0.14 % (以 acid 計) (總量) (b) 0.8 % (以 acid 計),混合使用編號 32 及 33之 成 分 ,惟 butylparaben 和propylparaben 及 其鹽類限量分別不得超過 0.14 %. 限制規定 (conditions): 不得使用於三歲以下孩童使用於尿布部位之非立即沖洗之產品。 應刊載之注意事項 (required label warning): 不得使用於三歲以下孩童之尿布部位。(立即沖洗產品得免刊載該注意事項)",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts( 2 )"
+    ],
+    "id": "tw-preservative-32",
+    "target": "Butylparaben",
+    "aliases": [
+      "Butyl 4-hydroxybenzoate",
+      "Butyl 4-hydroxybenzoate and its salts",
+      "Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts",
+      "Potassium butylparaben",
+      "potassium butylparaben",
+      "Potassium propylparaben",
+      "potassium propylparaben",
+      "Propyl 4- hydroxybenzoate",
+      "Propyl 4- hydroxybenzoate and its salts",
+      "Propylparaben",
+      "Sodium butylparaben",
+      "sodium butylparaben",
+      "Sodium propylparaben",
+      "sodium propylparaben"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/33",
+    "text": "Methylparaben (CAS 114-63-6, 120-47-8, 16782-08-4, 26112-07-2, 35285-68-8, 36457-19-9, 5026-62-0, 69959-44-0, 99-76-3, 99-96-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #33). 限量標準: (a) 0.4 % (以 acid 計),單獨使用(b) 0.8 % (以 acid 計),混合使用.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts"
+    ],
+    "id": "tw-preservative-33",
+    "target": "Methylparaben",
+    "aliases": [
+      "4-Hydroxybenzoic acid",
+      "4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts",
+      "4-Hydroxybenzoic acid and its Methyl- and Ethylesters, and their salts",
+      "Calcium paraben",
+      "calcium paraben",
+      "Ethylparaben",
+      "ethylparaben",
+      "Potassium ethylparaben",
+      "potassium ethylparaben",
+      "Potassium methylparaben",
+      "potassium methylparaben",
+      "Potassium paraben",
+      "potassium paraben",
+      "Sodium ethylparaben",
+      "sodium ethylparaben",
+      "Sodium methylparaben",
+      "sodium methylparaben",
+      "Sodium paraben",
+      "sodium paraben"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/34",
+    "text": "Chlorphenesin (CAS 104-29-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #34). 限量標準: 0.3 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3-(p-chlorophenoxy)-propane -1,2-diol",
+      "0.3 %"
+    ],
+    "id": "tw-preservative-34",
+    "target": "Chlorphenesin",
+    "aliases": [
+      "3-(p-chlorophenoxy)-propane -1,2-diol",
+      "3-(p-Chlorophenoxy)-propane-1,2-diol",
+      "3-(p-Chlorophenoxy)-propane-1,2-diol (chlorphenesin)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/35",
+    "text": "Phenoxyethanol (CAS 122-99-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #35). 限量標準: 1 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Phenoxyethanol",
+      "1 %"
+    ],
+    "id": "tw-preservative-35",
+    "target": "Phenoxyethanol",
+    "aliases": [
+      "2-Phenoxyethanol"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/36",
+    "text": "Phenoxyisopropanol (CAS 770-35-4) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #36). 產品類型/使用範圍: 立即沖洗產品; 限量標準: 1 %. Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1-Phenoxypropan-2-ol (1)"
+    ],
+    "id": "tw-preservative-36",
+    "target": "Phenoxyisopropanol",
+    "aliases": [
+      "1-Phenoxypropan-2-ol"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/37",
+    "text": "Phenyl mercuric acetate (CAS 62-38-4, 94-43-9) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #37). 產品類型/使用範圍: 眼部化粧品; 限量標準: 0.007 % (以 Hg 計). 限制規定 (conditions): 倘混合使用其他我國準用之汞化合物,其汞總殘留量為 0.007 %。 應刊載之注意事項 (required label warning): 含 Phenylmercuric com-pounds。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Phenylmercuric salts (includ-ing borate)"
+    ],
+    "id": "tw-preservative-37",
+    "target": "Phenyl mercuric acetate",
+    "aliases": [
+      "Phenyl mercuric benzoate",
+      "Phenylmercuric salts (includ-ing borate)",
+      "Phenylmercuric salts (including borate)"
+    ],
+    "fields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/38",
+    "text": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2-pyridon (CAS 50650-76-5, 68890-66-4) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #38). 產品類型/使用範圍: (a)立即沖洗產品(b)其他產品; 限量標準: (a) 1 % (b) 0.5 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1-Hydroxy-4-methyl-6-(2,4,4 -trimethylpentyl)-2 pyridon and its monoethanolamine salt",
+      "(b) 0.5 %",
+      "(a) 1 %"
+    ],
+    "id": "tw-preservative-38",
+    "target": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2-pyridon",
+    "aliases": [
+      "1-Hydroxy-4-methyl-6-(2,4,4 -trimethylpentyl)-2 pyridon and its monoethanolamine salt",
+      "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon",
+      "Piroctone olamine",
+      "piroctone Olamine"
+    ],
+    "limits": [
+      {
+        "maxPct": 1.0,
+        "appliesTo": "RINSE_OFF"
+      },
+      {
+        "maxPct": 0.5,
+        "otherwise": true
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/39",
+    "text": "Polyaminopropyl biguanide (CAS 133029-32-0, 27083-27-8, 28757-47-3, 32289-58-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #39). 限量標準: 0.3 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Poly(methylene),.alpha.,.ome-ga.-bis[[[(aminoiminomethyl) amino]iminomethyl]amino]-, dihydrochloride",
+      "0.3 %"
+    ],
+    "id": "tw-preservative-39",
+    "target": "Polyaminopropyl biguanide",
+    "aliases": [
+      "Poly(1-hexamethylenebiguanide hydrochloride)",
+      "Poly(1-hexamethylenebiguanide hydrochloride) Polyaminopropyl biguanide",
+      "Poly(methylene),.alpha.,.ome-ga.-bis[[[(aminoiminomethyl) amino]iminomethyl]amino]-, dihydrochloride",
+      "Poly(methylene),.alpha.,.omega.-bis[[[(aminoiminomethyl) amino]iminomethyl]amino]-, dihydrochloride"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.3
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/40",
+    "text": "Propionic acid (CAS 137-40-6, 17496-08-1, 327-62-8, 4075-81-4, 557-27-7, 79-09-4) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #40). 限量標準: 2 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Propionic acid and its salts",
+      "2 % (以 acid 計)"
+    ],
+    "id": "tw-preservative-40",
+    "target": "Propionic acid",
+    "aliases": [],
+    "limits": [
+      {
+        "maxPct": 2.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/40",
+    "text": "Propionic acid (CAS 137-40-6, 17496-08-1, 327-62-8, 4075-81-4, 557-27-7, 79-09-4) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #40). 限量標準: 2 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Propionic acid and its salts"
+    ],
+    "id": "tw-preservative-40-salts",
+    "target": "Sodium propionate",
+    "aliases": [
+      "Ammonium propionate",
+      "Calcium propionate",
+      "Magnesium propionate",
+      "Potassium propionate",
+      "Propionic acid and its salts"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/41",
+    "text": "Salicylic acid (CAS 18917-89-0, 2174-16-5, 54-21-7, 578-36-9, 59866-70-5, 69-72-7, 824-35-1) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #41). 限量標準: 0.5 % (以 acid 計). 限制規定 (conditions): 除洗髮產品外,不得使用於三歲以下孩童之產品。 應刊載之注意事項 (required label warning): 不得使用於三歲以下孩童。(洗髮產品得免刊載該注意事項) Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Salicylic acid and its salts"
+    ],
+    "id": "tw-preservative-41",
+    "target": "Salicylic acid",
+    "aliases": [
+      "Benzoic acid, 2-hydroxy-",
+      "Calcium salicylate",
+      "Magnesium salicylate",
+      "MEA-salicylate",
+      "Potassium salicylate",
+      "Salicylic acid and its salts",
+      "Sodium salicylate",
+      "TEA-salicylate"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/42",
+    "text": "Silver chloride (CAS 7783-90-6) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #42). 限量標準: 0.004 % (以 AgCl 計). 限制規定 (conditions): 20 % AgCl (w/w) on TiO ; 2不得使用於三歲以下孩童之口腔、唇部及眼部產品。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Silver Chloride deposited on titanium dioxide"
+    ],
+    "id": "tw-preservative-42",
+    "target": "Silver chloride",
+    "aliases": [
+      "Silver Chloride deposited on titanium dioxide",
+      "Silver chloride deposited on titanium dioxide"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/43",
+    "text": "Sorbic acid (CAS 110-44-1, 24634-61-5, 7492-55-9, 7757-81-5) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #43). 限量標準: 0.6 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hexa-2,4-dienoic acid and its salts",
+      "0.6 % (以 acid 計)"
+    ],
+    "id": "tw-preservative-43",
+    "target": "Sorbic acid",
+    "aliases": [
+      "hexa-2,4-dienoic acid",
+      "Sorbic acid (hexa-2,4-dienoic acid)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/43",
+    "text": "Sorbic acid (CAS 110-44-1, 24634-61-5, 7492-55-9, 7757-81-5) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #43). 限量標準: 0.6 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Hexa-2,4-dienoic acid and its salts"
+    ],
+    "id": "tw-preservative-43-salts",
+    "target": "Sodium sorbate",
+    "aliases": [
+      "Calcium sorbate",
+      "Hexa-2,4-dienoic acid and its salts",
+      "Potassium sorbate",
+      "Sorbic acid (hexa-2,4-dienoic acid) and its salts",
+      "Sorbic acid (hexa-2,4-dienoic acid) and its salts Sorbic acid"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/44",
+    "text": "Thimerosal (CAS 54-64-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #44). 產品類型/使用範圍: 眼部化粧品; 限量標準: 0.007 % (以 Hg 計). 限制規定 (conditions): 倘混合使用其他我國準用之汞化合物,其汞總殘留量為 0.007 %。 應刊載之注意事項 (required label warning): 含 Thiomersal。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Thiomersal"
+    ],
+    "id": "tw-preservative-44",
+    "target": "Thimerosal",
+    "aliases": [
+      "Thiomersal"
+    ],
+    "fields": [
+      "EYE_PRODUCT"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/45",
+    "text": "Triclosan (CAS 3380-34-5) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #45). 產品類型/使用範圍: (a)牙膏、洗手液、香皂/沐浴乳、制臭劑(噴霧劑型除外)、粉餅、粉底或使用人造指甲前之清潔指甲與趾甲用之指甲產品(b)漱口水產品; 限量標準: (a) 0.3 % (b) 0.2 %.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "5-Chloro-2- (2,4- dichloro-phenoxy) phenol"
+    ],
+    "id": "tw-preservative-45",
+    "target": "Triclosan",
+    "aliases": [
+      "5-Chloro-2- (2,4- dichloro-phenoxy) phenol",
+      "5-Chloro-2- (2,4- dichlorophenoxy) phenol",
+      "5-Chloro-2- (2,4-dichlorophenoxy) phenol"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/46",
+    "text": "Triclocarban (CAS 101-20-2) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #46). 限量標準: 0.2 %. 限制規定 (conditions): 純度標準(Purity criteria):3,3',4,4'-Tetrachloroazobe-nzene<1 ppm ; 3,3',4,4'-Tetrachloroazoxy-benzene <1 ppm。 Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1-(4-Chlorophenyl)-3-(3,4-di-chlorophenyl) urea (3)"
+    ],
+    "id": "tw-preservative-46",
+    "target": "Triclocarban",
+    "aliases": [
+      "1-(4-Chlorophenyl)-3-(3,4-di-chlorophenyl) urea",
+      "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl) urea",
+      "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/47",
+    "text": "Undecylenic acid (CAS 112-38-9, 1322-14-1, 3398-33-2, 4471-25-0, 56532-40-2, 6159-41-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #47). 限量標準: 0.2 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Undec-10-enoic acid and its salts",
+      "0.2 % (以 acid 計)"
+    ],
+    "id": "tw-preservative-47",
+    "target": "Undecylenic acid",
+    "aliases": [],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/47",
+    "text": "Undecylenic acid (CAS 112-38-9, 1322-14-1, 3398-33-2, 4471-25-0, 56532-40-2, 6159-41-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #47). 限量標準: 0.2 % (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Undec-10-enoic acid and its salts"
+    ],
+    "id": "tw-preservative-47-salts",
+    "target": "MEA-undecylenate",
+    "aliases": [
+      "Calcium undecylenate",
+      "Potassium undecylenate",
+      "Sodium undecylenate",
+      "TEA-undecylenate",
+      "Undec-10-enoic acid and its salts"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/48",
+    "text": "Zinc pyrithione (CAS 13463-41-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #48). 產品類型/使用範圍: (a)髮用產品(b)其他產品(口腔製劑除外); 限量標準: (a) 1 % (b) 0.5 %. 限制規定 (conditions): 限使用於立即沖洗產品 Footnote: for non-preservative use, the restricted list applies instead.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Pyrithione zinc (1)"
+    ],
+    "id": "tw-preservative-48",
+    "target": "Zinc pyrithione",
+    "aliases": [
+      "Pyrithione Zinc",
+      "Pyrithione zinc"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/49",
+    "text": "5-Bromo-5-nitro-1,3-dioxane (CAS 30007-47-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #49). 產品類型/使用範圍: 立即沖洗產品; 限量標準: 0.1 %. 限制規定 (conditions): 避 免 形 成 Nitrosamines;化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "5-Bromo-5-nitro-1,3-dioxane",
+      "立即沖洗產品 0.1 %"
+    ],
+    "id": "tw-preservative-49",
+    "target": "5-Bromo-5-nitro-1,3-dioxane",
+    "aliases": [
+      "5-Bromo-5-nitro-1,3 dioxane"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/50",
+    "text": "2-Bromo-2-nitropropane-1,3-diol (CAS 52-51-7) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #50). 限量標準: 0.1 %. 限制規定 (conditions): 避 免 形 成 Nitrosamines;化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Bronopol",
+      "0.1 %"
+    ],
+    "id": "tw-preservative-50",
+    "target": "2-Bromo-2-nitropropane-1,3-diol",
+    "aliases": [
+      "Bronopol"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.1
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/51",
+    "text": "Benzylhemiformal (CAS 14548-60-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #51). 產品類型/使用範圍: 立即沖洗產品; 限量標準: 0.15 %. 限制規定 (conditions): 化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過 1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Methanol, (phenylmethoxy-)",
+      "立即沖洗產品 0.15 %"
+    ],
+    "id": "tw-preservative-51",
+    "target": "Benzylhemiformal",
+    "aliases": [
+      "Methanol, (phenylmethoxy-)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.15,
+        "appliesTo": "RINSE_OFF"
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/52",
+    "text": "DMDM hydantoin (CAS 6440-58-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #52). 限量標準: 0.6 %. 限制規定 (conditions): 化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過 1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1,3-Bis (hydroxyme-thyl)-5,5-dimethylimidazolid-ine-2,4-dione",
+      "0.6 %"
+    ],
+    "id": "tw-preservative-52",
+    "target": "DMDM hydantoin",
+    "aliases": [
+      "1,3-Bis (hydroxyme-thyl)-5,5-dimethylimidazolid-ine-2,4-dione",
+      "1,3-Bis (hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione",
+      "1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/53",
+    "text": "Diazolidinyl urea (CAS 78491-02-8) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #53). 限量標準: 0.5 %. 限制規定 (conditions): 化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過 1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "N-(Hydroxymethyl)-N- (di-hydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea",
+      "0.5 %"
+    ],
+    "id": "tw-preservative-53",
+    "target": "Diazolidinyl urea",
+    "aliases": [
+      "N-(Hydroxymethyl)-N- (di-hydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea",
+      "N-(Hydroxymethyl)-N- (dihydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/54",
+    "text": "Imidazolidinyl urea (CAS 39236-46-9) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #54). 限量標準: 0.6 %. 限制規定 (conditions): 化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過 1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "N,N''-Methylenebis[N'-[3-(hydroxyme-thyl)-2,5-dioxoimidazolidin-4 -yl]urea]",
+      "0.6 %"
+    ],
+    "id": "tw-preservative-54",
+    "target": "Imidazolidinyl urea",
+    "aliases": [
+      "N,N''-Methylenebis[N'-[3-(hydroxyme-thyl)-2,5-dioxoimidazolidin-4 -yl]urea]",
+      "N,N''-Methylenebis[N'-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4 -yl]urea]"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.6
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/55",
+    "text": "Methenamine (CAS 100-97-0) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #55). 限量標準: 0.15 %. 限制規定 (conditions): 化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過 1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Methenamine",
+      "0.15 %"
+    ],
+    "id": "tw-preservative-55",
+    "target": "Methenamine",
+    "aliases": [
+      "Hexamethylenetetramine",
+      "Hexamethylenetetramine (methenamine)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.15
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/56",
+    "text": "Quaternium-15 (CAS 4080-31-3) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #56). 限量標準: 0.2 %. 限制規定 (conditions): 化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過 1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Methenamine 3-chloroallylochloride",
+      "0.2 %"
+    ],
+    "id": "tw-preservative-56",
+    "target": "Quaternium-15",
+    "aliases": [
+      "Methenamine 3-chloroallylochloride"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.2
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Preservative List/57",
+    "text": "Sodium hydroxymethylglycinate (CAS 70161-44-3) is a preservative restricted in cosmetics in Taiwan (Taiwan TFDA Preservative List #57). 限量標準: 0.5 %. 限制規定 (conditions): 化粧品中使用此類成分作為防腐劑時,其總釋出之Free Formaldehyde 量,不得超過 1,000 ppm。",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9Mjg3",
+    "effectiveDate": "2020-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Sodium hydroxymethylamino acetate",
+      "0.5 %"
+    ],
+    "id": "tw-preservative-57",
+    "target": "Sodium hydroxymethylglycinate",
+    "aliases": [
+      "Sodium hydroxymethyl-glycinate",
+      "Sodium hydroxymethylamino acetate",
+      "Sodium N-(hydroxymethyl) glycinate",
+      "Sodium N-(hydroxymethyl) glycinate (Sodium Hydroxymethylglycinate)"
+    ],
+    "limits": [
+      {
+        "maxPct": 0.5
+      }
+    ]
+  }
+]

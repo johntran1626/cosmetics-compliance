@@ -1,0 +1,9 @@
+# Python build scripts (scripts/*.py). Default rules: real errors only (pyflakes, syntax).
+target-version = "py312"
+line-length = 120
+extend-exclude = ["data", "node_modules", ".next"]
+
+[lint]
+select = ["E4", "E7", "E9", "F"]
+# Style only, used on purpose across the scripts: short names like `l`, and `f = lambda` helpers.
+ignore = ["E731", "E741"]

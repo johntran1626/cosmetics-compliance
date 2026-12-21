@@ -1,0 +1,3770 @@
+[
+ {
+  "id": "tr-iv-1",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 10006",
+  "aliases": [
+   "CI 10006",
+   "Sodyum tris(1,2-naftokinon 1- oksimato-O,O')ferrat(1-)",
+   "Sodium tris(1,2-naphthoquinone 1-oximato-O,O')ferrate(1-)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/1",
+  "text": "CI 10006 (Sodyum tris(1,2-naftokinon 1- oksimato-O,O')ferrat(1-); colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/1, the same entry. Turkey Cosmetics Regulation Annex IV/1.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum tris(1,2-naftokinon 1- oksimato-O,O')ferrat(1-)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-2",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 10020",
+  "aliases": [
+   "CI 10020",
+   "Trisodyum tris[5,6-dihidro-5- (hidroksiimino)-6- oksonaftalen-2-sülfonato(2-)- N5,O6]ferrat(3-)",
+   "Trisodium tris[5,6-dihydro-5-(hydroxyimino)-6-oxonaphthalene-2-sulphonato(2-)-N5,O6]ferrate(3-)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/2",
+  "text": "CI 10020 (Trisodyum tris[5,6-dihidro-5- (hidroksiimino)-6- oksonaftalen-2-sülfonato(2-)- N5,O6]ferrat(3-); colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/2, the same entry. Turkey Cosmetics Regulation Annex IV/2.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Trisodyum tris[5,6-dihidro-5- (hidroksiimino)-6- oksonaftalen-2-sülfonato(2-)- N5,O6]ferrat(3-)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-3",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 10316",
+  "aliases": [
+   "CI 10316",
+   "Disodyum 5,7-dinitro-8- oksidonaftalen-2-sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Disodium 5,7-dinitro-8-oxidonaphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/3",
+  "text": "CI 10316 (Disodyum 5,7-dinitro-8- oksidonaftalen-2-sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Göz ürünlerinde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/3, the same entry. Turkey Cosmetics Regulation Annex IV/3.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 5,7-dinitro-8- oksidonaftalen-2-sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "tr-iv-4",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11680",
+  "aliases": [
+   "CI 11680",
+   "2-[(4-Metil-2-nitrofenil)azo]-3- okso-N-fenilbutiramit",
+   "2-[(4-Methyl-2-nitrophenyl)azo]-3-oxo-N-phenylbutyramide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/4",
+  "text": "CI 11680 (2-[(4-Metil-2-nitrofenil)azo]-3- okso-N-fenilbutiramit; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/4, the same entry. Turkey Cosmetics Regulation Annex IV/4.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2-[(4-Metil-2-nitrofenil)azo]-3- okso-N-fenilbutiramit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-5",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11710",
+  "aliases": [
+   "CI 11710",
+   "2-[(4-Kloro-2-nitrofenil)azo]-N- (2-klorofenil)-3- oksobutiramit",
+   "2-[(4-Chloro-2-nitrophenyl)azo]-N-(2-chlorophenyl)-3-oxobutyramide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/5",
+  "text": "CI 11710 (2-[(4-Kloro-2-nitrofenil)azo]-N- (2-klorofenil)-3- oksobutiramit; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/5, the same entry. Turkey Cosmetics Regulation Annex IV/5.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2-[(4-Kloro-2-nitrofenil)azo]-N- (2-klorofenil)-3- oksobutiramit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-6",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11725",
+  "aliases": [
+   "CI 11725",
+   "2-[(4-Metoksi-2-nitrofenil)azo]-3- okso-N-(o-tolil)butiramit",
+   "2-[(4-Methoxy-2-nitrophenyl)azo]-3-oxo-N-(o-tolyl)butyramide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/6",
+  "text": "CI 11725 (2-[(4-Metoksi-2-nitrofenil)azo]-3- okso-N-(o-tolil)butiramit; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/6, the same entry. Turkey Cosmetics Regulation Annex IV/6.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2-[(4-Metoksi-2-nitrofenil)azo]-3- okso-N-(o-tolil)butiramit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-7",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 11920",
+  "aliases": [
+   "CI 11920",
+   "4-(Fenilazo)rezorsinol",
+   "4-(Phenylazo)resorcinol"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/7",
+  "text": "CI 11920 (4-(Fenilazo)rezorsinol; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/7, the same entry. Turkey Cosmetics Regulation Annex IV/7.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "4-(Fenilazo)rezorsinol",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-8",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12010",
+  "aliases": [
+   "CI 12010",
+   "4-[(4-Etoksifenil)azo]naftol",
+   "4-[(4-Ethoxyphenyl)azo]naphthol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/8",
+  "text": "CI 12010 (4-[(4-Etoksifenil)azo]naftol; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/8, the same entry. Turkey Cosmetics Regulation Annex IV/8.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "4-[(4-Etoksifenil)azo]naftol",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-9",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12085",
+  "aliases": [
+   "CI 12085",
+   "1-[(2-Kloro-4-nitrofenil)azo]-2- naftol ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "1-[(2-Chloro-4-nitrophenyl)azo]-2-naphthol and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/9",
+  "text": "CI 12085 (1-[(2-Kloro-4-nitrofenil)azo]-2- naftol ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Maximum concentration: %3. Read as EU 1223/2009 Annex IV/9, the same entry. Turkey Cosmetics Regulation Annex IV/9.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1-[(2-Kloro-4-nitrofenil)azo]-2- naftol ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "%3",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "limits": [
+   {
+    "maxPct": 3.0
+   }
+  ]
+ },
+ {
+  "id": "tr-iv-10",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12120",
+  "aliases": [
+   "CI 12120",
+   "1-[(4-Metil-2- nitrofenil)azo]-2-naftol",
+   "1-[(4-Methyl-2-nitrophenyl)azo]-2-naphthol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/10",
+  "text": "CI 12120 (1-[(4-Metil-2- nitrofenil)azo]-2-naftol; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/10, the same entry. Turkey Cosmetics Regulation Annex IV/10.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1-[(4-Metil-2- nitrofenil)azo]-2-naftol",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-11",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12370",
+  "aliases": [
+   "CI 12370",
+   "3-Hidroksi-N-(o-tolil)-4- [(2,4,5- triklorofenil)azo]naftalen-2- karboksamit",
+   "3-Hydroxy-N-(o-tolyl)-4-[(2,4,5-trichlorophenyl)azo]naphthalene-2-carboxamide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/11",
+  "text": "CI 12370 (3-Hidroksi-N-(o-tolil)-4- [(2,4,5- triklorofenil)azo]naftalen-2- karboksamit; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/11, the same entry. Turkey Cosmetics Regulation Annex IV/11.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "3-Hidroksi-N-(o-tolil)-4- [(2,4,5- triklorofenil)azo]naftalen-2- karboksamit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-12",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12420",
+  "aliases": [
+   "CI 12420",
+   "N-(4-Kloro-2-metilfenil)- 4-[(4- kloro-2-metilfenil)azo]-3- hidroksinaftalen-2-karboksamit",
+   "N-(4-Chloro-2-methylphenyl)-4-[(4-chloro-2-methylphenyl)azo]-3-hydroxynaphthalene-2-carboxamide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/12",
+  "text": "CI 12420 (N-(4-Kloro-2-metilfenil)- 4-[(4- kloro-2-metilfenil)azo]-3- hidroksinaftalen-2-karboksamit; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/12, the same entry. Turkey Cosmetics Regulation Annex IV/12.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "N-(4-Kloro-2-metilfenil)- 4-[(4- kloro-2-metilfenil)azo]-3- hidroksinaftalen-2-karboksamit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-13",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12480",
+  "aliases": [
+   "CI 12480",
+   "4-[(2,5-Diklorofenil)azo]-N- (2,5- dimetoksifenil)-3- hidroksinaftalen-2-karboksamit",
+   "4-[(2,5-Dichlorophenyl)azo]-N-(2,5-dimethoxyphenyl)-3-hydroxynaphthalene-2-carboxamide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/13",
+  "text": "CI 12480 (4-[(2,5-Diklorofenil)azo]-N- (2,5- dimetoksifenil)-3- hidroksinaftalen-2-karboksamit; colour: Kahvere ngi) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/13, the same entry. Turkey Cosmetics Regulation Annex IV/13.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "4-[(2,5-Diklorofenil)azo]-N- (2,5- dimetoksifenil)-3- hidroksinaftalen-2-karboksamit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-14",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12490",
+  "aliases": [
+   "CI 12490",
+   "N-(5-Kloro-2,4-dimetoksifenil)- 4-[[5-[(dietilamino)sülfonil]-2- methoksifenil]azo]-3- hidroksinaftalen-2-karboksamit",
+   "N-(5-Chloro-2,4-dimethoxyphenyl)-4-[[5-[(diethylamino)sulphonyl]-2-methoxyphenyl]azo]-3-hydroxynaphthalene-2-carboxamide"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/14",
+  "text": "CI 12490 (N-(5-Kloro-2,4-dimetoksifenil)- 4-[[5-[(dietilamino)sülfonil]-2- methoksifenil]azo]-3- hidroksinaftalen-2-karboksamit; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/14, the same entry. Turkey Cosmetics Regulation Annex IV/14.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "N-(5-Kloro-2,4-dimetoksifenil)- 4-[[5-[(dietilamino)sülfonil]-2- methoksifenil]azo]-3- hidroksinaftalen-2-karboksamit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-15",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 12700",
+  "aliases": [
+   "CI 12700",
+   "2,4-Dihidro-5-metil-2- fenil- 4-(fenilazo)-3H- pirazol-3- on",
+   "2,4-Dihydro-5-methyl-2-phenyl-4-(phenylazo)-3H-pyrazol-3-one"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/15",
+  "text": "CI 12700 (2,4-Dihidro-5-metil-2- fenil- 4-(fenilazo)-3H- pirazol-3- on; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/15, the same entry. Turkey Cosmetics Regulation Annex IV/15.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2,4-Dihidro-5-metil-2- fenil- 4-(fenilazo)-3H- pirazol-3- on",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-16",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 13015",
+  "aliases": [
+   "CI 13015",
+   "Disodyum 2-amino-5-[(4- sülfonatofenil)azo]benzensülfonat",
+   "Disodium 2-amino-5-[(4-sulphonatophenyl)azo]benzenesulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/16",
+  "text": "CI 13015 (Disodyum 2-amino-5-[(4- sülfonatofenil)azo]benzensülfonat; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/16, the same entry. Turkey Cosmetics Regulation Annex IV/16.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 2-amino-5-[(4- sülfonatofenil)azo]benzensülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-17",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14270",
+  "aliases": [
+   "CI 14270",
+   "Sodyum 4-(2,4- dihidroksifenilazo)benzen sülfonat",
+   "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/17",
+  "text": "CI 14270 (Sodyum 4-(2,4- dihidroksifenilazo)benzen sülfonat; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/17, the same entry. Turkey Cosmetics Regulation Annex IV/17.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 4-(2,4- dihidroksifenilazo)benzen sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-18",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14700",
+  "aliases": [
+   "CI 14700",
+   "Disodyum 3-[(2,4-dimetil-5- sülfonatofenil)azo]-4- hidroksinaftalen-1- sülfonat",
+   "Disodium 3-[(2,4-dimethyl-5-sulphonatophenyl)azo]-4-hydroxynaphthalene-1-sulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/18",
+  "text": "CI 14700 (Disodyum 3-[(2,4-dimetil-5- sülfonatofenil)azo]-4- hidroksinaftalen-1- sülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/18, the same entry. Turkey Cosmetics Regulation Annex IV/18.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 3-[(2,4-dimetil-5- sülfonatofenil)azo]-4- hidroksinaftalen-1- sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-19",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14720",
+  "aliases": [
+   "CI 14720",
+   "Disodyum 4-hidroksi-3-[(4- sülfonatonaftil)azo]naftalen sülfonat",
+   "Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo]naphthalenesulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/19",
+  "text": "CI 14720 (Disodyum 4-hidroksi-3-[(4- sülfonatonaftil)azo]naftalen sülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 122(*). Read as EU 1223/2009 Annex IV/19, the same entry. Turkey Cosmetics Regulation Annex IV/19.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 4-hidroksi-3-[(4- sülfonatonaftil)azo]naftalen sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-20",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 14815",
+  "aliases": [
+   "CI 14815",
+   "Disodyum 6-[(2,4-dimetil-6- sülfonatofenil)azo]-5- hidroksinaftalen-1- sülfonat",
+   "Disodium 6-[(2,4-dimethyl-6-sulphonatophenyl)azo]-5-hydroxynaphthalene-1-sulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/20",
+  "text": "CI 14815 (Disodyum 6-[(2,4-dimetil-6- sülfonatofenil)azo]-5- hidroksinaftalen-1- sülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/20, the same entry. Turkey Cosmetics Regulation Annex IV/20.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 6-[(2,4-dimetil-6- sülfonatofenil)azo]-5- hidroksinaftalen-1- sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-21",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15510",
+  "aliases": [
+   "CI 15510",
+   "Sodyum 4-[(2-hidroksi-1- naftthyl)azo]benzensülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Sodium 4-[(2-hydroxy-1-naphthyl)azo]benzenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/21",
+  "text": "CI 15510 (Sodyum 4-[(2-hidroksi-1- naftthyl)azo]benzensülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Field of application: Göz ürünlerinde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/21, the same entry. Turkey Cosmetics Regulation Annex IV/21.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 4-[(2-hidroksi-1- naftthyl)azo]benzensülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "tr-iv-22",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15525",
+  "aliases": [
+   "CI 15525",
+   "Kalsiyum disodyum bis[2- kloro-5-[(2-hidroksi-1- naftil)azo]-4-sülfonatobenzoat]",
+   "Calcium disodium bis[2-chloro-5-[(2-hydroxy-1-naphthyl)azo]-4-sulphonatobenzoate]"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/22",
+  "text": "CI 15525 (Kalsiyum disodyum bis[2- kloro-5-[(2-hidroksi-1- naftil)azo]-4-sülfonatobenzoat]; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/22, the same entry. Turkey Cosmetics Regulation Annex IV/22.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kalsiyum disodyum bis[2- kloro-5-[(2-hidroksi-1- naftil)azo]-4-sülfonatobenzoat]",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-23",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15580",
+  "aliases": [
+   "CI 15580",
+   "Baryum bis[4-[(2-hidroksi-1- naftil)azo]-2-metilbenzensülfonat]",
+   "Barium bis[4-[(2-hydroxy-1-naphthyl)azo]-2-methylbenzenesul-phonate]"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/23",
+  "text": "CI 15580 (Baryum bis[4-[(2-hidroksi-1- naftil)azo]-2-metilbenzensülfonat]; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/23, the same entry. Turkey Cosmetics Regulation Annex IV/23.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Baryum bis[4-[(2-hidroksi-1- naftil)azo]-2-metilbenzensülfonat]",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-24",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15620",
+  "aliases": [
+   "CI 15620",
+   "Sodyum 4-[(2-Hidroksi-1- naftil)azo]naftalensülfonat",
+   "Sodium 4-[(2-Hydroxy-1-naphthyl)azo]naphthalenesulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/24",
+  "text": "CI 15620 (Sodyum 4-[(2-Hidroksi-1- naftil)azo]naftalensülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/24, the same entry. Turkey Cosmetics Regulation Annex IV/24.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 4-[(2-Hidroksi-1- naftil)azo]naftalensülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-25",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15630",
+  "aliases": [
+   "CI 15630",
+   "Sodyum 2-[(2- hidroksinaftil)azo]naftalensülfon at ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/25",
+  "text": "CI 15630 (Sodyum 2-[(2- hidroksinaftil)azo]naftalensülfon at ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Maximum concentration: %3. Read as EU 1223/2009 Annex IV/25, the same entry. Turkey Cosmetics Regulation Annex IV/25.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 2-[(2- hidroksinaftil)azo]naftalensülfon at ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "%3",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "limits": [
+   {
+    "maxPct": 3.0
+   }
+  ]
+ },
+ {
+  "id": "tr-iv-26",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15800",
+  "aliases": [
+   "CI 15800",
+   "Kalsiyum bis[3-hidroksi-4- (fenilazo)-2-naftoat]",
+   "Calcium bis[3-hydroxy-4-(phenylazo)-2-naphthoate]"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/26",
+  "text": "CI 15800 (Kalsiyum bis[3-hidroksi-4- (fenilazo)-2-naftoat]; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/26, the same entry. Turkey Cosmetics Regulation Annex IV/26.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kalsiyum bis[3-hidroksi-4- (fenilazo)-2-naftoat]",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-27",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15850",
+  "aliases": [
+   "CI 15850",
+   "Disodyum 3-hidroksi-4-[(4- metil-2-sülfonatofenil)azo]-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Disodium 3-hydroxy-4-[(4-methyl-2-sulphonatophenyl)azo]-2-naphthoate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/27",
+  "text": "CI 15850 (Disodyum 3-hidroksi-4-[(4- metil-2-sülfonatofenil)azo]-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 180(*). Read as EU 1223/2009 Annex IV/27, the same entry. Turkey Cosmetics Regulation Annex IV/27.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 3-hidroksi-4-[(4- metil-2-sülfonatofenil)azo]-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-28",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15865",
+  "aliases": [
+   "CI 15865",
+   "Disodyum 4-[(5-kloro-4- metil-2- sülfonatofenil)azo]-3-hidroksi-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakleri, tuzları ve pigmentleri",
+   "Disodium 4-[(5-chloro-4-methyl-2-sulphonatophenyl)azo]-3-hydroxy-2-naphthoate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/28",
+  "text": "CI 15865 (Disodyum 4-[(5-kloro-4- metil-2- sülfonatofenil)azo]-3-hidroksi-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/28, the same entry. Turkey Cosmetics Regulation Annex IV/28.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 4-[(5-kloro-4- metil-2- sülfonatofenil)azo]-3-hidroksi-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-29",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15880",
+  "aliases": [
+   "CI 15880",
+   "Kalsiyum 3-hidroksi-4-[(1- sülfonato-2-naftil)azo]-2- naftoat",
+   "Calcium 3-hydroxy-4-[(1-sulphonato-2-naphthyl)azo]-2-naphthoate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/29",
+  "text": "CI 15880 (Kalsiyum 3-hidroksi-4-[(1- sülfonato-2-naftil)azo]-2- naftoat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/29, the same entry. Turkey Cosmetics Regulation Annex IV/29.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kalsiyum 3-hidroksi-4-[(1- sülfonato-2-naftil)azo]-2- naftoat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-30",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15980",
+  "aliases": [
+   "CI 15980",
+   "Disodyum 6-hidroksi-5-[(3- sülfonatofenil)azo]naftalen-2- sülfonat",
+   "Disodium 6-hydroxy-5-[(3-sulphonatophenyl)azo]naphthalene-2-sulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/30",
+  "text": "CI 15980 (Disodyum 6-hidroksi-5-[(3- sülfonatofenil)azo]naftalen-2- sülfonat; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/30, the same entry. Turkey Cosmetics Regulation Annex IV/30.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 6-hidroksi-5-[(3- sülfonatofenil)azo]naftalen-2- sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-31",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 15985",
+  "aliases": [
+   "CI 15985",
+   "Disodyum 6-hidroksi-5-[(4- sülfonatofenil)azo]naftalen-2- sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/31",
+  "text": "CI 15985 (Disodyum 6-hidroksi-5-[(4- sülfonatofenil)azo]naftalen-2- sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 110(*). Read as EU 1223/2009 Annex IV/31, the same entry. Turkey Cosmetics Regulation Annex IV/31.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 6-hidroksi-5-[(4- sülfonatofenil)azo]naftalen-2- sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-32",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16035",
+  "aliases": [
+   "CI 16035",
+   "Disodyum 6-hidroksi-5-[(2- metoksi-4-sülfonato-m- tolil)azo]naftalen-2- sülfonat",
+   "Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/32",
+  "text": "CI 16035 (Disodyum 6-hidroksi-5-[(2- metoksi-4-sülfonato-m- tolil)azo]naftalen-2- sülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 129(*). Read as EU 1223/2009 Annex IV/32, the same entry. Turkey Cosmetics Regulation Annex IV/32.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 6-hidroksi-5-[(2- metoksi-4-sülfonato-m- tolil)azo]naftalen-2- sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-33",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16185",
+  "aliases": [
+   "CI 16185",
+   "Trisodyum 3-hidroksi-4-[(4'- sülfonatonaftil)azo]naftalen-2,7- disülfonat",
+   "Trisodium 3-hydroxy-4-[(4'-sulphonatonaphthyl)azo]naphthalene-2,7-disulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/33",
+  "text": "CI 16185 (Trisodyum 3-hidroksi-4-[(4'- sülfonatonaftil)azo]naftalen-2,7- disülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 123(*). Read as EU 1223/2009 Annex IV/33, the same entry. Turkey Cosmetics Regulation Annex IV/33.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Trisodyum 3-hidroksi-4-[(4'- sülfonatonaftil)azo]naftalen-2,7- disülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-34",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16230",
+  "aliases": [
+   "CI 16230",
+   "Disodyum 7-hidroksi-8- (fenilazo)naftalen-1,3- disülfonat",
+   "Disodium 7-hydroxy-8-(phenylazo)naphthalene-1,3-disulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/34",
+  "text": "CI 16230 (Disodyum 7-hidroksi-8- (fenilazo)naftalen-1,3- disülfonat; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/34, the same entry. Turkey Cosmetics Regulation Annex IV/34.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 7-hidroksi-8- (fenilazo)naftalen-1,3- disülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-35",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16255",
+  "aliases": [
+   "CI 16255",
+   "Trisodyum 1-(1-naftilazo)- 2- hidroksinaftalen-4',6,8- trisülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4',6,8-trisulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/35",
+  "text": "CI 16255 (Trisodyum 1-(1-naftilazo)- 2- hidroksinaftalen-4',6,8- trisülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 124(*). Read as EU 1223/2009 Annex IV/35, the same entry. Turkey Cosmetics Regulation Annex IV/35.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Trisodyum 1-(1-naftilazo)- 2- hidroksinaftalen-4',6,8- trisülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-36",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 16290",
+  "aliases": [
+   "CI 16290",
+   "Tetrasodyum 7-hidroksi-8-[(4- sülfonato-1-naftil)azo]naftalen- 1,3,6- trisülfonat",
+   "Tetrasodium 7-hydroxy-8-[(4-sulphonato-1-naphthyl)azo]naphthalene-1,3,6-trisulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/36",
+  "text": "CI 16290 (Tetrasodyum 7-hidroksi-8-[(4- sülfonato-1-naftil)azo]naftalen- 1,3,6- trisülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/36, the same entry. Turkey Cosmetics Regulation Annex IV/36.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Tetrasodyum 7-hidroksi-8-[(4- sülfonato-1-naftil)azo]naftalen- 1,3,6- trisülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-37",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 17200",
+  "aliases": [
+   "CI 17200",
+   "Disodyum 5-amino-4-hidroksi- 3-(fenilazo)naftalen-2,7- disülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Disodium 5-amino-4-hydroxy-3-(phenylazo)naphthalene-2,7-disulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/37",
+  "text": "CI 17200 (Disodyum 5-amino-4-hidroksi- 3-(fenilazo)naftalen-2,7- disülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/37, the same entry. Turkey Cosmetics Regulation Annex IV/37.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 5-amino-4-hidroksi- 3-(fenilazo)naftalen-2,7- disülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-38",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18050",
+  "aliases": [
+   "CI 18050",
+   "Disodyum 5-asetilamino-4- hidroksi-3-(fenilazo)naftalen- 2,7-disülfonat",
+   "Disodium 5-acetylamino-4-hydroxy-3-(phenylazo)naphthalene-2,7-disulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/38",
+  "text": "CI 18050 (Disodyum 5-asetilamino-4- hidroksi-3-(fenilazo)naftalen- 2,7-disülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Other limitations: E 128(*). Read as EU 1223/2009 Annex IV/38, the same entry. Turkey Cosmetics Regulation Annex IV/38.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 5-asetilamino-4- hidroksi-3-(fenilazo)naftalen- 2,7-disülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-39",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18130",
+  "aliases": [
+   "CI 18130",
+   "2,7-Naftalendisülfonik asit, 3- ((4-siklohekzil-2- metilfenil)azo)-4-hidroksi- 5-(((4- metilfenil)sülfonil)amino)-, disodyum tuzu",
+   "2,7-Naphthalenedisulfonic acid, 3-((4-cyclohexyl-2-methylphenyl)azo)-4-hydroxy-5-(((4-methylphenyl)sulfonyl)amino)-, disodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/39",
+  "text": "CI 18130 (2,7-Naftalendisülfonik asit, 3- ((4-siklohekzil-2- metilfenil)azo)-4-hidroksi- 5-(((4- metilfenil)sülfonil)amino)-, disodyum tuzu; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/39, the same entry. Turkey Cosmetics Regulation Annex IV/39.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2,7-Naftalendisülfonik asit, 3- ((4-siklohekzil-2- metilfenil)azo)-4-hidroksi- 5-(((4- metilfenil)sülfonil)amino)-, disodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-40",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18690",
+  "aliases": [
+   "CI 18690",
+   "Hidrojen bis[2-[(4,5-dihidro- 3- metil-5-okso-1-fenil-1H- pirazol- 4-il)azo]benzoato(2-)]- kromat(1-)",
+   "Hydrogen bis[2-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]benzoato(2-)]chromate(1-)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/40",
+  "text": "CI 18690 (Hidrojen bis[2-[(4,5-dihidro- 3- metil-5-okso-1-fenil-1H- pirazol- 4-il)azo]benzoato(2-)]- kromat(1-); colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/40, the same entry. Turkey Cosmetics Regulation Annex IV/40.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen bis[2-[(4,5-dihidro- 3- metil-5-okso-1-fenil-1H- pirazol- 4-il)azo]benzoato(2-)]- kromat(1-)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-41",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18736",
+  "aliases": [
+   "CI 18736",
+   "Disodyum hidrojen bis[5- kloro-3-[(4,5-dihidro-3- metil- 5-okso-1-fenil-1H- pirazol-4- il)azo]-2-hidroksibenzensülfonato(3-)]kromat(3-)",
+   "Disodium hydrogen bis[5-chloro-3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-2-hydroxybenzenesulphonato(3-)]chromate(3-)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/41",
+  "text": "CI 18736 (Disodyum hidrojen bis[5- kloro-3-[(4,5-dihidro-3- metil- 5-okso-1-fenil-1H- pirazol-4- il)azo]-2-hidroksibenzensülfonato(3-)]kromat(3-); colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/41, the same entry. Turkey Cosmetics Regulation Annex IV/41.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum hidrojen bis[5- kloro-3-[(4,5-dihidro-3- metil- 5-okso-1-fenil-1H- pirazol-4- il)azo]-2-hidroksibenzensülfonato(3-)]kromat(3-)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-42",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18820",
+  "aliases": [
+   "CI 18820",
+   "Sodyum 4-(3-hidroksi-5- metil- 4-(fenilazo)pirazol- 2- il)benzensülfonat",
+   "Sodium 4-(3-hydroxy-5-methyl-4-(phenylazo)pyrazol-2-yl)benzenesulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/42",
+  "text": "CI 18820 (Sodyum 4-(3-hidroksi-5- metil- 4-(fenilazo)pirazol- 2- il)benzensülfonat; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/42, the same entry. Turkey Cosmetics Regulation Annex IV/42.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 4-(3-hidroksi-5- metil- 4-(fenilazo)pirazol- 2- il)benzensülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-43",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 18965",
+  "aliases": [
+   "CI 18965",
+   "Disodyum 2,5-dikloro-4-(5- hidroksi-3-metil-4- ((sülfofenil)azo)pirazol-1- il)benzensülfonat",
+   "Disodium 2,5-dichloro-4-(5-hydroxy-3-methyl-4-((sulphophenyl)azo)pyrazol-1-yl)benzenesulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/43",
+  "text": "CI 18965 (Disodyum 2,5-dikloro-4-(5- hidroksi-3-metil-4- ((sülfofenil)azo)pirazol-1- il)benzensülfonat; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/43, the same entry. Turkey Cosmetics Regulation Annex IV/43.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 2,5-dikloro-4-(5- hidroksi-3-metil-4- ((sülfofenil)azo)pirazol-1- il)benzensülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-44",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 19140",
+  "aliases": [
+   "CI 19140",
+   "Trisodyum 5-hidroksi-1-(4- sülfofenil)-4-((4- sülfofenil)azo)pirazole-3- karboksilate ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-((4-sulphophenyl)azo)pyrazole-3-carboxylate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/44",
+  "text": "CI 19140 (Trisodyum 5-hidroksi-1-(4- sülfofenil)-4-((4- sülfofenil)azo)pirazole-3- karboksilate ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 102(*). Read as EU 1223/2009 Annex IV/44, the same entry. Turkey Cosmetics Regulation Annex IV/44.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Trisodyum 5-hidroksi-1-(4- sülfofenil)-4-((4- sülfofenil)azo)pirazole-3- karboksilate ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-45",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 20040",
+  "aliases": [
+   "CI 20040",
+   "N,N'-(3,3'-Dimetil[1,1'- bifenil]-4,4'-diil)bis[2-[(2,4- diklorofenil)azo]-3- oksobutiramit]",
+   "N,N'-(3,3'-Dimethyl[1,1'-biphenyl]-4,4'-diyl)bis[2-[(2,4-dichlorophenyl)azo]-3-oxobutyramide]"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/45",
+  "text": "CI 20040 (N,N'-(3,3'-Dimetil[1,1'- bifenil]-4,4'-diil)bis[2-[(2,4- diklorofenil)azo]-3- oksobutiramit]; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Other limitations: Boya maddesindeki maksimum 3,3'- dimetilbenzidin konsantrasyon: 5 ppm. Read as EU 1223/2009 Annex IV/45, the same entry. Turkey Cosmetics Regulation Annex IV/45.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "N,N'-(3,3'-Dimetil[1,1'- bifenil]-4,4'-diil)bis[2-[(2,4- diklorofenil)azo]-3- oksobutiramit]",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-46",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 20470",
+  "aliases": [
+   "CI 20470",
+   "Sodyum 4-amino-5-hidroksi-3- ((4-nitrofenil)azo)-6- (fenilazo)naftalen-2,7- disülfonat",
+   "Sodium 4-amino-5-hydroxy-3-((4-nitrophenyl)azo)-6-(phenylazo)naphthalene-2,7-disulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/46",
+  "text": "CI 20470 (Sodyum 4-amino-5-hidroksi-3- ((4-nitrofenil)azo)-6- (fenilazo)naftalen-2,7- disülfonat; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/46, the same entry. Turkey Cosmetics Regulation Annex IV/46.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 4-amino-5-hidroksi-3- ((4-nitrofenil)azo)-6- (fenilazo)naftalen-2,7- disülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-47",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 21100",
+  "aliases": [
+   "CI 21100",
+   "2,2'-[(3,3'-Dikloro[1,1'- bifenil]-4,4'- diil)bis(azo)]bis[N-(2,4- dimetilfenil)-3-oksobutiramit]",
+   "2,2'-[(3,3'-Dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[N-(2,4-dimethylphenyl)-3-oxobutyramide]"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/47",
+  "text": "CI 21100 (2,2'-[(3,3'-Dikloro[1,1'- bifenil]-4,4'- diil)bis(azo)]bis[N-(2,4- dimetilfenil)-3-oksobutiramit]; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Other limitations: Boya maddesindeki maksimum 3,3'- dimetilbenzidin konsantrasyon: 5 ppm. Read as EU 1223/2009 Annex IV/47, the same entry. Turkey Cosmetics Regulation Annex IV/47.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2,2'-[(3,3'-Dikloro[1,1'- bifenil]-4,4'- diil)bis(azo)]bis[N-(2,4- dimetilfenil)-3-oksobutiramit]",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-48",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 21108",
+  "aliases": [
+   "CI 21108",
+   "2,2'-[(3,3'-Dikloro[1,1'- bifenil]-4,4'- diil)bis(azo)]bis[N- (4-kloro- 2,5-dimetoksifenil)-3- oksobutiramit]",
+   "2,2'-[(3,3'-Dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[N-(4-chloro-2,5-dimethoxyphenyl)-3-oxobutyramide]"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/48",
+  "text": "CI 21108 (2,2'-[(3,3'-Dikloro[1,1'- bifenil]-4,4'- diil)bis(azo)]bis[N- (4-kloro- 2,5-dimetoksifenil)-3- oksobutiramit]; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Other limitations: Boya maddesindeki maksimum 3,3'- dimetilbenzidin konsantrasyon: 5 ppm. Read as EU 1223/2009 Annex IV/48, the same entry. Turkey Cosmetics Regulation Annex IV/48.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2,2'-[(3,3'-Dikloro[1,1'- bifenil]-4,4'- diil)bis(azo)]bis[N- (4-kloro- 2,5-dimetoksifenil)-3- oksobutiramit]",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-49",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 21230",
+  "aliases": [
+   "CI 21230",
+   "2,2'-[Siklohekzilidenbis[(2- metil-4,1-fenilen)azo]]bis[4- siklohekzilfenol]",
+   "2,2'-[Cyclohexylidenebis[(2-methyl-4,1-phenylene)azo]]bis[4-cyclohexylphenol]"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/49",
+  "text": "CI 21230 (2,2'-[Siklohekzilidenbis[(2- metil-4,1-fenilen)azo]]bis[4- siklohekzilfenol]; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/49, the same entry. Turkey Cosmetics Regulation Annex IV/49.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2,2'-[Siklohekzilidenbis[(2- metil-4,1-fenilen)azo]]bis[4- siklohekzilfenol]",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-50",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 24790",
+  "aliases": [
+   "CI 24790",
+   "Disodyum 4,6-dihidroksi-3-[[4- [1-[4-[[1-hidroksi-7- [(fenilsülfonil)oksi]-3- sülfonato- 2-naftil]azo]fenil]siklohekzil]fenil]azo]naftalen- 2- sülfonat",
+   "Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl]phenyl]azo]naphthalene-2-sulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/50",
+  "text": "CI 24790 (Disodyum 4,6-dihidroksi-3-[[4- [1-[4-[[1-hidroksi-7- [(fenilsülfonil)oksi]-3- sülfonato- 2-naftil]azo]fenil]siklohekzil]fenil]azo]naftalen- 2- sülfonat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/50, the same entry. Turkey Cosmetics Regulation Annex IV/50.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 4,6-dihidroksi-3-[[4- [1-[4-[[1-hidroksi-7- [(fenilsülfonil)oksi]-3- sülfonato- 2-naftil]azo]fenil]siklohekzil]fenil]azo]naftalen- 2- sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-51",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 26100",
+  "aliases": [
+   "CI 26100",
+   "1-(4-(Fenilazo)fenilazo)-2- naftol",
+   "1-(4-(Phenylazo)phenylazo)-2-naphthol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/51",
+  "text": "CI 26100 (1-(4-(Fenilazo)fenilazo)-2- naftol; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Other limitations: Saflık kriterleri: anilin ≤ %0,2 2-naftol ≤ %0,2 4-amino azobenzen ≤ %0,1 1-(fenilazo)-2- naftol ≤%3 1-[2-(fenilazo) fenilazo]- 2- napthalenol ≤ %2. Read as EU 1223/2009 Annex IV/51, the same entry. Turkey Cosmetics Regulation Annex IV/51.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1-(4-(Fenilazo)fenilazo)-2- naftol",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-52",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 27755",
+  "aliases": [
+   "CI 27755",
+   "Tetrasodyum 6-amino-4- hidroksi-3-[[7-sülfonato-4- [(4- sülfonatofenil)azo]-1- naftil]azo]naftalen-2,7- disülfonat",
+   "Tetrasodium 6-amino-4-hydroxy-3-[[7-sulphonato-4-[(4-sulphonatophenyl)azo]-1-naphthyl]azo]naphthalene-2,7-disulphonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/52",
+  "text": "CI 27755 (Tetrasodyum 6-amino-4- hidroksi-3-[[7-sülfonato-4- [(4- sülfonatofenil)azo]-1- naftil]azo]naftalen-2,7- disülfonat; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/52, the same entry. Turkey Cosmetics Regulation Annex IV/52.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Tetrasodyum 6-amino-4- hidroksi-3-[[7-sülfonato-4- [(4- sülfonatofenil)azo]-1- naftil]azo]naftalen-2,7- disülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-53",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 28440",
+  "aliases": [
+   "CI 28440",
+   "Tetrasodyum 1-asetamido-2- hidroksi-3-(4-((4- sülfonatofenilazo)-7-sülfonato-1- naftilazo))naftalen-4,6- disülfonat",
+   "Tetrasodium 1-acetamido-2-hydroxy-3-(4-((4-sulphonatophenylazo)-7-sulphonato-1-naphthylazo))naphthalene-4,6-disulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/53",
+  "text": "CI 28440 (Tetrasodyum 1-asetamido-2- hidroksi-3-(4-((4- sülfonatofenilazo)-7-sülfonato-1- naftilazo))naftalen-4,6- disülfonat; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Other limitations: E 151(*). Read as EU 1223/2009 Annex IV/53, the same entry. Turkey Cosmetics Regulation Annex IV/53.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Tetrasodyum 1-asetamido-2- hidroksi-3-(4-((4- sülfonatofenilazo)-7-sülfonato-1- naftilazo))naftalen-4,6- disülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-54",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40215",
+  "aliases": [
+   "CI 40215",
+   "Benzenesulfonic acid, 2,2'-(1,2-ethenediyl)bis[5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo] benzenesulfonic acid, sodium salts"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/54",
+  "text": "CI 40215 (Benzensülfonik asit, 2,2'- (1,2- etendiil)bis[5-nitro-, disodyum tuzu, 4-[(4-aminofenil)azo] benzensülfonik asit ile reaksiyon ürünleri, sodyum tuzları; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/54, the same entry. Turkey Cosmetics Regulation Annex IV/54.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzensülfonik asit, 2,2'- (1,2- etendiil)bis[5-nitro-, disodyum tuzu, 4-[(4-aminofenil)azo] benzensülfonik asit ile reaksiyon ürünleri, sodyum tuzları",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-55",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40800",
+  "aliases": [
+   "CI 40800",
+   "beta Karoten",
+   "beta Carotene"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/55",
+  "text": "CI 40800 (beta Karoten; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: E160a(*). Read as EU 1223/2009 Annex IV/55, the same entry. Turkey Cosmetics Regulation Annex IV/55.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "beta Karoten",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-56",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40820",
+  "aliases": [
+   "CI 40820",
+   "8'-apo-.beta.-Karoten-8'-al",
+   "8'-apo-.beta.-Caroten-8'-al"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/56",
+  "text": "CI 40820 (8'-apo-.beta.-Karoten-8'-al; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: E 160e(*). Read as EU 1223/2009 Annex IV/56, the same entry. Turkey Cosmetics Regulation Annex IV/56.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "8'-apo-.beta.-Karoten-8'-al",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-57",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40825",
+  "aliases": [
+   "CI 40825",
+   "Etil 8'-apo-.beta.-karoten-8'- oat",
+   "Ethyl 8'-apo-.beta.-caroten-8'-oate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/57",
+  "text": "CI 40825 (Etil 8'-apo-.beta.-karoten-8'- oat; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: E 160f(*). Read as EU 1223/2009 Annex IV/57, the same entry. Turkey Cosmetics Regulation Annex IV/57.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Etil 8'-apo-.beta.-karoten-8'- oat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-58",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 40850",
+  "aliases": [
+   "CI 40850",
+   "Kantaksantin",
+   "Canthaxanthin"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/58",
+  "text": "CI 40850 (Kantaksantin; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: E 161g(*). Read as EU 1223/2009 Annex IV/58, the same entry. Turkey Cosmetics Regulation Annex IV/58.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kantaksantin",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-59",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42045",
+  "aliases": [
+   "CI 42045",
+   "Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfobenziliden)-2,5-sikloheksadien- 1-iliden)dietil-,hidroksit, monosodyum tuzu",
+   "Ammonium, (4-(alpha-(p-(diethylamino)phenyl)-2,4-disulfobenzylidene)-2,5-cyclohexadien-1-ylidene)diethyl-, hydroxide, monosodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/59",
+  "text": "CI 42045 (Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfobenziliden)-2,5-sikloheksadien- 1-iliden)dietil-,hidroksit, monosodyum tuzu; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: uygulanan ürünlerde kullanılmamalıdır. Read as \"not to be used in products applied on mucous membranes\" (decisions page tr-q-iv-59-mucous-wording): the printed wording leaves out where. Not read from the EU (different field of application): field wording read from the Turkish text; other conditions are shown, not checked. Turkey Cosmetics Regulation Annex IV/59.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfobenziliden)-2,5-sikloheksadien- 1-iliden)dietil-,hidroksit, monosodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-60",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42051",
+  "aliases": [
+   "CI 42051",
+   "Etanaminyum, N-(4-((4-(dietillamino)fenil)(5-hidroksi- 2,4- disülfofenil)metilen)- 2,5- siklohekzadien-1-iliden)- N-etil-, hidroksit, iç tuzu, kalsiyum tuzu(2:1) ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeler, tuzları ve pigmentleri",
+   "Ethanaminium, N-(4-((4-(diethylamino)phenyl)(5-hydroxy-2,4-disulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl-, hydroxide, inner salt, calcium salt (2:1) and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/60",
+  "text": "CI 42051 (Etanaminyum, N-(4-((4-(dietillamino)fenil)(5-hidroksi- 2,4- disülfofenil)metilen)- 2,5- siklohekzadien-1-iliden)- N-etil-, hidroksit, iç tuzu, kalsiyum tuzu(2:1) ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeler, tuzları ve pigmentleri; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Other limitations: E 131(*). Read as EU 1223/2009 Annex IV/60, the same entry. Turkey Cosmetics Regulation Annex IV/60.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Etanaminyum, N-(4-((4-(dietillamino)fenil)(5-hidroksi- 2,4- disülfofenil)metilen)- 2,5- siklohekzadien-1-iliden)- N-etil-, hidroksit, iç tuzu, kalsiyum tuzu(2:1) ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeler, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-61",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42053",
+  "aliases": [
+   "CI 42053",
+   "Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil)metil)amino) fenil)(4-hidroksi-2- sülfofenil)metilen)-2,5- sikloheksadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu",
+   "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino) phenyl)(4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/61",
+  "text": "CI 42053 (Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil)metil)amino) fenil)(4-hidroksi-2- sülfofenil)metilen)-2,5- sikloheksadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/61, the same entry. Turkey Cosmetics Regulation Annex IV/61.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil)metil)amino) fenil)(4-hidroksi-2- sülfofenil)metilen)-2,5- sikloheksadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-62",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42080",
+  "aliases": [
+   "CI 42080",
+   "Hidrojen (benzil)[4-[[4- [benziletilamino]fenil](2,4- disülfonatofenil)metilene]siklo- hekza-2,5-dien-1- iliden](etil)amonyum, sodyum tuzu",
+   "Hydrogen (benzyl)[4-[[4-[benzylethylamino]phenyl](2,4-disulphonatophenyl)methylene]cyclohexa-2,5-dien-1-ylidene](ethyl)ammonium, sodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/62",
+  "text": "CI 42080 (Hidrojen (benzil)[4-[[4- [benziletilamino]fenil](2,4- disülfonatofenil)metilene]siklo- hekza-2,5-dien-1- iliden](etil)amonyum, sodyum tuzu; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/62, the same entry. Turkey Cosmetics Regulation Annex IV/62.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen (benzil)[4-[[4- [benziletilamino]fenil](2,4- disülfonatofenil)metilene]siklo- hekza-2,5-dien-1- iliden](etil)amonyum, sodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-63",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42090",
+  "aliases": [
+   "CI 42090",
+   "Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil)metil)amino) fenil)(2-sülfofenil)metilen)-2,5- sikloheksadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu",
+   "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino) phenyl)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/63",
+  "text": "CI 42090 (Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil)metil)amino) fenil)(2-sülfofenil)metilen)-2,5- sikloheksadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Other limitations: E 133(*). Read as EU 1223/2009 Annex IV/63, the same entry. Turkey Cosmetics Regulation Annex IV/63.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil)metil)amino) fenil)(2-sülfofenil)metilen)-2,5- sikloheksadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-64",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42100",
+  "aliases": [
+   "CI 42100",
+   "Hidrojen [4-[(2-klorofenil)[4- [etil(3-sülfonatobenzil)amino]fenil]metilene]- siklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu",
+   "Hydrogen [4-[(2-chlorophenyl)[4-[ethyl(3-sulphonatobenzyl)amino]phenyl]methylene]cyclohexa-2,5-dien-1-ylidene](ethyl)(3-sulphonatobenzyl)ammonium, sodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/64",
+  "text": "CI 42100 (Hidrojen [4-[(2-klorofenil)[4- [etil(3-sülfonatobenzil)amino]fenil]metilene]- siklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/64, the same entry. Turkey Cosmetics Regulation Annex IV/64.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen [4-[(2-klorofenil)[4- [etil(3-sülfonatobenzil)amino]fenil]metilene]- siklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-65",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42170",
+  "aliases": [
+   "CI 42170",
+   "Hidrojen [4-[(2-klorofenil)[4- [etil(3-sülfonatobenzil)amino]- o- tolil]metilen]-3-metilsiklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu",
+   "Hydrogen [4-[(2-chlorophenyl)[4-[ethyl(3-sulphonatobenzyl)amino]-o-tolyl]methylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl)(3-sulphonatobenzyl)ammonium, sodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/65",
+  "text": "CI 42170 (Hidrojen [4-[(2-klorofenil)[4- [etil(3-sülfonatobenzil)amino]- o- tolil]metilen]-3-metilsiklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/65, the same entry. Turkey Cosmetics Regulation Annex IV/65.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen [4-[(2-klorofenil)[4- [etil(3-sülfonatobenzil)amino]- o- tolil]metilen]-3-metilsiklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-66",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42510",
+  "aliases": [
+   "CI 42510",
+   "(4-(4-Aminofenil)(4-iminosiklohekza-2,5-dienilden)metil)- 2-metilanilin hidroklorür",
+   "(4-(4-Aminophenyl)(4-iminocyclohexa-2,5-dienylidene)methyl)-2-methylaniline hydrochloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/66",
+  "text": "CI 42510 ((4-(4-Aminofenil)(4-iminosiklohekza-2,5-dienilden)metil)- 2-metilanilin hidroklorür; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/66, the same entry. Turkey Cosmetics Regulation Annex IV/66.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "(4-(4-Aminofenil)(4-iminosiklohekza-2,5-dienilden)metil)- 2-metilanilin hidroklorür",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-67",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42520",
+  "aliases": [
+   "CI 42520",
+   "4-[(4-Amino-m-tolil)(4-imino- 3- metilsiklohekza-2,5-dien-1- iliden)metil]-o-toluidin monohidroklorür",
+   "4-[(4-Amino-m-tolyl)(4-imino-3-methylcyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine monohydrochloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/67",
+  "text": "CI 42520 (4-[(4-Amino-m-tolil)(4-imino- 3- metilsiklohekza-2,5-dien-1- iliden)metil]-o-toluidin monohidroklorür; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Maximum concentration: 5ppm. Read as EU 1223/2009 Annex IV/67, the same entry. Turkey Cosmetics Regulation Annex IV/67.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "4-[(4-Amino-m-tolil)(4-imino- 3- metilsiklohekza-2,5-dien-1- iliden)metil]-o-toluidin monohidroklorür",
+   "5ppm",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-68",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 42735",
+  "aliases": [
+   "CI 42735",
+   "Hydrogen [4-[[4-(diethylamino)phenyl][4-[ethyl[(3-sulphonatobenzyl)amino]-o-tolyl]methylene]-3-methylcyclohexa-2,5-dien-1-ylidene](ethyl)(3-sulphonatobenzyl)ammonium, sodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/68",
+  "text": "CI 42735 (Hidrojen [4-[[4- (dietilamino)fenil][4-[etil[(3- sülfonatobenzil)amino]-o- tolil]metilen]-3-metilsiklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/68, the same entry. Turkey Cosmetics Regulation Annex IV/68.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen [4-[[4- (dietilamino)fenil][4-[etil[(3- sülfonatobenzil)amino]-o- tolil]metilen]-3-metilsiklohekza-2,5-dien-1- iliden](etil)(3-sülfonatobenzil)amonyum, sodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-69",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 44045",
+  "aliases": [
+   "CI 44045",
+   "[4-[[4-Anilino-1-naftil][4- (dimetilamino)fenil]metilene]siklohekza-2,5-dien-1- iliden]dimetilamonyum klorür",
+   "[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/69",
+  "text": "CI 44045 ([4-[[4-Anilino-1-naftil][4- (dimetilamino)fenil]metilene]siklohekza-2,5-dien-1- iliden]dimetilamonyum klorür; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/69, the same entry. Turkey Cosmetics Regulation Annex IV/69.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "[4-[[4-Anilino-1-naftil][4- (dimetilamino)fenil]metilene]siklohekza-2,5-dien-1- iliden]dimetilamonyum klorür",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-70",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 44090",
+  "aliases": [
+   "CI 44090",
+   "Hidrojen [4-[4-(dimetilamino)- .alfa.-(2-hidroksi-3,6- disülfonato- 1-naftil)benziliden]siklohekza- 2,5-dien-1-iliden]dimetilamonyum, monosodyum tuzu",
+   "Hydrogen [4-[4-(dimethylamino)-.alpha.-(2-hydroxy-3,6-disulphonato-1-naphthyl)benzylidene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium, monosodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/70",
+  "text": "CI 44090 (Hidrojen [4-[4-(dimetilamino)- .alfa.-(2-hidroksi-3,6- disülfonato- 1-naftil)benziliden]siklohekza- 2,5-dien-1-iliden]dimetilamonyum, monosodyum tuzu; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Other limitations: E 142(*). Read as EU 1223/2009 Annex IV/70, the same entry. Turkey Cosmetics Regulation Annex IV/70.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen [4-[4-(dimetilamino)- .alfa.-(2-hidroksi-3,6- disülfonato- 1-naftil)benziliden]siklohekza- 2,5-dien-1-iliden]dimetilamonyum, monosodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-71",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45100",
+  "aliases": [
+   "CI 45100",
+   "Hidrojen 3,6-bis(dietillamino)-9- (2,4-disülfonatofenil)ksantilyum, sodyum tuzu",
+   "Hydrogen 3,6-bis(diethylamino)-9-(2,4-disulphonatophenyl)xanthylium, sodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/71",
+  "text": "CI 45100 (Hidrojen 3,6-bis(dietillamino)-9- (2,4-disülfonatofenil)ksantilyum, sodyum tuzu; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/71, the same entry. Turkey Cosmetics Regulation Annex IV/71.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen 3,6-bis(dietillamino)-9- (2,4-disülfonatofenil)ksantilyum, sodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-72",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45190",
+  "aliases": [
+   "CI 45190",
+   "Hidrojen 9-(2-karboksilatofenil)-3- (2-metilanilino)-6- (2-metil-4- sülfoanilino) ksantiliyum, monosodyum tuzu",
+   "Hydrogen 9-(2-carboxylatophenyl)-3-(2-methylanilino)-6-(2-methyl-4-sulphoanilino)xanthylium, monosodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/72",
+  "text": "CI 45190 (Hidrojen 9-(2-karboksilatofenil)-3- (2-metilanilino)-6- (2-metil-4- sülfoanilino) ksantiliyum, monosodyum tuzu; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/72, the same entry. Turkey Cosmetics Regulation Annex IV/72.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen 9-(2-karboksilatofenil)-3- (2-metilanilino)-6- (2-metil-4- sülfoanilino) ksantiliyum, monosodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-73",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45220",
+  "aliases": [
+   "CI 45220",
+   "Hidrojen 9-(2,4-disülfonatofenil)- 3,6-bis(etilamino)-2,7- dimetilksantilyum, monosodyum tuzu",
+   "Hydrogen 9-(2,4-disulphonatophenyl)-3,6-bis(ethylamino)-2,7-dimethylxanthylium, monosodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/73",
+  "text": "CI 45220 (Hidrojen 9-(2,4-disülfonatofenil)- 3,6-bis(etilamino)-2,7- dimetilksantilyum, monosodyum tuzu; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/73, the same entry. Turkey Cosmetics Regulation Annex IV/73.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen 9-(2,4-disülfonatofenil)- 3,6-bis(etilamino)-2,7- dimetilksantilyum, monosodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-74",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45350",
+  "aliases": [
+   "CI 45350",
+   "Disodyum 2-(3-okso-6-oksidoks- anthen-9-il)benzoat",
+   "Disodium 2-(3-oxo-6-oxidoxanthen-9-yl)benzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/74",
+  "text": "CI 45350 (Disodyum 2-(3-okso-6-oksidoks- anthen-9-il)benzoat; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Maximum concentration: %6. Read as EU 1223/2009 Annex IV/74, the same entry. Turkey Cosmetics Regulation Annex IV/74.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 2-(3-okso-6-oksidoks- anthen-9-il)benzoat",
+   "%6",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "limits": [
+   {
+    "maxPct": 6.0
+   }
+  ]
+ },
+ {
+  "id": "tr-iv-75",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45370",
+  "aliases": [
+   "CI 45370",
+   "4',5'-Dibromo-3',6'-dihidroksispiro[izobenzofuran-1(3H),9'- [9H]ksanten]-3-on ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "4',5'-Dibromo-3',6'-dihydroxyspiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/75",
+  "text": "CI 45370 (4',5'-Dibromo-3',6'-dihidroksispiro[izobenzofuran-1(3H),9'- [9H]ksanten]-3-on ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: %1’den fazla 2-(6- hidroksi-3-okso-3H- ksanten- 9-y1) benzoik asit ve %2 2-(bromo-6- hidroksi-3-okso- 3H-ksanten-9-il) benzoik asit olmamalıdır. Read as EU 1223/2009 Annex IV/75, the same entry. Turkey Cosmetics Regulation Annex IV/75.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "4',5'-Dibromo-3',6'-dihidroksispiro[izobenzofuran-1(3H),9'- [9H]ksanten]-3-on ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-76",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45380",
+  "aliases": [
+   "CI 45380",
+   "Disodyum 2-(2,4,5,7-tetrabromo-6-oksido-3-oksoksanthen- 9-il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Disodium 2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl)benzoate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/76",
+  "text": "CI 45380 (Disodyum 2-(2,4,5,7-tetrabromo-6-oksido-3-oksoksanthen- 9-il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: %1’den fazla 2- (6- hidroksi-3- okso-3H-ksanten- 9-y1) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır. Read as EU 1223/2009 Annex IV/76, the same entry. Turkey Cosmetics Regulation Annex IV/76.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 2-(2,4,5,7-tetrabromo-6-oksido-3-oksoksanthen- 9-il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-77",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45396",
+  "aliases": [
+   "CI 45396",
+   "3',6'-Dihidroksi-4',5'-dinitrospiro[izobenzofuran-1(3H),9'- [9H]ksanten]-3-on",
+   "3',6'-Dihydroxy-4',5'-dinitrospiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/77",
+  "text": "CI 45396 (3',6'-Dihidroksi-4',5'-dinitrospiro[izobenzofuran-1(3H),9'- [9H]ksanten]-3-on; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Maximum concentration: Dudak ürünlerinde kullanıldığında %1. Other limitations: Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda. Read as EU 1223/2009 Annex IV/77, the same entry. Turkey Cosmetics Regulation Annex IV/77.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "3',6'-Dihidroksi-4',5'-dinitrospiro[izobenzofuran-1(3H),9'- [9H]ksanten]-3-on",
+   "Dudak ürünlerinde kullanıldığında %1",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-78",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45405",
+  "aliases": [
+   "CI 45405",
+   "Dipotasyum 3,6-dikloro-2- (2,4,5,7-tetrabromo-6-oksido-3- oksoksanthen-9-il)benzoat",
+   "Dipotassium 3,6-dichloro-2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl)benzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/78",
+  "text": "CI 45405 (Dipotasyum 3,6-dikloro-2- (2,4,5,7-tetrabromo-6-oksido-3- oksoksanthen-9-il)benzoat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Göz ürünlerinde kullanılma-malıdır. Other limitations: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır. Read as EU 1223/2009 Annex IV/78, the same entry. Turkey Cosmetics Regulation Annex IV/78.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Dipotasyum 3,6-dikloro-2- (2,4,5,7-tetrabromo-6-oksido-3- oksoksanthen-9-il)benzoat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "tr-iv-79",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45410",
+  "aliases": [
+   "CI 45410",
+   "3,4,5,6-Tetrakloro-2-(1,4,5,8- tetrabromo-6-hidroksi-3- oksoksanthen-9-il)benzoik asit ve onun çözünmeyen baryum, strontium ve zirconium lakeleri, tuzları ve pigments",
+   "3,4,5,6-Tetrachloro-2-(1,4,5,8-tetrabromo-6-hydroxy-3-oxoxanthen-9-yl)benzoic acid and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/79",
+  "text": "CI 45410 (3,4,5,6-Tetrakloro-2-(1,4,5,8- tetrabromo-6-hidroksi-3- oksoksanthen-9-il)benzoik asit ve onun çözünmeyen baryum, strontium ve zirconium lakeleri, tuzları ve pigments; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır. Read as EU 1223/2009 Annex IV/79, the same entry. Turkey Cosmetics Regulation Annex IV/79.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "3,4,5,6-Tetrakloro-2-(1,4,5,8- tetrabromo-6-hidroksi-3- oksoksanthen-9-il)benzoik asit ve onun çözünmeyen baryum, strontium ve zirconium lakeleri, tuzları ve pigments",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-80",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 45430",
+  "aliases": [
+   "CI 45430",
+   "Disodyum 2-(2,4,5,7-tetraiyodo- 6-oksido-3-oksoksanthen-9- il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Disodium 2-(2,4,5,7-tetraiodo-6-oxido-3-oxoxanthen-9-yl)benzoate and its insoluble barium, strontium and zirconium lakes, salts and pigments"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/80",
+  "text": "CI 45430 (Disodyum 2-(2,4,5,7-tetraiyodo- 6-oksido-3-oksoksanthen-9- il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 127(*). Read as EU 1223/2009 Annex IV/80, the same entry. Turkey Cosmetics Regulation Annex IV/80.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 2-(2,4,5,7-tetraiyodo- 6-oksido-3-oksoksanthen-9- il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-81",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 47000",
+  "aliases": [
+   "CI 47000",
+   "1,3-İzobenzofurandion, metilkinolin ve kinolin ile reaksiyon ürünleri",
+   "1,3-Isobenzofurandione, reaction products with methylquinoline and quinoline"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/81",
+  "text": "CI 47000 (1,3-İzobenzofurandion, metilkinolin ve kinolin ile reaksiyon ürünleri; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/81, the same entry. Turkey Cosmetics Regulation Annex IV/81.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1,3-İzobenzofurandion, metilkinolin ve kinolin ile reaksiyon ürünleri",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-82",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 47005",
+  "aliases": [
+   "CI 47005",
+   "1H-İnden-1,3(2H)-dion, 2- (2- kinolinil)-, sülfonlu, sodyum tuzları",
+   "1H-Indene-1,3(2H)-dione, 2-(2-quinolinyl)-, sulfonated, sodium salts"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/82",
+  "text": "CI 47005 (1H-İnden-1,3(2H)-dion, 2- (2- kinolinil)-, sülfonlu, sodyum tuzları; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 104(*). Read as EU 1223/2009 Annex IV/82, the same entry. Turkey Cosmetics Regulation Annex IV/82.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1H-İnden-1,3(2H)-dion, 2- (2- kinolinil)-, sülfonlu, sodyum tuzları",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-83",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 50325",
+  "aliases": [
+   "CI 50325",
+   "Hidrojen 9-[(3- metoksifenil)amino]-7-fenil-5- (fenilamino)-4,10-disülfonatobenzo[a]fenazinyum, sodyum tuzu",
+   "Hydrogen 9-[(3-methoxyphenyl)amino]-7-phenyl-5-(phenylamino)-4,10-disulphonatobenzo[a]phenazinium, sodium salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/83",
+  "text": "CI 50325 (Hidrojen 9-[(3- metoksifenil)amino]-7-fenil-5- (fenilamino)-4,10-disülfonatobenzo[a]fenazinyum, sodyum tuzu; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/83, the same entry. Turkey Cosmetics Regulation Annex IV/83.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hidrojen 9-[(3- metoksifenil)amino]-7-fenil-5- (fenilamino)-4,10-disülfonatobenzo[a]fenazinyum, sodyum tuzu",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-84",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 50420",
+  "aliases": [
+   "CI 50420",
+   "Sülfonlu nigrosin rengi",
+   "Sulfonated nigrosine color"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/84",
+  "text": "CI 50420 (Sülfonlu nigrosin rengi; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/84, the same entry. Turkey Cosmetics Regulation Annex IV/84.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sülfonlu nigrosin rengi",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-85",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 51319",
+  "aliases": [
+   "CI 51319",
+   "8,18-Dikloro-5,15-dietil- 5,15- dihidrodiindolo[3,2- b:3',2'- m]trifenodioksazin",
+   "8,18-Dichloro-5,15-diethyl-5,15-dihydrodiindolo[3,2-b:3',2'-m]triphenodioxazine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/85",
+  "text": "CI 51319 (8,18-Dikloro-5,15-dietil- 5,15- dihidrodiindolo[3,2- b:3',2'- m]trifenodioksazin; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/85, the same entry. Turkey Cosmetics Regulation Annex IV/85.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "8,18-Dikloro-5,15-dietil- 5,15- dihidrodiindolo[3,2- b:3',2'- m]trifenodioksazin",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-86",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 58000",
+  "aliases": [
+   "CI 58000",
+   "1,2-Dihidroksiantrakinon",
+   "1,2-Dihydroxyanthraquinone"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/86",
+  "text": "CI 58000 (1,2-Dihidroksiantrakinon; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/86, the same entry. Turkey Cosmetics Regulation Annex IV/86.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1,2-Dihidroksiantrakinon",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-87",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 59040",
+  "aliases": [
+   "CI 59040",
+   "Trisodyum 8-hidroksipiren- 1,3,6-trisülfonat",
+   "Trisodium 8-hydroxypyrene-1,3,6-trisulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/87",
+  "text": "CI 59040 (Trisodyum 8-hidroksipiren- 1,3,6-trisülfonat; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/87, the same entry. Turkey Cosmetics Regulation Annex IV/87.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Trisodyum 8-hidroksipiren- 1,3,6-trisülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-88",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 60724",
+  "aliases": [
+   "CI 60724",
+   "1-Anilino-4-hidroksianthrakinon",
+   "1-Anilino-4-hydroxyanthraquinone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/88",
+  "text": "CI 60724 (1-Anilino-4-hidroksianthrakinon; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/88, the same entry. Turkey Cosmetics Regulation Annex IV/88.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1-Anilino-4-hidroksianthrakinon",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-89",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 60725",
+  "aliases": [
+   "CI 60725",
+   "1-Hidroksi-4-(p-toluidino)antrakinon",
+   "1-Hydroxy-4-(p-toluidino)anthraquinone"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/89",
+  "text": "CI 60725 (1-Hidroksi-4-(p-toluidino)antrakinon; colour: Mor) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/89, the same entry. Turkey Cosmetics Regulation Annex IV/89.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1-Hidroksi-4-(p-toluidino)antrakinon",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-90",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 60730",
+  "aliases": [
+   "CI 60730",
+   "Sodyum 4-[(9,10-dihidro-4- hidroksi-9,10-diokso-1- antril)amino]toluen-3- sülfonat",
+   "Sodium 4-[(9,10-dihydro-4-hydroxy-9,10-dioxo-1-anthryl)amino]toluene-3-sulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/90",
+  "text": "CI 60730 (Sodyum 4-[(9,10-dihidro-4- hidroksi-9,10-diokso-1- antril)amino]toluen-3- sülfonat; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/90, the same entry. Turkey Cosmetics Regulation Annex IV/90.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 4-[(9,10-dihidro-4- hidroksi-9,10-diokso-1- antril)amino]toluen-3- sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-91",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 61565",
+  "aliases": [
+   "CI 61565",
+   "1,4-bis(p-Tolilamino)antrakinon",
+   "1,4-bis(p-Tolylamino)anthraquinone"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/91",
+  "text": "CI 61565 (1,4-bis(p-Tolilamino)antrakinon; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/91, the same entry. Turkey Cosmetics Regulation Annex IV/91.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1,4-bis(p-Tolilamino)antrakinon",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-92",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 61570",
+  "aliases": [
+   "CI 61570",
+   "Disodyum 2,2'-(9,10-dioksoantrasen-1,4-diildiimino)bis(5- metilsülfonat)",
+   "Disodium 2,2'-(9,10-dioxoanthracene-1,4-diyldiimino)bis(5-methylsulphonate)"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/92",
+  "text": "CI 61570 (Disodyum 2,2'-(9,10-dioksoantrasen-1,4-diildiimino)bis(5- metilsülfonat); colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/92, the same entry. Turkey Cosmetics Regulation Annex IV/92.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 2,2'-(9,10-dioksoantrasen-1,4-diildiimino)bis(5- metilsülfonat)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-93",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 61585",
+  "aliases": [
+   "CI 61585",
+   "Sodyum 3,3'-(9,10-dioksoantrasen-1,4- diildiimino)bis(2,4,6- trimetilbenzensülfonat)",
+   "Sodium 3,3'-(9,10-dioxoanthracene-1,4-diyldiimino)bis(2,4,6-trimethylbenzenesulphonate)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/93",
+  "text": "CI 61585 (Sodyum 3,3'-(9,10-dioksoantrasen-1,4- diildiimino)bis(2,4,6- trimetilbenzensülfonat); colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/93, the same entry. Turkey Cosmetics Regulation Annex IV/93.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 3,3'-(9,10-dioksoantrasen-1,4- diildiimino)bis(2,4,6- trimetilbenzensülfonat)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-94",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 62045",
+  "aliases": [
+   "CI 62045",
+   "Sodyum 1-amino-4- (sikloheksilamino)-9,10-dihidro- 9,10- dioksoantrasen-2-sülfonat",
+   "Sodium 1-amino-4-(cyclohexylamino)-9,10-dihydro-9,10-dioxoanthracene-2-sulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/94",
+  "text": "CI 62045 (Sodyum 1-amino-4- (sikloheksilamino)-9,10-dihidro- 9,10- dioksoantrasen-2-sülfonat; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/94, the same entry. Turkey Cosmetics Regulation Annex IV/94.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 1-amino-4- (sikloheksilamino)-9,10-dihidro- 9,10- dioksoantrasen-2-sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-95",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 69800",
+  "aliases": [
+   "CI 69800",
+   "6,15-Dihidroantrazin- 5,9,14,18-tetron",
+   "6,15-Dihydroanthrazine-5,9,14,18-tetrone"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/95",
+  "text": "CI 69800 (6,15-Dihidroantrazin- 5,9,14,18-tetron; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/95, the same entry. Turkey Cosmetics Regulation Annex IV/95.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "6,15-Dihidroantrazin- 5,9,14,18-tetron",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-96",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 69825",
+  "aliases": [
+   "CI 69825",
+   "7,16-dikloro-6,15-dihidroantrazin-5,9,14,18-tetron",
+   "7,16-dichloro-6,15-dihydroanthrazine-5,9,14,18-tetrone"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/96",
+  "text": "CI 69825 (7,16-dikloro-6,15-dihidroantrazin-5,9,14,18-tetron; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/96, the same entry. Turkey Cosmetics Regulation Annex IV/96.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "7,16-dikloro-6,15-dihidroantrazin-5,9,14,18-tetron",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-97",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 71105",
+  "aliases": [
+   "CI 71105",
+   "Bisbenzimidazo[2,1-b:2',1'- i]benzo[lmn][3,8]fenantrolin-8,17-dion",
+   "Bisbenzimidazo[2,1-b:2',1'-i]benzo[lmn][3,8]phenanthroline-8,17-dione"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/97",
+  "text": "CI 71105 (Bisbenzimidazo[2,1-b:2',1'- i]benzo[lmn][3,8]fenantrolin-8,17-dion; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/97, the same entry. Turkey Cosmetics Regulation Annex IV/97.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Bisbenzimidazo[2,1-b:2',1'- i]benzo[lmn][3,8]fenantrolin-8,17-dion",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ },
+ {
+  "id": "tr-iv-98",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73000",
+  "aliases": [
+   "CI 73000",
+   "2-(1,3-Dihidro-3-okso-2H- indazol-2-iliden)-1,2-dihidro- 3H- indol-3-on",
+   "2-(1,3-Dihydro-3-oxo-2H-indazol-2-ylidene)-1,2-dihydro-3H-indol-3-one"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/98",
+  "text": "CI 73000 (2-(1,3-Dihidro-3-okso-2H- indazol-2-iliden)-1,2-dihidro- 3H- indol-3-on; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/98, the same entry. Turkey Cosmetics Regulation Annex IV/98.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2-(1,3-Dihidro-3-okso-2H- indazol-2-iliden)-1,2-dihidro- 3H- indol-3-on",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-99",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73015",
+  "aliases": [
+   "CI 73015",
+   "Disodyum 5,5'-(2-(1,3-dihidro- 3-okso-2H-indazol-2-iliden)- 1,2-dihidro-3H-indol-3- on)disülfonat",
+   "Disodium 5,5'-(2-(1,3-dihydro-3-oxo-2H-indazol-2-ylidene)-1,2-dihydro-3H-indol-3-one)disulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/99",
+  "text": "CI 73015 (Disodyum 5,5'-(2-(1,3-dihidro- 3-okso-2H-indazol-2-iliden)- 1,2-dihidro-3H-indol-3- on)disülfonat; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Other limitations: E 132(*). Read as EU 1223/2009 Annex IV/99, the same entry. Turkey Cosmetics Regulation Annex IV/99.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum 5,5'-(2-(1,3-dihidro- 3-okso-2H-indazol-2-iliden)- 1,2-dihidro-3H-indol-3- on)disülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-100",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73360",
+  "aliases": [
+   "CI 73360",
+   "6-Kloro-2-(6-kloro-4-metil- 3- oksobenzo[b]tien-2(3H)- iliden)- 4-metilbenzo[b]tiyofen-3(2H)- on",
+   "6-Chloro-2-(6-chloro-4-methyl-3-oxobenzo[b]thien-2(3H)-ylidene)-4-methylbenzo[b]thiophene-3(2H)-one"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/100",
+  "text": "CI 73360 (6-Kloro-2-(6-kloro-4-metil- 3- oksobenzo[b]tien-2(3H)- iliden)- 4-metilbenzo[b]tiyofen-3(2H)- on; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/100, the same entry. Turkey Cosmetics Regulation Annex IV/100.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "6-Kloro-2-(6-kloro-4-metil- 3- oksobenzo[b]tien-2(3H)- iliden)- 4-metilbenzo[b]tiyofen-3(2H)- on",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-101",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73385",
+  "aliases": [
+   "CI 73385",
+   "5-Kloro-2-(5-kloro-7-metil- 3- oksobenzo[b]tien-2(3H)- iliden)- 7-metilbenzo[b]tiyofen-3(2H)- on",
+   "5-Chloro-2-(5-chloro-7-methyl-3-oxobenzo[b]thien-2(3H)-ylidene)-7-methylbenzo[b]thiophene-3(2H)-one"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/101",
+  "text": "CI 73385 (5-Kloro-2-(5-kloro-7-metil- 3- oksobenzo[b]tien-2(3H)- iliden)- 7-metilbenzo[b]tiyofen-3(2H)- on; colour: Mor) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/101, the same entry. Turkey Cosmetics Regulation Annex IV/101.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "5-Kloro-2-(5-kloro-7-metil- 3- oksobenzo[b]tien-2(3H)- iliden)- 7-metilbenzo[b]tiyofen-3(2H)- on",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-102",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73900",
+  "aliases": [
+   "CI 73900",
+   "5,12-Dihidrokino[2,3-b]ak",
+   "ridin-7,14-dion",
+   "5,12-Dihydroquino[2,3-b]acridine-7,14-dione"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/102",
+  "text": "CI 73900 (5,12-Dihidrokino[2,3-b]ak ridin-7,14-dion; colour: Mor) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/102, the same entry. Turkey Cosmetics Regulation Annex IV/102.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "5,12-Dihidrokino[2,3-b]ak",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-103",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 73915",
+  "aliases": [
+   "CI 73915",
+   "5,12-Dihidro-2,9-dimetilkino[2,3-b]akridin-7,14- dion",
+   "5,12-Dihydro-2,9-dimethylquino[2,3-b]acridine-7,14-dione"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/103",
+  "text": "CI 73915 (5,12-Dihidro-2,9-dimetilkino[2,3-b]akridin-7,14- dion; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/103, the same entry. Turkey Cosmetics Regulation Annex IV/103.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "5,12-Dihidro-2,9-dimetilkino[2,3-b]akridin-7,14- dion",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-104",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74100",
+  "aliases": [
+   "CI 74100",
+   "29H,31H-Fitalosiyanine",
+   "29H,31H-Phthalocyanine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/104",
+  "text": "CI 74100 (29H,31H-Fitalosiyanine; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/104, the same entry. Turkey Cosmetics Regulation Annex IV/104.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "29H,31H-Fitalosiyanine",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-105",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74160",
+  "aliases": [
+   "CI 74160",
+   "29H,31H-Fitalosiyaninato (2-)-N29,N30,N31,N32 bakır",
+   "29H,31H-Phthalocyaninato(2-)-N29,N30,N31,N32 copper"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/105",
+  "text": "CI 74160 (29H,31H-Fitalosiyaninato (2-)-N29,N30,N31,N32 bakır; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/105, the same entry. Turkey Cosmetics Regulation Annex IV/105.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "29H,31H-Fitalosiyaninato (2-)-N29,N30,N31,N32 bakır",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-106",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74180",
+  "aliases": [
+   "CI 74180",
+   "Disodyum [29H,31H-fitalosiyanindisülfonato (4-)-N29,N30,N31,N32] kuprat (2-)",
+   "Disodium [29H,31H-phthalocyaninedisulphonato (4-)-N29,N30,N31,N32] cuprate (2-)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/106",
+  "text": "CI 74180 (Disodyum [29H,31H-fitalosiyanindisülfonato (4-)-N29,N30,N31,N32] kuprat (2-); colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/106, the same entry. Turkey Cosmetics Regulation Annex IV/106.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Disodyum [29H,31H-fitalosiyanindisülfonato (4-)-N29,N30,N31,N32] kuprat (2-)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-107",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 74260",
+  "aliases": [
+   "CI 74260",
+   "Polikloro bakır fitalosiyanine",
+   "Polychloro copper phthalocyanine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/107",
+  "text": "CI 74260 (Polikloro bakır fitalosiyanine; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Field of application: Göz ürünlerinde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/107, the same entry. Turkey Cosmetics Regulation Annex IV/107.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Polikloro bakır fitalosiyanine",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "EYE_PRODUCT"
+  ]
+ },
+ {
+  "id": "tr-iv-108",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75100",
+  "aliases": [
+   "CI 75100",
+   "8,8'-diapo-.psi.,.psi.-Karotendioik asit",
+   "8,8'-diapo-.psi.,.psi.-Carotenedioic acid"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/108",
+  "text": "CI 75100 (8,8'-diapo-.psi.,.psi.-Karotendioik asit; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/108, the same entry. Turkey Cosmetics Regulation Annex IV/108.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "8,8'-diapo-.psi.,.psi.-Karotendioik asit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-109",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75120",
+  "aliases": [
+   "CI 75120",
+   "Annatto"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/109",
+  "text": "CI 75120 (Annatto; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: E 160b(*). Read as EU 1223/2009 Annex IV/109, the same entry. Turkey Cosmetics Regulation Annex IV/109.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Annatto",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-110",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75125",
+  "aliases": [
+   "CI 75125",
+   "Likopen",
+   "Lycopene"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/110",
+  "text": "CI 75125 (Likopen; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 160d(*). Read as EU 1223/2009 Annex IV/110, the same entry. Turkey Cosmetics Regulation Annex IV/110.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Likopen",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-111",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75130",
+  "aliases": [
+   "CI 75130",
+   "CI Food Orange 5"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/111",
+  "text": "CI 75130 (CI Food Orange 5; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: E 160a(*). Read as EU 1223/2009 Annex IV/111, the same entry. Turkey Cosmetics Regulation Annex IV/111.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "CI Food Orange 5",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-112",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75135",
+  "aliases": [
+   "CI 75135",
+   "(3R)-beta-4-Karoten-3-ol",
+   "(3R)-beta-4-Caroten-3-ol"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/112",
+  "text": "CI 75135 ((3R)-beta-4-Karoten-3-ol; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/112, the same entry. Turkey Cosmetics Regulation Annex IV/112.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "(3R)-beta-4-Karoten-3-ol",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-113",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75170",
+  "aliases": [
+   "CI 75170",
+   "2-Amino-1,7-dihidro-6H- purin-6-on",
+   "2-Amino-1,7-dihydro-6H-purin-6-one"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/113",
+  "text": "CI 75170 (2-Amino-1,7-dihidro-6H- purin-6-on; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/113, the same entry. Turkey Cosmetics Regulation Annex IV/113.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2-Amino-1,7-dihidro-6H- purin-6-on",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-114",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75300",
+  "aliases": [
+   "CI 75300",
+   "Kurkuminler",
+   "Curcumins"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/114",
+  "text": "CI 75300 (Kurkuminler; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 100(*). Read as EU 1223/2009 Annex IV/114, the same entry. Turkey Cosmetics Regulation Annex IV/114.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kurkuminler",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-115",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75470",
+  "aliases": [
+   "CI 75470",
+   "Karminler",
+   "Carmines"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/115",
+  "text": "CI 75470 (Karminler; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 120(*). Read as EU 1223/2009 Annex IV/115, the same entry. Turkey Cosmetics Regulation Annex IV/115.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Karminler",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-116",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 75810",
+  "aliases": [
+   "CI 75810",
+   "Trisodyum (2S-trans)-[18- karboksi-20-(karboksimetil)- 13- etil-2,3-dihidro-3,7,12,17- tetrametil-8-vinil-21H,23H- porfin-2-propiyonato (5-)-N21,N22,N23,N24]kuprat(3-) (Klorofiller)",
+   "Trisodium (2S-trans)-[18-carboxy-20-(carboxymethyl)-13-ethyl-2,3-dihydro-3,7,12,17-tetramethyl-8-vinyl-21H,23H-porphine-2-propionato(5-)-N21,N22,N23,N24]cuprate(3-) (Chlorophylls)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/116",
+  "text": "CI 75810 (Trisodyum (2S-trans)-[18- karboksi-20-(karboksimetil)- 13- etil-2,3-dihidro-3,7,12,17- tetrametil-8-vinil-21H,23H- porfin-2-propiyonato (5-)-N21,N22,N23,N24]kuprat(3-) (Klorofiller); colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Other limitations: E 140(*), E 141(*). Read as EU 1223/2009 Annex IV/116, the same entry. Turkey Cosmetics Regulation Annex IV/116.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Trisodyum (2S-trans)-[18- karboksi-20-(karboksimetil)- 13- etil-2,3-dihidro-3,7,12,17- tetrametil-8-vinil-21H,23H- porfin-2-propiyonato (5-)-N21,N22,N23,N24]kuprat(3-) (Klorofiller)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-117",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77000",
+  "aliases": [
+   "CI 77000",
+   "Aluminyum",
+   "Aluminium"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/117",
+  "text": "CI 77000 (Aluminyum; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Other limitations: E 173(*). Read as EU 1223/2009 Annex IV/117, the same entry. Turkey Cosmetics Regulation Annex IV/117.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Aluminyum",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-118",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77002",
+  "aliases": [
+   "CI 77002",
+   "Aluminyum hidroksit sülfat",
+   "Aluminium hydroxide sulphate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/118",
+  "text": "CI 77002 (Aluminyum hidroksit sülfat; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/118, the same entry. Turkey Cosmetics Regulation Annex IV/118.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Aluminyum hidroksit sülfat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-119",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77004",
+  "aliases": [
+   "CI 77004",
+   "Kalsiyum, magnezyum veya demir karbonatları, demir hidroksit, kuartz kumu, mika, vb. ni safsızlık olarak içeren doğal hidrate alüminyum silikat, Al2O3.2SiO2.2H2O",
+   "Natural hydrated aluminium silicate, Al2O3.2SiO2.2H2O, containing calcium, magnesium or iron carbonates, ferric hydroxide, quartz-sand, mica, etc. as impurities"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/119",
+  "text": "CI 77004 (Kalsiyum, magnezyum veya demir karbonatları, demir hidroksit, kuartz kumu, mika, vb. ni safsızlık olarak içeren doğal hidrate alüminyum silikat, Al2O3.2SiO2.2H2O; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/119, the same entry. Turkey Cosmetics Regulation Annex IV/119.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kalsiyum, magnezyum veya demir karbonatları, demir hidroksit, kuartz kumu, mika, vb. ni safsızlık olarak içeren doğal hidrate alüminyum silikat, Al2O3.2SiO2.2H2O",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-120",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77007",
+  "aliases": [
+   "CI 77007",
+   "Lazurit",
+   "Lazurite"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/120",
+  "text": "CI 77007 (Lazurit; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/120, the same entry. Turkey Cosmetics Regulation Annex IV/120.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Lazurit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-121",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77015",
+  "aliases": [
+   "CI 77015",
+   "Demir oksit ile renklendirilmiş alüminyum silikat",
+   "Aluminum silicate coloured with ferric oxide"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/121",
+  "text": "CI 77015 (Demir oksit ile renklendirilmiş alüminyum silikat; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/121, the same entry. Turkey Cosmetics Regulation Annex IV/121.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Demir oksit ile renklendirilmiş alüminyum silikat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-122",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77120",
+  "aliases": [
+   "CI 77120",
+   "Baryum sülfat",
+   "Barium sulfate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/122",
+  "text": "CI 77120 (Baryum sülfat; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/122, the same entry. Turkey Cosmetics Regulation Annex IV/122.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Baryum sülfat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-123",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77163",
+  "aliases": [
+   "CI 77163",
+   "Bizmut klorür oksit",
+   "Bismuth chloride oxide"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/123",
+  "text": "CI 77163 (Bizmut klorür oksit; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/123, the same entry. Turkey Cosmetics Regulation Annex IV/123.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Bizmut klorür oksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-124",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77220",
+  "aliases": [
+   "CI 77220",
+   "Kalsiyum karbonat",
+   "Calcium carbonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/124",
+  "text": "CI 77220 (Kalsiyum karbonat; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Other limitations: E 170(*). Read as EU 1223/2009 Annex IV/124, the same entry. Turkey Cosmetics Regulation Annex IV/124.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kalsiyum karbonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-125",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77231",
+  "aliases": [
+   "CI 77231",
+   "Kalsiyum sülfat",
+   "Calcium sulfate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/125",
+  "text": "CI 77231 (Kalsiyum sülfat; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/125, the same entry. Turkey Cosmetics Regulation Annex IV/125.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kalsiyum sülfat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-126",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77266",
+  "aliases": [
+   "CI 77266",
+   "Karbon siyahı",
+   "Carbon black"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/126",
+  "text": "CI 77266 (Karbon siyahı; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Other limitations: Saflık > % 97, safsızlık profili: Kül miktarı ≤ %0,15, toplam sülfür ≤ % 0,65, toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, toplam Hg ≤ 1 ppm. Read as EU 1223/2009 Annex IV/126, the same entry. Turkey Cosmetics Regulation Annex IV/126.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Karbon siyahı",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-126a",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77266 (nano)",
+  "aliases": [
+   "Karbon siyahı",
+   "Carbon Black (nano)",
+   "Carbon black",
+   "77266 (nano) Carbon Black (nano)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/126a",
+  "text": "CI 77266 (nano) (Karbon siyahı Carbon Black (nano); colour: Siyah) is a colorant allowed in Turkey (Annex IV). Maximum concentration: % 10. Other limitations: Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: kül miktarı ≤ % 0,15, toplam sülfür ≤ % 0,65, toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, ve toplam Hg ≤ 1 ppm; — Primer partikül boyutu ≥ 20 nm. Read as EU 1223/2009 Annex IV/126a, the same entry. Turkey Cosmetics Regulation Annex IV/126a.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Karbon siyahı",
+   "% 10",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "limits": [
+   {
+    "maxPct": 10.0
+   }
+  ]
+ },
+ {
+  "id": "tr-iv-127",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77267",
+  "aliases": [
+   "CI 77267",
+   "Kömür, kemik. Hayvan kemiklerinin kapalı bir kapta yakılmasıyla elde edilen ince, siyah tozdur. Başlıca kalsiyum fosfat ve karbondan oluşmaktadır.",
+   "Charcoal, bone. A fine black powder obtained by burning animal bones in a closed container. It consists primarily of calcium phosphate and carbon"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/127",
+  "text": "CI 77267 (Kömür, kemik. Hayvan kemiklerinin kapalı bir kapta yakılmasıyla elde edilen ince, siyah tozdur. Başlıca kalsiyum fosfat ve karbondan oluşmaktadır.; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/127, the same entry. Turkey Cosmetics Regulation Annex IV/127.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kömür, kemik. Hayvan kemiklerinin kapalı bir kapta yakılmasıyla elde edilen ince, siyah tozdur. Başlıca kalsiyum fosfat ve karbondan oluşmaktadır.",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-128",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77268:1",
+  "aliases": [
+   "CI 77268:1",
+   "Kok siyahı",
+   "Coke black"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/128",
+  "text": "CI 77268:1 (Kok siyahı; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/128, the same entry. Turkey Cosmetics Regulation Annex IV/128.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kok siyahı",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-129",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77288",
+  "aliases": [
+   "CI 77288",
+   "Krom (III) oksit",
+   "Chromium (III) oxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/129",
+  "text": "CI 77288 (Krom (III) oksit; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Other limitations: Kromat iyonu içermemeli. Read as EU 1223/2009 Annex IV/129, the same entry. Turkey Cosmetics Regulation Annex IV/129.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Krom (III) oksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-130",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77289",
+  "aliases": [
+   "CI 77289",
+   "Krom (III) hidroksit",
+   "Chromium (III) hydroxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/130",
+  "text": "CI 77289 (Krom (III) hidroksit; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Other limitations: Kromat iyonu içermemeli. Read as EU 1223/2009 Annex IV/130, the same entry. Turkey Cosmetics Regulation Annex IV/130.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Krom (III) hidroksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-131",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77346",
+  "aliases": [
+   "CI 77346",
+   "Kobalt Aluminyum Oksit",
+   "Cobalt Aluminum Oxide"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/131",
+  "text": "CI 77346 (Kobalt Aluminyum Oksit; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/131, the same entry. Turkey Cosmetics Regulation Annex IV/131.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Kobalt Aluminyum Oksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-132",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77400",
+  "aliases": [
+   "CI 77400",
+   "Bakır",
+   "Copper"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/132",
+  "text": "CI 77400 (Bakır; colour: Kahverengi) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/132, the same entry. Turkey Cosmetics Regulation Annex IV/132.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Bakır",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-133",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77480",
+  "aliases": [
+   "CI 77480",
+   "Altın",
+   "Gold"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/133",
+  "text": "CI 77480 (Altın; colour: Kahverengi) is a colorant allowed in Turkey (Annex IV). Other limitations: E 175(*). Read as EU 1223/2009 Annex IV/133, the same entry. Turkey Cosmetics Regulation Annex IV/133.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Altın",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-134",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77489",
+  "aliases": [
+   "CI 77489",
+   "Demir oksit",
+   "Iron oxide"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/134",
+  "text": "CI 77489 (Demir oksit; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/134, the same entry. Turkey Cosmetics Regulation Annex IV/134.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Demir oksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-135",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77491",
+  "aliases": [
+   "CI 77491",
+   "Demir oksit kırmızısı",
+   "Iron Oxide Red"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/135",
+  "text": "CI 77491 (Demir oksit kırmızısı; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 172(*). Read as EU 1223/2009 Annex IV/135, the same entry. Turkey Cosmetics Regulation Annex IV/135.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Demir oksit kırmızısı",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-136",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77492",
+  "aliases": [
+   "CI 77492",
+   "Demir oksit sarısı",
+   "Iron Oxide Yellow"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/136",
+  "text": "CI 77492 (Demir oksit sarısı; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 172(*). Read as EU 1223/2009 Annex IV/136, the same entry. Turkey Cosmetics Regulation Annex IV/136.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Demir oksit sarısı",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-137",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77499",
+  "aliases": [
+   "CI 77499",
+   "Demir oksit siyahı",
+   "Iron Oxide Black"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/137",
+  "text": "CI 77499 (Demir oksit siyahı; colour: Siyah) is a colorant allowed in Turkey (Annex IV). Other limitations: E 172(*). Read as EU 1223/2009 Annex IV/137, the same entry. Turkey Cosmetics Regulation Annex IV/137.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Demir oksit siyahı",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-138",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77510",
+  "aliases": [
+   "CI 77510",
+   "Demir amonyum ferrosiyanür",
+   "Ferric Ammonium Ferrocyanide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/138",
+  "text": "CI 77510 (Demir amonyum ferrosiyanür; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Other limitations: Siyanür iyonu içermemelidir. Read as EU 1223/2009 Annex IV/138, the same entry. Turkey Cosmetics Regulation Annex IV/138.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Demir amonyum ferrosiyanür",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-139",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77713",
+  "aliases": [
+   "CI 77713",
+   "Magnezyum karbonat",
+   "Magnesium carbonate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/139",
+  "text": "CI 77713 (Magnezyum karbonat; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/139, the same entry. Turkey Cosmetics Regulation Annex IV/139.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Magnezyum karbonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-140",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77742",
+  "aliases": [
+   "CI 77742",
+   "Amonyum manganez(+3) difosfat",
+   "Ammonium manganese(3+) diphosphate"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/140",
+  "text": "CI 77742 (Amonyum manganez(+3) difosfat; colour: Mor) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/140, the same entry. Turkey Cosmetics Regulation Annex IV/140.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Amonyum manganez(+3) difosfat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-141",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77745",
+  "aliases": [
+   "CI 77745",
+   "Trimanganez bis (ortophosphate)",
+   "Trimanganese bis (orthophosphate)"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/141",
+  "text": "CI 77745 (Trimanganez bis (ortophosphate); colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/141, the same entry. Turkey Cosmetics Regulation Annex IV/141.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Trimanganez bis (ortophosphate)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-142",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77820",
+  "aliases": [
+   "Gümüş"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/142",
+  "text": "CI 77820 (Gümüş; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Other limitations: E 174(*). Not read from the EU (the EU changed this entry after Turkey's 2024 update): field wording read from the Turkish text; other conditions are shown, not checked. Turkey Cosmetics Regulation Annex IV/142.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Gümüş",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-143",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77891",
+  "aliases": [
+   "CI 77891",
+   "Titanyum dioksit",
+   "Titanium dioxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/143",
+  "text": "CI 77891 (Titanyum dioksit; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Other limitations: E 171(*) -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit. Read as EU 1223/2009 Annex IV/143, the same entry. Turkey Cosmetics Regulation Annex IV/143.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Titanyum dioksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-144",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "CI 77947",
+  "aliases": [
+   "CI 77947",
+   "Çinko oksit",
+   "Zinc oxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/144",
+  "text": "CI 77947 (Çinko oksit; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Other limitations: Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır. Read as EU 1223/2009 Annex IV/144, the same entry. Turkey Cosmetics Regulation Annex IV/144.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Çinko oksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-145",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Lactoflavin",
+  "aliases": [
+   "Riboflavin"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/145",
+  "text": "Lactoflavin (Riboflavin Lactoflavin; colour: Sarı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 101(*). Read as EU 1223/2009 Annex IV/145, the same entry. Turkey Cosmetics Regulation Annex IV/145.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Riboflavin",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-146",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Caramel",
+  "aliases": [
+   "Karamel"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/146",
+  "text": "Caramel (Karamel Caramel; colour: Kahverengi) is a colorant allowed in Turkey (Annex IV). Other limitations: E 150a-d(*). Read as EU 1223/2009 Annex IV/146, the same entry. Turkey Cosmetics Regulation Annex IV/146.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Karamel",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-147",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Capsanthin, capsorubin",
+  "aliases": [
+   "Paprika ekstresi, Kapsantin, Kapsorubin",
+   "Paprika extract, Capsanthin, capsorubin",
+   "Capsanthin",
+   "capsorubin"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/147",
+  "text": "Capsanthin, capsorubin (Paprika ekstresi, Kapsantin, Kapsorubin Capsanthin, capsorubin; colour: Turuncu) is a colorant allowed in Turkey (Annex IV). Other limitations: E 160c(*). Read as EU 1223/2009 Annex IV/147, the same entry. Turkey Cosmetics Regulation Annex IV/147.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Paprika ekstresi, Kapsantin, Kapsorubin",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-148",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Beetroot Red",
+  "aliases": [
+   "Pancar kökü kırmızısı",
+   "Beetroot red"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/148",
+  "text": "Beetroot Red (Pancar kökü kırmızısı Beetroot Red; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 162(*). Read as EU 1223/2009 Annex IV/148, the same entry. Turkey Cosmetics Regulation Annex IV/148.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Pancar kökü kırmızısı",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-149",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Anthocyanins",
+  "aliases": [
+   "Antosiyaninler (Siyanidin, Peonidin Malvidin Delfinidin Petunidin Pelargonidin)",
+   "Anthocyanins (Cyanidin, Peonidin Malvidin Delphinidin Petunidin Pelargonidin)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/149",
+  "text": "Anthocyanins (Antosiyaninler (Siyanidin, Peonidin Malvidin Delfinidin Petunidin Pelargonidin) Anthocyanins; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Other limitations: E 163(*). Read as EU 1223/2009 Annex IV/149, the same entry. Turkey Cosmetics Regulation Annex IV/149.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Antosiyaninler (Siyanidin, Peonidin Malvidin Delfinidin Petunidin Pelargonidin)",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-150",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Aluminum stearate Zinc stearate Magnesium stearate Calcium stearate",
+  "aliases": [
+   "Aluminyum, çinko, magnezyum ve kalsiyum stearatlar",
+   "Aluminium, zinc, magnesium and calcium stearates"
+  ],
+  "ruleStatus": "ALLOWED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/150",
+  "text": "Aluminum stearate Zinc stearate Magnesium stearate Calcium stearate (Aluminyum, çinko, magnezyum ve kalsiyum stearatlar Aluminum stearate Zinc stearate Magnesium stearate Calcium stearate; colour: Beyaz) is a colorant allowed in Turkey (Annex IV). Read as EU 1223/2009 Annex IV/150, the same entry. Turkey Cosmetics Regulation Annex IV/150.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Aluminyum, çinko, magnezyum ve kalsiyum stearatlar",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ]
+ },
+ {
+  "id": "tr-iv-151",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bromothymol blue",
+  "aliases": [
+   "Phenol, 4,4'-(3H-2,1-benzoxathiol-3-ylidene)bis[2-bromo-3-methyl-6-(1-methylethyl)-, S,S-dioxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/151",
+  "text": "Bromothymol blue (Fenol, 4,4'-(3H-2,1-benzoksatiyol-3-iliden)bis[2- bromo- 3-metil-6-(1-metiletil)-, S,S- dioksit Bromothymol blue; colour: Mavi) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/151, the same entry. Turkey Cosmetics Regulation Annex IV/151.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Fenol, 4,4'-(3H-2,1-benzoksatiyol-3-iliden)bis[2- bromo- 3-metil-6-(1-metiletil)-, S,S- dioksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-152",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bromocresol green",
+  "aliases": [
+   "Phenol, 4,4'-(3H-2,1-benzoxathiol-3-ylidene)bis[2,6-dibromo-3-methyl-,S,S-dioxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/152",
+  "text": "Bromocresol green (Fenol, 4,4'-(3H-2,1-benzoksatiyol-3-iliden)bis[2,6- dibromo-3-metil-,S,S-dioksit Bromocresol green; colour: Yeşil) is a colorant allowed in Turkey (Annex IV). Field of application: Durulanan ürünler. Read as EU 1223/2009 Annex IV/152, the same entry. Turkey Cosmetics Regulation Annex IV/152.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Fenol, 4,4'-(3H-2,1-benzoksatiyol-3-iliden)bis[2,6- dibromo-3-metil-,S,S-dioksit",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "productTypes": [
+   "RINSE_OFF"
+  ]
+ },
+ {
+  "id": "tr-iv-153",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Acid red 195",
+  "aliases": [
+   "Sodyum 4-[(4,5-dihidro-3- metil-5-okso-1-fenil-1H- pirazol-4-il)azo]-3-hidroksinaftalen-1-sülfonat",
+   "Sodium 4-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-3-hydroxynaphthalene-1-sulphonate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex IV/153",
+  "text": "Acid red 195 (Sodyum 4-[(4,5-dihidro-3- metil-5-okso-1-fenil-1H- pirazol-4-il)azo]-3-hidroksinaftalen-1-sülfonat Acid red 195; colour: Kırmızı) is a colorant allowed in Turkey (Annex IV). Field of application: Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex IV/153, the same entry. Turkey Cosmetics Regulation Annex IV/153.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodyum 4-[(4,5-dihidro-3- metil-5-okso-1-fenil-1H- pirazol-4-il)azo]-3-hidroksinaftalen-1-sülfonat",
+   "Ek IV’te listelenenler dışındaki boyar maddeler"
+  ],
+  "excludedFields": [
+   "LIP_PRODUCT",
+   "EYE_PRODUCT",
+   "ORAL_HYGIENE"
+  ]
+ }
+]

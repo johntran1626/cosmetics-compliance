@@ -1,0 +1,165 @@
+{
+  "batch": "india-is4707-part4",
+  "title": "India IS 4707 Part 4: UV filters",
+  "items": [
+    {
+      "id": "in-is4707-p4-q-positive-list",
+      "market": "IN_CDSCO",
+      "subject": "UV filters not on the India list",
+      "question": "India's UV-filter list (IS 4707 Part 4) is titled a list of permitted UV filters. Does that mean a UV filter that is not on the list may not be used in India, the way a positive list works? The checker can't tell from a name alone whether an unlisted ingredient is being used as a UV filter, so today an unlisted filter (for example Benzophenone-8) simply gets no finding from this list.",
+      "lawSays": [
+        {
+          "quote": "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+          "citation": "India IS 4707 Part 4/i",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "NOT_CHECKED",
+        "because": "The title reads like a positive list, but the checker has no reliable way to spot an unlisted UV filter by name, so a FAIL rule would miss most cases and could hit ingredients used for other purposes. Saying plainly that this is not checked is more honest.",
+        "userMessage": "Not checked: UV filters that are not on India's IS 4707 Part 4 list. Make sure every sunscreen agent in the product is on that list."
+      },
+      "ifApproved": "No card changes; 'UV filters not in IS 4707 Part 4 Table 1' is added to India's 'Not checked for this market' list (registry notCovered). The listed filters keep their caps.",
+      "example": {
+        "product": "Sunscreen with Benzophenone-8 3% in India",
+        "result": "No finding from the UV-filter list; listed under Not checked"
+      },
+      "cardIds": [
+        "in-is4707-p4-i",
+        "in-is4707-p4-ii",
+        "in-is4707-p4-iii",
+        "in-is4707-p4-iv",
+        "in-is4707-p4-v",
+        "in-is4707-p4-vi",
+        "in-is4707-p4-vii",
+        "in-is4707-p4-viii",
+        "in-is4707-p4-ix",
+        "in-is4707-p4-x",
+        "in-is4707-p4-xi",
+        "in-is4707-p4-xii",
+        "in-is4707-p4-xiii",
+        "in-is4707-p4-xiv",
+        "in-is4707-p4-xv",
+        "in-is4707-p4-xvi",
+        "in-is4707-p4-xvii",
+        "in-is4707-p4-xviii",
+        "in-is4707-p4-xix",
+        "in-is4707-p4-xix-salts",
+        "in-is4707-p4-xx",
+        "in-is4707-p4-xxi",
+        "in-is4707-p4-xxii",
+        "in-is4707-p4-xxiii",
+        "in-is4707-p4-xxiv",
+        "in-is4707-p4-xxv",
+        "in-is4707-p4-xxvi",
+        "in-is4707-p4-xxvii",
+        "in-is4707-p4-xxviii",
+        "in-is4707-p4-xxix"
+      ],
+      "createdAt": "2026-12-19T02:45:18Z"
+    },
+    {
+      "id": "in-is4707-p4-q-zno-tio2",
+      "market": "IN_CDSCO",
+      "subject": "Zinc Oxide and Titanium Dioxide",
+      "question": "Zinc Oxide and Titanium Dioxide are on India's UV-filter list with a 25% maximum, but they are also used as white pigments (colourants) in makeup, where they can be well above 25%. Should the 25% cap be checked only in sunscreens, with other products getting a WARN to check the condition, as we do for ASEAN?",
+      "lawSays": [
+        {
+          "quote": "For use as a colorant, see IS 4707 (Part 1 : Colorants), No 144.",
+          "citation": "India IS 4707 Part 4/xxiv",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation.",
+          "citation": "India IS 4707 Part 4/xxvi",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "The list covers these two as UV filters; the standard itself sends colourant use of titanium dioxide to Part 1. Checking the cap only in sunscreens stops a foundation with 30% pigment from failing wrongly, while a sunscreen over 25% still fails.",
+        "userMessage": "The 25% limit applies when this is used as a UV filter (sunscreens). If it is used here as a UV filter, keep it at or below 25%."
+      },
+      "ifApproved": "No change: the cards stay as built (25% cap in sunscreens; WARN in other products; zinc oxide also WARNs for its inhalation condition).",
+      "example": {
+        "product": "Foundation with 30% Zinc Oxide (makeup)",
+        "result": "WARN · Conditions of use (a sunscreen with 30% would FAIL)"
+      },
+      "cardIds": [
+        "in-is4707-p4-xxiv",
+        "in-is4707-p4-xxvi"
+      ],
+      "createdAt": "2026-12-19T02:45:18Z"
+    },
+    {
+      "id": "in-is4707-p4-q-as-acid",
+      "market": "IN_CDSCO",
+      "subject": "Limits written \"(as acid)\"",
+      "question": "Six entries give the limit \"as acid\": the % is counted as the free acid, not as the salt actually used. We check the % on the acid names and give the named salts (Benzophenone-5, and Disodium Phenyl Dibenzimidazole Tetrasulfonate, whose only names are salts) a WARN without a % check. Octocrylene is an ester, not an acid or salt, but is also printed \"10 (as acid)\"; we check it as 10% octocrylene. Is that reading right?",
+      "lawSays": [
+        {
+          "quote": "10 (as acid)",
+          "citation": "India IS 4707 Part 4/viii",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        },
+        {
+          "quote": "Benzophenone-4, Benzophenone-5",
+          "citation": "India IS 4707 Part 4/xix",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "A salt weighs more than its acid, so comparing the salt's % with an acid limit could fail a product that is in fact within it; a WARN asks the brand to do the conversion. For octocrylene, 10% of the ingredient itself is the safe, stricter reading (and matches the EU limit).",
+        "userMessage": "This limit is counted as the acid. Convert the salt's % to the acid and check it is within the limit."
+      },
+      "ifApproved": "No change: acids and octocrylene keep their % check; the salt cards stay WARN without a % check.",
+      "example": {
+        "product": "Sunscreen with 3% Benzophenone-5",
+        "result": "WARN · Conditions of use"
+      },
+      "cardIds": [
+        "in-is4707-p4-iv",
+        "in-is4707-p4-v",
+        "in-is4707-p4-vii",
+        "in-is4707-p4-viii",
+        "in-is4707-p4-xix",
+        "in-is4707-p4-xix-salts",
+        "in-is4707-p4-xxi"
+      ],
+      "createdAt": "2026-12-19T02:45:18Z"
+    },
+    {
+      "id": "in-is4707-p4-q-nano",
+      "market": "IN_CDSCO",
+      "subject": "Nano forms of UV filters",
+      "question": "India's list names no separate nano entries. Its only mention of nano is note 3: when Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and its nano form are both used, together they must stay within the 10% limit. Today a name like \"Zinc Oxide (nano)\" or \"Titanium Dioxide (nano)\" matches nothing on this list and gets no finding. Should a \"(nano)\" name be checked against the same entry and limit as the normal form?",
+      "lawSays": [
+        {
+          "quote": "In case of combined use of methylene bis — Benzotriazolyltetramethylbutylphenol and methylene bis —benzotriazolyltetramethylbutylphenol (nano), the sum shall not exceed the limit given.",
+          "citation": "India IS 4707 Part 4/xx",
+          "url": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0"
+        }
+      ],
+      "suggestion": {
+        "verdict": "WARN",
+        "warnReason": "CONDITIONS_OF_USE",
+        "because": "The standard treats the nano form of at least one filter as the same entry, and a nano filter is still a UV filter in the product; matching it to the same limit, with a WARN to check the combined total, is the safe reading.",
+        "userMessage": "Nano form of a listed UV filter: the same limit applies, counted together with any non-nano form in the product."
+      },
+      "ifApproved": "Add \"(nano)\" names of zinc oxide, titanium dioxide and Methylene Bis-Benzotriazolyl Tetramethylbutylphenol as names of their entries, with the same caps.",
+      "example": {
+        "product": "Sunscreen with Zinc Oxide (nano) 30%",
+        "result": "FAIL (over the 25% cap); today: no finding"
+      },
+      "cardIds": [
+        "in-is4707-p4-xx",
+        "in-is4707-p4-xxiv",
+        "in-is4707-p4-xxvi"
+      ],
+      "createdAt": "2026-12-19T02:45:18Z"
+    }
+  ]
+}

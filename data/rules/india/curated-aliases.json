@@ -1,0 +1,19 @@
+{
+  "_about": "Curated label names keyed by card id: names only, never status or limits. Every name here must say how it was verified (e.g. EU CosIng record with matching CAS) in _about or a per-card _about_<id> key.",
+  "_about_in-is4707-p4-xxvi": "Derived nano form, approved 2026-12-20 (decision in-is4707-p4-q-nano): IS 4707 Part 4 lists no separate nano entries, and its note 3 treats the nano form of methylene bis-benzotriazolyl tetramethylbutylphenol as the same entry under the same limit. The \"(nano)\" label form (EU Regulation 1223/2009 Article 19(1)(g)) is matched to the normal entry and its cap.",
+  "in-is4707-p4-xxvi": [
+    "Zinc Oxide (nano)"
+  ],
+  "_about_in-is4707-p4-xxiv": "Derived nano form, approved 2026-12-20 (decision in-is4707-p4-q-nano): IS 4707 Part 4 lists no separate nano entries, and its note 3 treats the nano form of methylene bis-benzotriazolyl tetramethylbutylphenol as the same entry under the same limit. The \"(nano)\" label form (EU Regulation 1223/2009 Article 19(1)(g)) is matched to the normal entry and its cap.",
+  "in-is4707-p4-xxiv": [
+    "Titanium Dioxide (nano)"
+  ],
+  "_about_in-is4707-p4-xx": "Derived nano form, approved 2026-12-20 (decision in-is4707-p4-q-nano): IS 4707 Part 4 lists no separate nano entries, and its note 3 treats the nano form of methylene bis-benzotriazolyl tetramethylbutylphenol as the same entry under the same limit. The \"(nano)\" label form (EU Regulation 1223/2009 Article 19(1)(g)) is matched to the normal entry and its cap.",
+  "in-is4707-p4-xx": [
+    "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano)"
+  ],
+  "_about_in-is4707-p2a-1403": "Sodium Perborate: EU CosIng ingredient record with exactly this INCI name (SODIUM PERBORATE, substance 38025, CAS 15120-21-5 / 7632-04-4 / 11138-47-9). IS 4707 Part 2 Annex A/1403 prints \"Perboric acid, sodium salt\" with CAS 11138-47-9, which the CosIng record includes. Checked 2026-12-20 with the public CosIng search API. No CosIng INCI record exists for the monohydrate or tetrahydrate.",
+  "in-is4707-p2a-1403": [
+    "Sodium Perborate"
+  ]
+}

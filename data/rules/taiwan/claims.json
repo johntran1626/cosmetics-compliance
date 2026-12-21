@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "tw-claim-a1-1",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "活化毛囊",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "活化毛囊|\\bactivat\\w* (the )?(hair )?follicles?"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/1",
+    "text": "'活化毛囊' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 1; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "活化毛囊"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-2",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "刺激毛囊細胞",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "刺激毛囊細胞|\\bstimulat\\w* (the )?(hair )?follicles?"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/2",
+    "text": "'刺激毛囊細胞' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 2; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "刺激毛囊細胞"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-3",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "增加毛囊角質細胞增生",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "增加毛囊角質細胞增生"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/3",
+    "text": "'增加毛囊角質細胞增生' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 3; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "增加毛囊角質細胞增生"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-4",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "刺激毛囊讓髮絲再次生長不易脫落",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "刺激毛囊讓髮絲再次生長"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/4",
+    "text": "'刺激毛囊讓髮絲再次生長不易脫落' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 4; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "刺激毛囊讓髮絲再次生長不易脫落"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-5",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "刺激毛囊不萎縮",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "刺激毛囊不萎縮"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/5",
+    "text": "'刺激毛囊不萎縮' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 5; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "刺激毛囊不萎縮"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-6",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "堅固毛囊刺激新生秀髮",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "堅固毛囊|刺激新生秀髮|\\bstrengthen\\w* (the )?(hair )?follicles?"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/6",
+    "text": "'堅固毛囊刺激新生秀髮' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 6; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "堅固毛囊刺激新生秀髮"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-7",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "增強(增加)自體免疫力",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(增強|增加)(\\(增加\\))?自體免疫力|\\b(boost|strengthen|enhanc)\\w* (the )?(skin'?s? )?immun"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/7",
+    "text": "'增強(增加)自體免疫力' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 7; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "增強(增加)自體免疫力"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-8",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "增強淋巴引流",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "增強淋巴引流|\\blymphatic drainage\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/8",
+    "text": "'增強淋巴引流' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 8; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "增強淋巴引流"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-9",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "改善微血管循環、功能強化微血管、增加血管含氧量提高肌膚帶氧率",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "改善微血管循環|功能強化微血管|增加血管含氧量|提高肌膚帶氧率|\\bmicro-?circulation\\b|\\bcapillar(y|ies)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/9",
+    "text": "'改善微血管循環、功能強化微血管、增加血管含氧量提高肌膚帶氧率' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 9; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "改善微血管循環、功能強化微血管、增加血管含氧量提高肌膚帶氧率"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-10",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "促進細胞活動、深入細胞膜作用、減弱角化細胞、刺激細胞呼吸作用，提高肌膚細胞帶氧率",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "促進細胞活動|深入細胞膜|減弱角化細胞|刺激細胞呼吸|肌膚細胞帶氧率|\\bcell(ular)? (respiration|activity)\\b|\\bcell membranes?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/10",
+    "text": "'促進細胞活動、深入細胞膜作用、減弱角化細胞、刺激細胞呼吸作用，提高肌膚細胞帶氧率' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 10; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "促進細胞活動、深入細胞膜作用、減弱角化細胞、刺激細胞呼吸作用，提高肌膚細胞帶氧率"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-11",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "進入甲母細胞和甲床深度滋潤",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "進入甲母細胞|甲床深度滋潤|\\bnail (matrix|bed)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/11",
+    "text": "'進入甲母細胞和甲床深度滋潤' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 11; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "進入甲母細胞和甲床深度滋潤"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-12",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "刺激增長新的健康細胞、增加細胞新陳代謝",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "刺激增長新的健康細胞|增加細胞新陳代謝|\\bnew (healthy )?cells\\b|\\bcell(ular)? (regeneration|metabolism)\\b|\\bregenerat\\w* (skin )?cells\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/12",
+    "text": "'刺激增長新的健康細胞、增加細胞新陳代謝' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 12; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "刺激增長新的健康細胞、增加細胞新陳代謝"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-13",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "促進肌膚神經醯胺合成",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "促進肌膚神經醯胺合成|\\b(boost|stimulat|promot|increas)\\w* ceramide (production|synthesis)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/13",
+    "text": "'促進肌膚神經醯胺合成' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 13; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "促進肌膚神經醯胺合成"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-14",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "維持上皮組織機能的運作",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "維持上皮組織機能"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/14",
+    "text": "'維持上皮組織機能的運作' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 14; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "維持上皮組織機能的運作"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-15",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "放鬆肌肉牽引、減少肌肉牽引",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "放鬆肌肉牽引|減少肌肉牽引|\\brelax\\w* (the )?(facial )?muscles?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/15",
+    "text": "'放鬆肌肉牽引、減少肌肉牽引' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 15; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "放鬆肌肉牽引、減少肌肉牽引"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-16",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "重建皮脂膜、重建角質層",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "重建皮脂膜|重建角質層|\\brebuild\\w* (the )?(skin'?s? )?(barrier|stratum corneum|lipid barrier)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/16",
+    "text": "'重建皮脂膜、重建角質層' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 16; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "重建皮脂膜、重建角質層"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-17",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "促進(刺激)膠原蛋白合成、促進(刺激)膠原蛋白增生",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(促進|刺激)(\\((促進|刺激)\\))?膠原蛋白(合成|增生)|\\b(boost|stimulat|promot|increas)\\w* collagen( production| synthesis)?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/17",
+    "text": "'促進(刺激)膠原蛋白合成、促進(刺激)膠原蛋白增生' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 17; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "促進(刺激)膠原蛋白合成、促進(刺激)膠原蛋白增生"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-18",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "有效預防落髮/抑制落髮/減少落髮、有效預防掉髮/抑制掉髮/減少掉髮",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(預防|抑制|減少)(落髮|掉髮)|\\b(prevent|reduc|stop)\\w* hair ?(loss|fall)\\b|\\banti[- ]?hair ?(loss|fall)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/18",
+    "text": "'有效預防落髮/抑制落髮/減少落髮、有效預防掉髮/抑制掉髮/減少掉髮' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 18; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "有效預防落髮/抑制落髮/減少落髮、有效預防掉髮/抑制掉髮/減少掉髮"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-19",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "頭頂不再光禿禿、頭頂不再光溜溜",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "頭頂不再光禿禿|頭頂不再光溜溜|\\bbald(ness)?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/19",
+    "text": "'頭頂不再光禿禿、頭頂不再光溜溜' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 19; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "頭頂不再光禿禿、頭頂不再光溜溜"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-20",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "避免稀疏、避免髮量稀少問題",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "避免稀疏|避免髮量稀少|\\bprevent\\w* (hair )?thinning\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/20",
+    "text": "'避免稀疏、避免髮量稀少問題' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 20; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "避免稀疏、避免髮量稀少問題"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-21",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "預防(防止)肥胖紋、預防(防止)妊娠紋、緩減妊娠紋產生",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(預防|防止)(\\((預防|防止)\\))?(肥胖紋|妊娠紋)|緩減妊娠紋產生|\\b(prevent\\w*|anti[- ]?)stretch ?marks?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/21",
+    "text": "'預防(防止)肥胖紋、預防(防止)妊娠紋、緩減妊娠紋產生' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 21; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "預防(防止)肥胖紋、預防(防止)妊娠紋、緩減妊娠紋產生"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-22",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "瘦身、減肥",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "瘦身|減肥|\\bslimming\\b|\\bweight ?loss\\b|\\blose weight\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/22",
+    "text": "'瘦身、減肥' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 22; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "瘦身、減肥"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-23",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "去脂、減脂、消脂、燃燒脂肪、減緩臀部肥油囤積",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "去脂|減脂|消脂|燃燒脂肪|減緩臀部肥油囤積|\\bfat[- ]?burn|\\bburns? fat\\b|\\breduc\\w* (body )?fat\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/23",
+    "text": "'去脂、減脂、消脂、燃燒脂肪、減緩臀部肥油囤積' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 23; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "去脂、減脂、消脂、燃燒脂肪、減緩臀部肥油囤積"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-24",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "預防脂肪細胞堆積",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "預防脂肪細胞堆積|\\bfat cells?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/24",
+    "text": "'預防脂肪細胞堆積' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 24; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "預防脂肪細胞堆積"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-25",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "刺激脂肪分解酵素",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "刺激脂肪分解酵素|\\blipolys|\\blipolytic\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/25",
+    "text": "'刺激脂肪分解酵素' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 25; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "刺激脂肪分解酵素"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-26",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "纖（孅）體、塑身、雕塑曲線",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "纖體|孅體|纖（孅）體|塑身|雕塑曲線|\\bbody (contouring|sculpting|shaping)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/26",
+    "text": "'纖（孅）體、塑身、雕塑曲線' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 26; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "纖（孅）體、塑身、雕塑曲線"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-27",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "消除掰掰肉、消除蝴蝶袖、告別小腹婆",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "消除掰掰肉|消除蝴蝶袖|告別小腹婆"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/27",
+    "text": "'消除掰掰肉、消除蝴蝶袖、告別小腹婆' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 27; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "消除掰掰肉、消除蝴蝶袖、告別小腹婆"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-28",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "減少橘皮組織",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "減少橘皮組織|\\breduc\\w* (the appearance of )?cellulite\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/28",
+    "text": "'減少橘皮組織' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 28; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "減少橘皮組織"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-29",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "豐胸、隆乳、使胸部堅挺不下垂、感受托高集中的驚人效果",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "豐胸|隆乳|使胸部堅挺不下垂|托高集中|\\bbreast (enhanc|enlarg|firm|lift|augment)\\w*"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/29",
+    "text": "'豐胸、隆乳、使胸部堅挺不下垂、感受托高集中的驚人效果' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 29; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "豐胸、隆乳、使胸部堅挺不下垂、感受托高集中的驚人效果"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-30",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "漂白、使乳暈漂成粉紅色",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "漂白|乳暈漂成粉紅色"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/30",
+    "text": "'漂白、使乳暈漂成粉紅色' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 30; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "漂白、使乳暈漂成粉紅色"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-31",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "消除浮腫",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "消除浮腫|\\b(o)?edema\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/31",
+    "text": "'消除浮腫' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 31; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "消除浮腫"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-32",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "不過敏、零過敏、減過敏、抗過敏、舒緩過敏、修護過敏、過敏測試",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "不過敏|零過敏|減過敏|抗過敏|舒緩過敏|修護過敏|過敏測試|\\bhypo-?allergenic\\b|\\banti[- ]?allerg|\\ballergy[- ](tested|free)\\b|\\bnon-?allergenic\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/32",
+    "text": "'不過敏、零過敏、減過敏、抗過敏、舒緩過敏、修護過敏、過敏測試' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 32; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "不過敏、零過敏、減過敏、抗過敏、舒緩過敏、修護過敏、過敏測試"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-33",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "醫藥級",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "醫藥級|\\b(medical|pharmaceutical|pharma)[- ]grade\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/33",
+    "text": "'醫藥級' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 33; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "醫藥級"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a1-34",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "鎮靜劑、鎮定劑",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "鎮靜劑|鎮定劑|\\bsedative\\b|\\btranquil+i[sz]er\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 1/34",
+    "text": "'鎮靜劑、鎮定劑' is wording on physiological function or body structure, which counts as false or exaggerated for a cosmetic in Taiwan (Taiwan Claims Criteria Art.3(4), Annex 1 item 34; Cosmetic Hygiene and Safety Act Art.10(1)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "鎮靜劑、鎮定劑"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-1",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "換膚",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "換膚|\\b(skin )?resurfacing\\b|\\bchemical peel\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/1",
+    "text": "'換膚' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 1; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "換膚"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-2",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "平撫肌膚疤痕",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "平撫(肌膚)?疤痕|\\bsmooth\\w* (out )?scars?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/2",
+    "text": "'平撫肌膚疤痕' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 2; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "平撫肌膚疤痕"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-3",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "痘疤保證絕對完全消失",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "痘疤.{0,6}消失|\\bscars?\\b.{0,20}\\b(disappear|gone)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/3",
+    "text": "'痘疤保證絕對完全消失' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 3; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "痘疤保證絕對完全消失"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-4",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "除疤、去痘疤",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "除疤|去痘疤|去疤|\\b(remov|fad|reduc|eliminat|eras|heal)\\w* (acne |pimple )?scars?\\b|\\bscar (removal|reduction)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/4",
+    "text": "'除疤、去痘疤' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 4; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "除疤、去痘疤"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-5",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "減少孕斑、減少褐斑",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "減少孕斑|減少褐斑|\\bmelasma\\b|\\bchloasma\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/5",
+    "text": "'減少孕斑、減少褐斑' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 5; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "減少孕斑、減少褐斑"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-6",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "消除(揮別)黑眼圈、消除(揮別)熊貓眼、消除(揮別)泡泡眼、消除(揮別)眼袋",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(消除|揮別)(\\((消除|揮別)\\))?(黑眼圈|熊貓眼|泡泡眼|眼袋)|\\b(eliminat|eras|remov|get rid of)\\w* (your )?(dark circles|eye bags|under-eye bags|puffy eyes)\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/6",
+    "text": "'消除(揮別)黑眼圈、消除(揮別)熊貓眼、消除(揮別)泡泡眼、消除(揮別)眼袋' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 6; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "消除(揮別)黑眼圈、消除(揮別)熊貓眼、消除(揮別)泡泡眼、消除(揮別)眼袋"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-7",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "預防(消除)橘皮組織、預防(消除)海綿組織",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(預防|消除)(\\((預防|消除)\\))?(橘皮組織|海綿組織)|\\b(prevent|eliminat|eras|remov)\\w* cellulite\\b|\\banti-?cellulite\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/7",
+    "text": "'預防(消除)橘皮組織、預防(消除)海綿組織' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 7; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "預防(消除)橘皮組織、預防(消除)海綿組織"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-8",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "消除狐臭",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "消除狐臭|\\bbromhidrosis\\b|\\bosmidrosis\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/8",
+    "text": "'消除狐臭' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 8; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "消除狐臭"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-9",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "預防抵抗感染、避免抵抗感染、加強抵抗感染",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(預防|避免|加強)抵抗感染|抵抗感染|\\b(prevent|fight|resist)\\w* infections?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/9",
+    "text": "'預防抵抗感染、避免抵抗感染、加強抵抗感染' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 9; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "預防抵抗感染、避免抵抗感染、加強抵抗感染"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-10",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "消炎、抑炎、退紅腫、消腫止痛、發炎、疼痛",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(牙|齒|口腔|口氣|\\btooth|\\bteeth\\b|\\bgums?\\b|\\boral\\b|\\bdental\\b|\\bplaque\\b|\\bcavit|\\bmouth)).*(消炎|抑炎|退紅腫|消腫止痛|發炎|疼痛)|^(?!.*(牙|齒|口腔|口氣|\\btooth|\\bteeth\\b|\\bgums?\\b|\\boral\\b|\\bdental\\b|\\bplaque\\b|\\bcavit|\\bmouth)).*(\\banti-?inflammat|\\binflammation\\b|\\b(reliev|sooth|eas)\\w* pain\\b|\\bpainkill|\\banalgesic\\b)"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/10",
+    "text": "'消炎、抑炎、退紅腫、消腫止痛、發炎、疼痛' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 10; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "消炎、抑炎、退紅腫、消腫止痛、發炎、疼痛"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-11",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "殺菌、抑制潮濕所產生的黴菌",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "殺菌|抑制潮濕所產生的黴菌|\\bkills? (\\d+(\\.\\d+)?% of )?(bacteria|germs|microbes)\\b|\\bsteriliz|\\bdisinfect|\\bantifungal\\b|\\banti-fungal\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/11",
+    "text": "'殺菌、抑制潮濕所產生的黴菌' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 11; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "殺菌、抑制潮濕所產生的黴菌"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-12",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "防止瘀斑出現",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "防止瘀斑|\\bbruis"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/12",
+    "text": "'防止瘀斑出現' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 12; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "防止瘀斑出現"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-13",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "除毛、脫毛",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "除毛|脫毛|\\bhair remov|\\bremoves? (unwanted )?hair\\b|\\bdepilat"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/13",
+    "text": "'除毛、脫毛' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 13; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "除毛、脫毛"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-14",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "修復受傷肌膚、修復受損肌膚",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "修復受傷肌膚|修復受損肌膚|\\b(repair|heal)\\w* (injured|damaged|wounded) skin\\b|\\bwounds?\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/14",
+    "text": "'修復受傷肌膚、修復受損肌膚' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 14; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "修復受傷肌膚、修復受損肌膚"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-15",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "治療肌膚鬆弛、減輕肌膚鬆弛",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(治療|減輕)肌膚鬆弛|\\b(treat|reduc)\\w* (skin )?sagging\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/15",
+    "text": "'治療肌膚鬆弛、減輕肌膚鬆弛' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 15; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "治療肌膚鬆弛、減輕肌膚鬆弛"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-16",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "皺紋填補、消除皺紋、消除細紋、消除表情紋、消除法令紋、消除魚尾紋、消除伸展紋",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "皺紋填補|消除(皺紋|細紋|表情紋|法令紋|魚尾紋|伸展紋)|\\b(eliminat|eras|remov|get rid of)\\w* (all )?(wrinkles|fine lines|expression lines|crow'?s feet|stretch ?marks)\\b|\\bwrinkle fill"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/16",
+    "text": "'皺紋填補、消除皺紋、消除細紋、消除表情紋、消除法令紋、消除魚尾紋、消除伸展紋' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 16; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "皺紋填補、消除皺紋、消除細紋、消除表情紋、消除法令紋、消除魚尾紋、消除伸展紋"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-17",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "微針滾輪、雷(鐳)射、光療、微晶瓷、鑽石微雕",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "微針滾輪|雷射|鐳射|雷\\(鐳\\)射|光療|微晶瓷|鑽石微雕|\\bmicro-?needl|\\bmicrodermabrasion\\b|\\blaser (treatment|therapy|effect|results?)\\b|\\blight therapy\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/17",
+    "text": "'微針滾輪、雷(鐳)射、光療、微晶瓷、鑽石微雕' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 17; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "微針滾輪、雷(鐳)射、光療、微晶瓷、鑽石微雕"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-18",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "生髮、毛髮生長、促進毛髮生長、刺激毛髮生長",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "生髮|毛髮生長|(促進|刺激)毛髮生長|\\bhair (re)?growth\\b|\\bgrows? (new )?hair\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/18",
+    "text": "'生髮、毛髮生長、促進毛髮生長、刺激毛髮生長' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 18; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "生髮、毛髮生長、促進毛髮生長、刺激毛髮生長"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-19",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "睫毛（毛髮）增多",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "睫毛(\\(毛髮\\)|（毛髮）)?增多|毛髮增多|\\blash growth\\b|\\bgrows? (your )?(eye)?lashes\\b|\\bmore (eye)?lashes\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/19",
+    "text": "'睫毛（毛髮）增多' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 19; Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "睫毛（毛髮）增多"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a4-20",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "藥用、藥皂、藥水、藥劑",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "藥用|藥皂|藥水|藥劑|\\bmedicated\\b|\\bmedicinal\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 4/20",
+    "text": "'藥用、藥皂、藥水、藥劑' is medical-efficacy wording, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1), Annex 4 item 20; Cosmetic Hygiene and Safety Act Art.10(2)). The transition for products made before the Act took effect ended in 2024 (Annex 4 note).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "藥用*1、藥皂*1、藥水、藥劑"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-art5-1",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "Prevention, relief, diagnosis or treatment of disease",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(牙|齒|口腔|口氣|\\btooth|\\bteeth\\b|\\bgums?\\b|\\boral\\b|\\bdental\\b|\\bplaque\\b|\\bcavit|\\bmouth)).*(治療|治癒|根治|痊癒|療效|疾病|濕疹|異位性皮膚炎|皮膚炎|乾癬|牛皮癬|香港腳|足癬|灰指甲|脂漏性|酒糟|白斑症|富貴手|\\btreats?\\b|\\btreating\\b|\\bcures?\\b|\\bheals?\\b|\\btherapeutic\\b|\\bdiseases?\\b|\\beczema\\b|\\bpsoriasis\\b|\\bdermatitis\\b|\\brosacea\\b|athlete'?s foot\\b|\\bvitiligo\\b)"
+    ],
+    "citation": "Taiwan Claims Criteria Art.5(1)",
+    "text": "Claims to prevent, relieve, diagnose or treat a disease, syndrome or symptom are medical efficacy, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(1); Cosmetic Hygiene and Safety Act Art.10(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "涉及預防、減輕、診斷或治療疾病、疾病症候群或症狀"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-art5-2",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "Drug or medical-device efficacy",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "醫療級|藥品級|醫療器材|\\bmedical device\\b|\\bdrug\\b|\\bclinical[- ]grade\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Art.5(2)",
+    "text": "Claims of a drug's or medical device's efficacy, or wording of the same meaning, are medical efficacy, not allowed for a cosmetic in Taiwan (Taiwan Claims Criteria Art.5(2)).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "涉及藥品或醫療器材之效能或同等意義詞句"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a2-evidence",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "Annex 2 wording marked *1 (anti-dandruff, anti-acne, antibacterial, dark circles)",
+    "ruleStatus": "RESTRICTED",
+    "claimPatterns": [
+      "抗屑|抗痘|抗菌|(幫助|改善|淡化|調理)(黑眼圈|熊貓眼|泡泡眼)|\\banti-?dandruff\\b|\\banti-?acne\\b|\\banti-?bacterial\\b|\\bdark circles\\b|\\bpuffy eyes\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 2 note 1",
+    "text": "This wording is allowed for a cosmetic in Taiwan only with objective and impartial test data (Taiwan Claims Criteria Art.4, Annex 2 items marked *1, note 1); anti-acne also needs scientific evidence in the product information file (note 2). Confirm the data exist.",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "去除多餘油脂、控油、抗屑*1",
+      "抗菌*1",
+      "註一：註記「*1」者，特別應具備客觀且公正試驗數據佐證，始得宣稱。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "tw-claim-a3-1",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "Caries and enamel (fluoride, total fluorine 1500 ppm or less, or another ingredient with these effects)",
+    "ruleStatus": "RESTRICTED",
+    "claimPatterns": [
+      "齲齒|蛀牙|琺瑯質|強健牙齒|抗酸蝕|牙齦問題|固齒護齦|強健牙齦|牙齦\\(組織\\)|\\bcavit(y|ies)\\b|\\bcaries\\b|\\benamel\\b|\\bacid erosion\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 3/1",
+    "text": "Caries and enamel (fluoride, total fluorine 1500 ppm or less, or another ingredient with these effects): an oral-care ingredient claim. Allowed only for non-medicated toothpaste and mouthwash, with the note \"配合正確刷牙習慣\" (with correct brushing habits) and objective, impartial scientific evidence in the product information file (Annex 3 note) (Taiwan Claims Criteria Art.4, Annex 3).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "一、氟化物（總含氟量",
+      "1.幫助預防齲齒/蛀牙",
+      "3.強化琺瑯質/強健牙齒/強健琺瑯質/增強琺瑯質",
+      "4.抗酸蝕"
+    ],
+    "noSoftening": true,
+    "fields": [
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "tw-claim-a3-2",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "Tooth sensitivity (potassium citrate 5.53% or less, potassium nitrate 5% or less, or another ingredient)",
+    "ruleStatus": "RESTRICTED",
+    "claimPatterns": [
+      "敏感性牙齒|牙齒因冷、?熱、?碰觸|抗敏感|\\bsensitive teeth\\b|\\b(tooth|dental|dentin) (hyper)?sensitivity\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 3/2",
+    "text": "Tooth sensitivity (potassium citrate 5.53% or less, potassium nitrate 5% or less, or another ingredient): an oral-care ingredient claim. Allowed only for non-medicated toothpaste and mouthwash, with the note \"配合正確刷牙習慣\" (with correct brushing habits) and objective, impartial scientific evidence in the product information file (Annex 3 note) (Taiwan Claims Criteria Art.4, Annex 3).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2.幫助緩解(舒緩)敏感性牙齒的疼痛(酸痛)",
+      "3.減低敏感性牙齒疼痛",
+      "4.抗敏感"
+    ],
+    "noSoftening": true,
+    "fields": [
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "tw-claim-a3-3",
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "CLAIM",
+    "target": "Plaque and gums (triclosan 0.3% or less, or another ingredient)",
+    "ruleStatus": "RESTRICTED",
+    "claimPatterns": [
+      "(減少|抑制)牙菌斑|牙齦炎|牙結石|牙齦出血|牙齦流血|牙齦護理|減少牙齦問題|口腔問題之發生率|細菌滋生之發生率|\\bgingivitis\\b|\\btartar\\b|\\bbleeding gums\\b|\\b(reduc|prevent|fight)\\w* plaque\\b"
+    ],
+    "citation": "Taiwan Claims Criteria Annex 3/3",
+    "text": "Plaque and gums (triclosan 0.3% or less, or another ingredient): an oral-care ingredient claim. Allowed only for non-medicated toothpaste and mouthwash, with the note \"配合正確刷牙習慣\" (with correct brushing habits) and objective, impartial scientific evidence in the product information file (Annex 3 note) (Taiwan Claims Criteria Art.4, Annex 3).",
+    "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030099",
+    "effectiveDate": "2019-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1.減少牙菌斑/抑制牙菌斑",
+      "6.減少牙齦炎之發生率",
+      "7.減少牙結石之發生率"
+    ],
+    "noSoftening": true,
+    "fields": [
+      "ORAL_HYGIENE"
+    ]
+  }
+]

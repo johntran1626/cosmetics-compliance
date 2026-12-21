@@ -4,9 +4,16 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "decisions": "(sleep 6 && open http://localhost:3000/decisions) & next dev",
+    "contract:report": "vite-node --config vitest.config.ts scripts/contract/report.ts",
+    "sources:report": "vite-node --config vitest.config.ts scripts/sources/report.ts",
+    "decisions:status": "vite-node --config vitest.config.ts scripts/decisions/cli.ts status",
+    "decisions:applied": "vite-node --config vitest.config.ts scripts/decisions/cli.ts applied",
+    "decisions:build-near-limit": "vite-node --config vitest.config.ts scripts/decisions/near-limit-conditions.ts",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0 && ruff check .",
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
@@ -16,9 +23,12 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
     "@types/node": "^22.13.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.29",
     "typescript": "^5.8.2",
     "vitest": "^3.0.8"
   }

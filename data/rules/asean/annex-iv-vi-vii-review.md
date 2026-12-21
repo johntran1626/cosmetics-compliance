@@ -32,6 +32,27 @@ Sources: Annex IV and VI version 2026-1 (22 June 2026); Annex VII version 2025-2
 - VII/18 skipped (deleted or no name): 'Entry Deleted'
 - VII/19 skipped (deleted or no name): 'Entry Deleted'
 
+## Name corrections (rule contract, 2026-12-18)
+
+- VI/1a: target printed as 'Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid'
+- VI/35: target printed as '1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt'
+- VI/44: target printed as 'Alkyl (C12-22) trimethyl ammonium bromide and chloride'
+
+## Names not printed in the source (12): aliases dropped, targets kept
+
+- IV/Capsanthin: Capsanthin/Capsorubin
+- IV/Aluminium, zinc, magnesium and calcium stearates: Aluminium stearate
+- IV/Aluminium, zinc, magnesium and calcium stearates: Aluminum stearate
+- IV/Aluminium, zinc, magnesium and calcium stearates: Zinc stearate
+- IV/Aluminium, zinc, magnesium and calcium stearates: Magnesium stearate
+- IV/Aluminium, zinc, magnesium and calcium stearates: Aluminium, zinc, magnesium and calcium stearates (target: not printed as one string)
+- VI/1a: Salts of benzoic acid other than that listed under reference number and esters of benzoic acid Ammonium benzoate
+- VI/9: Inorganic sulphites and hydrogensulphites Sodium Sulfite
+- VI/18: Undec-10-enoic acid and its salts Undecylenic acid
+- VI/44: Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride) Behentrimonium chloride
+- VI/47: 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate Hexamidine
+- VI/54: Benzalkonium chloride, bromide and saccharinate Benzalkonium chloride
+
 ## Every card (target | aliases | limits)
 
 - ASEAN Cosmetic Directive Annex IV/CI 10006: CI 10006 | CI10006 | 
@@ -184,29 +205,29 @@ Sources: Annex IV and VI version 2026-1 (22 June 2026); Annex VII version 2025-2
 - ASEAN Cosmetic Directive Annex IV/CI 77947: CI 77947 | CI77947 | 
 - ASEAN Cosmetic Directive Annex IV/Lactoflavin: Lactoflavin |  | 
 - ASEAN Cosmetic Directive Annex IV/Caramel: Caramel |  | 
-- ASEAN Cosmetic Directive Annex IV/Capsanthin: Capsanthin | Capsorubin; Capsanthin/Capsorubin | 
+- ASEAN Cosmetic Directive Annex IV/Capsanthin: Capsanthin | Capsorubin | 
 - ASEAN Cosmetic Directive Annex IV/Beetroot red: Beetroot red |  | 
 - ASEAN Cosmetic Directive Annex IV/Anthocyanins: Anthocyanins |  | 
-- ASEAN Cosmetic Directive Annex IV/Aluminium, zinc, magnesium and calcium stearates: Aluminium, zinc, magnesium and calcium stearates | Aluminium stearate; Aluminum stearate; Zinc stearate; Magnesium stearate; Calcium stearate | 
+- ASEAN Cosmetic Directive Annex IV/Aluminium, zinc, magnesium and calcium stearates: Aluminium, zinc, magnesium and calcium stearates | Calcium stearate | 
 - ASEAN Cosmetic Directive Annex IV/Bromothymol blue: Bromothymol blue |  | 
 - ASEAN Cosmetic Directive Annex IV/Bromocresol green: Bromocresol green |  | 
 - ASEAN Cosmetic Directive Annex IV/Acid Red 195: Acid Red 195 |  |  | excluded: LIP_PRODUCT,EYE_PRODUCT,ORAL_HYGIENE
 - ASEAN Cosmetic Directive Annex IV/Guaiazulene: Guaiazulene |  |  | excluded: EYE_PRODUCT
 - ASEAN Cosmetic Directive Annex VI/1: Benzoic acid |  | [{'maxPct': 2.5}]
-- ASEAN Cosmetic Directive Annex VI/1a: Salts of benzoic acid other than that listed under reference number and esters of benzoic acid | Ammonium benzoate; Calcium benzoate; Potassium benzoate; Magnesium benzoate; MEA- benzoate; Methyl benzoate; Ethyl benzoate; Propyl benzoate; Butyl benzoate; Isobutyl benzoate; Isopropyl benzoate; Phenyl benzoate; Salts of benzoic acid other than that listed under reference number and esters of benzoic acid Ammonium benzoate | [{'maxPct': 0.5}]
+- ASEAN Cosmetic Directive Annex VI/1a: Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid | Ammonium benzoate; Calcium benzoate; Potassium benzoate; Magnesium benzoate; MEA- benzoate; Methyl benzoate; Ethyl benzoate; Propyl benzoate; Butyl benzoate; Isobutyl benzoate; Isopropyl benzoate; Phenyl benzoate | [{'maxPct': 0.5}]
 - ASEAN Cosmetic Directive Annex VI/2: Propionic acid | Ammonium propionate; Calcium propionate; Magnesium propionate; Potassium propionate; Sodium propionate | [{'maxPct': 2.0}]
 - ASEAN Cosmetic Directive Annex VI/3: Salicylic acid | Calcium salicylate; Magnesium salicylate; MEA-salicylate; Sodium salicylate; Potassium salicylate; TEA-salicylate | 
 - ASEAN Cosmetic Directive Annex VI/4: Sorbic acid (hexa-2,4-dienoic acid) and its salts | Sorbic acid (hexa-2,4-dienoic acid); Sorbic acid; hexa-2,4-dienoic acid; Calcium sorbate; Sodium sorbate; Potassium sorbate (CAS; No. 24634-61-5; Sorbic acid (hexa-2,4-dienoic acid) and its salts Sorbic acid; Potassium sorbate | [{'maxPct': 0.6}]
 - ASEAN Cosmetic Directive Annex VI/7: Biphenyl-2-ol |  | 
 - ASEAN Cosmetic Directive Annex VI/8: Zinc pyrithione |  | 
-- ASEAN Cosmetic Directive Annex VI/9: Inorganic sulphites and hydrogensulphites | Sodium Sulfite; Ammonium bisulfite; Ammonium sulfite; Potassium sulfite; Potassium hydrogen sulfite; Sodium sulfite; Metabisulfite; Inorganic sulphites and hydrogensulphites Sodium Sulfite; sodium Metabisulfite; potassium Metabisulfite | 
+- ASEAN Cosmetic Directive Annex VI/9: Inorganic sulphites and hydrogensulphites | Sodium Sulfite; Ammonium bisulfite; Ammonium sulfite; Potassium sulfite; Potassium hydrogen sulfite; Sodium sulfite; Metabisulfite; sodium Metabisulfite; potassium Metabisulfite | 
 - ASEAN Cosmetic Directive Annex VI/11: Chlorobutanol |  | [{'maxPct': 0.5}]
 - ASEAN Cosmetic Directive Annex VI/12: 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts | 4-Hydroxybenzoic acid; Methylparaben; potassium ethylparaben; potassium paraben; sodium methylparaben; sodium ethylparaben; ethylparaben; sodium paraben; potassium methylparaben; calcium paraben | 
 - ASEAN Cosmetic Directive Annex VI/12a: Butyl 4-hydroxybenzoate and its salts | Butyl 4-hydroxybenzoate; Propyl 4- hydroxybenzoate and its salts; Propyl 4- hydroxybenzoate; Butylparaben; Propylparaben; sodium propylparaben; sodium butylparaben; potassium butylparaben; potassium propylparaben; Butyl 4-hydroxybenzoate and its salts Propyl 4- hydroxybenzoate and its salts Butylparaben | 
 - ASEAN Cosmetic Directive Annex VI/13: 3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts | 3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid); 3-Acetyl-6-methylpyran-2,4 (3H)-dione; Dehydroacetic acid; Sodium dehydroacetate; 3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts Dehydroacetic acid | [{'maxPct': 0.6}]
 - ASEAN Cosmetic Directive Annex VI/14: Formic acid |  | [{'maxPct': 0.5}]
 - ASEAN Cosmetic Directive Annex VI/15: 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts ( including isethionate) | 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine); 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts; including isethionate; 3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine; Dibromohexamidine | [{'maxPct': 0.1}]
-- ASEAN Cosmetic Directive Annex VI/18: Undec-10-enoic acid and its salts | Undec-10-enoic acid; Undecylenic acid; Potassium undecylenate; Sodium undecylenate; Calcium undecylenate; TEA- undecylenate; MEA- undecylenate; Undec-10-enoic acid and its salts Undecylenic acid | 
+- ASEAN Cosmetic Directive Annex VI/18: Undec-10-enoic acid and its salts | Undec-10-enoic acid; Undecylenic acid; Potassium undecylenate; Sodium undecylenate; Calcium undecylenate; TEA- undecylenate; MEA- undecylenate | 
 - ASEAN Cosmetic Directive Annex VI/19: Hexetidine |  | [{'maxPct': 0.1}]
 - ASEAN Cosmetic Directive Annex VI/20: 5-Bromo-5-nitro-1,3 dioxane |  | [{'appliesTo': 'RINSE_OFF', 'maxPct': 0.1}]
 - ASEAN Cosmetic Directive Annex VI/21: Bronopol |  | [{'maxPct': 0.1}]
@@ -222,23 +243,23 @@ Sources: Annex IV and VI version 2026-1 (22 June 2026); Annex VII version 2025-2
 - ASEAN Cosmetic Directive Annex VI/32: 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one | Climbazole | [{'maxPct': 0.5}]
 - ASEAN Cosmetic Directive Annex VI/33: 1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione |  | [{'maxPct': 0.6}]
 - ASEAN Cosmetic Directive Annex VI/34: Benzyl alcohol |  | 
-- ASEAN Cosmetic Directive Annex VI/35: 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon | 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon; piroctone Olamine | 
+- ASEAN Cosmetic Directive Annex VI/35: 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt | 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon; piroctone Olamine | 
 - ASEAN Cosmetic Directive Annex VI/37: 6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol (Bromochlorophen) | 6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol; Bromochlorophen | [{'maxPct': 0.1}]
 - ASEAN Cosmetic Directive Annex VI/38: 4-Isopropyl-m-cresol |  | [{'maxPct': 0.1}]
 - ASEAN Cosmetic Directive Annex VI/39: Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one | Methylchloroisothiazolinone; Methylisothiazolinone; Methylchloroisothiazolinone (and) Methylisothiazolinone | 
 - ASEAN Cosmetic Directive Annex VI/42: Chlorhexidine | Chlorhexidine diacetate; Chlorhexidine digluconate, Chlorhexidine dihydrochloride | 
 - ASEAN Cosmetic Directive Annex VI/43: 1-Phenoxypropan-2-ol |  | 
-- ASEAN Cosmetic Directive Annex VI/44: Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride | Behentrimonium chloride; cetrimonium bromide; cetrimonium chloride; laurtrimonium bromide; laurtrimonium chloride; steartrimonium bromide; steartrimonium chloride; Alkyl (C ) trimethyl ammonium bromide and 12-22 chloride) Behentrimonium chloride | 
+- ASEAN Cosmetic Directive Annex VI/44: Alkyl (C12-22) trimethyl ammonium bromide and chloride | Behentrimonium chloride; cetrimonium bromide; cetrimonium chloride; laurtrimonium bromide; laurtrimonium chloride; steartrimonium bromide; steartrimonium chloride | 
 - ASEAN Cosmetic Directive Annex VI/45: 4,4-Dimethyl-1,3-oxazolidine |  | [{'maxPct': 0.1}]
 - ASEAN Cosmetic Directive Annex VI/46: N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolinidyl-4)-N'-(hydroxymethyl) urea |  | [{'maxPct': 0.5}]
-- ASEAN Cosmetic Directive Annex VI/47: 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate | 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine); 1,6-Di(4-amidinophenoxy)-n-hexane; Hexamidine; Hexamidine diisethionate; Hexamidine paraben(CAS; No. 93841-83-9; 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate Hexamidine; Hexamidine paraben | 
+- ASEAN Cosmetic Directive Annex VI/47: 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate | 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine); 1,6-Di(4-amidinophenoxy)-n-hexane; Hexamidine; Hexamidine diisethionate; Hexamidine paraben(CAS; No. 93841-83-9; Hexamidine paraben | 
 - ASEAN Cosmetic Directive Annex VI/48: Glutaraldehyde (Pentane-1,5-dial) | Glutaraldehyde; Pentane-1,5-dial | [{'maxPct': 0.1}]
 - ASEAN Cosmetic Directive Annex VI/49: 5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane |  | [{'maxPct': 0.3}]
 - ASEAN Cosmetic Directive Annex VI/50: 3-(p-Chlorophenoxy)-propane-1,2-diol (chlorphenesin) | 3-(p-Chlorophenoxy)-propane-1,2-diol; chlorphenesin | [{'maxPct': 0.3}]
 - ASEAN Cosmetic Directive Annex VI/51: Sodium N-(hydroxymethyl) glycinate (Sodium Hydroxymethylglycinate) | Sodium N-(hydroxymethyl) glycinate; Sodium Hydroxymethylglycinate | [{'maxPct': 0.5}]
 - ASEAN Cosmetic Directive Annex VI/52: Silver chloride deposited on titanium dioxide |  | 
 - ASEAN Cosmetic Directive Annex VI/53: Benzethonium Chloride |  | [{'maxPct': 0.1}]
-- ASEAN Cosmetic Directive Annex VI/54: Benzalkonium chloride, bromide and saccharinate | Benzalkonium chloride; Benzalkonium bromide; Benzalkonium saccharinate; Benzalkonium chloride, bromide and saccharinate Benzalkonium chloride | 
+- ASEAN Cosmetic Directive Annex VI/54: Benzalkonium chloride, bromide and saccharinate | Benzalkonium chloride; Benzalkonium bromide; Benzalkonium saccharinate | 
 - ASEAN Cosmetic Directive Annex VI/55: Benzylhemiformal |  | [{'maxPct': 0.15}]
 - ASEAN Cosmetic Directive Annex VI/56: Iodopropynyl butylcarbamate (IPBC) | Iodopropynyl butylcarbamate; 3-Iodo-2-propynylbutylcarbamate | 
 - ASEAN Cosmetic Directive Annex VI/57: 2-Methyl-2H-isothiazol- 3-one | Methylisothiazolinone | [{'appliesTo': 'RINSE_OFF', 'maxPct': 0.0015}]

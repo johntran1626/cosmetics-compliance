@@ -1,0 +1,1565 @@
+[
+ {
+  "id": "tr-v-1",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzoic acid Sodium Benzoate",
+  "aliases": [
+   "Benzoik asit ve onun sodyum tuzu",
+   "Benzoic acid and its sodium salt",
+   "Benzoic acid",
+   "Sodium Benzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/1",
+  "text": "Benzoic acid Sodium Benzoate is a preservative allowed in Turkey (Annex V) (CAS 532-32-1 / 65-85-0). Field of application: Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler. Maximum concentration: % 2,5 (asit) % 1,7 (asit) % 0,5 (asit). Read as EU 1223/2009 Annex V/1, the same entry. Turkey Cosmetics Regulation Annex V/1.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzoic acid Sodium Benzoate",
+   "% 2,5 (asit)",
+   "% 1,7 (asit)",
+   "% 0,5 (asit)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 2.5
+   }
+  ]
+ },
+ {
+  "id": "tr-v-1a",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Ammonium benzoate, calcium benzoate, potassium benzoate, magnesium benzoate, MEA-benzoate, methyl benzoate, ethyl benzoate, propyl benzoate, butyl benzoate, isobutyl benzoate, isopropyl benzoate, phenyl benzoate",
+  "aliases": [
+   "1 referans numarası altında listelenenler dışındaki benzoik asit tuzları ve benzoik asit esterleri",
+   "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid",
+   "Ammonium benzoate",
+   "calcium benzoate",
+   "potassium benzoate",
+   "magnesium benzoate",
+   "MEA-benzoate",
+   "methyl benzoate",
+   "ethyl benzoate",
+   "propyl benzoate",
+   "butyl benzoate",
+   "isobutyl benzoate",
+   "isopropyl benzoate",
+   "phenyl benzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/1a",
+  "text": "Ammonium benzoate, calcium benzoate, potassium benzoate, magnesium benzoate, MEA-benzoate, methyl benzoate, ethyl benzoate, propyl benzoate, butyl benzoate, isobutyl benzoate, isopropyl benzoate, phenyl benzoate is a preservative allowed in Turkey (Annex V) (CAS 120-50-3 / 136-60-7 / 1863-63-4 / 2090-05-3 / 2315-68-6 / 4337-66-0 / 553-70-8 / 582-25-2 / 93-58-3 / 93-89-0 / 93-99-2 / 939-48-0). Maximum concentration: % 0,5 (asit). Read as EU 1223/2009 Annex V/1a, the same entry. Turkey Cosmetics Regulation Annex V/1a.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Ammonium benzoate, calcium benzoate, potassium benzoate, magnesium benzoate, MEA-benzoate, methyl benzoate, ethyl benzoate, propyl benzoate, butyl benzoate, isobutyl benzoate, isopropyl benzoate, phenyl benzoate",
+   "% 0,5 (asit)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "tr-v-2",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Propionic acid, ammonium propionate, calcium propionate, magnesium propionate, potassium propionate, sodium propionate",
+  "aliases": [
+   "Propiyonik asit ve tuzları",
+   "Propionic acid and its salts",
+   "Propionic acid",
+   "ammonium propionate",
+   "calcium propionate",
+   "magnesium propionate",
+   "potassium propionate",
+   "sodium propionate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/2",
+  "text": "Propionic acid, ammonium propionate, calcium propionate, magnesium propionate, potassium propionate, sodium propionate is a preservative allowed in Turkey (Annex V) (CAS 137-40-6 / 17496-08-1 / 327-62-8 / 4075-81-4 / 557-27-7 / 79-09-4). Maximum concentration: % 2 (asit). Read as EU 1223/2009 Annex V/2, the same entry. Turkey Cosmetics Regulation Annex V/2.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Propionic acid, ammonium propionate, calcium propionate, magnesium propionate, potassium propionate, sodium propionate",
+   "% 2 (asit)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 2.0
+   }
+  ]
+ },
+ {
+  "id": "tr-v-3",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Salicylic acid",
+  "aliases": [
+   "Calcium salicylate",
+   "Magnesium salicylate, MEA- salicylate",
+   "Sodium salicylate",
+   "Potassium salicylate, TEA- salicylate",
+   "Salisilik asit (1) ve tuzları",
+   "Salicylic acid (1) and its salts",
+   "Calcium salicylate, magnesium salicylate, MEA- salicylate, sodium salicylate, potassium salicylate, TEA- salicylate",
+   "Salicylic acid (1)",
+   "magnesium salicylate",
+   "MEA-salicylate",
+   "sodium salicylate",
+   "potassium salicylate",
+   "TEA-salicylate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/3",
+  "text": "Salicylic acid is a preservative allowed in Turkey (Annex V) (CAS 18917-89-0 / 2174-16-5 / 54-21-7 / 578-36-9 / 59866-70-5 / 69-72-7 / 824-35-1). Maximum concentration: % 0,5 (asit). Other limitations: 3 yaşın altındaki çocuklara yönelik ürünlerde kullanılmamalıdır. Ağız bakım ürünlerinde Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda Şampuanlar hariç olmak üzere 3 yaşın altındaki çocuklara yönelik ürünlerde kullanılmamalıdır. Label warnings: 3 yaş altı çocuklar için kullanılmamalıdır. ( 12) 3 yaş altı çocuklar için kullanılmamalıdır. (2). Read as EU 1223/2009 Annex V/3, the same entry. Turkey Cosmetics Regulation Annex V/3.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Salicylic acid",
+   "% 0,5 (asit)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-4",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate",
+  "aliases": [
+   "Hekza-2,4-dienoik asit ve tuzları",
+   "Hexa-2,4-dienoic acid and its salts",
+   "Hexa-2,4-dienoic acid",
+   "Sorbic acid",
+   "calcium sorbate",
+   "sodium sorbate",
+   "potassium sorbate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/4",
+  "text": "Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate is a preservative allowed in Turkey (Annex V) (CAS 110-44-1 / 24634-61-5 / 7492-55-9 / 7757-81-5). Maximum concentration: % 0,6 (asit). Read as EU 1223/2009 Annex V/4, the same entry. Turkey Cosmetics Regulation Annex V/4.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate",
+   "% 0,6 (asit)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "tr-v-7",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "o-Phenylphenol",
+  "aliases": [
+   "Bifenil-2-ol",
+   "Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl",
+   "Sodium o-Phenylphenate",
+   "Biphenyl-2-ol",
+   "2-phenylphenol",
+   "2-hydroxybiphenyl",
+   "Sodium 2-biphenylate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/7",
+  "text": "o-Phenylphenol is a preservative allowed in Turkey (Annex V) (CAS 90-43-7). Field of application: (a)Durulanan ürünler (b)Durulanma- yan ürünler. Maximum concentration: (a) % 0,2 (fenol olarak) (b) % 0,15 (fenol olarak). Label warnings: Göz ile temasından kaçınınız. Not read from the EU (the EU changed this entry after Turkey's 2024 update): conditions are shown, not checked. Turkey Cosmetics Regulation Annex V/7.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "o-Phenylphenol",
+   "(a) % 0,2 (fenol olarak)",
+   "(b) % 0,15 (fenol olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-9",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Sodium sulfite, ammonium bisulfite, ammonium sulfite, potassium sulfite, potassium hydrogen sulfite, sodium bisulfite, sodium metabisulfite, potassium metabisulfite",
+  "aliases": [
+   "İnorganik sülfitler ve hidrojen- sülfitler",
+   "Inorganic sulphites and hydrogen- sulphites",
+   "Sodium sulfite",
+   "ammonium bisulfite",
+   "ammonium sulfite",
+   "potassium sulfite",
+   "potassium hydrogen sulfite",
+   "sodium bisulfite",
+   "sodium metabisulfite",
+   "potassium metabisulfite"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/9",
+  "text": "Sodium sulfite, ammonium bisulfite, ammonium sulfite, potassium sulfite, potassium hydrogen sulfite, sodium bisulfite, sodium metabisulfite, potassium metabisulfite is a preservative allowed in Turkey (Annex V) (CAS 10117-38-1 / 10192-30-0 / 10196-04-0 / 16731-55-8 / 7631-90-5 / 7681-57-4 / 7757-83-7 / 7773-03-7). Maximum concentration: %0,2 (serbest SO2 olarak). Read as EU 1223/2009 Annex V/9, the same entry. Turkey Cosmetics Regulation Annex V/9.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodium sulfite, ammonium bisulfite, ammonium sulfite, potassium sulfite, potassium hydrogen sulfite, sodium bisulfite, sodium metabisulfite, potassium metabisulfite",
+   "%0,2 (serbest SO2 olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-11",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Chlorobutanol",
+  "aliases": [
+   "Klorobutanol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/11",
+  "text": "Chlorobutanol is a preservative allowed in Turkey (Annex V) (CAS 57-15-8). Maximum concentration: %0,5. Other limitations: Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. Label warnings: Klorobutanol içermektedir. Read as EU 1223/2009 Annex V/11, the same entry. Turkey Cosmetics Regulation Annex V/11.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Chlorobutanol",
+   "%0,5",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "tr-v-12",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-Hydroxybenzoic acid",
+  "aliases": [
+   "methylparaben",
+   "potassium ethylparaben",
+   "potassium paraben",
+   "sodium methylparaben",
+   "sodium ethylparaben",
+   "ethylparaben",
+   "sodium paraben",
+   "potassium methylparaben",
+   "calcium paraben",
+   "4-Hidroksibenzoik asit ve onun Metil- ve Etil-esterleri, ve onların tuzları",
+   "4-Hydroxybenzoic acid and its Methyl- and Ethyl-esters, and their salts"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/12",
+  "text": "4-Hydroxybenzoic acid is a preservative allowed in Turkey (Annex V) (CAS 114-63-6 / 120-47-8 / 16782-08-4 / 26112-07-2 / 35285-68-8 / 36457-19-9 / 5026-62-0 / 69959-44-0 / 99-76-3 / 99-96-7). Maximum concentration: Tek ester için % 0,4 (asit olarak) Ester karışımları için % 0,8 (asit olarak). Read as EU 1223/2009 Annex V/12, the same entry. Turkey Cosmetics Regulation Annex V/12.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "4-Hydroxybenzoic acid",
+   "Tek ester için % 0,4 (asit olarak) Ester karışımları için % 0,8 (asit olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-12a",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Butylparaben",
+  "aliases": [
+   "Propylparaben",
+   "Sodium propylparaben",
+   "Sodium butylparaben",
+   "Potassium butylparaben",
+   "Potassium propylparaben",
+   "Butil 4-hidroksibenzoat ve tuzları Propil 4-hidroksibenzoat ve tuzları",
+   "Butyl 4-hydroxybenzoate and its salts",
+   "propylparaben",
+   "sodium propylparaben",
+   "sodium butylparaben",
+   "potassium butylparaben",
+   "potassium propylparaben",
+   "Butyl 4-hydroxybenzoate",
+   "Propyl 4-hydroxybenzoate and its salts",
+   "Propyl 4-hydroxybenzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/12a",
+  "text": "Butylparaben is a preservative allowed in Turkey (Annex V) (CAS 35285-69-9 / 36457-20-2 / 38566-94-8 / 84930-16-5 / 94-13-3 / 94-26-8). Maximum concentration: Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak). Other limitations: Üç yaşın altındaki çocukların bez bölgesine uygulanmak üzere tasarlanmış durulanmayan ürünlerde kullanılmamalıdır. Label warnings: Üç yaşından küçük çocuklar için tasarlanmış durulanmayan ürünler için: “Bebek bezi bölgesinde kullanılmamalıdır.”. Read as EU 1223/2009 Annex V/12a, the same entry. Turkey Cosmetics Regulation Annex V/12a.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Butylparaben",
+   "Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-13",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Dehydroacetic acid",
+  "aliases": [
+   "Sodium dehydroacetate",
+   "3-Asetil-6-metilpiran-2,4 (3H)-dion ve tuzları",
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
+   "Dehydroacetic acid, sodium dehydroacetate",
+   "3-Acetyl-6-methylpyran-2,4 (3H)-dione",
+   "sodium dehydroacetate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/13",
+  "text": "Dehydroacetic acid is a preservative allowed in Turkey (Annex V) (CAS 16807-48-0 / 4418-26-2 / 520-45-6). Maximum concentration: %0,6 (asit olarak). Other limitations: Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. Read as EU 1223/2009 Annex V/13, the same entry. Turkey Cosmetics Regulation Annex V/13.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Dehydroacetic acid, Sodium dehydroacetate",
+   "%0,6 (asit olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "tr-v-14",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Formic acid, sodium formate",
+  "aliases": [
+   "Formik asit ve onun sodyum tuzu",
+   "Formic acid and its sodium salt",
+   "Formic acid",
+   "sodium formate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/14",
+  "text": "Formic acid, sodium formate is a preservative allowed in Turkey (Annex V) (CAS 141-53-7 / 64-18-6). Maximum concentration: % 0,5 (asit olarak). Read as EU 1223/2009 Annex V/14, the same entry. Turkey Cosmetics Regulation Annex V/14.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Formic acid, sodium formate",
+   "% 0,5 (asit olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "tr-v-15",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Dibromohexamidine Isethionate",
+  "aliases": [
+   "3,3'-Dibromo-4,4'- hekzametilendioksidi- benzamidine ve tuzları (including isetiyonat)",
+   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine and its salts (including isethionate)",
+   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine",
+   "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine and its salts",
+   "including isethionate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/15",
+  "text": "Dibromohexamidine Isethionate is a preservative allowed in Turkey (Annex V) (CAS 93856-83-8). Maximum concentration: %0,1. Read as EU 1223/2009 Annex V/15, the same entry. Turkey Cosmetics Regulation Annex V/15.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Dibromohexamidine Isethionate",
+   "%0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-16",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Thimerosal",
+  "aliases": [
+   "Tiyomersal",
+   "Thiomersal"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/16",
+  "text": "Thimerosal is a preservative allowed in Turkey (Annex V) (CAS 54-64-8). Field of application: Göz ürünleri. Maximum concentration: % 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu % 0,007’de sabit olmalıdır. Label warnings: Tiyomersal içerir. Read as EU 1223/2009 Annex V/16, the same entry. Turkey Cosmetics Regulation Annex V/16.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Thimerosal",
+   "% 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa,",
+   "maksimum civa konsantrasyonu % 0,007’de sabit olmalıdır.",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-17",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Phenyl Mercuric Acetate",
+  "aliases": [
+   "Phenyl Mercuric Benzoate",
+   "Fenilmerkürik tuzları (borat içeren)",
+   "Phenylmercuric salts (including borate)",
+   "Phenylmercuric salts",
+   "including borate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/17",
+  "text": "Phenyl Mercuric Acetate is a preservative allowed in Turkey (Annex V) (CAS 62-38-4 / 94-43-9). Field of application: Göz ürünleri. Maximum concentration: % 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır. Label warnings: Fenilmerkürik bileşikler içerir. Read as EU 1223/2009 Annex V/17, the same entry. Turkey Cosmetics Regulation Annex V/17.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Phenyl Mercuric Acetate, Phenyl Mercuric Benzoate",
+   "% 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır.",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-18",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Undecylenic acid, potassium undecylenate, sodium undecylenate, calcium undecylenate, TEA-undecylenate, MEA-undecylenate",
+  "aliases": [
+   "Undek-10-enoik asit ve tuzları",
+   "Undec-10-enoic acid and its salts",
+   "Undec-10-enoic acid",
+   "Undecylenic acid",
+   "potassium undecylenate",
+   "sodium undecylenate",
+   "calcium undecylenate",
+   "TEA-undecylenate",
+   "MEA-undecylenate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/18",
+  "text": "Undecylenic acid, potassium undecylenate, sodium undecylenate, calcium undecylenate, TEA-undecylenate, MEA-undecylenate is a preservative allowed in Turkey (Annex V) (CAS 112-38-9 / 1322-14-1 / 3398-33-2 / 56532-40-2 / 6159-41-7 / 84471-25-0). Maximum concentration: % 0,2 (asit olarak). Read as EU 1223/2009 Annex V/18, the same entry. Turkey Cosmetics Regulation Annex V/18.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Undecylenic acid, potassium undecylenate, sodium undecylenate, calcium undecylenate, TEA-undecylenate, MEA-undecylenate",
+   "% 0,2 (asit olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.2
+   }
+  ]
+ },
+ {
+  "id": "tr-v-19",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Hexetidine",
+  "aliases": [
+   "5- Pyrimidinamine, 1,3-bis (2-ethylhexyl) hexahydro-5-methyl-"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/19",
+  "text": "Hexetidine is a preservative allowed in Turkey (Annex V) (CAS 141-94-6). Maximum concentration: % 0,1. Read as EU 1223/2009 Annex V/19, the same entry. Turkey Cosmetics Regulation Annex V/19.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hexetidine",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-20",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "5-Bromo-5-nitro-1,3-dioxane",
+  "aliases": [
+   "5-Bromo-5-nitro-1,3- dioxane",
+   "5-Bromo-5-nitro-1,3- dioksan"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/20",
+  "text": "5-Bromo-5-nitro-1,3-dioxane is a preservative allowed in Turkey (Annex V) (CAS 30007-47-7). Field of application: Durulanan ürünler. Maximum concentration: % 0,1. Other limitations: Nitrözamin oluşumundan kaçınılmalıdır. Read as EU 1223/2009 Annex V/20, the same entry. Turkey Cosmetics Regulation Annex V/20.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "5-Bromo-5-nitro-1,3- dioxane",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "appliesTo": "RINSE_OFF",
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-21",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "2-Bromo-2-nitropropane-1,3-diol",
+  "aliases": [
+   "Bronopol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/21",
+  "text": "2-Bromo-2-nitropropane-1,3-diol is a preservative allowed in Turkey (Annex V) (CAS 52-51-7). Maximum concentration: % 0,1. Other limitations: Nitrözamin oluşumundan kaçınılmalıdır. Read as EU 1223/2009 Annex V/21, the same entry. Turkey Cosmetics Regulation Annex V/21.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "2-Bromo-2-nitropropane-1,3-diol",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-22",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Dichlorobenzyl Alcohol",
+  "aliases": [
+   "2,4-Diklorobenzil alkol",
+   "2,4-Dichlorobenzyl alcohol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/22",
+  "text": "Dichlorobenzyl Alcohol is a preservative allowed in Turkey (Annex V) (CAS 1777-82-8). Maximum concentration: % 0,15. Read as EU 1223/2009 Annex V/22, the same entry. Turkey Cosmetics Regulation Annex V/22.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Dichlorobenzyl Alcohol",
+   "% 0,15",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.15
+   }
+  ]
+ },
+ {
+  "id": "tr-v-23",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Triclocarban",
+  "aliases": [
+   "1-(4-Klorofenil)-3- (3,4- diklorofenil) üre",
+   "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/23",
+  "text": "Triclocarban is a preservative allowed in Turkey (Annex V) (CAS 101-20-2). Maximum concentration: % 0,2. Other limitations: Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen. Not read from the EU (the EU changed this entry after Turkey's 2024 update): the maximum % is applied; other conditions are shown, not checked. Turkey Cosmetics Regulation Annex V/23.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Triclocarban",
+   "% 0,2",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.2
+   }
+  ]
+ },
+ {
+  "id": "tr-v-24",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "p-Chloro-m-Cresol",
+  "aliases": [
+   "Klorokrezol",
+   "Chlorocresol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/24",
+  "text": "p-Chloro-m-Cresol is a preservative allowed in Turkey (Annex V) (CAS 59-50-7). Field of application: Mukoz membranlara uygulanan ürünlerde kullanılmamalıdır. Maximum concentration: % 0,2. Read as EU 1223/2009 Annex V/24, the same entry. Turkey Cosmetics Regulation Annex V/24.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "p-Chloro-m-Cresol",
+   "% 0,2",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.2
+   }
+  ]
+ },
+ {
+  "id": "tr-v-25",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Triclosan",
+  "aliases": [
+   "5-Kloro-2-(2,4- diklorofenoksi) fenol",
+   "5-Chloro-2- (2,4- dichlorophenoxy) phenol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/25",
+  "text": "Triclosan is a preservative allowed in Turkey (Annex V) (CAS 3380-34-5). Field of application: (a) Diş macunları El sabunları Vücut sabunları/Duş jelleri Deodorantlar (sprey olmayan) Yüz pudraları ve leke kapatıcılar Yapay tırnak sistemleri uygulamasından önce el ve ayak tırnaklarını temizlemek için kullanılan tırnak ürünleri (b) Ağız çalkalama suları. Maximum concentration: (a) % 0,3 (b) %0,2. Not read from the EU (the EU changed this entry after Turkey's 2024 update): conditions are shown, not checked. Turkey Cosmetics Regulation Annex V/25.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Triclosan",
+   "(a) % 0,3",
+   "(b) %0,2",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-26",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Chloroxylenol",
+  "aliases": [
+   "Kloroksilenol",
+   "Chloro-xylenol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/26",
+  "text": "Chloroxylenol is a preservative allowed in Turkey (Annex V) (CAS 88-04-0). Maximum concentration: % 0,5. Read as EU 1223/2009 Annex V/26, the same entry. Turkey Cosmetics Regulation Annex V/26.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Chloroxylenol",
+   "% 0,5",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "tr-v-27",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Imidazolidinyl urea",
+  "aliases": [
+   "N,N″-metilenbis[N′-[3- (hidroksimetil)-2,5-dioksoimidazolidin-4-il]üre]",
+   "N,N″-methylenebis[N′-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea]"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/27",
+  "text": "Imidazolidinyl urea is a preservative allowed in Turkey (Annex V) (CAS 39236-46-9). Maximum concentration: % 0,6. Read as EU 1223/2009 Annex V/27, the same entry. Turkey Cosmetics Regulation Annex V/27.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Imidazolidinyl urea",
+   "% 0,6",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "tr-v-28",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Polyaminopropyl",
+  "aliases": [
+   "biguanide",
+   "Polihekzametilen",
+   "biguanid hidroklorür",
+   "Polyhexamethylene biguanide hydrochloride",
+   "Polyaminopropyl biguanide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/28",
+  "text": "Polyaminopropyl is a preservative allowed in Turkey (Annex V) (CAS 133029-32-0 / 27083-27-8 / 28757-47-3 / 32289-58-0). Maximum concentration: % 0,1. Other limitations: Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Read as EU 1223/2009 Annex V/28, the same entry. Turkey Cosmetics Regulation Annex V/28.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Polyaminopropyl",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-29",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Phenoxyethanol",
+  "aliases": [
+   "2-Fenoksietanol",
+   "2-Phenoxyethanol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/29",
+  "text": "Phenoxyethanol is a preservative allowed in Turkey (Annex V) (CAS 122-99-6). Maximum concentration: % 1,0. Read as EU 1223/2009 Annex V/29, the same entry. Turkey Cosmetics Regulation Annex V/29.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Phenoxyethanol",
+   "% 1,0",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 1.0
+   }
+  ]
+ },
+ {
+  "id": "tr-v-30",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Methenamine",
+  "aliases": [
+   "Metenamin"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/30",
+  "text": "Methenamine is a preservative allowed in Turkey (Annex V) (CAS 100-97-0). Maximum concentration: % 0,15. Read as EU 1223/2009 Annex V/30, the same entry. Turkey Cosmetics Regulation Annex V/30.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Methenamine",
+   "% 0,15",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.15
+   }
+  ]
+ },
+ {
+  "id": "tr-v-32",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Climbazole",
+  "aliases": [
+   "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/32",
+  "text": "Climbazole is a preservative allowed in Turkey (Annex V) (CAS 38083-17-9). Field of application: (a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar. Maximum concentration: (a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5. Read as EU 1223/2009 Annex V/32, the same entry. Turkey Cosmetics Regulation Annex V/32.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Climbazole",
+   "(a) % 0,2",
+   "(b) % 0,2",
+   "(c) % 0,2",
+   "(d) % 0,5",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-33",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "DMDM Hydantoin",
+  "aliases": [
+   "1,3-Bis (hidroksimetil)-5,5- dimetilimidazolidin-2,4- dion",
+   "1,3-Bis (hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/33",
+  "text": "DMDM Hydantoin is a preservative allowed in Turkey (Annex V) (CAS 6440-58-0). Maximum concentration: % 0,6. Read as EU 1223/2009 Annex V/33, the same entry. Turkey Cosmetics Regulation Annex V/33.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "DMDM Hydantoin",
+   "% 0,6",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.6
+   }
+  ]
+ },
+ {
+  "id": "tr-v-34",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzyl Alcohol",
+  "aliases": [
+   "Benzil alkol ( 7)",
+   "Benzyl alcohol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/34",
+  "text": "Benzyl Alcohol is a preservative allowed in Turkey (Annex V) (CAS 100-51-6). Maximum concentration: % 1,0. Read as EU 1223/2009 Annex V/34, the same entry. Turkey Cosmetics Regulation Annex V/34.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzyl Alcohol",
+   "% 1,0",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-35",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl) 2-pyridon",
+  "aliases": [
+   "1-Hydroxy-4-methyl- 6- (2,4,4- trimethylpentyl) 2- pyridon",
+   "Piroctone Olamine",
+   "1-Hidroksi-4-metil- 6-(2,4,4- trimetilpentil) 2-piridon ve onun monoetanolamin tuzu",
+   "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl) 2-pyridon and its monoethanolamine salt"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/35",
+  "text": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl) 2-pyridon is a preservative allowed in Turkey (Annex V) (CAS 50650-76-5 / 68890-66-4). Field of application: Durulanan ürünler Diğer ürünler. Maximum concentration: % 1,0 % 0,5. Read as EU 1223/2009 Annex V/35, the same entry. Turkey Cosmetics Regulation Annex V/35.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "1-Hydroxy-4-methyl- 6- (2,4,4- trimethylpentyl) 2- pyridon, Piroctone Olamine",
+   "% 1,0 % 0,5",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 1.0
+   }
+  ]
+ },
+ {
+  "id": "tr-v-37",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Bromochlorophene",
+  "aliases": [
+   "2,2'-metilenbis(6- bromo-4- klorofenol)",
+   "2,2'-methylenebis(6-bromo-4-chlorophenol)"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/37",
+  "text": "Bromochlorophene is a preservative allowed in Turkey (Annex V) (CAS 15435-29-7). Maximum concentration: % 0,1. Read as EU 1223/2009 Annex V/37, the same entry. Turkey Cosmetics Regulation Annex V/37.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Bromochlorophene",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-38",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "o-Cymen-5-ol",
+  "aliases": [
+   "4-İzopropil-m-kresol",
+   "4-Isopropyl-m-cresol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/38",
+  "text": "o-Cymen-5-ol is a preservative allowed in Turkey (Annex V) (CAS 3228-02-2). Maximum concentration: % 0,1. Read as EU 1223/2009 Annex V/38, the same entry. Turkey Cosmetics Regulation Annex V/38.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "o-Cymen-5-ol",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-39",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Methylchloroisothiazo",
+  "aliases": [
+   "linone and",
+   "Methylisothiazolinone ( 17)",
+   "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one",
+   "Methylchloroisothiazolinone (and) Methylisothiazolinone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/39",
+  "text": "Methylchloroisothiazo is a preservative allowed in Turkey (Annex V) (CAS 26172-55-4 / 2682-20-4 / 55965-84-9). Field of application: Durulanan ürünler. Maximum concentration: % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı). Read as EU 1223/2009 Annex V/39, the same entry. Turkey Cosmetics Regulation Annex V/39.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Methylchloroisothiazo",
+   "% 0,0015 (5-",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-42",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Chlorhexidine",
+  "aliases": [
+   "Chlorhexidine Diacetate",
+   "Chlorhexidine Digluconate",
+   "Chlorhexidine Dihydrochloride",
+   "N,N″-bis(4-klorofenil)-3,12- diimino- 2,4,11,13-tetraazatetradekandiamidin ve onun diglukonat, diasetat ve dihidroklorür",
+   "N,N″-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine and its digluconate, diacetate and dihydrochloride",
+   "N,N″-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/42",
+  "text": "Chlorhexidine is a preservative allowed in Turkey (Annex V) (CAS 18472-51-0 / 3697-42-5 / 55-56-1 / 56-95-1). Maximum concentration: % 0,3 (klorheksidin olarak). Read as EU 1223/2009 Annex V/42, the same entry. Turkey Cosmetics Regulation Annex V/42.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Chlorhexidine, Chlorhexidine Diacetate, Chlorhexidine Digluconate, Chlorhexidine Dihydrochloride",
+   "% 0,3 (klorheksidin olarak)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.3
+   }
+  ]
+ },
+ {
+  "id": "tr-v-43",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Phenoxyisopropanol",
+  "aliases": [
+   "1-Fenoksipropan-2- ol ( 8)",
+   "1-Phenoxypropan-2-ol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/43",
+  "text": "Phenoxyisopropanol is a preservative allowed in Turkey (Annex V) (CAS 770-35-4). Field of application: Sadece durulanan ürünler için. Maximum concentration: % 1,0. Read as EU 1223/2009 Annex V/43, the same entry. Turkey Cosmetics Regulation Annex V/43.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Phenoxyisopropanol",
+   "% 1,0",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-44",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Behentrimonium chloride",
+  "aliases": [
+   "Cetrimonium bromide",
+   "Cetrimonium chloride ( 16)",
+   "Laurtrimonium bromide",
+   "Laurtrimonium chloride",
+   "Steartrimonium bromide",
+   "Steartrimonium chloride",
+   "Alkil (C12-22) trimetil amonyum bromür ve klorür",
+   "Alkyl (C12-22) trimethyl ammonium bromide and chloride",
+   "Behentrimonium chloride (15)",
+   "cetrimonium bromide",
+   "cetrimonium chloride (16)",
+   "laurtrimonium bromide",
+   "laurtrimonium chloride",
+   "steartrimonium bromide",
+   "steartrimonium chloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/44",
+  "text": "Behentrimonium chloride is a preservative allowed in Turkey (Annex V) (CAS 1119-94-4 / 112-00-5 / 112-02-7 / 112-03-8 / 1120-02-1 / 17301-53-0 / 57-09-0). Maximum concentration: % 0,1. Read as EU 1223/2009 Annex V/44, the same entry. Turkey Cosmetics Regulation Annex V/44.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Steartrimonium chloride",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-45",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Dimethyl Oxazolidine",
+  "aliases": [
+   "4,4-Dimetil-1,3- oksazolidin",
+   "4,4-Dimethyl-1,3-oxazolidine"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/45",
+  "text": "Dimethyl Oxazolidine is a preservative allowed in Turkey (Annex V) (CAS 51200-87-4). Maximum concentration: % 0,1. Other limitations: pH > 6. Read as EU 1223/2009 Annex V/45, the same entry. Turkey Cosmetics Regulation Annex V/45.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Dimethyl Oxazolidine",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-46",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Diazolidinyl Urea",
+  "aliases": [
+   "N-(Hidroksimetil)- N- (dihidroksimetil- 1,3-diokso- 2,5-imidazolidinil-4)-N'- (hidroksimetil) üre",
+   "N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/46",
+  "text": "Diazolidinyl Urea is a preservative allowed in Turkey (Annex V) (CAS 78491-02-8). Maximum concentration: % 0,5. Read as EU 1223/2009 Annex V/46, the same entry. Turkey Cosmetics Regulation Annex V/46.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Diazolidinyl Urea",
+   "% 0,5",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "tr-v-47",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Hexamidine",
+  "aliases": [
+   "Hexamidine diisethionate",
+   "Hexamidine paraben",
+   "Benzenkarboksimidamid, 4,4'- (1,6-hekzandiil-bis (oksi))bis- ve tuzları ( izetiyonat ve p-hidroksibenzoat içeren)",
+   "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts (including isethionate and p-hydroxybenzoate)",
+   "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts",
+   "including isethionate and p-hydroxybenzoate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/47",
+  "text": "Hexamidine is a preservative allowed in Turkey (Annex V) (CAS 3811-75-4 / 659-40-5 / 93841-83-9). Maximum concentration: % 0,1. Read as EU 1223/2009 Annex V/47, the same entry. Turkey Cosmetics Regulation Annex V/47.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hexamidine, Hexamidine diisethionate, Hexamidine paraben",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-48",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Glutaral",
+  "aliases": [
+   "Glutaraldehit (Pentan-1,5-dial)",
+   "Glutaraldehyde (Pentane-1,5-dial)",
+   "Glutaraldehyde",
+   "Pentane-1,5-dial"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/48",
+  "text": "Glutaral is a preservative allowed in Turkey (Annex V) (CAS 111-30-8). Maximum concentration: % 0,1. Other limitations: Aerosollerde (spreylerde) kullanılmamalıdır. Label warnings: Glutaral ( 9) içerir. Read as EU 1223/2009 Annex V/48, the same entry. Turkey Cosmetics Regulation Annex V/48.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Glutaral",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-49",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "7-Ethylbicyclooxazolidine",
+  "aliases": [
+   "5-Etil-3,7-dioksa-1-azabisiklo [3.3.0] oktan",
+   "5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/49",
+  "text": "7-Ethylbicyclooxazolidine is a preservative allowed in Turkey (Annex V) (CAS 7747-35-5). Maximum concentration: % 0,3. Other limitations: Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır. Read as EU 1223/2009 Annex V/49, the same entry. Turkey Cosmetics Regulation Annex V/49.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "7-Ethylbicyclooxazolidine",
+   "% 0,3",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.3
+   }
+  ]
+ },
+ {
+  "id": "tr-v-50",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Chlorphenesin",
+  "aliases": [
+   "3-(p-Klorofenoksi)-propan-1,2 diol",
+   "3-(p-Chlorophenoxy)-propane-1,2 diol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/50",
+  "text": "Chlorphenesin is a preservative allowed in Turkey (Annex V) (CAS 104-29-0). Maximum concentration: % 0,3. Read as EU 1223/2009 Annex V/50, the same entry. Turkey Cosmetics Regulation Annex V/50.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Chlorphenesin",
+   "% 0,3",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.3
+   }
+  ]
+ },
+ {
+  "id": "tr-v-51",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Sodium",
+  "aliases": [
+   "Hydroxymethylglycin",
+   "ate",
+   "Sodium N-(hydroxymethyl) glycinate",
+   "Sodium Hydroxymethylglycinate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/51",
+  "text": "Sodium is a preservative allowed in Turkey (Annex V) (CAS 70161-44-3). Maximum concentration: % 0,5. Other limitations: Kaynağına bakılmaksızın, piyasaya arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun <% 0,1 a/a olduğu kanıtlanmadan kullanılmamalıdır. Read as EU 1223/2009 Annex V/51, the same entry. Turkey Cosmetics Regulation Annex V/51.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Sodium",
+   "% 0,5",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.5
+   }
+  ]
+ },
+ {
+  "id": "tr-v-52",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Silver chloride",
+  "aliases": [
+   "Titanyum dioksit üzerinde",
+   "biriken gümüş klorür",
+   "Silver chloride deposited on titanium dioxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/52",
+  "text": "Silver chloride is a preservative allowed in Turkey (Annex V) (CAS 7783-90-6). Maximum concentration: % 0,004 ( AgCl olarak). Other limitations: TiO2 üzerinde % 20 (a/a) AgCl. 3 yaşın altındaki çocuklara yönelik ürünlerde, ağız bakım ürünlerinde, göz ve dudak ürünlerinde kullanılmamalıdır. Read as EU 1223/2009 Annex V/52, the same entry. Turkey Cosmetics Regulation Annex V/52.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Silver chloride",
+   "% 0,004 ( AgCl",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.004
+   }
+  ]
+ },
+ {
+  "id": "tr-v-53",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzethonium Chloride",
+  "aliases": [
+   "Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1,3,3,-tetramethylbutyl)phenoxy]ethoxy] ethyl]-, chloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/53",
+  "text": "Benzethonium Chloride is a preservative allowed in Turkey (Annex V) (CAS 121-54-0). Field of application: a) Durulanan ürünler b) Ağız bakım ürünleri dışındaki durulanmayan ürünler. Maximum concentration: % 0,1. Read as EU 1223/2009 Annex V/53, the same entry. Turkey Cosmetics Regulation Annex V/53.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzethonium Chloride",
+   "% 0,1",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.1
+   }
+  ]
+ },
+ {
+  "id": "tr-v-54",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzalkonium chloride, benzalkonium",
+  "aliases": [
+   "Benzalkonyum klorür, bromür ve sakkarinat ( 10)",
+   "Benzalkonium chloride, bromide and saccharinate",
+   "Benzalkonium chloride, benzalkonium bromide, benzalkonium saccharinate",
+   "Benzalkonium chloride",
+   "benzalkonium bromide",
+   "benzalkonium saccharinate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/54",
+  "text": "Benzalkonium chloride, benzalkonium is a preservative allowed in Turkey (Annex V) (CAS 61789-71-7 / 63449-41-2 / 68391-01-5 / 68424-85-1 / 68989-01-5 / 8001-54-5 / 85409-22-9 / 91080-29-4). Maximum concentration: % 0,1 (Benzalkonyum klorür olarak). Label warnings: Göz ile temasından kaçınınız. Read as EU 1223/2009 Annex V/54, the same entry. Turkey Cosmetics Regulation Annex V/54.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "benzalkonium",
+   "% 0,1 (Benzalkonyum",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-55",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Benzylhemiformal",
+  "aliases": [
+   "Metanol, (fenilmetoksi-)",
+   "Methanol, (phenylmethoxy-)",
+   "Methanol"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/55",
+  "text": "Benzylhemiformal is a preservative allowed in Turkey (Annex V) (CAS 14548-60-8). Field of application: Durulanan ürünler. Maximum concentration: % 0,15. Read as EU 1223/2009 Annex V/55, the same entry. Turkey Cosmetics Regulation Annex V/55.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Benzylhemiformal",
+   "% 0,15",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "appliesTo": "RINSE_OFF",
+    "maxPct": 0.15
+   }
+  ]
+ },
+ {
+  "id": "tr-v-56",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Iodopropynyl butylcarbamate",
+  "aliases": [
+   "3-İyodo-2- propinilbutilkarbamat",
+   "3-Iodo-2-propynylbutylcarbamate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/56",
+  "text": "Iodopropynyl butylcarbamate is a preservative allowed in Turkey (Annex V) (CAS 55406-53-6). Field of application: (a)Durulanan ürünler (b) Durulanmayan ürünler (c)Deodorantlar/ ter önleyici etkili ürünler. Maximum concentration: (a) % 0,02 (b) % 0,01 (c) % 0,0075. Other limitations: Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13) (b) ve (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Label warnings: 3 yaş altı çocuklarda kullanılmamalıdır. ( 11) ve (c) 3 yaş altı çocuklarda kullanılmamalıdır. ( 12). Read as EU 1223/2009 Annex V/56, the same entry. Turkey Cosmetics Regulation Annex V/56.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Iodopropynyl butylcarbamate",
+   "(a) % 0,02",
+   "(b) % 0,01",
+   "(c) % 0,0075",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-57",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Methylisothiazolinone ( 18)",
+  "aliases": [
+   "2-Metil-2H-izotiyazol-3-on",
+   "2-Methyl-2H-isothiazol-3-one",
+   "Methylisothiazolinone"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/57",
+  "text": "Methylisothiazolinone ( 18) is a preservative allowed in Turkey (Annex V) (CAS 2682-20-4). Field of application: Durulanan ürünler. Maximum concentration: % 0,0015. Read as EU 1223/2009 Annex V/57, the same entry. Turkey Cosmetics Regulation Annex V/57.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Methylisothiazolinone ( 18)",
+   "% 0,0015",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "appliesTo": "RINSE_OFF",
+    "maxPct": 0.0015
+   }
+  ]
+ },
+ {
+  "id": "tr-v-58",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Ethyl Lauroyl Arginate HCl",
+  "aliases": [
+   "Etil-N-alfa-dodekanoil-L-arjinat hidroklorür ( 14)",
+   "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/58",
+  "text": "Ethyl Lauroyl Arginate HCl is a preservative allowed in Turkey (Annex V) (CAS 60372-77-2). Field of application: Ağız çalkalama suları Diğer ürünler. Maximum concentration: (a) % 0,15 (b) % 0,4. Other limitations: 10 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır. Label warnings: (a) 10 yaş altı çocuklarda kullanılmamalıdır. Read as EU 1223/2009 Annex V/58, the same entry. Turkey Cosmetics Regulation Annex V/58.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Ethyl Lauroyl Arginate HCl",
+   "(a) % 0,15 (b) % 0,4",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-59",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Citric acid (and) Silver citrate",
+  "aliases": [
+   "1,2,3-Propantrikarboksilik asit, 2- hidroksi-, monohidrat ve1,2,3-Propantri karboksilik asit, 2- hidroksi-, Gümüş(+1) tuzu, monohidrat",
+   "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/59",
+  "text": "Citric acid (and) Silver citrate is a preservative allowed in Turkey (Annex V) (CAS -). Maximum concentration: % 0,2 (% 0,0024 gümüşe denk gelen). Other limitations: Ağız bakım ürünleri ve göz ürünlerinde kullanılmamalıdır. Read as EU 1223/2009 Annex V/59, the same entry. Turkey Cosmetics Regulation Annex V/59.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Citric acid (and) Silver citrate",
+   "% 0,2 (% 0,0024 gümüşe denk gelen)",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ]
+ },
+ {
+  "id": "tr-v-60",
+  "markets": [
+   "TR_TITCK"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Hydroxyethoxyphenyl Butanone",
+  "aliases": [
+   "4-(3-etoksi-4-hidroksifenil) butan-2-on",
+   "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "citation": "Turkey Cosmetics Regulation Annex V/60",
+  "text": "Hydroxyethoxyphenyl Butanone is a preservative allowed in Turkey (Annex V) (CAS 569646-79-3). Maximum concentration: %0,7. Read as EU 1223/2009 Annex V/60, the same entry. Turkey Cosmetics Regulation Annex V/60.",
+  "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
+  "effectiveDate": "2024-03-05",
+  "lastVerified": "2026-12-18",
+  "sourceQuotes": [
+   "Hydroxyethoxyphenyl Butanone",
+   "%0,7",
+   "Ek V’te listelenenler dışında kalan koruyucular"
+  ],
+  "limits": [
+   {
+    "maxPct": 0.7
+   }
+  ]
+ }
+]

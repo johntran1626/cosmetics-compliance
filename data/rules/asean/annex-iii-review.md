@@ -6,6 +6,19 @@
 - Rows with no substance name: 7, 10, 48, 55, 67, 103, 186, 224, 226, 231, 233, 240, 247, A5
 - Rows that may be two rows merged (>2 CAS lines): 65 (3 CAS lines: Benzalkonium chloride, bromide and saccharinate), 190 (3 CAS lines: Benzenemethanaminium, N-ethyl-N-[4-[[4-[ethyl-[(3-)
 
+## Corrections (rule contract, 2026-12-18)
+
+- 50: target printed as 'Aluminium zirconium chloride hydroxide complexes AlxZr (OH)yClz and the aluminium zirconium chloride hydroxide glycine complexes'
+- 346: the annex footnotes after the last row are no longer read into it (text and two junk aliases removed)
+
+## Names not printed in the source as parsed (0)
+
+None.
+
+## Derived aliases dropped: not printed in the source (0)
+
+None.
+
 ## Entries mentioning specific ASEAN countries (possible national differences)
 
 - 1a: Boric acid, borates and tetraborates with the exception of substance No 1184 in Annex II (Indonesia, Singapore)

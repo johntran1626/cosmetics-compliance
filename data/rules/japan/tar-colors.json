@@ -1,0 +1,2637 @@
+[
+  {
+    "id": "jp-tar-1-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.2",
+    "aliases": [
+      "Amaranth",
+      "Red 2",
+      "Red No. 2",
+      "アマランス",
+      "赤2",
+      "赤色2号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/1",
+    "text": "Red No.2 (赤色2号(別名アマランス(Amaranth))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 1).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色2号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.3",
+    "aliases": [
+      "Erythrosine",
+      "Red 3",
+      "Red No. 3",
+      "エリスロシン",
+      "赤3",
+      "赤色3号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/2",
+    "text": "Red No.3 (赤色3号(別名エリスロシン(Erythrosine))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 2).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色3号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.102",
+    "aliases": [
+      "New Coccine",
+      "Red 102",
+      "Red No. 102",
+      "ニューコクシン",
+      "赤102",
+      "赤色102号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/3",
+    "text": "Red No.102 (赤色102号(別名ニューコクシン(New Coccine))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 3).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色102号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.104 (1)",
+    "aliases": [
+      "Phloxine B",
+      "Red 104 (1)",
+      "Red 104(1)",
+      "Red 104-1",
+      "Red No. 104 (1)",
+      "Red No. 104(1)",
+      "Red No. 104-1",
+      "Red No.104(1)",
+      "Red No.104-1",
+      "フロキシンB",
+      "赤104(1)",
+      "赤104の(1)",
+      "赤色104号の(1)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/4",
+    "text": "Red No.104 (1) (赤色104号の(1)(別名フロキシンB(Phloxine B))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 4).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色104号の(1)"
+    ]
+  },
+  {
+    "id": "jp-tar-1-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.105 (1)",
+    "aliases": [
+      "Red 105 (1)",
+      "Red 105(1)",
+      "Red 105-1",
+      "Red No. 105 (1)",
+      "Red No. 105(1)",
+      "Red No. 105-1",
+      "Red No.105(1)",
+      "Red No.105-1",
+      "Rose Bengal",
+      "ローズベンガル",
+      "赤105(1)",
+      "赤105の(1)",
+      "赤色105号の(1)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/5",
+    "text": "Red No.105 (1) (赤色105号の(1)(別名ローズベンガル(Rose Bengal))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 5).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色105号の(1)"
+    ]
+  },
+  {
+    "id": "jp-tar-1-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.106",
+    "aliases": [
+      "Acid Red",
+      "Red 106",
+      "Red No. 106",
+      "アシッドレッド",
+      "赤106",
+      "赤色106号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/6",
+    "text": "Red No.106 (赤色106号(別名アシッドレッド(Acid Red))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 6).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色106号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.4",
+    "aliases": [
+      "Tartrazine",
+      "Yellow 4",
+      "Yellow No. 4",
+      "タートラジン",
+      "黄4",
+      "黄色4号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/7",
+    "text": "Yellow No.4 (黄色4号(別名タートラジン(Tartrazine))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 7).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色4号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.5",
+    "aliases": [
+      "Sunset Yellow FCF",
+      "Yellow 5",
+      "Yellow No. 5",
+      "サンセットイエローFCF",
+      "黄5",
+      "黄色5号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/8",
+    "text": "Yellow No.5 (黄色5号(別名サンセットイエローFCF(Sunset Yellow FCF))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 8).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色5号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Green No.3",
+    "aliases": [
+      "Fast Green FCF",
+      "Green 3",
+      "Green No. 3",
+      "ファストグリーンFCF",
+      "緑3",
+      "緑色3号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/9",
+    "text": "Green No.3 (緑色3号(別名ファストグリーンFCF(Fast Green FCF))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 9).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "緑色3号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.1",
+    "aliases": [
+      "Blue 1",
+      "Blue No. 1",
+      "Brilliant Blue FCF",
+      "ブリリアントブルーFCF",
+      "青1",
+      "青色1号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/10",
+    "text": "Blue No.1 (青色1号(別名ブリリアントブルーFCF(Brilliant Blue FCF))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 10).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色1号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.2",
+    "aliases": [
+      "Blue 2",
+      "Blue No. 2",
+      "Indigo Carmine",
+      "インジゴカルミン",
+      "青2",
+      "青色2号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/11",
+    "text": "Blue No.2 (青色2号(別名インジゴカルミン(Indigo Carmine))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 1 item 11).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色2号"
+    ]
+  },
+  {
+    "id": "jp-tar-1-12",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "1から11までに掲げるもののアルミニウムレーキ",
+    "aliases": [
+      "Blue 1 Aluminum Lake",
+      "Blue 2 Aluminum Lake",
+      "Blue No. 1 Aluminum Lake",
+      "Blue No. 2 Aluminum Lake",
+      "Blue No.1 Aluminum Lake",
+      "Blue No.2 Aluminum Lake",
+      "Green 3 Aluminum Lake",
+      "Green No. 3 Aluminum Lake",
+      "Green No.3 Aluminum Lake",
+      "Red 102 Aluminum Lake",
+      "Red 104 (1) Aluminum Lake",
+      "Red 104(1) Aluminum Lake",
+      "Red 104-1 Aluminum Lake",
+      "Red 105 (1) Aluminum Lake",
+      "Red 105(1) Aluminum Lake",
+      "Red 105-1 Aluminum Lake",
+      "Red 106 Aluminum Lake",
+      "Red 2 Aluminum Lake",
+      "Red 3 Aluminum Lake",
+      "Red No. 102 Aluminum Lake",
+      "Red No. 104 (1) Aluminum Lake",
+      "Red No. 104(1) Aluminum Lake",
+      "Red No. 104-1 Aluminum Lake",
+      "Red No. 105 (1) Aluminum Lake",
+      "Red No. 105(1) Aluminum Lake",
+      "Red No. 105-1 Aluminum Lake",
+      "Red No. 106 Aluminum Lake",
+      "Red No. 2 Aluminum Lake",
+      "Red No. 3 Aluminum Lake",
+      "Red No.102 Aluminum Lake",
+      "Red No.104 (1) Aluminum Lake",
+      "Red No.104(1) Aluminum Lake",
+      "Red No.104-1 Aluminum Lake",
+      "Red No.105 (1) Aluminum Lake",
+      "Red No.105(1) Aluminum Lake",
+      "Red No.105-1 Aluminum Lake",
+      "Red No.106 Aluminum Lake",
+      "Red No.2 Aluminum Lake",
+      "Red No.3 Aluminum Lake",
+      "Yellow 4 Aluminum Lake",
+      "Yellow 5 Aluminum Lake",
+      "Yellow No. 4 Aluminum Lake",
+      "Yellow No. 5 Aluminum Lake",
+      "Yellow No.4 Aluminum Lake",
+      "Yellow No.5 Aluminum Lake",
+      "緑3アルミニウムレーキ",
+      "緑色3号アルミニウムレーキ",
+      "赤102アルミニウムレーキ",
+      "赤104(1)アルミニウムレーキ",
+      "赤104の(1)アルミニウムレーキ",
+      "赤105(1)アルミニウムレーキ",
+      "赤105の(1)アルミニウムレーキ",
+      "赤106アルミニウムレーキ",
+      "赤2アルミニウムレーキ",
+      "赤3アルミニウムレーキ",
+      "赤色102号アルミニウムレーキ",
+      "赤色104号の(1)アルミニウムレーキ",
+      "赤色105号の(1)アルミニウムレーキ",
+      "赤色106号アルミニウムレーキ",
+      "赤色2号アルミニウムレーキ",
+      "赤色3号アルミニウムレーキ",
+      "青1アルミニウムレーキ",
+      "青2アルミニウムレーキ",
+      "青色1号アルミニウムレーキ",
+      "青色2号アルミニウムレーキ",
+      "黄4アルミニウムレーキ",
+      "黄5アルミニウムレーキ",
+      "黄色4号アルミニウムレーキ",
+      "黄色5号アルミニウムレーキ"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 1/12",
+    "text": "Aluminum Lakes of the listed colors are permitted tar colors in Japan (Tar Color Ordinance Art.3, Part 1 item 12: 1から11までに掲げるもののアルミニウムレーキ).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1から11までに掲げるもののアルミニウムレーキ"
+    ]
+  },
+  {
+    "id": "jp-tar-2-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.201",
+    "aliases": [
+      "Lithol Rubine B",
+      "Red 201",
+      "Red No. 201",
+      "リソールルビンB",
+      "赤201",
+      "赤色201号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/1",
+    "text": "Red No.201 (赤色201号(別名リソールルビンB(Lithol Rubine B))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 1).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色201号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.202",
+    "aliases": [
+      "Lithol Rubine BCA",
+      "Red 202",
+      "Red No. 202",
+      "リソールルビンBCA",
+      "赤202",
+      "赤色202号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/2",
+    "text": "Red No.202 (赤色202号(別名リソールルビンBCA(Lithol Rubine BCA))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 2).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色202号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.203",
+    "aliases": [
+      "Lake Red C",
+      "Red 203",
+      "Red No. 203",
+      "レーキレッドC",
+      "赤203",
+      "赤色203号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/3",
+    "text": "Red No.203 (赤色203号(別名レーキレッドC(Lake Red C))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 3).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色203号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.204",
+    "aliases": [
+      "Lake Red CBA",
+      "Red 204",
+      "Red No. 204",
+      "レーキレッドCBA",
+      "赤204",
+      "赤色204号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/4",
+    "text": "Red No.204 (赤色204号(別名レーキレッドCBA(Lake Red CBA))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 4).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色204号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.205",
+    "aliases": [
+      "Lithol Red",
+      "Red 205",
+      "Red No. 205",
+      "リソールレッド",
+      "赤205",
+      "赤色205号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/5",
+    "text": "Red No.205 (赤色205号(別名リソールレッド(Lithol Red))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 5).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色205号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.206",
+    "aliases": [
+      "Lithol Red CA",
+      "Red 206",
+      "Red No. 206",
+      "リソールレッドCA",
+      "赤206",
+      "赤色206号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/6",
+    "text": "Red No.206 (赤色206号(別名リソールレッドCA(Lithol Red CA))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 6).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色206号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.207",
+    "aliases": [
+      "Lithol Red BA",
+      "Red 207",
+      "Red No. 207",
+      "リソールレッドBA",
+      "赤207",
+      "赤色207号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/7",
+    "text": "Red No.207 (赤色207号(別名リソールレッドBA(Lithol Red BA))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 7).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色207号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.208",
+    "aliases": [
+      "Lithol Red SR",
+      "Red 208",
+      "Red No. 208",
+      "リソールレッドSR",
+      "赤208",
+      "赤色208号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/8",
+    "text": "Red No.208 (赤色208号(別名リソールレッドSR(Lithol Red SR))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 8).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色208号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.213",
+    "aliases": [
+      "Red 213",
+      "Red No. 213",
+      "Rhodamine B",
+      "ローダミンB",
+      "赤213",
+      "赤色213号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/9",
+    "text": "Red No.213 (赤色213号(別名ローダミンB(Rhodamine B))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 9).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色213号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.214",
+    "aliases": [
+      "Red 214",
+      "Red No. 214",
+      "Rhodamine B Acetate",
+      "ローダミンBアセテート",
+      "赤214",
+      "赤色214号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/10",
+    "text": "Red No.214 (赤色214号(別名ローダミンBアセテート(Rhodamine B Acetate))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 10).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色214号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.215",
+    "aliases": [
+      "Red 215",
+      "Red No. 215",
+      "Rhodamine B Stearate",
+      "ローダミンBステアレート",
+      "赤215",
+      "赤色215号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/11",
+    "text": "Red No.215 (赤色215号(別名ローダミンBステアレート(Rhodamine B Stearate))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 11).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色215号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-12",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.218",
+    "aliases": [
+      "Red 218",
+      "Red No. 218",
+      "Tetrachlorotetrabromofluorescein",
+      "テトラクロロテトラブロモフルオレセイン",
+      "赤218",
+      "赤色218号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/12",
+    "text": "Red No.218 (赤色218号(別名テトラクロロテトラブロモフルオレセイン(Tetrachlorotetrabromofluorescein))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 12).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色218号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-13",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.219",
+    "aliases": [
+      "Brilliant Lake Red R",
+      "Red 219",
+      "Red No. 219",
+      "ブリリアントレーキレッドR",
+      "赤219",
+      "赤色219号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/13",
+    "text": "Red No.219 (赤色219号(別名ブリリアントレーキレッドR(Brilliant Lake Red R))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 13). Red No.219 and Yellow No.204 may be used only in cosmetics for hair and nails (Standards for Cosmetics §4).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色219号"
+    ],
+    "fields": [
+      "HAIR_CARE",
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE",
+      "HAIR_WAVING_STRAIGHTENING",
+      "NAIL_PRODUCT",
+      "ARTIFICIAL_NAIL_SYSTEM"
+    ]
+  },
+  {
+    "id": "jp-tar-2-14",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.220",
+    "aliases": [
+      "Deep Maroon",
+      "Red 220",
+      "Red No. 220",
+      "ディープマルーン",
+      "赤220",
+      "赤色220号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/14",
+    "text": "Red No.220 (赤色220号(別名ディープマルーン(Deep Maroon))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 14).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色220号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-15",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.221",
+    "aliases": [
+      "Red 221",
+      "Red No. 221",
+      "Toluidine Red",
+      "トルイジンレッド",
+      "赤221",
+      "赤色221号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/15",
+    "text": "Red No.221 (赤色221号(別名トルイジンレッド(Toluidine Red))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 15).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色221号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-16",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.223",
+    "aliases": [
+      "Red 223",
+      "Red No. 223",
+      "Tetrabromofluorescein",
+      "テトラブロモフルオレセイン",
+      "赤223",
+      "赤色223号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/16",
+    "text": "Red No.223 (赤色223号(別名テトラブロモフルオレセイン(Tetrabromofluorescein))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 16).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色223号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-17",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.225",
+    "aliases": [
+      "Red 225",
+      "Red No. 225",
+      "Sudan III",
+      "スダンIII",
+      "赤225",
+      "赤色225号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/17",
+    "text": "Red No.225 (赤色225号(別名スダンIII(Sudan III))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 17).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色225号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-18",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.226",
+    "aliases": [
+      "Helindone Pink CN",
+      "Red 226",
+      "Red No. 226",
+      "ヘリンドンピンクCN",
+      "赤226",
+      "赤色226号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/18",
+    "text": "Red No.226 (赤色226号(別名ヘリンドンピンクCN(Helindone Pink CN))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 18).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色226号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-19",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.227",
+    "aliases": [
+      "Fast Acid Magenta",
+      "Red 227",
+      "Red No. 227",
+      "ファストアシッドマゲンタ",
+      "赤227",
+      "赤色227号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/19",
+    "text": "Red No.227 (赤色227号(別名ファストアシッドマゲンタ(Fast Acid Magenta))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 19).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色227号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-20",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.228",
+    "aliases": [
+      "Permaton Red",
+      "Red 228",
+      "Red No. 228",
+      "パーマトンレッド",
+      "赤228",
+      "赤色228号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/20",
+    "text": "Red No.228 (赤色228号(別名パーマトンレッド(Permaton Red))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 20).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色228号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-21",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.230 (1)",
+    "aliases": [
+      "Eosine YS",
+      "Red 230 (1)",
+      "Red 230(1)",
+      "Red 230-1",
+      "Red No. 230 (1)",
+      "Red No. 230(1)",
+      "Red No. 230-1",
+      "Red No.230(1)",
+      "Red No.230-1",
+      "エオシンYS",
+      "赤230(1)",
+      "赤230の(1)",
+      "赤色230号の(1)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/21",
+    "text": "Red No.230 (1) (赤色230号の(1)(別名エオシンYS(Eosine YS))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 21).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色230号の(1)"
+    ]
+  },
+  {
+    "id": "jp-tar-2-22",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.230 (2)",
+    "aliases": [
+      "Eosine YSK",
+      "Red 230 (2)",
+      "Red 230(2)",
+      "Red 230-2",
+      "Red No. 230 (2)",
+      "Red No. 230(2)",
+      "Red No. 230-2",
+      "Red No.230(2)",
+      "Red No.230-2",
+      "エオシンYSK",
+      "赤230(2)",
+      "赤230の(2)",
+      "赤色230号の(2)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/22",
+    "text": "Red No.230 (2) (赤色230号の(2)(別名エオシンYSK(Eosine YSK))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 22).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色230号の(2)"
+    ]
+  },
+  {
+    "id": "jp-tar-2-23",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.231",
+    "aliases": [
+      "Phloxine BK",
+      "Red 231",
+      "Red No. 231",
+      "フロキシンBK",
+      "赤231",
+      "赤色231号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/23",
+    "text": "Red No.231 (赤色231号(別名フロキシンBK(Phloxine BK))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 23).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色231号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-24",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.232",
+    "aliases": [
+      "Red 232",
+      "Red No. 232",
+      "Rose Bengal K",
+      "ローズベンガルK",
+      "赤232",
+      "赤色232号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/24",
+    "text": "Red No.232 (赤色232号(別名ローズベンガルK(Rose Bengal K))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 24).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色232号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-25",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.201",
+    "aliases": [
+      "Dibromofluorescein",
+      "Orange 201",
+      "Orange No. 201",
+      "だいだい色201号",
+      "ジブロモフルオレセイン",
+      "橙201"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/25",
+    "text": "Orange No.201 (だいだい色201号(別名ジブロモフルオレセイン(Dibromofluorescein))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 25).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色201号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-26",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.203",
+    "aliases": [
+      "Orange 203",
+      "Orange No. 203",
+      "Permanent Orange",
+      "だいだい色203号",
+      "パーマネントオレンジ",
+      "橙203"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/26",
+    "text": "Orange No.203 (だいだい色203号(別名パーマネントオレンジ(Permanent Orange))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 26).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色203号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-27",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.204",
+    "aliases": [
+      "Benzidine Orange G",
+      "Orange 204",
+      "Orange No. 204",
+      "だいだい色204号",
+      "ベンチジンオレンジG",
+      "橙204"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/27",
+    "text": "Orange No.204 (だいだい色204号(別名ベンチジンオレンジG(Benzidine Orange G))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 27).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色204号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-28",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.205",
+    "aliases": [
+      "Orange 205",
+      "Orange II",
+      "Orange No. 205",
+      "だいだい色205号",
+      "オレンジII",
+      "橙205"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/28",
+    "text": "Orange No.205 (だいだい色205号(別名オレンジII(Orange II))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 28).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色205号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-29",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.206",
+    "aliases": [
+      "Diiodofluorescein",
+      "Orange 206",
+      "Orange No. 206",
+      "だいだい色206号",
+      "ジヨードフルオレセイン",
+      "橙206"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/29",
+    "text": "Orange No.206 (だいだい色206号(別名ジヨードフルオレセイン(Diiodofluorescein))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 29).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色206号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-30",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.207",
+    "aliases": [
+      "Erythrosine Yellowish NA",
+      "Orange 207",
+      "Orange No. 207",
+      "だいだい色207号",
+      "エリスロシン黄NA",
+      "橙207"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/30",
+    "text": "Orange No.207 (だいだい色207号(別名エリスロシン黄NA(Erythrosine Yellowish NA))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 30).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色207号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-31",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.201",
+    "aliases": [
+      "Fluorescein",
+      "Yellow 201",
+      "Yellow No. 201",
+      "フルオレセイン",
+      "黄201",
+      "黄色201号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/31",
+    "text": "Yellow No.201 (黄色201号(別名フルオレセイン(Fluorescein))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 31).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色201号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-32",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.202 (1)",
+    "aliases": [
+      "Uranine",
+      "Yellow 202 (1)",
+      "Yellow 202(1)",
+      "Yellow 202-1",
+      "Yellow No. 202 (1)",
+      "Yellow No. 202(1)",
+      "Yellow No. 202-1",
+      "Yellow No.202(1)",
+      "Yellow No.202-1",
+      "ウラニン",
+      "黄202(1)",
+      "黄202の(1)",
+      "黄色202号の(1)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/32",
+    "text": "Yellow No.202 (1) (黄色202号の(1)(別名ウラニン(Uranine))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 32).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色202号の(1)"
+    ]
+  },
+  {
+    "id": "jp-tar-2-33",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.202 (2)",
+    "aliases": [
+      "Uranine K",
+      "Yellow 202 (2)",
+      "Yellow 202(2)",
+      "Yellow 202-2",
+      "Yellow No. 202 (2)",
+      "Yellow No. 202(2)",
+      "Yellow No. 202-2",
+      "Yellow No.202(2)",
+      "Yellow No.202-2",
+      "ウラニンK",
+      "黄202(2)",
+      "黄202の(2)",
+      "黄色202号の(2)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/33",
+    "text": "Yellow No.202 (2) (黄色202号の(2)(別名ウラニンK(Uranine K))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 33).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色202号の(2)"
+    ]
+  },
+  {
+    "id": "jp-tar-2-34",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.203",
+    "aliases": [
+      "Quinoline Yellow WS",
+      "Yellow 203",
+      "Yellow No. 203",
+      "キノリンイエローWS",
+      "黄203",
+      "黄色203号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/34",
+    "text": "Yellow No.203 (黄色203号(別名キノリンイエローWS(Quinoline Yellow WS))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 34).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色203号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-35",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.204",
+    "aliases": [
+      "Quinoline Yellow SS",
+      "Yellow 204",
+      "Yellow No. 204",
+      "キノリンイエローSS",
+      "黄204",
+      "黄色204号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/35",
+    "text": "Yellow No.204 (黄色204号(別名キノリンイエローSS(Quinoline Yellow SS))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 35). Red No.219 and Yellow No.204 may be used only in cosmetics for hair and nails (Standards for Cosmetics §4).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色204号"
+    ],
+    "fields": [
+      "HAIR_CARE",
+      "HAIR_DYE_OXIDATIVE",
+      "HAIR_DYE_NON_OXIDATIVE",
+      "HAIR_WAVING_STRAIGHTENING",
+      "NAIL_PRODUCT",
+      "ARTIFICIAL_NAIL_SYSTEM"
+    ]
+  },
+  {
+    "id": "jp-tar-2-36",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.205",
+    "aliases": [
+      "Benzidine Yellow G",
+      "Yellow 205",
+      "Yellow No. 205",
+      "ベンチジンイエローG",
+      "黄205",
+      "黄色205号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/36",
+    "text": "Yellow No.205 (黄色205号(別名ベンチジンイエローG(Benzidine Yellow G))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 36).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色205号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-37",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Green No.201",
+    "aliases": [
+      "Alizarine Cyanine Green F",
+      "Green 201",
+      "Green No. 201",
+      "アリザリンシアニングリーンF",
+      "緑201",
+      "緑色201号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/37",
+    "text": "Green No.201 (緑色201号(別名アリザリンシアニングリーンF(Alizarine Cyanine Green F))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 37).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "緑色201号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-38",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Green No.202",
+    "aliases": [
+      "Green 202",
+      "Green No. 202",
+      "Quinizarine Green SS",
+      "キニザリングリーンSS",
+      "緑202",
+      "緑色202号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/38",
+    "text": "Green No.202 (緑色202号(別名キニザリングリーンSS(Quinizarine Green SS))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 38).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "緑色202号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-39",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Green No.204",
+    "aliases": [
+      "Green 204",
+      "Green No. 204",
+      "Pyranine Conc",
+      "ピラニンコンク",
+      "緑204",
+      "緑色204号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/39",
+    "text": "Green No.204 (緑色204号(別名ピラニンコンク(Pyranine Conc))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 39).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "緑色204号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-40",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Green No.205",
+    "aliases": [
+      "Green 205",
+      "Green No. 205",
+      "Light Green SF Yellowish",
+      "ライトグリーンSF黄",
+      "緑205",
+      "緑色205号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/40",
+    "text": "Green No.205 (緑色205号(別名ライトグリーンSF黄(Light Green SF Yellowish))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 40).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "緑色205号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-41",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.201",
+    "aliases": [
+      "Blue 201",
+      "Blue No. 201",
+      "Indigo",
+      "インジゴ",
+      "青201",
+      "青色201号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/41",
+    "text": "Blue No.201 (青色201号(別名インジゴ(Indigo))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 41).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色201号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-42",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.202",
+    "aliases": [
+      "Blue 202",
+      "Blue No. 202",
+      "Patent Blue NA",
+      "パテントブルーNA",
+      "青202",
+      "青色202号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/42",
+    "text": "Blue No.202 (青色202号(別名パテントブルーNA(Patent Blue NA))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 42).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色202号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-43",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.203",
+    "aliases": [
+      "Blue 203",
+      "Blue No. 203",
+      "Patent Blue CA",
+      "パテントブルーCA",
+      "青203",
+      "青色203号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/43",
+    "text": "Blue No.203 (青色203号(別名パテントブルーCA(Patent Blue CA))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 43).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色203号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-44",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.204",
+    "aliases": [
+      "Blue 204",
+      "Blue No. 204",
+      "Carbanthrene Blue",
+      "カルバンスレンブルー",
+      "青204",
+      "青色204号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/44",
+    "text": "Blue No.204 (青色204号(別名カルバンスレンブルー(Carbanthrene Blue))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 44).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色204号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-45",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.205",
+    "aliases": [
+      "Alphazurine FG",
+      "Blue 205",
+      "Blue No. 205",
+      "アルファズリンFG",
+      "青205",
+      "青色205号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/45",
+    "text": "Blue No.205 (青色205号(別名アルファズリンFG(Alphazurine FG))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 45).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色205号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-46",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Brown No.201",
+    "aliases": [
+      "Brown 201",
+      "Brown No. 201",
+      "Resorcin Brown",
+      "レゾルシンブラウン",
+      "褐201",
+      "褐色201号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/46",
+    "text": "Brown No.201 (褐色201号(別名レゾルシンブラウン(Resorcin Brown))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 46).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "褐色201号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-47",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Purple No.201",
+    "aliases": [
+      "Alizurine Purple SS",
+      "Purple 201",
+      "Purple No. 201",
+      "Violet 201",
+      "Violet No. 201",
+      "Violet No.201",
+      "アリズリンパープルSS",
+      "紫201",
+      "紫色201号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/47",
+    "text": "Purple No.201 (紫色201号(別名アリズリンパープルSS(Alizurine Purple SS))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 2 item 47).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "紫色201号"
+    ]
+  },
+  {
+    "id": "jp-tar-2-48",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "19、21から24まで、28、30、32から34まで、37、39、40、45及び46に掲げるもののアルミニウムレーキ",
+    "aliases": [
+      "Blue 205 Aluminum Lake",
+      "Blue No. 205 Aluminum Lake",
+      "Blue No.205 Aluminum Lake",
+      "Brown 201 Aluminum Lake",
+      "Brown No. 201 Aluminum Lake",
+      "Brown No.201 Aluminum Lake",
+      "Green 201 Aluminum Lake",
+      "Green 204 Aluminum Lake",
+      "Green 205 Aluminum Lake",
+      "Green No. 201 Aluminum Lake",
+      "Green No. 204 Aluminum Lake",
+      "Green No. 205 Aluminum Lake",
+      "Green No.201 Aluminum Lake",
+      "Green No.204 Aluminum Lake",
+      "Green No.205 Aluminum Lake",
+      "Orange 205 Aluminum Lake",
+      "Orange 207 Aluminum Lake",
+      "Orange No. 205 Aluminum Lake",
+      "Orange No. 207 Aluminum Lake",
+      "Orange No.205 Aluminum Lake",
+      "Orange No.207 Aluminum Lake",
+      "Red 227 Aluminum Lake",
+      "Red 230 (1) Aluminum Lake",
+      "Red 230 (2) Aluminum Lake",
+      "Red 230(1) Aluminum Lake",
+      "Red 230(2) Aluminum Lake",
+      "Red 230-1 Aluminum Lake",
+      "Red 230-2 Aluminum Lake",
+      "Red 231 Aluminum Lake",
+      "Red 232 Aluminum Lake",
+      "Red No. 227 Aluminum Lake",
+      "Red No. 230 (1) Aluminum Lake",
+      "Red No. 230 (2) Aluminum Lake",
+      "Red No. 230(1) Aluminum Lake",
+      "Red No. 230(2) Aluminum Lake",
+      "Red No. 230-1 Aluminum Lake",
+      "Red No. 230-2 Aluminum Lake",
+      "Red No. 231 Aluminum Lake",
+      "Red No. 232 Aluminum Lake",
+      "Red No.227 Aluminum Lake",
+      "Red No.230 (1) Aluminum Lake",
+      "Red No.230 (2) Aluminum Lake",
+      "Red No.230(1) Aluminum Lake",
+      "Red No.230(2) Aluminum Lake",
+      "Red No.230-1 Aluminum Lake",
+      "Red No.230-2 Aluminum Lake",
+      "Red No.231 Aluminum Lake",
+      "Red No.232 Aluminum Lake",
+      "Yellow 202 (1) Aluminum Lake",
+      "Yellow 202 (2) Aluminum Lake",
+      "Yellow 202(1) Aluminum Lake",
+      "Yellow 202(2) Aluminum Lake",
+      "Yellow 202-1 Aluminum Lake",
+      "Yellow 202-2 Aluminum Lake",
+      "Yellow 203 Aluminum Lake",
+      "Yellow No. 202 (1) Aluminum Lake",
+      "Yellow No. 202 (2) Aluminum Lake",
+      "Yellow No. 202(1) Aluminum Lake",
+      "Yellow No. 202(2) Aluminum Lake",
+      "Yellow No. 202-1 Aluminum Lake",
+      "Yellow No. 202-2 Aluminum Lake",
+      "Yellow No. 203 Aluminum Lake",
+      "Yellow No.202 (1) Aluminum Lake",
+      "Yellow No.202 (2) Aluminum Lake",
+      "Yellow No.202(1) Aluminum Lake",
+      "Yellow No.202(2) Aluminum Lake",
+      "Yellow No.202-1 Aluminum Lake",
+      "Yellow No.202-2 Aluminum Lake",
+      "Yellow No.203 Aluminum Lake",
+      "だいだい色205号アルミニウムレーキ",
+      "だいだい色207号アルミニウムレーキ",
+      "橙205アルミニウムレーキ",
+      "橙207アルミニウムレーキ",
+      "緑201アルミニウムレーキ",
+      "緑204アルミニウムレーキ",
+      "緑205アルミニウムレーキ",
+      "緑色201号アルミニウムレーキ",
+      "緑色204号アルミニウムレーキ",
+      "緑色205号アルミニウムレーキ",
+      "褐201アルミニウムレーキ",
+      "褐色201号アルミニウムレーキ",
+      "赤227アルミニウムレーキ",
+      "赤230(1)アルミニウムレーキ",
+      "赤230(2)アルミニウムレーキ",
+      "赤230の(1)アルミニウムレーキ",
+      "赤230の(2)アルミニウムレーキ",
+      "赤231アルミニウムレーキ",
+      "赤232アルミニウムレーキ",
+      "赤色227号アルミニウムレーキ",
+      "赤色230号の(1)アルミニウムレーキ",
+      "赤色230号の(2)アルミニウムレーキ",
+      "赤色231号アルミニウムレーキ",
+      "赤色232号アルミニウムレーキ",
+      "青205アルミニウムレーキ",
+      "青色205号アルミニウムレーキ",
+      "黄202(1)アルミニウムレーキ",
+      "黄202(2)アルミニウムレーキ",
+      "黄202の(1)アルミニウムレーキ",
+      "黄202の(2)アルミニウムレーキ",
+      "黄203アルミニウムレーキ",
+      "黄色202号の(1)アルミニウムレーキ",
+      "黄色202号の(2)アルミニウムレーキ",
+      "黄色203号アルミニウムレーキ"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/48",
+    "text": "Aluminum Lakes of the listed colors are permitted tar colors in Japan (Tar Color Ordinance Art.3, Part 2 item 48: 19、21から24まで、28、30、32から34まで、37、39、40、45及び46に掲げるもののアルミニウムレーキ).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "19、21から24まで、28、30、32から34まで、37、39、40、45及び46に掲げるもののアルミニウムレーキ"
+    ]
+  },
+  {
+    "id": "jp-tar-2-49",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "28、34及び42並びに第一部の品目の4、7、8及び10に掲げるもののバリウムレーキ",
+    "aliases": [
+      "Blue 1 Barium Lake",
+      "Blue 202 Barium Lake",
+      "Blue No. 1 Barium Lake",
+      "Blue No. 202 Barium Lake",
+      "Blue No.1 Barium Lake",
+      "Blue No.202 Barium Lake",
+      "Orange 205 Barium Lake",
+      "Orange No. 205 Barium Lake",
+      "Orange No.205 Barium Lake",
+      "Red 104 (1) Barium Lake",
+      "Red 104(1) Barium Lake",
+      "Red 104-1 Barium Lake",
+      "Red No. 104 (1) Barium Lake",
+      "Red No. 104(1) Barium Lake",
+      "Red No. 104-1 Barium Lake",
+      "Red No.104 (1) Barium Lake",
+      "Red No.104(1) Barium Lake",
+      "Red No.104-1 Barium Lake",
+      "Yellow 203 Barium Lake",
+      "Yellow 4 Barium Lake",
+      "Yellow 5 Barium Lake",
+      "Yellow No. 203 Barium Lake",
+      "Yellow No. 4 Barium Lake",
+      "Yellow No. 5 Barium Lake",
+      "Yellow No.203 Barium Lake",
+      "Yellow No.4 Barium Lake",
+      "Yellow No.5 Barium Lake",
+      "だいだい色205号バリウムレーキ",
+      "橙205バリウムレーキ",
+      "赤104(1)バリウムレーキ",
+      "赤104の(1)バリウムレーキ",
+      "赤色104号の(1)バリウムレーキ",
+      "青1バリウムレーキ",
+      "青202バリウムレーキ",
+      "青色1号バリウムレーキ",
+      "青色202号バリウムレーキ",
+      "黄203バリウムレーキ",
+      "黄4バリウムレーキ",
+      "黄5バリウムレーキ",
+      "黄色203号バリウムレーキ",
+      "黄色4号バリウムレーキ",
+      "黄色5号バリウムレーキ"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/49",
+    "text": "Barium Lakes of the listed colors are permitted tar colors in Japan (Tar Color Ordinance Art.3, Part 2 item 49: 28、34及び42並びに第一部の品目の4、7、8及び10に掲げるもののバリウムレーキ).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "28、34及び42並びに第一部の品目の4、7、8及び10に掲げるもののバリウムレーキ"
+    ]
+  },
+  {
+    "id": "jp-tar-2-50",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "28、34及び40並びに第一部の品目の7、8及び10に掲げるもののジルコニウムレーキ",
+    "aliases": [
+      "Blue 1 Zirconium Lake",
+      "Blue No. 1 Zirconium Lake",
+      "Blue No.1 Zirconium Lake",
+      "Green 205 Zirconium Lake",
+      "Green No. 205 Zirconium Lake",
+      "Green No.205 Zirconium Lake",
+      "Orange 205 Zirconium Lake",
+      "Orange No. 205 Zirconium Lake",
+      "Orange No.205 Zirconium Lake",
+      "Yellow 203 Zirconium Lake",
+      "Yellow 4 Zirconium Lake",
+      "Yellow 5 Zirconium Lake",
+      "Yellow No. 203 Zirconium Lake",
+      "Yellow No. 4 Zirconium Lake",
+      "Yellow No. 5 Zirconium Lake",
+      "Yellow No.203 Zirconium Lake",
+      "Yellow No.4 Zirconium Lake",
+      "Yellow No.5 Zirconium Lake",
+      "だいだい色205号ジルコニウムレーキ",
+      "橙205ジルコニウムレーキ",
+      "緑205ジルコニウムレーキ",
+      "緑色205号ジルコニウムレーキ",
+      "青1ジルコニウムレーキ",
+      "青色1号ジルコニウムレーキ",
+      "黄203ジルコニウムレーキ",
+      "黄4ジルコニウムレーキ",
+      "黄5ジルコニウムレーキ",
+      "黄色203号ジルコニウムレーキ",
+      "黄色4号ジルコニウムレーキ",
+      "黄色5号ジルコニウムレーキ"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 2/50",
+    "text": "Zirconium Lakes of the listed colors are permitted tar colors in Japan (Tar Color Ordinance Art.3, Part 2 item 50: 28、34及び40並びに第一部の品目の7、8及び10に掲げるもののジルコニウムレーキ).",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "28、34及び40並びに第一部の品目の7、8及び10に掲げるもののジルコニウムレーキ"
+    ]
+  },
+  {
+    "id": "jp-tar-3-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.401",
+    "aliases": [
+      "Red 401",
+      "Red No. 401",
+      "Violamine R",
+      "ビオラミンR",
+      "赤401",
+      "赤色401号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/1",
+    "text": "Red No.401 (赤色401号(別名ビオラミンR(Violamine R))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 1). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色401号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.404",
+    "aliases": [
+      "Brilliant Fast Scarlet",
+      "Red 404",
+      "Red No. 404",
+      "ブリリアントファストスカーレット",
+      "赤404",
+      "赤色404号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/2",
+    "text": "Red No.404 (赤色404号(別名ブリリアントファストスカーレット(Brilliant Fast Scarlet))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 2). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色404号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.405",
+    "aliases": [
+      "Permanent Red F5R",
+      "Red 405",
+      "Red No. 405",
+      "パーマネントレッドF5R",
+      "赤405",
+      "赤色405号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/3",
+    "text": "Red No.405 (赤色405号(別名パーマネントレッドF5R(Permanent Red F5R))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 3). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色405号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.501",
+    "aliases": [
+      "Red 501",
+      "Red No. 501",
+      "Scarlet Red NF",
+      "スカーレットレッドNF",
+      "赤501",
+      "赤色501号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/4",
+    "text": "Red No.501 (赤色501号(別名スカーレットレッドNF(Scarlet Red NF))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 4). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色501号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.502",
+    "aliases": [
+      "Ponceau 3R",
+      "Red 502",
+      "Red No. 502",
+      "ポンソー3R",
+      "赤502",
+      "赤色502号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/5",
+    "text": "Red No.502 (赤色502号(別名ポンソー3R(Ponceau 3R))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 5). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色502号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.503",
+    "aliases": [
+      "Ponceau R",
+      "Red 503",
+      "Red No. 503",
+      "ポンソーR",
+      "赤503",
+      "赤色503号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/6",
+    "text": "Red No.503 (赤色503号(別名ポンソーR(Ponceau R))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 6). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色503号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.504",
+    "aliases": [
+      "Ponceau SX",
+      "Red 504",
+      "Red No. 504",
+      "ポンソーSX",
+      "赤504",
+      "赤色504号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/7",
+    "text": "Red No.504 (赤色504号(別名ポンソーSX(Ponceau SX))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 7). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色504号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.505",
+    "aliases": [
+      "Oil Red XO",
+      "Red 505",
+      "Red No. 505",
+      "オイルレッドXO",
+      "赤505",
+      "赤色505号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/8",
+    "text": "Red No.505 (赤色505号(別名オイルレッドXO(Oil Red XO))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 8). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色505号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Red No.506",
+    "aliases": [
+      "Fast Red S",
+      "Red 506",
+      "Red No. 506",
+      "ファストレッドS",
+      "赤506",
+      "赤色506号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/9",
+    "text": "Red No.506 (赤色506号(別名ファストレッドS(Fast Red S))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 9). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "赤色506号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-10",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.401",
+    "aliases": [
+      "Hanza Orange",
+      "Orange 401",
+      "Orange No. 401",
+      "だいだい色401号",
+      "ハンサオレンジ",
+      "橙401"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/10",
+    "text": "Orange No.401 (だいだい色401号(別名ハンサオレンジ(Hanza Orange))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 10). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色401号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-11",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.402",
+    "aliases": [
+      "Orange 402",
+      "Orange I",
+      "Orange No. 402",
+      "だいだい色402号",
+      "オレンジI",
+      "橙402"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/11",
+    "text": "Orange No.402 (だいだい色402号(別名オレンジI(Orange I))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 11). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色402号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-12",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Orange No.403",
+    "aliases": [
+      "Orange 403",
+      "Orange No. 403",
+      "Orange SS",
+      "だいだい色403号",
+      "オレンジSS",
+      "橙403"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/12",
+    "text": "Orange No.403 (だいだい色403号(別名オレンジSS(Orange SS))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 12). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "だいだい色403号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-13",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.401",
+    "aliases": [
+      "Hanza Yellow",
+      "Yellow 401",
+      "Yellow No. 401",
+      "ハンサイエロー",
+      "黄401",
+      "黄色401号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/13",
+    "text": "Yellow No.401 (黄色401号(別名ハンサイエロー(Hanza Yellow))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 13). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色401号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-14",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.402",
+    "aliases": [
+      "Polar Yellow 5G",
+      "Yellow 402",
+      "Yellow No. 402",
+      "ポーライエロー5G",
+      "黄402",
+      "黄色402号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/14",
+    "text": "Yellow No.402 (黄色402号(別名ポーライエロー5G(Polar Yellow 5G))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 14). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色402号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-15",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.403 (1)",
+    "aliases": [
+      "Naphthol Yellow S",
+      "Yellow 403 (1)",
+      "Yellow 403(1)",
+      "Yellow 403-1",
+      "Yellow No. 403 (1)",
+      "Yellow No. 403(1)",
+      "Yellow No. 403-1",
+      "Yellow No.403(1)",
+      "Yellow No.403-1",
+      "ナフトールイエローS",
+      "黄403(1)",
+      "黄403の(1)",
+      "黄色403号の(1)"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/15",
+    "text": "Yellow No.403 (1) (黄色403号の(1)(別名ナフトールイエローS(Naphthol Yellow S))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 15). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色403号の(1)"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-16",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.404",
+    "aliases": [
+      "Yellow 404",
+      "Yellow AB",
+      "Yellow No. 404",
+      "イエローAB",
+      "黄404",
+      "黄色404号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/16",
+    "text": "Yellow No.404 (黄色404号(別名イエローAB(Yellow AB))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 16). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色404号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-17",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.405",
+    "aliases": [
+      "Yellow 405",
+      "Yellow No. 405",
+      "Yellow OB",
+      "イエローOB",
+      "黄405",
+      "黄色405号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/17",
+    "text": "Yellow No.405 (黄色405号(別名イエローOB(Yellow OB))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 17). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色405号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-18",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.406",
+    "aliases": [
+      "Metanil Yellow",
+      "Yellow 406",
+      "Yellow No. 406",
+      "メタニルイエロー",
+      "黄406",
+      "黄色406号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/18",
+    "text": "Yellow No.406 (黄色406号(別名メタニルイエロー(Metanil Yellow))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 18). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色406号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-19",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Yellow No.407",
+    "aliases": [
+      "Fast Light Yellow 3G",
+      "Yellow 407",
+      "Yellow No. 407",
+      "ファストライトイエロー3G",
+      "黄407",
+      "黄色407号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/19",
+    "text": "Yellow No.407 (黄色407号(別名ファストライトイエロー3G(Fast Light Yellow 3G))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 19). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黄色407号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-20",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Green No.401",
+    "aliases": [
+      "Green 401",
+      "Green No. 401",
+      "Naphthol Green B",
+      "ナフトールグリーンB",
+      "緑401",
+      "緑色401号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/20",
+    "text": "Green No.401 (緑色401号(別名ナフトールグリーンB(Naphthol Green B))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 20). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "緑色401号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-21",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Green No.402",
+    "aliases": [
+      "Green 402",
+      "Green No. 402",
+      "Guinea Green B",
+      "ギネアグリーンB",
+      "緑402",
+      "緑色402号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/21",
+    "text": "Green No.402 (緑色402号(別名ギネアグリーンB(Guinea Green B))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 21). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "緑色402号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-22",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.403",
+    "aliases": [
+      "Blue 403",
+      "Blue No. 403",
+      "Sudan Blue B",
+      "スダンブルーB",
+      "青403",
+      "青色403号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/22",
+    "text": "Blue No.403 (青色403号(別名スダンブルーB(Sudan Blue B))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 22). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色403号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-23",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Blue No.404",
+    "aliases": [
+      "Blue 404",
+      "Blue No. 404",
+      "Phthalocyanine Blue",
+      "フタロシアニンブルー",
+      "青404",
+      "青色404号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/23",
+    "text": "Blue No.404 (青色404号(別名フタロシアニンブルー(Phthalocyanine Blue))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 23). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "青色404号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-24",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Purple No.401",
+    "aliases": [
+      "Alizurol Purple",
+      "Purple 401",
+      "Purple No. 401",
+      "Violet 401",
+      "Violet No. 401",
+      "Violet No.401",
+      "アリズロールパープル",
+      "紫401",
+      "紫色401号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/24",
+    "text": "Purple No.401 (紫色401号(別名アリズロールパープル(Alizurol Purple))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 24). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "紫色401号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-25",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Black No.401",
+    "aliases": [
+      "Black 401",
+      "Black No. 401",
+      "Naphthol Blue Black",
+      "ナフトールブルーブラック",
+      "黒401",
+      "黒色401号"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/25",
+    "text": "Black No.401 (黒色401号(別名ナフトールブルーブラック(Naphthol Blue Black))) is a permitted tar color in Japan (Tar Color Ordinance Art.3, Part 3 item 25). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "黒色401号"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-26",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "1、5から7まで、9、11、14、15、18、19、21、24及び25に掲げるもののアルミニウムレーキ",
+    "aliases": [
+      "Black 401 Aluminum Lake",
+      "Black No. 401 Aluminum Lake",
+      "Black No.401 Aluminum Lake",
+      "Green 402 Aluminum Lake",
+      "Green No. 402 Aluminum Lake",
+      "Green No.402 Aluminum Lake",
+      "Orange 402 Aluminum Lake",
+      "Orange No. 402 Aluminum Lake",
+      "Orange No.402 Aluminum Lake",
+      "Purple 401 Aluminum Lake",
+      "Purple No. 401 Aluminum Lake",
+      "Purple No.401 Aluminum Lake",
+      "Red 401 Aluminum Lake",
+      "Red 502 Aluminum Lake",
+      "Red 503 Aluminum Lake",
+      "Red 504 Aluminum Lake",
+      "Red 506 Aluminum Lake",
+      "Red No. 401 Aluminum Lake",
+      "Red No. 502 Aluminum Lake",
+      "Red No. 503 Aluminum Lake",
+      "Red No. 504 Aluminum Lake",
+      "Red No. 506 Aluminum Lake",
+      "Red No.401 Aluminum Lake",
+      "Red No.502 Aluminum Lake",
+      "Red No.503 Aluminum Lake",
+      "Red No.504 Aluminum Lake",
+      "Red No.506 Aluminum Lake",
+      "Violet 401 Aluminum Lake",
+      "Violet No. 401 Aluminum Lake",
+      "Violet No.401 Aluminum Lake",
+      "Yellow 402 Aluminum Lake",
+      "Yellow 403 (1) Aluminum Lake",
+      "Yellow 403(1) Aluminum Lake",
+      "Yellow 403-1 Aluminum Lake",
+      "Yellow 406 Aluminum Lake",
+      "Yellow 407 Aluminum Lake",
+      "Yellow No. 402 Aluminum Lake",
+      "Yellow No. 403 (1) Aluminum Lake",
+      "Yellow No. 403(1) Aluminum Lake",
+      "Yellow No. 403-1 Aluminum Lake",
+      "Yellow No. 406 Aluminum Lake",
+      "Yellow No. 407 Aluminum Lake",
+      "Yellow No.402 Aluminum Lake",
+      "Yellow No.403 (1) Aluminum Lake",
+      "Yellow No.403(1) Aluminum Lake",
+      "Yellow No.403-1 Aluminum Lake",
+      "Yellow No.406 Aluminum Lake",
+      "Yellow No.407 Aluminum Lake",
+      "だいだい色402号アルミニウムレーキ",
+      "橙402アルミニウムレーキ",
+      "紫401アルミニウムレーキ",
+      "紫色401号アルミニウムレーキ",
+      "緑402アルミニウムレーキ",
+      "緑色402号アルミニウムレーキ",
+      "赤401アルミニウムレーキ",
+      "赤502アルミニウムレーキ",
+      "赤503アルミニウムレーキ",
+      "赤504アルミニウムレーキ",
+      "赤506アルミニウムレーキ",
+      "赤色401号アルミニウムレーキ",
+      "赤色502号アルミニウムレーキ",
+      "赤色503号アルミニウムレーキ",
+      "赤色504号アルミニウムレーキ",
+      "赤色506号アルミニウムレーキ",
+      "黄402アルミニウムレーキ",
+      "黄403(1)アルミニウムレーキ",
+      "黄403の(1)アルミニウムレーキ",
+      "黄406アルミニウムレーキ",
+      "黄407アルミニウムレーキ",
+      "黄色402号アルミニウムレーキ",
+      "黄色403号の(1)アルミニウムレーキ",
+      "黄色406号アルミニウムレーキ",
+      "黄色407号アルミニウムレーキ",
+      "黒401アルミニウムレーキ",
+      "黒色401号アルミニウムレーキ"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/26",
+    "text": "Aluminum Lakes of the listed colors are permitted tar colors in Japan (Tar Color Ordinance Art.3, Part 3 item 26: 1、5から7まで、9、11、14、15、18、19、21、24及び25に掲げるもののアルミニウムレーキ). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1、5から7まで、9、11、14、15、18、19、21、24及び25に掲げるもののアルミニウムレーキ"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  },
+  {
+    "id": "jp-tar-3-27",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "INGREDIENT",
+    "target": "11及び21に掲げるもののバリウムレーキ",
+    "aliases": [
+      "Green 402 Barium Lake",
+      "Green No. 402 Barium Lake",
+      "Green No.402 Barium Lake",
+      "Orange 402 Barium Lake",
+      "Orange No. 402 Barium Lake",
+      "Orange No.402 Barium Lake",
+      "だいだい色402号バリウムレーキ",
+      "橙402バリウムレーキ",
+      "緑402バリウムレーキ",
+      "緑色402号バリウムレーキ"
+    ],
+    "ruleStatus": "ALLOWED",
+    "citation": "Japan Tar Color Ordinance Part 3/27",
+    "text": "Barium Lakes of the listed colors are permitted tar colors in Japan (Tar Color Ordinance Art.3, Part 3 item 27: 11及び21に掲げるもののバリウムレーキ). Part 3 colors may be used only in cosmetics not used on mucosa.",
+    "sourceUrl": "https://laws.e-gov.go.jp/law/341M50000100030",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "11及び21に掲げるもののバリウムレーキ"
+    ],
+    "excludedFields": [
+      "LIP_PRODUCT",
+      "EYE_PRODUCT",
+      "ORAL_HYGIENE"
+    ]
+  }
+]

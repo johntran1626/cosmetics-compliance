@@ -48,44 +48,46 @@ DUAL_CAPS = {
     (3, 6): [{"appliesTo": "RINSE_OFF", "maxPct": 2.0}],
     (4, 38): [{"appliesTo": "RINSE_OFF", "maxPct": 2.0}],
 }
+DUAL_PARTNER = {(3, 8): (4, 42), (4, 42): (3, 8), (3, 21): (4, 51), (4, 51): (3, 21),
+                (3, 4): (4, 7), (4, 7): (3, 4), (3, 6): (4, 38), (4, 38): (3, 6)}
 DUAL_PRODUCT_TYPES = {(3, 6): ["RINSE_OFF"], (4, 38): ["RINSE_OFF"]}
 
 # Revisions published after 2015 that replace a row. The new card applies from `effective`
 # (WARN with the date before then); the old card is superseded on that date.
 REVISIONS = [
     {"t": 3, "n": 8, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att11.txt",
-     "quote": "体用产品、接触粘膜的产品", "limits": DUAL_CAPS[(3, 8)],
+     "quote": "体用产品、接触粘膜的产品", "limits": DUAL_CAPS[(3, 8)], "limit_quotes": ["(a) 3.0%", "(b) 2.0%"],
      "text": "Salicylic acid (revised): (a) rinse-off hair products 3.0%; (b) leave-on and rinse-off skin products other than body, mucous-membrane-contact (e.g. eye shadow, mascara, eyeliner, lipstick) and deodorant products 2.0%; (c) body, mucous-membrane-contact and deodorant products 0.5%. Not for products for children under 3 or with an inhalation risk. Label: contains salicylic acid; not for children under 3."},
     {"t": 4, "n": 16, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att12.txt",
      "quote": "Climbazole",
      "text": "Climbazole (revised): (a) 0.5% in rinse-off hair products; (b) 0.2% in face (including neck), eye, lip and leave-on hair products."},
     {"t": 4, "n": 31, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att13.txt",
-     "quote": "Methylisothiazolinone", "limits": [{"appliesTo": "RINSE_OFF", "maxPct": 0.0015}], "productTypes": ["RINSE_OFF"],
+     "quote": "Methylisothiazolinone", "limit_quotes": ["0.0015%"], "limits": [{"appliesTo": "RINSE_OFF", "maxPct": 0.0015}], "productTypes": ["RINSE_OFF"],
      "text": "Methylisothiazolinone (revised): 0.0015%, rinse-off products only."},
     {"t": 4, "n": 40, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att14.txt",
-     "quote": "Polyaminopropyl biguanide", "limits": [{"maxPct": 0.1}],
+     "quote": "Polyaminopropyl biguanide", "limit_quotes": ["0.1%"], "limits": [{"maxPct": 0.1}],
      "text": "Polyaminopropyl biguanide (revised): 0.1%; not for products with an inhalation risk."},
     {"t": 5, "n": 3, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att15.txt",
-     "quote": "Benzophenone-3", "limits": [{"maxPct": 6.0}],
+     "quote": "Benzophenone-3", "limit_quotes": ["(a) 面部（含颈部）产品、眼部产品、口唇产品和手部产品6%"], "limits": [{"maxPct": 6.0}],
      "text": "Benzophenone-3 (revised): (a) face (including neck), eye, lip and hand products 6%, not for products with an inhalation risk; (b) body products 2.2%; (c) other products 0.5%. Label: contains benzophenone-3."},
     {"t": 5, "n": 17, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att16.txt",
-     "quote": "Homosalate", "limits": [{"maxPct": 7.34}],
+     "quote": "Homosalate", "limit_quotes": ["面部（含颈部）产品、眼部产品、口唇产品 7.34%"], "limits": [{"maxPct": 7.34}],
      "text": "Homosalate (revised): face (including neck), eye and lip products only, 7.34%; not for products with an inhalation risk."},
     {"t": 5, "n": 20, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att17.txt",
-     "quote": "Octocrylene", "limits": [{"maxPct": 10.0}],
+     "quote": "Octocrylene", "limit_quotes": ["(a) 气雾产品9% (b) 其他产品10%"], "limits": [{"maxPct": 10.0}],
      "text": "Octocrylene (revised): (a) aerosol products 9%; (b) other products 10%."},
     {"t": 7, "n": 73, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att18.txt",
-     "quote": "Toluene-2,5-diamine", "dye": ("2.0", None),
+     "quote": "Toluene-2,5-diamine", "limit_quotes": ["2.0%"], "dye": ("2.0", None),
      "text": "Toluene-2,5-diamine (revised): oxidative hair dye products 2.0%. Label: contains phenylenediamines."},
     {"t": 7, "n": 74, "notice": "NMPA 2026 No.6", "effective": "2028-01-01", "file": "amendments/2026-6-att19.txt",
-     "quote": "Toluene-2,5-diamine sulfate", "dye": ("2.0", None),
+     "quote": "Toluene-2,5-diamine sulfate", "limit_quotes": ["2.0%（以游离基计）"], "dye": ("2.0", None),
      "text": "Toluene-2,5-diamine sulfate (revised): oxidative hair dye products 2.0% (as free base). Label: contains phenylenediamines."},
     {"t": 4, "n": 34, "notice": "NMPA 2026 No.48", "effective": "2028-06-01", "file": "amendments/2026-48-att2.txt",
-     "quote": "Biphenyl-2-ol and its salts",
+     "quote": "Biphenyl-2-ol and its salts", "limit_quotes": ["(a)总量0.2%（以苯酚计）", "(b)总量0.15%（以苯酚计）"],
      "limits": [{"appliesTo": "RINSE_OFF", "maxPct": 0.2}, {"appliesTo": "LEAVE_ON", "maxPct": 0.15}],
      "text": "o-Phenylphenol and its salts (revised): (a) rinse-off products 0.2% total (as phenol); (b) leave-on products 0.15% total (as phenol); not for products with an inhalation risk. Label (rinse-off): avoid contact with eyes."},
     {"t": 7, "n": 37, "notice": "NMPA 2026 No.48", "effective": "2028-06-01", "file": "amendments/2026-48-att3.txt",
-     "quote": "Acid Violet 43", "dye": (None, "0.5"),
+     "quote": "Acid Violet 43", "limit_quotes": ["0.5%"], "dye": (None, "0.5"),
      "text": "Acid Violet 43 (CI 60730) (revised): non-oxidative hair dye products 0.5%; dye purity at least 80% with impurity limits."},
 ]
 # Rows a later notice abolishes or turns into a ban (Table 1), from the given date.
@@ -100,11 +102,11 @@ SUPERSEDED = {
 # New hair dye rows (NMPA 2026 No.113, in force on publication).
 NEW_DYES = [
     {"n": 76, "cn": "酸性黄23号", "inci": "Acid Yellow 23", "ci": "CI 19140", "dye": (None, "0.5"),
-     "file": "amendments/2026-113-att5.txt", "quote": "ACID YELLOW 23", "note": "Dye purity at least 87% with impurity limits."},
+     "file": "amendments/2026-113-att5.txt", "quote": "ACID YELLOW 23", "limit_quotes": ["0.5%"], "note": "Dye purity at least 87% with impurity limits."},
     {"n": 77, "cn": "酸性蓝9号", "inci": "Acid Blue 9", "ci": "CI 42090", "dye": (None, "0.5"),
-     "file": "amendments/2026-113-att3.txt", "quote": "ACID BLUE 9", "note": "Dye purity at least 85% with impurity limits."},
+     "file": "amendments/2026-113-att3.txt", "quote": "ACID BLUE 9", "limit_quotes": ["0.5%"], "note": "Dye purity at least 85% with impurity limits."},
     {"n": 78, "cn": "碱性紫2号", "inci": "Basic Violet 2", "ci": "CI 42520", "dye": ("1.0", "0.5"),
-     "file": "amendments/2026-113-att4.txt", "quote": "BASIC VIOLET 2", "note": ""},
+     "file": "amendments/2026-113-att4.txt", "quote": "BASIC VIOLET 2", "limit_quotes": ["1.0%", "0.5%"], "note": ""},
 ]
 NOTES = {
     (6, 44): "NMPA 2026 No.113 revised the impurity requirements of this entry (in force on publication).",
@@ -116,6 +118,41 @@ def nfkc(s):
     s = re.sub(r"\s+", " ", s).strip()
     # PDF text puts spaces between spaced-out Chinese characters ("羟 基 酸"); Chinese has none.
     return re.sub(r"(?<=[\u4e00-\u9fff，、：；（）])\s+(?=[\u4e00-\u9fff，、：；（）])", "", s)
+
+
+def squash(s):
+    """Matching form used by the rule contract: NFKC, lower case, no hyphens or whitespace."""
+    s = unicodedata.normalize("NFKC", s).lower().replace("\u2019", "'")
+    s = re.sub(r"[\-\u2010-\u2015\u2212]", "", s)
+    return re.sub(r"[\s\x00-\x1f\x7f\u00ad\u200b-\u200d\ufeff]+", "", s)
+
+
+def source_corpus(pdf):
+    """The saved source as the rule contract reads it (pdftotext -layout and -raw), squashed."""
+    import subprocess
+    out = [subprocess.run(["pdftotext", mode, pdf, "-"], check=True, capture_output=True, text=True).stdout
+           for mode in ("-layout", "-raw")]
+    return squash("\n".join(out).replace("\uf061", "α").replace("\uf062", "β"))
+
+
+def row_quotes(row, corpus):
+    """Verbatim quotes for a row: each printed line of its cells (name, scope, limits, conditions,
+    warnings), kept only where that line is found as printed in the source text."""
+    out = []
+    for band in row["cells"]:
+        for col, lines in sorted(band.get("_lines", {}).items(), key=lambda kv: int(kv[0])):
+            if int(col) == 0:
+                continue  # serial number
+            for line in lines:
+                words = re.sub(r"\s+", " ", line.replace("\uf061", "α").replace("\uf062", "β")).strip().split(" ")
+                # The whole line, or else its longest leading part printed as such (a subscript
+                # such as the 3 of NH3 is read at the end of the line).
+                for k in range(len(words), 0, -1):
+                    q = " ".join(words[:k])
+                    if (len(squash(q)) >= 4 or "%" in q) and squash(q) in corpus:
+                        out.append(q)
+                        break
+    return list(dict.fromkeys(out))
 
 
 def clean(s):
@@ -183,7 +220,7 @@ def row_cells(row):
     merged = {}
     for band in row["cells"]:
         for k, v in band.items():
-            if k == "_sub" or not v:
+            if str(k).startswith("_") or not v:
                 continue
             k = str(k)
             merged[k] = f"{merged[k]} {v}" if k in merged else v
@@ -230,13 +267,21 @@ def salts_and_esters(en, known):
 
 def build(pdf, known):
     cards, review, unstructured = [], [], []
+    corpus = source_corpus(pdf)
+    quotes = {}
     for t in (3, 4, 5, 6, 7):
         for row in tables.read_table(pdf, t):
+            quotes[(t, row["n"])] = row_quotes(row, corpus)
             n = row["n"]
             c = row_cells(row)
             raw = " ".join(c.get(k, "") for k in ("1", "2", "3", "4"))
             purpose = t in PURPOSE_NOTE and PURPOSE_NOTE[t] in nfkc(raw).replace(" ", "")
-            names = names_for(c, t, known)
+            subs = [b["_sub"] for b in row["cells"] if b.get("_sub")]
+            if subs and t in (3, 4, 5):
+                # A row that lists several substances ((1), (2)): names per substance, not merged.
+                names = [x for sub in subs[0] for x in names_for({str(k): v for k, v in sub.items()}, t, known)]
+            else:
+                names = names_for(c, t, known)
             if t == 4:
                 names += salts_and_esters(clean(c.get("2", "")), known)
             names = list(dict.fromkeys(names))
@@ -324,9 +369,14 @@ def build(pdf, known):
                 card["supersededOn"] = when
                 parts.append(f"From {when}: {why}")
             card["text"] = " ".join(parts)
+            card["sourceQuotes"] = quotes[(t, n)]
             if card["ruleStatus"] == "RESTRICTED" and not card.get("limits") and t != 6:
                 unstructured.append(card["citation"])
             cards.append(card)
+    # A dual-listed cap comes from both rows (Table 3 note 1, Table 4 note 2): quote the partner row too.
+    by_key = {(int(c["citation"].split("Table ")[1].split("/")[0]), int(c["citation"].rsplit("/", 1)[1])): c for c in cards}
+    for (t, n), partner in DUAL_PARTNER.items():
+        by_key[(t, n)]["sourceQuotes"] = list(dict.fromkeys(by_key[(t, n)]["sourceQuotes"] + quotes[partner]))
     return cards, review, unstructured
 
 
@@ -348,13 +398,14 @@ def revisions(by_key, src_dir):
     for r in REVISIONS:
         old = by_key[(r["t"], r["n"])]
         source = nfkc(open(os.path.join(src_dir, r["file"]), encoding="utf-8").read())
-        if nfkc(r["quote"]) not in source:
-            raise SystemExit(f"quote for T{r['t']}#{r['n']} not in {r['file']}")
+        for q in [r["quote"], *r.get("limit_quotes", [])]:
+            if nfkc(q) not in source:
+                raise SystemExit(f"quote {q!r} for T{r['t']}#{r['n']} not in {r['file']}")
         old["supersededOn"] = r["effective"]
         old["text"] += f" Replaced from {r['effective']} by the revision in {r['notice']}."
         card = {k: old[k] for k in ("markets", "kind", "target", "aliases", "citation", "sourceUrl", "lastVerified")}
         card.update({"id": f"{old['id']}-rev-{r['effective'][:4]}", "ruleStatus": "RESTRICTED",
-                     "effectiveDate": r["effective"], "sourceQuotes": [r["quote"]],
+                     "effectiveDate": r["effective"], "sourceQuotes": [r["quote"], *r.get("limit_quotes", [])],
                      "text": f"{r['text']} ({r['notice']}, in force from {r['effective']}; replaces the 2015 entry.) "
                              f"Source file: data/sources/china/{r['file']}."})
         if r.get("limits"):
@@ -367,12 +418,13 @@ def revisions(by_key, src_dir):
         out.append(card)
     for d in NEW_DYES:
         source = nfkc(open(os.path.join(src_dir, d["file"]), encoding="utf-8").read())
-        if nfkc(d["quote"]) not in source:
-            raise SystemExit(f"quote for T7#{d['n']} not in {d['file']}")
+        for q in [d["quote"], *d.get("limit_quotes", [])]:
+            if nfkc(q) not in source:
+                raise SystemExit(f"quote {q!r} for T7#{d['n']} not in {d['file']}")
         card = {"id": f"cn-stsc-7-{d['n']}", "markets": ["CN_NMPA"], "kind": "INGREDIENT",
                 "target": d["inci"], "aliases": [d["cn"], d["ci"], d["ci"].replace(" ", "")],
                 "ruleStatus": "RESTRICTED", "citation": f"China STSC 2015 Table 7/{d['n']}",
-                "effectiveDate": "2026-11-29", "sourceQuotes": [d["quote"]], "sourceUrl": SOURCE_URL,
+                "effectiveDate": "2026-11-29", "sourceQuotes": [d["quote"], *d.get("limit_quotes", [])], "sourceUrl": SOURCE_URL,
                 "lastVerified": TODAY}
         ox, nonox = d["dye"]
         set_dye(card, f"{ox}%" if ox else "", f"{nonox}%" if nonox else "")
@@ -405,7 +457,12 @@ def main(pdf, iecic_path, out_path, review_path):
         f.write(f"- Superseded rows: {', '.join(f'T{t}#{n} on {d}' for (t, n), (d, _) in SUPERSEDED.items())}\n")
         f.write(f"- Cards with structured limits: {structured_n}\n")
         f.write(f"- Restricted with no structured limit (WARN with full conditions): {len(unstructured)}\n")
-        f.write(f"- Parse notes: {'; '.join(review) or 'none'}\n\n")
+        f.write(f"- Parse notes: {'; '.join(review) or 'none'}\n")
+        f.write("- Quotes: every printed line of the row's cells that pdftotext prints the same way (else its longest "
+                "leading part); dual-listed caps also quote the partner row; revisions and new dyes quote their notice "
+                "attachment, including the cell stating each limit.\n")
+        f.write("- Name forms (contract): Table 5 #25 and Table 6 #119 Chinese names break across PDF pages "
+                "(128-129, 145-146), so only the part before the page break is matched.\n\n")
         f.write(f"## Names not found in IECIC ({len(not_in_iecic)}): check spelling or add curated aliases\n\n")
         f.writelines(f"- {x}\n" for x in not_in_iecic)
         f.write("\n## Every card\n\n")

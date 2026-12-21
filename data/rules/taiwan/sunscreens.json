@@ -1,0 +1,732 @@
+[
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/1",
+    "text": "Ethylhexyl dimethyl PABA (CAS 21245-02-3) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #1). 限量標準: 8%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Ethylhexyl 4-(dimethylamino)benzo-ate/Padimate O",
+      "8%"
+    ],
+    "id": "tw-sunscreen-1",
+    "target": "Ethylhexyl dimethyl PABA",
+    "aliases": [
+      "2-Ethylhexyl 4-(dimethylamino)benzoate",
+      "4-Dimethylaminobenzoate of ethyl-2-hexyl",
+      "4-Dimethylaminobenzoate of ethyl-2-hexyl (octyl dimethyl PABA)",
+      "octyl dimethyl PABA",
+      "Padimate O"
+    ],
+    "limits": [
+      {
+        "maxPct": 8.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/2",
+    "text": "Benzophenone-3 (CAS 131-57-7) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #2). 限量標準: 6% ( 作為保護劑用途,限量≤ 0.5%). 應刊載之注意事項 (required label warning): 本產品含二苯酮-3 。 (添加≤ 0.5%或作為保護劑用途,得免刊載該注意事項)",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Hydroxy-4-methoxybe nzophenone/ Oxybenzone",
+      "6%"
+    ],
+    "id": "tw-sunscreen-2",
+    "target": "Benzophenone-3",
+    "aliases": [
+      "2-Hydroxy-4-methoxy-benzophenone",
+      "2-Hydroxy-4-methoxybenzophenone",
+      "Oxybenzone"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/3",
+    "text": "Benzophenone-4 (CAS 4065-45-6, 6628-37-1) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #3). 限量標準: 5% (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Hydroxy-4-methoxybe nzophenone-5-sulfonic acid and its sodium salt/ Sulisobenzone",
+      "5% (以 acid 計)"
+    ],
+    "id": "tw-sunscreen-3",
+    "target": "Benzophenone-4",
+    "aliases": [
+      "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid",
+      "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid (Benzophenone-4)",
+      "Sulisobenzone"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/3",
+    "text": "Benzophenone-4 (CAS 4065-45-6, 6628-37-1) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #3). 限量標準: 5% (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Hydroxy-4-methoxybe nzophenone-5-sulfonic acid and its sodium salt/ Sulisobenzone"
+    ],
+    "id": "tw-sunscreen-3-salts",
+    "target": "Benzophenone-5",
+    "aliases": []
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/4",
+    "text": "Homosalate (CAS 118-56-9) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #4). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzoic acid, 2-hydroxy-,3,3,5-trimeth ylcyclohexyl ester/ Homosalate",
+      "10%"
+    ],
+    "id": "tw-sunscreen-4",
+    "target": "Homosalate",
+    "aliases": [
+      "Benzoic acid, 2-hydroxy-,3,3,5-trimethylcyclohexyl ester"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/5",
+    "text": "Ethylhexyl methoxycinnamate (CAS 5466-77-3) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #5). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Ethylhexyl 4-methoxycinnamate/ Octinoxate",
+      "10%"
+    ],
+    "id": "tw-sunscreen-5",
+    "target": "Ethylhexyl methoxycinnamate",
+    "aliases": [
+      "2-Ethylhexyl 4-methoxycinnamate",
+      "Octinoxate",
+      "Octyl methoxycinnamate"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/6",
+    "text": "Ethylhexyl salicylate (CAS 118-60-5) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #6). 限量標準: 5%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Ethylhexyl salicylate/ Octisalate",
+      "5%"
+    ],
+    "id": "tw-sunscreen-6",
+    "target": "Ethylhexyl salicylate",
+    "aliases": [
+      "2-Ethylhexyl salicylate",
+      "2-Ethylhexyl salicylate (Octyl Salicylate)",
+      "Octisalate",
+      "Octyl Salicylate"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/7",
+    "text": "Phenylbenzimidazole sulfonic acid (CAS 27503-81-7) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #7). 限量標準: 8% (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Phenylbenzimidazole-5 -sulfonic acid and its po-tassium, sodium and tri-ethanolamine salts/Ensulizole",
+      "8% (以 acid 計)"
+    ],
+    "id": "tw-sunscreen-7",
+    "target": "Phenylbenzimidazole sulfonic acid",
+    "aliases": [
+      "2-Phenylbenzimidazole-5-sulphonic acid",
+      "Ensulizole"
+    ],
+    "limits": [
+      {
+        "maxPct": 8.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/8",
+    "text": "Butyl methoxydibenzoylmethane (CAS 70356-09-1) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #8). 限量標準: 5%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl) pro-pane-1,3-dione/ Avobenzone",
+      "5%"
+    ],
+    "id": "tw-sunscreen-8",
+    "target": "Butyl methoxydibenzoylmethane",
+    "aliases": [
+      "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl) propane-1,3-dione",
+      "1-(4-Tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione",
+      "Avobenzone"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/9",
+    "text": "Terephthalylidene dicamphor sulfonic acid (CAS 90457-82-2, 92761-26-7) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #9). 限量標準: 10% (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3,3'-(1,4-Phenylenedimet hylene)bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-ylmethanes ulfonic acid) and its salts/Ecamsule",
+      "10% (以 acid 計)"
+    ],
+    "id": "tw-sunscreen-9",
+    "target": "Terephthalylidene dicamphor sulfonic acid",
+    "aliases": [
+      "Ecamsule"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/10",
+    "text": "Octocrylene (CAS 6197-30-4) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #10). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2-Cyano-3,3-diphenylacr ylic acid, 2-ethylhexyl ester/Octocrylene",
+      "10%"
+    ],
+    "id": "tw-sunscreen-10",
+    "target": "Octocrylene",
+    "aliases": [
+      "2-Cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester",
+      "2-Cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester (Octocrylene)",
+      "2-Cyano-3,3-diphenylacrylic acid, 2-ethylhexyl ester"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/11",
+    "text": "Zinc oxide (CAS 1314-13-2) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #11). 限量標準: 25% (倘作為收斂劑用途,限量≤ 10%).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Zinc oxide"
+    ],
+    "id": "tw-sunscreen-11",
+    "target": "Zinc oxide",
+    "aliases": [
+      "Zinc Oxide (nano)"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/12",
+    "text": "Drometrizole trisiloxane is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #12). 限量標準: 15%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Phe-nol,2-(2H-benzotriazol-2 -yl)-4-methyl-6-(2-methy l-3-(1,3,3,3-tetramethyl-1 -(trimethylsilyl)oxy)disil oxanyl)propyl)",
+      "15%"
+    ],
+    "id": "tw-sunscreen-12",
+    "target": "Drometrizole trisiloxane",
+    "aliases": [
+      "Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)disiloxanyl)propyl)"
+    ],
+    "limits": [
+      {
+        "maxPct": 15.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/13",
+    "text": "Methylene bis-benzotriazolyl tetramethylbutylphenol is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #13). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,2'-Methylene-bis(6-(2 H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)/Bisoctrizole",
+      "10%"
+    ],
+    "id": "tw-sunscreen-13",
+    "target": "Methylene bis-benzotriazolyl tetramethylbutylphenol",
+    "aliases": [
+      "2,2'-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)",
+      "Bisoctrizole"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/14",
+    "text": "Bis-ethylhexyloxyphenol methoxyphenyl triazine is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #14). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl) bis(5-((2-ethylhexyl)oxy) phenol)/Bemotrizinol",
+      "10%"
+    ],
+    "id": "tw-sunscreen-14",
+    "target": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
+    "aliases": [
+      "2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl) bis(5-((2-ethylhexyl)oxy) phenol)",
+      "Bemotrizinol"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/15",
+    "text": "Polysilicone-15 is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #15). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Dimethicodiethylben-zalmalonate",
+      "10%"
+    ],
+    "id": "tw-sunscreen-15",
+    "target": "Polysilicone-15",
+    "aliases": [
+      "Dimethicodiethylbenzalmalonate"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/16",
+    "text": "Ethylhexyl triazone (CAS 88122-99-0) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #16). 限量標準: 5%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "2,4,6-Trianilino-(pcarbo-2'-ethylhexyl-1'-oxy)-1,3, 5-triazine",
+      "5%"
+    ],
+    "id": "tw-sunscreen-16",
+    "target": "Ethylhexyl triazone",
+    "aliases": [
+      "2,4,6-Trianilino-(pcarbo-2'-ethylhexyl-1'-oxy)-1,3,5-triazine",
+      "Octyl triazone"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/17",
+    "text": "Diethylamino hydroxybenzoyl hexyl benzoate is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #17). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzoic acid, 2-[-4-(diethylamino)-2-hy droxybenzoyl]-, hexylester",
+      "10%"
+    ],
+    "id": "tw-sunscreen-17",
+    "target": "Diethylamino hydroxybenzoyl hexyl benzoate",
+    "aliases": [
+      "Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-, hexylester"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/18",
+    "text": "Benzylidene camphor sulfonic acid (CAS 56039-58-8) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #18). 限量標準: 6% (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "al-pha-(2-Oxoborn-3-yliden e)-toluene-4-sulphonic acid and its salts",
+      "6% (以 acid 計)"
+    ],
+    "id": "tw-sunscreen-18",
+    "target": "Benzylidene camphor sulfonic acid",
+    "aliases": [
+      "alpha-(2-Oxoborn-3-ylidene) toluene-4-sulphonic acid"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/19",
+    "text": "Camphor benzalkonium methosulfate (CAS 52793-97-2) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #19). 限量標準: 6%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "N,N,N-Trimethyl-4-(2-ox oborn-3-ylidenemethyl) aniliniummethyl sulfate",
+      "6%"
+    ],
+    "id": "tw-sunscreen-19",
+    "target": "Camphor benzalkonium methosulfate",
+    "aliases": [
+      "N,N,N-Trimethyl-4-(2-oxoborn-3-ylidene methyl) anilinium methyl sulphate",
+      "N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) aniliniummethyl sulfate"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/20",
+    "text": "Diethylhexyl butamido triazone is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #20). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Benzoic acid, 4,4-((6-((4-(((1,1-dimeth ylethyl)amino)carbonyl) phe-nyl)amino)-1,3,5-triazine -2,4-diyl)diimino) bis-, bis (2-ethylhexyl) ester/ Iscotrizinol",
+      "10%"
+    ],
+    "id": "tw-sunscreen-20",
+    "target": "Diethylhexyl butamido triazone",
+    "aliases": [
+      "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl)amino)carbonyl) phenyl)amino)-1,3,5-triazine-2,4-diyl)diimino) bis-, bis (2-ethylhexyl) ester",
+      "Iscotrizinol"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/21",
+    "text": "Disodium phenyl dibenzimidazole tetrasulfonate is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #21). 限量標準: 10% (以 acid 計).",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Sodium salt of 2,2'-bis(1,4-phenylene)-1Hbenzimidazole-4,6-dis ulfonic acid)/ Bisdisulizole disodium"
+    ],
+    "id": "tw-sunscreen-21",
+    "target": "Disodium phenyl dibenzimidazole tetrasulfonate",
+    "aliases": [
+      "Bisdisulizole disodium",
+      "Sodium salt of 2,2'-bis(1,4-phenylene)-1Hbenzimidazole-4,6-disulfonic acid)"
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/22",
+    "text": "Isoamyl p-methoxycinnamate (CAS 71617-10-2) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #22). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Isopen-tyl-4-methoxycinnamate/ Amiloxate",
+      "10%"
+    ],
+    "id": "tw-sunscreen-22",
+    "target": "Isoamyl p-methoxycinnamate",
+    "aliases": [
+      "Amiloxate",
+      "Isopentyl-4-methoxycinnamate",
+      "Isopentyl-4-methoxycinnamate (Isoamyl p-methoxycinnamate)"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/23",
+    "text": "4-Methylbenzylidene camphor (CAS 36861-47-9, 38102-62-4) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #23). 限量標準: 4%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "3-(4-Methylbenzylidene)-d1 camphor/ Enzacamene",
+      "4%"
+    ],
+    "id": "tw-sunscreen-23",
+    "target": "4-Methylbenzylidene camphor",
+    "aliases": [
+      "3-(4'-Methylbenzylidene)-camphor",
+      "3-(4-Methylbenzylidene)-d1 camphor",
+      "Enzacamene"
+    ],
+    "limits": [
+      {
+        "maxPct": 4.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/24",
+    "text": "PEG-25 PABA is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #24). 限量標準: 10%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Ethoxylated ethyl-4-aminobenzoate",
+      "10%"
+    ],
+    "id": "tw-sunscreen-24",
+    "target": "PEG-25 PABA",
+    "aliases": [
+      "Ethoxylated ethyl-4-aminobenzoate"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/25",
+    "text": "Polyacrylamidomethyl benzylidene camphor is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #25). 限量標準: 6%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene) methyl]benzyl}acrylamide",
+      "6%"
+    ],
+    "id": "tw-sunscreen-25",
+    "target": "Polyacrylamidomethyl benzylidene camphor",
+    "aliases": [
+      "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene) methyl]benzyl}acrylamide"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/26",
+    "text": "Tris-biphenyl triazine (CAS 31274-51-8) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #26). 限量標準: 10%. 限制規定 (conditions): 不得使用於噴霧製劑",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-",
+      "10%"
+    ],
+    "id": "tw-sunscreen-26",
+    "target": "Tris-biphenyl triazine",
+    "aliases": [
+      "1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "markets": [
+      "TW_TFDA"
+    ],
+    "kind": "INGREDIENT",
+    "ruleStatus": "RESTRICTED",
+    "citation": "Taiwan TFDA Sunscreen List/27",
+    "text": "Titanium dioxide (CAS 1317-70-0, 1317-80-2, 13463-67-7) is a UV filter restricted in cosmetics in Taiwan (Taiwan TFDA Sunscreen List #27). 限量標準: 25%.",
+    "sourceUrl": "https://cosmeticregulation.fda.gov.tw/rules_info.php?ms=ZXFfSUQ9MzQz",
+    "effectiveDate": "2024-07-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "Titanium dioxide"
+    ],
+    "id": "tw-sunscreen-27",
+    "target": "Titanium dioxide",
+    "aliases": [
+      "Titanium dioxide (nano)"
+    ]
+  }
+]

@@ -1,0 +1,644 @@
+# India IS 4707 Part 2 Annex A (prohibited): review notes
+
+Source: IS 4707 (Part 2) : 2025 (Fifth Revision, BIS, August 2025), Annex A "List of substances which
+must not form part of the composition of cosmetic products". Built by
+`scripts/ingest_india_is4707_part2a.py`.
+
+## Counts
+
+- Entries in the source: Sl No 1-1614 (1614 entries, none deleted or blank).
+- Cards: 1614 (one per entry; no entry split, none skipped).
+- Plain bans (FAIL): 1083.
+- Conditional bans (WARN, banned with exception): 531.
+- Cards with name patterns: 46.
+- Entries without a CAS number: 62.
+- effectiveDate 2025-08-01: the standard prints the month only ("August 2025").
+
+## Amendment No. 1 (October 2026)
+
+Checked: it substitutes Annex B Sl No 66-89, corrects two cross-references in Annex B Sl No 300-301
+and deletes Annex B Sl No 303-304. It changes nothing in Annex A, so no Annex A card carries
+"(Amd. 1)". The script stops if a later copy of the amendment mentions Annex A.
+
+## Footnotes
+
+- 1) Traces: unavoidable traces are permitted if the product is safe. Applies to every entry; not
+  checked (the checker sees ingredients, not impurities).
+- 2) Products of human origin may be permitted case by case by the Central Licensing Authority:
+  entry 410 is a conditional ban (WARN). Decision item in-is4707-p2a-q-human-origin.
+- 3), 4) Cross-references (entries 361 and 408); markers removed from the names.
+- 5) Definition of plastic (entry 1352); kept in the card text.
+- 6) Perborates up to 3% (as boric acid) in powder hair dyes until the last day of August 2025
+  (entry 1403): expired, so 1403 stays a plain ban with the footnote in its text. Decision item
+  in-is4707-p2a-q-perborate.
+
+## Class entries (no single substance name)
+
+These match only their own wording or a named example ("for example, Amphetamine"); the checker
+cannot tell that an unnamed ingredient belongs to the class: 37 (androgenic substances),
+39 (antibiotics), 109 (synthetic curarizants), 192 (progestogens), 218 (barbiturates), 258
+(oestrogens), 291 (radioactive substances), 298 (glucocorticoids), 304 (narcotics in the 1961
+convention), 321 (vaccines, toxins, sera), 386 (steroidal anti-androgens), 1352 (plastic
+microbeads), 1542-1545 (petroleum, coal, tar and gas derivatives above a benzene, benzo[a]pyrene
+or butadiene level).
+
+## Conditional families
+
+- "when used as a substance in hair dye products": 148 entries.
+- "when used as (a) fragrance ingredient": 32 entries.
+- "if it/they contain(s) > x percent" (butadiene, benzo[a]pyrene, benzene, DMSO extract) and
+  "except if the full refining history is known": the petroleum and coal-tar entries.
+- Exceptions that point to Annex B, Part 1, Part 3 or "elsewhere": 46, 189, 219, 246, 295, 319, 354,
+  355, 357, 387, 390, 669, 672, 1106, 1214, 1312, 1343; footnote 2) for 410.
+
+## Oddities in the source (kept as printed)
+
+- 1421 reads "Di(acetate) (CAS No. 71-48-7)" (the CAS is cobalt di(acetate)); the card keeps the
+  printed name, so only "Di(acetate)" matches.
+- 1312 says "entry No. 16 in Annex B" for hydroquinone, but this edition's Annex B lists it at
+  Sl No 13. 295, 387 and 390 cite Annex B "No. 51/52/53" (not checked against Annex B). The cards
+  quote them as printed; they only matter as the reason the ban WARNs.
+- 98 lacks a closing bracket ("(fruit, powder, galenical preparations").
+
+## Name patterns: 46
+
+- 11 Aconitum napellus L. (leaves, roots and galenical preparations): `^aconitum napellus\b`
+- 13 Adonis vernalis L. and its preparations: `^adonis vernalis\b`
+- 15 Rauwolfia serpentina L., alkaloids and their salts: `^rauwolfia serpentina\b`
+- 35 Ammi majus L. and its galenical preparations: `^ammi majus\b`
+- 40 Antimony and its compounds: `^antimony(?=\s|$)`
+- 41 Apocynum cannabinum L. and its preparations: `^apocynum cannabinum\b`
+- 43 Arsenic and its compounds: `^arsenic(?=\s|$)`
+- 44 Atropa belladonna L. and its preparations: `^atropa belladonna\b`
+- 46 Barium salts: `^barium(?=\s|$)`
+- 54 Beryllium and its compounds: `^beryllium(?=\s|$)`
+- 68 Cadmium and its compounds: `^cadmium(?=\s|$)`
+- 76 Chenopodium ambrosioides L. (essential oil): `^chenopodium ambrosioides\b(?=.*\boil)`
+- 97 Claviceps purpurea Tul., its alkaloids and galenical preparations: `^claviceps purpurea\b`
+- 98 Conium maculatum L. (fruit, powder, galenical preparations: `^conium maculatum\b`
+- 103 Colchicum autumnale L. and its galenical preparations: `^colchicum autumnale\b`
+- 105 Anamirta cocculus L. (fruit): `^anamirta cocculus\b(?=.*\bfruit)`
+- 106 Croton tiglium L. (oil): `^croton tiglium\b(?=.*\boil)`
+- 209 Hyoscyamus niger L. (leaves, seeds, powder and galenical preparations): `^hyoscyamus niger\b`
+- 213 Ipecacuanha (Cephaelis ipecacuanha Brot. and related species) (roots, powder and galenical preparations): `^(cephaelis )?ipecacuanha\b`
+- 216 Lobelia inflata L. and its galenical preparations: `^lobelia inflata\b`
+- 219 Mercury and its compounds: `^mercury(?=\s|$)`, `^(phenyl)?mercuric(?=\s|$)`
+- 287 Lead and its compounds: `^lead(?=\s|$)`
+- 289 Prunus laurocerasus L. (‘cherry laurel water’): `^prunus laurocerasus\b(?=.*\bwater)`
+- 292 Juniperus sabina L. (leaves, essential oil and galenical preparations): `^juniperus sabina\b`
+- 295 Selenium and its compounds: `^selenium(?=\s|$)`
+- 296 Solanum nigrum L. and its galenical preparations: `^solanum nigrum\b`
+- 299 Datura stramonium L. and its galenical preparations: `^datura stramonium\b`
+- 301 Strophantus species and their galenical preparations: `^strophan?thus\b`
+- 303 Strychnos species and their galenical preparations: `^strychnos\b`
+- 309 Pilocarpus jaborandi Holmes and its galenical preparations: `^pilocarpus jaborandi\b`
+- 310 Tellurium and its compounds: `^tellurium(?=\s|$)`
+- 315 Thallium and its compounds: `^thallium(?=\s|$)`
+- 316 Thevetia neriifolia Juss., glycoside extract: `^thevetia neriifolia\b(?=.*\bextract)`
+- 328 Urginea scilla Steinh. and its galenical preparations: `^urginea scilla\b`
+- 330 Schoenocaulon officinale Lind. (seeds and galenical preparations): `^schoenocaulon officinale\b`
+- 331 Veratrum Spp. and their preparations: `^veratrum\b`
+- 343 Pyrethrum album L. and its galenical preparations: `^pyrethrum album\b`
+- 356 Oil from the seeds of Laurus nobilis L: `^laurus nobilis\b(?=.*\bseed)(?=.*\boil)`
+- 362 Aristolochic acid and its salts; Aristolochia spp. and their preparations: `^aristolochia\b`
+- 371 Phytolacca spp. and their preparations: `^phytolacca\b`
+- 387 Zirconium and its compounds: `^zirconium(?=\s|$)`
+- 410 Cells, tissues or products of human origin: `^human\b(?!.*peptide)`
+- 416 Alanroot oil (Inula helenium L.): `^inula helenium\b(?=.*\boil)`
+- 429 Fig leaf absolute (Ficus carica L.): `^ficus carica\b(?=.*\bleaf)(?=.*\babsolute)`
+- 443 Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute: `^lippia citriodora\b(?=.*\boil)`
+- 1110 Costus root oil (Saussurea lappa clarke): `^saussurea lappa\b(?=.*\broot)(?=.*\boil)`
+
+## Conditional bans (WARN): 531
+
+- 46: Barium salts, with the exception of barium sulphide under the conditions laid down in Annex B, and of barium sulfate, lakes, salts and pigments prepared from the colouring agents when listed in IS 4707 (Part 1)
+- 189: Hydrofluoric acid, its normal salts, its complexes and hydrofluorides with the exception of given in Annex B
+- 219: Mercury and its compounds, except those special cases included in Part 3 of this standard
+- 246: Inorganic nitrites, with the exception of sodium nitrite
+- 295: Selenium and its compounds with the exception of selenium disulphide under the conditions set out under reference No. 51 in Annex B
+- 319: Thiourea and its derivatives, with the exception of the one given in Annex B
+- 354: Benzoates of 4-hydroxy-3-methoxycinnamyl alcohol (coniferyl alcohol) except for normal content in natural essences used
+- 355: Furocoumarines (for example, trioxysalen (*), 8-methoxypsoralen, 5-methoxypsoralen) except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg
+- 357: Safrole except for normal content in the natural essences used and provided the concentration does not exceed: 100 ppm in the finished product, 50 ppm in products for dental and oral hygiene, and provided that safrole is not present in toothpastes intended specifically for children
+- 387: Zirconium and its compounds, with the exception of the substances listed under reference number 52 in Annex B, and the zirconium lakes, pigments or salts of the colouring agents when listed in Part 1 of IS 4707
+- 390: Hydroxy-8-quinoline and its sulphate bis(8-hydroxyquinolinium) sulphate, except for the uses of the sulphate provided for in No 53 in Annex B
+- 410: Cells, tissues or products of human origin. Footnote 2): Products of human origin in cosmetic products may be permitted in case to case basis by Central Licensing Authority based on supporting safety data (see reference number 410 in Annex A).
+- 416: Alanroot oil (Inula helenium L.), when used as a fragrance ingredient
+- 417: Benzyl cyanide, when used as a fragrance ingredient
+- 418: Cyclamen alcohol, when used as a fragrance ingredient
+- 419: Diethyl maleate, when used as a fragrance ingredient
+- 420: 3,4-Dihydrocoumarin, when used as a fragrance ingredient
+- 421: 2,4-Dihydroxy-3-methylbenzaldehyde, when used as a fragrance ingredient
+- 422: 3,7-Dimethyl-2-octen-1-ol (6,7-Dihydrogeraniol), when used as a fragrance ingredient
+- 423: 4,6-Dimethyl-8-tert-butylcoumarin, when used as a fragrance ingredient
+- 424: Dimethyl citraconate, when used as a fragrance ingredient
+- 425: 7,11-Dimethyl-4,6,10-dodecatrien-3-one (Pseudomethylionone), when used as a fragrance ingredient
+- 426: 6,10-Dimethyl-3,5,9-undecatrien-2-one (Pseudoionone), when used as a fragrance ingredient
+- 427: Diphenylamine, when used as a fragrance ingredient
+- 428: Ethyl acrylate, when used as a fragrance ingredient
+- 429: Fig leaf absolute (Ficus carica L.), when used as a fragrance ingredient
+- 430: trans-2-Heptenal, when used as a fragrance ingredient
+- 431: trans-2-Hexenal diethyl acetal, when used as a fragrance ingredient
+- 432: trans-2-Hexenal dimethyl acetal, when used as a fragrance ingredient
+- 433: Hydroabietyl alcohol, when used as a fragrance ingredient
+- 434: 6-Isopropyl-2-decahydronaphthalenol, when used as a fragrance ingredient
+- 435: 7-Methoxycoumarin, when used as a fragrance ingredient
+- 436: 4-(4-Methoxyphenyl)-3-butene-2-one (Anisylidene acetone), when used as a fragrance ingredient
+- 437: 1-(4-Methoxyphenyl)-1-penten-3-one (alpha-Methylanisylideneacetone), when used as a fragrance ingredient
+- 438: Methyl trans-2-butenoate, when used as a fragrance ingredient
+- 439: 7-Methylcoumarin, when used as a fragrance ingredient
+- 440: 5-Methyl-2,3-hexanedione (Acetyl isovaleryl), when used as a fragrance ingredient
+- 441: 2-Pentylidenecyclohexanone, when used as a fragrance ingredient
+- 442: 3,6,10-Trimethyl-3,5,9-undecatrien-2-one (Pseudo- Isomethyl ionone), when used as a fragrance ingredient
+- 443: Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute, when used as a fragrance ingredient
+- 456: Isobutane, if it contains ≥ 0.1 percent w/w Butadiene
+- 457: Butane, if it contains ≥ 0.1 percent w/w Butadiene
+- 458: Gases (petroleum), C 3-4, if they contain > 0.1 percent w/w Butadiene
+- 459: Tail gas (petroleum), catalytic cracked distillate and catalytic cracked naphtha fractionation absorber, if it contains > 0.1 percent w/w Butadiene
+- 460: Tail gas (petroleum), catalytic polymn. naphtha fractionation stabiliser, if it contains > 0.1 percent w/w Butadiene
+- 461: Tail gas (petroleum), catalytic reformed naphtha fractionation stabiliser, hydrogen sulfide-free, if it contains > 0.1 percent w/w Butadiene
+- 462: Tail gas (petroleum), cracked distillate hydrotreater stripper, if it contains > 0.1 percent w/w Butadiene
+- 463: Tail gas (petroleum), gas oil catalytic cracking absorber, if it contains > 0.1 percent w/w Butadiene
+- 464: Tail gas (petroleum), gas recovery plant, if it contains > 0.1 percent w/w Butadiene
+- 465: Tail gas (petroleum), gas recovery plant deethaniser, if it contains > 0.1 percent w/w Butadiene
+- 466: Tail gas (petroleum), hydrodesulfurised distillate and hydrodesulfurised naphtha fractionator, acid-free, if it contains > 0.1 percent w/w Butadiene
+- 467: Tail gas (petroleum), hydrodesulfurised vacuum gas oil stripper, hydrogen sulfide-free, if it contains > 0.1 percent w/w Butadiene
+- 468: Tail gas (petroleum), isomerised naphtha fractionation stabiliser, if it contains > 0.1 percent w/w Butadiene
+- 469: Tail gas (petroleum), light straight-run naphtha stabiliser, hydrogen sulfide-free, if it contains > 0.1 percent w/w Butadiene
+- 470: Tail gas (petroleum), straight-run distillate hydrodesulfurised, hydrogen sulfide-free, if it contains > 0.1 percent w/w Butadiene
+- 471: Tail gas (petroleum), propane-propylene alkylation feed prep deethaniser, if it contains > 0.1 percent w/w Butadiene
+- 472: Tail gas (petroleum), vacuum gas oil hydrodesulfurised, hydrogen sulphide-free, if it contains > 0.1 percent w/w Butadiene
+- 473: Gases (petroleum), catalytic cracked overheads, if they contain > 0.1 percent w/w Butadiene
+- 474: Alkanes, C 1-2, if they contain > 0.1 percent w/w Butadiene
+- 475: Alkanes, C 2-3, if they contain > 0.1 percent w/w Butadiene
+- 476: Alkanes, C 3-4, if they contain > 0.1 percent w/w Butadiene
+- 477: Alkanes, C 4-5, if they contain > 0.1 percent w/w Butadiene
+- 478: Fuel-gases, if they contain > 0.1 percent w/w Butadiene
+- 479: Fuel gases, crude oil distillates, if they contain > 0.1 percent w/w Butadiene
+- 480: Hydrocarbons, C 3-4, if they contain > 0.1 percent w/w Butadiene
+- 481: Hydrocarbons, C 4-5, if they contain > 0.1 percent w/w Butadiene
+- 482: Hydrocarbons, C 2-4, C 3 -rich, if they contain > 0.1 percent w/w Butadiene
+- 483: Petroleum gases, liquefied, if they contain > 0.1 percent w/w Butadiene
+- 484: Petroleum gases, liquefied, sweetened, if they contain > 0.1 percent w/w Butadiene
+- 485: Gases (petroleum), C 3-4, isobutane-rich, if they contain > 0.1 percent w/w Butadiene
+- 486: Distillates (petroleum), C 3-6, piperylene-rich, if they contain > 0.1 percent w/w Butadiene
+- 487: Gases (petroleum), amine system feed, if they contain > 0.1 percent w/w Butadiene
+- 488: Gases (petroleum), benzene unit hydrodesulfurised off, if they contain > 0.1 percent w/w Butadiene
+- 489: Gases (petroleum), benzene unit recycle, hydrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 490: Gases (petroleum), blend oil, hydrogen-nitrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 491: Gases (petroleum), butane splitter overheads, if they contain > 0.1 percent w/w Butadiene
+- 492: Gases (petroleum), C 2-3, if they contain > 0.1 percent w/w Butadiene
+- 493: Gases (petroleum), catalytic-cracked gas oil depropaniser bottoms, C 4 -rich acid-free, if they contain > 0.1 percent w/w Butadiene
+- 494: Gases (petroleum), catalytic-cracked naphtha debutaniser bottoms, C 3-5 -rich, if they contain > 0.1 percent w/w Butadiene
+- 495: Gases (petroleum), catalytic cracked naphtha depropaniser overhead, C 3 -rich acid-free, if they contain > 0.1 percent w/w Butadiene
+- 496: Gases (petroleum), catalytic cracker, if they contain > 0.1 percent w/w Butadiene
+- 497: Gases (petroleum), catalytic cracker, C 1-5 -rich, if they contain > 0.1 percent w/w Butadiene
+- 498: Gases (petroleum), catalytic polymd. naphtha stabiliser overhead, C 2-4 -rich, if they contain > 0.1 percent w/w Butadiene
+- 499: Gases (petroleum), catalytic reformed naphtha stripper overheads, if they contain > 0.1 percent w/w Butadiene
+- 500: Gases (petroleum), catalytic reformer, C 1-4 -rich, if they contain > 0.1 percent w/w Butadiene
+- 501: Gases (petroleum), C 6-8 catalytic reformer recycle, if they contain > 0.1 percent w/w Butadiene
+- 502: Gases (petroleum), C 6-8 catalytic reformer, if they contain > 0.1 percent w/w Butadiene
+- 503: Gases (petroleum), C 6-8 catalytic reformer recycle, hydrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 504: Gases (petroleum), C 3-5 olefinic-paraffinic alkylation feed, if they contain > 0.1 percent w/w Butadiene
+- 505: Gases (petroleum), C 2 -return stream, if they contain > 0.1 percent w/w Butadiene
+- 506: Gases (petroleum), C 4 -rich, if they contain > 0.1 percent w/w Butadiene
+- 507: Gases (petroleum), deethaniser overheads, if they contain > 0.1 percent w/w Butadiene
+- 508: Gases (petroleum), deisobutaniser tower overheads, if they contain > 0.1 percent w/w Butadiene
+- 509: Gases (petroleum), depropaniser dry, propene-rich, if they contain > 0.1 percent w/w Butadiene
+- 510: Gases (petroleum), depropaniser overheads, if they contain > 0.1 percent w/w Butadiene
+- 511: Gases (petroleum), dry sour, gas-concn.-unit-off, if they contain > 0.1 percent w/w Butadiene
+- 512: Gases (petroleum), gas concn. reabsorber distn., if they contain > 0.1 percent w/w Butadiene
+- 513: Gases (petroleum), gas recovery plant depropaniser overheads, if they contain > 0.1 percent w/w Butadiene
+- 514: Gases (petroleum), Girbatol unit feed, if they contain > 0.1 percent w/w Butadiene
+- 515: Gases (petroleum), hydrogen absorber off, if they contain > 0.1 percent w/w Butadiene
+- 516: Gases (petroleum), hydrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 517: Gases (petroleum), hydrotreater blend oil recycle, hydrogen-nitrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 518: Gases (petroleum), isomerised naphtha fractionator, C 4 -rich, hydrogen sulfide-free, if they contain > 0.1 percent w/w Butadiene
+- 519: Gases (petroleum), recycle, hydrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 520: Gases (petroleum), reformer make-up, hydrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 521: Gases (petroleum), reforming hydrotreater, if they contain > 0.1 percent w/w Butadiene
+- 522: Gases (petroleum), reforming hydrotreater, hydrogen-methane-rich, if they contain > 0.1 percent w/w Butadiene
+- 523: Gases (petroleum), reforming hydrotreater make-up, hydrogen-rich, if they contain > 0.1 percent w/w Butadiene
+- 524: Gases (petroleum), thermal cracking distn., if they contain > 0.1 percent w/w Butadiene
+- 525: Tail gas (petroleum), catalytic cracked clarified oil and thermal cracked vacuum residue fractionation reflux drum, if it contains > 0.1 percent w/w Butadiene
+- 526: Tail gas (petroleum), catalytic cracked naphtha stabilisation absorber, if it contains > 0.1 percent w/w Butadiene
+- 527: Tail gas (petroleum), catalytic cracker, catalytic reformer and hydrodesulfurised combined fractionater, if it contains > 0.1 percent w/w Butadiene
+- 528: Tail gas (petroleum), catalytic cracker refractionation absorber, if it contains > 0.1 percent w/w Butadiene
+- 529: Tail gas (petroleum), catalytic reformed naphtha fractionation stabiliser, if it contains > 0.1 percent w/w Butadiene
+- 530: Tail gas (petroleum), catalytic reformed naphtha separator, if it contains > 0.1 percent w/w Butadiene
+- 531: Tail gas (petroleum), catalytic reformed naphtha stabiliser, if it contains > 0.1 percent w/w Butadiene
+- 532: Tail gas (petroleum), cracked distillate hydrotreater separator, if it contains > 0.1 percent w/w Butadiene
+- 533: Tail gas (petroleum), hydrodesulfurised straight-run naphtha separator, if it contains > 0.1 percent w/w Butadiene
+- 534: Tail gas (petroleum), saturate gas plant mixed stream, C 4 -rich, if it contains > 0.1 percent w/w Butadiene
+- 535: Tail gas (petroleum), saturate gas recovery plant, C 1-2 -rich, if it contains > 0.1 percent w/w Butadiene
+- 536: Tail gas (petroleum), vacuum residues thermal cracker, if it contains > 0.1 percent w/w Butadiene
+- 537: Hydrocarbons, C 3-4 -rich, petroleum distillate, if they contain > 0.1 percent w/w Butadiene
+- 538: Gases (petroleum), catalytic reformed straight-run naphtha stabiliser overheads, if they contain > 0.1 percent w/w Butadiene
+- 539: Gases (petroleum), full-range straight-run naphtha dehexaniser off, if they contain > 0.1 percent w/w Butadiene
+- 540: Gases (petroleum), hydrocracking depropaniser off, hydrocarbon-rich, if they contain > 0.1 percent w/w Butadiene
+- 541: Gases (petroleum), light straight-run naphtha stabiliser off, if they contain > 0.1 percent w/w Butadiene
+- 542: Gases (petroleum), reformer effluent high-pressure flash drum off, if they contain > 0.1 percent w/w Butadiene
+- 543: Gases (petroleum), reformer effluent low-pressure flash drum off, if they contain > 0.1 percent w/w Butadiene
+- 544: Residues (petroleum), alkylation splitter, C 4 -rich, if they contain > 0.1 percent w/w Butadiene
+- 545: Hydrocarbons, C 1-4, if they contain > 0.1 percent w/w Butadiene
+- 546: Hydrocarbons, C 1-4, sweetened, if they contain > 0.1 percent w/w Butadiene
+- 547: Gases (petroleum), oil refinery gas distn. off, if they contain > 0.1 percent w/w Butadiene
+- 548: Hydrocarbons, C 1-3, if they contain > 0.1 percent w/w Butadiene
+- 549: Hydrocarbons, C 1-4, debutanizer fraction, if they contain > 0.1 percent w/w Butadiene
+- 550: Gases (petroleum), benzene unit hydrotreater depentaniser overheads, if they contain > 0.1 percent w/w Butadiene
+- 551: Gases (petroleum), C 1-5, wet, if they contain > 0.1 percent w/w Butadiene
+- 552: Gases (petroleum), secondary absorber off, fluidised catalytic cracker overheads fractionator, if they contain > 0.1 percent w/w Butadiene
+- 553: Hydrocarbons, C 2-4, if they contain > 0.1 percent w/w Butadiene
+- 554: Hydrocarbons, C 3, if they contain > 0.1 percent w/w Butadiene
+- 555: Gases (petroleum), alkylation feed, if they contain > 0.1 percent w/w Butadiene
+- 556: Gases (petroleum), depropaniser bottoms fractionation off, if they contain > 0.1 percent w/w Butadiene
+- 557: Petroleum products, refinery gases, if they contain > 0.1 percent w/w Butadiene
+- 558: Gases (petroleum), hydrocracking low-pressure separator, if they contain > 0.1 percent w/w Butadiene
+- 559: Gases (petroleum), refinery blend, if they contain > 0.1 percent w/w Butadiene
+- 560: Gases (petroleum), catalytic cracking, if they contain > 0.1 percent w/w Butadiene
+- 561: Gases (petroleum), C 2-4, sweetened, if they contain > 0.1 percent w/w Butadiene
+- 562: Gases (petroleum), refinery, if they contain > 0.1 percent w/w Butadiene
+- 563: Gases (petroleum), platformer products separator off, if they contain > 0.1 percent w/w Butadiene
+- 564: Gases (petroleum), hydrotreated sour kerosine depentaniser stabiliser off, if they contain > 0.1 percent w/w Butadiene
+- 565: Gases (petroleum), hydrotreated sour kerosine flash drum, if they contain > 0.1 percent w/w Butadiene
+- 566: Gases (petroleum), crude oil fractionation off, if they contain > 0.1 percent w/w Butadiene
+- 567: Gases (petroleum), dehexaniser off, if they contain > 0.1 percent w/w Butadiene
+- 568: Gases (petroleum), distillate unifiner desulfurisation stripper off, if they contain > 0.1 percent w/w Butadiene
+- 569: Gases (petroleum), fluidised catalytic cracker fractionation off if they contain > 0.1 percent w/w Butadiene
+- 570: Gases (petroleum), fluidised catalytic cracker scrubbing secondary absorber off, if they contain > 0.1 percent w/w Butadiene
+- 571: Gases (petroleum), heavy distillate hydrotreater desulfurisation stripper off, if they contain > 0.1 percent w/w Butadiene
+- 572: Gases (petroleum), light straight run gasoline fractionation stabiliser off, if they contain > 0.1 percent w/w Butadiene
+- 573: Gases (petroleum), naphtha unifiner desulfurisation stripper off, if they contain > 0.1 percent w/w Butadiene
+- 574: Gases (petroleum), platformer stabiliser off, light ends fractionation, if they contain > 0.1 percent w/w Butadiene
+- 575: Gases (petroleum), preflash tower off, crude distn., if they contain > 0.1 percent w/w Butadiene
+- 576: Gases (petroleum), straight-run naphtha catalytic reforming off, if they contain > 0.1 percent w/w Butadiene
+- 577: Gases (petroleum), straight-run stabiliser off, if they contain > 0.1 percent w/w Butadiene
+- 578: Gases (petroleum), tar stripper off, if they contain > 0.1 percent w/w Butadiene
+- 579: Gases (petroleum), unifiner stripper off, if they contain > 0.1 percent w/w Butadiene
+- 580: Gases (petroleum), fluidised catalytic cracker splitter overheads, if they contain > 0.1 percent w/w Butadiene
+- 581: Gases (petroleum), catalytic cracked naphtha debutaniser, if they contain > 0.1 percent w/w Butadiene
+- 582: Tail gas (petroleum), catalytic cracked distillate and naphtha stabiliser, if it contains > 0.1 percent w/w Butadiene
+- 583: Tail gas (petroleum), catalytic hydrodesulfurised naphtha separator, if it contains > 0.1 percent w/w Butadiene
+- 584: Tail gas (petroleum), straight-run naphtha hydrodesulfurised, if it contains > 0.1 percent w/w Butadiene
+- 585: Tail gas (petroleum), thermal-cracked distillate, gas oil and naphtha absorber, if it contains > 0.1 percent w/w Butadiene
+- 586: Tail gas (petroleum), thermal cracked hydrocarbon fractionation stabiliser, petroleum coking, if it contains > 0.1 percent w/w Butadiene
+- 587: Gases (petroleum), light steam-cracked, butadiene conc., if they contain > 0.1 percent w/w Butadiene
+- 588: Gases (petroleum), sponge absorber off, fluidised catalytic cracker and gas oil desulfuriser overhead fractionation, if they contain > 0.1 percent w/w Butadiene
+- 589: Gases (petroleum), straight-run naphtha catalytic reformer stabiliser overhead, if they contain > 0.1 percent w/w Butadiene
+- 590: Gases (petroleum), crude distn. and catalytic cracking, if they contain > 0.1 percent w/w Butadiene
+- 591: Hydrocarbons, C 4, if they contain > 0.1 percent w/w Butadiene
+- 592: Alkanes, C 1-4, C 3 -rich, if they contain > 0.1 percent w/w Butadiene
+- 593: Gases (petroleum), gas oil diethanolamine scrubber off, if they contain > 0.1 percent w/w Butadiene
+- 594: Gases (petroleum), gas oil hydrodesulfurisation effluent, if they contain > 0.1 percent w/w Butadiene
+- 595: Gases (petroleum), gas oil hydrodesulfurisation purge, if they contain > 0.1 percent w/w Butadiene
+- 596: Gases (petroleum), hydrogenator effluent flash drum off, if they contain > 0.1 percent w/w Butadiene
+- 597: Gases (petroleum), naphtha steam cracking high-pressure residual, if they contain > 0.1 percent w/w Butadiene
+- 598: Gases (petroleum), residue visbreaking off, if they contain > 0.1 percent w/w Butadiene
+- 599: Gases (petroleum), steam-cracker C 3 -rich, if they contain > 0.1 percent w/w Butadiene
+- 600: Hydrocarbons, C 4, steam-cracker distillate, if they contain > 0.1 percent w/w Butadiene
+- 601: Petroleum gases, liquefied, sweetened, C 4 fraction, if they contain > 0.1 percent w/w Butadiene
+- 602: Hydrocarbons, C 4, 1,3-butadiene- and isobutene-free, if they contain > 0.1 percent w/w Butadiene
+- 603: Raffinates (petroleum), steam-cracked C 4 fraction cuprous ammonium acetate extn., C 3-5 and C 3-5 unsatd., butadiene-free, if they contain > 0.1 percent w/w Butadiene
+- 605: Pitch, coal tar-petroleum, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 606: Distillates (coal-petroleum), condensed-ring arom., if they contain > 0.005 percent w/w benzo[a]pyrene
+- 607: Creosote oil, acenaphthene fraction, acenaphthene-free, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 608: Pitch, coal tar, low-temp., if it contains > 0.005 percent w/w benzo[a]pyrene
+- 609: Pitch, coal tar, low-temp., heat-treated, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 610: Pitch, coal tar, low-temp., oxidised, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 611: Extract residues (coal), brown, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 612: Paraffin waxes (coal), brown-coal high-temp. tar, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 613: Paraffin waxes (coal), brown-coal high-temp. tar, hydrotreated, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 614: Waste solids, coal-tar pitch coking, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 615: Pitch, coal tar, high-temp., secondary, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 616: Residues (coal), liq. solvent extn., if they contain > 0.005 percent w/w benzo[a]pyrene
+- 617: Coal liquids, liq. solvent extn. soln., if they contain > 0.005 percent w/w benzo[a]pyrene
+- 618: Coal liquids, liq. solvent extn., if they contain > 0.005 percent w/w benzo[a]pyrene
+- 619: Paraffin waxes (coal), brown-coal high-temp. tar, carbon-treated, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 620: Paraffin waxes (coal), brown-coal high-temp tar, clay-treated, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 621: Paraffin waxes (coal), brown-coal high-temp tar, silicic acid-treated, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 622: Absorption oils, bicyclo arom. and heterocylic hydrocarbon fraction, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 623: Aromatic hydrocarbons, C 20-28, polycyclic, mixed coal-tar pitch-polyethylene polypropylene pyrolysis-derived, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 624: Aromatic hydrocarbons, C 20-28, polycyclic, mixed coal-tar pitch-polyethylene pyrolysis-derived, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 625: Aromatic hydrocarbons, C 20-28, polycyclic, mixed coal-tar pitch-polystyrene pyrolysis-derived, if they contain > 0.005 percent w/w benzo[a]pyrene
+- 626: Pitch, coal tar, high-temp., heat-treated, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 669: Acrylamide, unless regulated elsewhere in this standard
+- 672: Dinoseb, its salts and esters with the exception of those specified elsewhere in this list
+- 746: Distillates (petroleum), heavy hydrocracked, if they contain > 3 percent w/w DMSO extract
+- 747: Distillates (petroleum), solvent-refined heavy paraffinic, if they contain > 3 percent w/w DMSO extract
+- 748: Distillates (petroleum), solvent-refined light paraffinic, if they contain > 3 percent w/w DMSO extract
+- 749: Residual oils (petroleum), solvent deasphalted, if they contain > 3 percent w/w DMSO extract
+- 750: Distillates (petroleum), solvent-refined heavy naphthenic, if they contain > 3 percent w/w DMSO extract
+- 751: Distillates (petroleum), solvent-refined light naphthenic, if they contain > 3 percent w/w DMSO extract
+- 752: Residual oils (petroleum), solvent-refined, if they contain > 3 percent w/w DMSO extract
+- 753: Distillates (petroleum), clay-treated heavy paraffinic, if they contain > 3 percent w/w DMSO extract
+- 754: Distillates (petroleum), clay-treated light paraffinic, if they contain > 3 percent w/w DMSO extract
+- 755: Residual oils (petroleum), clay-treated, if they contain > 3 percent w/w DMSO extract
+- 756: Distillates (petroleum), clay-treated heavy naphthenic, if they contain > 3 percent w/w DMSO extract
+- 757: Distillates (petroleum), clay-treated light naphthenic, if they contain > 3 percent w/w DMSO extract
+- 758: Distillates (petroleum), hydrotreated heavy naphthenic, if they contain > 3 percent w/w DMSO extract
+- 759: Distillates (petroleum), hydrotreated light naphthenic, if they contain > 3 percent w/w DMSO extract
+- 760: Distillates (petroleum), hydrotreated heavy paraffinic, if they contain > 3 percent w/w DMSO extract
+- 761: Distillates (petroleum), hydrotreated light paraffinic, if they contain > 3 percent w/w DMSO extract
+- 762: Distillates (petroleum), solvent-dewaxed light paraffinic, if they contain > 3 percent w/w DMSO extract
+- 763: Residual oils (petroleum), hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 764: Residual oils (petroleum), solvent-dewaxed, if they contain > 3 percent w/w DMSO extract
+- 765: Distillates (petroleum), solvent-dewaxed heavy naphthenic, if they contain > 3 percent w/w DMSO extract
+- 766: Distillates (petroleum), solvent-dewaxed light naphthenic, if they contain > 3 percent w/w DMSO extract
+- 767: Distillates (petroleum), solvent-dewaxed heavy paraffinic, if they contain > 3 percent w/w DMSO extract
+- 768: Foots oil (petroleum), if it contains > 3 percent w/w DMSO extract
+- 769: Naphthenic oils (petroleum), catalytic dewaxed heavy, if they contain > 3 percent w/w DMSO extract
+- 770: Naphthenic oils (petroleum), catalytic dewaxed light, if they contain > 3 percent w/w DMSO extract
+- 771: Paraffin oils (petroleum), catalytic dewaxed heavy, if they contain > 3 percent w/w DMSO extract
+- 772: Paraffin oils (petroleum), catalytic dewaxed light, if they contain > 3 percent w/w DMSO extract
+- 773: Naphthenic oils (petroleum), complex dewaxed heavy, if they contain > 3 percent w/w DMSO extract
+- 774: Naphthenic oils (petroleum), complex dewaxed light, if they contain > 3 percent w/w DMSO extract
+- 775: Extracts (petroleum), heavy naphthenic distillate solvent, arom. conc., if they contain > 3 percent w/w DMSO extract
+- 776: Extracts (petroleum), solvent-refined heavy paraffinic distillate solvent, if they contain > 3 percent w/w DMSO extract
+- 777: Extracts (petroleum), heavy paraffinic distillates, solvent-deasphalted, if they contain > 3 percent w/w DMSO extract
+- 778: Lubricating oils (petroleum), C 20-50, hydrotreated neutral oil-based, highviscosity, if they contain > 3 percent w/w DMSO extract
+- 779: Lubricating oils (petroleum), C 15-30, hydrotreated neutral oil-based, if they contain > 3 percent w/w DMSO extract
+- 780: Lubricating oils (petroleum), C 20-50, hydrotreated neutral oil-based, if they contain > 3 percent w/w DMSO extract
+- 781: Lubricating oils, if they contain > 3 percent w/w DMSO extract
+- 782: Distillates (petroleum), complex dewaxed heavy paraffinic, if they contain > 3 percent w/w DMSO extract
+- 783: Distillates (petroleum), complex dewaxed light paraffinic, if they contain > 3 percent w/w DMSO extract
+- 784: Distillates (petroleum), solvent dewaxed heavy paraffinic, clay-treated, if they contain > 3 percent w/w DMSO extract
+- 785: Hydrocarbons, C 20-50, solvent dewaxed heavy paraffinic, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 786: Distillates (petroleum), solvent dewaxed light paraffinic, clay-treated, if they contain > 3 percent w/w DMSO extract
+- 787: Distillates (petroleum), solvent dewaxed light paraffinic, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 788: Extracts (petroleum), heavy naphthenic distillate solvent, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 789: Extracts (petroleum), heavy paraffinic distillate solvent, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 790: Extracts (petroleum), light paraffinic distillate solvent, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 791: Residual oils (petroleum), hydrotreated solvent dewaxed, if they contain > 3 percent w/w DMSO extract
+- 792: Residual oils (petroleum), catalytic dewaxed, if they contain > 3 percent w/w DMSO extract
+- 793: Distillates (petroleum), dewaxed heavy paraffinic, hydrotreated if they contain > 3 percent w/w DMSO extract
+- 794: Distillates (petroleum), dewaxed light paraffinic, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 795: Distillates (petroleum), hydrocracked solvent-refined, dewaxed, if they contain > 3 percent w/w DMSO extract
+- 796: Distillates (petroleum), solvent-refined light naphthenic, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 797: Extracts (petroleum), hydrotreated light paraffinic distillate solvent, if they contain > 3 percent w/w DMSO extract
+- 798: Extracts (petroleum), light naphthenic distillate solvent, hydrodesulfurised, if they contain > 3 percent w/w DMSO extract
+- 799: Extracts (petroleum), light paraffinic distillate solvent, acid-treated, if they contain > 3 percent w/w DMSO extract
+- 800: Extracts (petroleum), light paraffinic distillate solvent, hydrodesulfurised, if they contain > 3 percent w/w DMSO extract
+- 801: Extracts (petroleum), light vacuum gas oil solvent, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 802: Foots oil (petroleum), hydrotreated, if it contains > 3 percent w/w DMSO extract
+- 803: Lubricating oils (petroleum), C 17-35, solvent-extd., dewaxed, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 804: Lubricating oils (petroleum), hydrocracked nonarom solvent-deparaffined, if they contain > 3 percent w/w DMSO extract
+- 805: Residual oils (petroleum), hydrocracked acid-treated solvent-dewaxed, if they contain > 3 percent w/w DMSO extract
+- 806: Paraffin oils (petroleum), solvent-refined dewaxed heavy, if they contain > 3 percent w/w DMSO extract
+- 807: Extracts (petroleum), heavy paraffinic distillate solvent, clay-treated, if they contain > 3 percent w/w DMSO extract
+- 808: Lubricating oils (petroleum), base oils, paraffinic, if they contain > 3 percent w/w DMSO extract
+- 809: Extracts (petroleum), heavy naphthenic distillate solvent, hydrodesulfurised, if they contain > 3 percent w/w DMSO extract
+- 810: Extracts (petroleum), solvent-dewaxed heavy paraffinic distillate solvent, hydrodesulfurised, if they contain > 3 percent w/w DMSO extract
+- 811: Hydrocarbons, hydrocracked paraffinic distn. residues, solvent-dewaxed, if they contain > 3 percent w/w DMSO extract
+- 812: Foots oil (petroleum), acid-treated, if it contains > 3 percent w/w DMSO extract
+- 813: Foots oil (petroleum), clay-treated, if it contains > 3 percent w/w DMSO extract
+- 814: Hydrocarbons, C 20-50, residual oil hydrogenation vacuum distillate, if they contain > 3 percent w/w DMSO extract
+- 815: Distillates (petroleum), solvent-refined hydrotreated heavy, hydrogenated, if they contain > 3 percent w/w DMSO extract
+- 816: Distillates (petroleum), solvent-refined hydrocracked light, if they contain > 3 percent w/w DMSO extract
+- 817: Lubricating oils (petroleum), C 18-40, solvent-dewaxed hydrocracked distillate-based, if they contain > 3 percent w/w DMSO extract
+- 818: Lubricating oils (petroleum), C 18-40, solvent-dewaxed hydrogenated raffinate-based, if they contain > 3 percent w/w DMSO extract
+- 819: Hydrocarbons, C 13-30, arom.-rich, solvent-extd. naphthenic distillate, if they contain > 3 percent w/w DMSO extract
+- 820: Hydrocarbons, C 16-32, arom. rich, solvent-extd. naphthenic distillate, if they contain > 3 percent w/w DMSO extract
+- 821: Hydrocarbons, C 37-68, dewaxed deasphalted hydrotreated vacuum distn. Residues, if they contain > 3 percent w/w DMSO extract
+- 822: Hydrocarbons, C 37-65, hydrotreated deasphalted vacuum distn. Residues, if they contain > 3 percent w/w DMSO extract
+- 823: Distillates (petroleum), hydrocracked solvent-refined light, if they contain > 3 percent w/w DMSO extract
+- 824: Distillates (petroleum), solvent-refined hydrogenated heavy, if they contain > 3 percent w/w DMSO extract
+- 825: Lubricating oils (petroleum), C 18-27, hydrocracked solvent-dewaxed, if they contain > 3 percent w/w DMSO extract
+- 826: Hydrocarbons, C 17-30, hydrotreated solvent-deasphalted atm. distn. residue, distn. lights, if they contain > 3 percent w/w DMSO extract
+- 827: Hydrocarbons, C 17-40, hydrotreated solvent-deasphalted distn. residue, vacuum distn. lights, if they contain > 3 percent w/w DMSO extract
+- 828: Hydrocarbons, C 13-27, solvent-extd. light naphthenic, if they contain > 3 percent w/w DMSO extract
+- 829: Hydrocarbons, C 14-29, solvent-extd. light naphthenic, if they contain > 3 percent w/w DMSO extract
+- 830: Foots oil (petroleum), carbon-treated, if it contains > 3 percent w/w DMSO extract
+- 831: Foots oil (petroleum), silicic acid-treated, if it contains > 3 percent w/w DMSO extract
+- 832: Hydrocarbons, C 27-42, dearomatised, if they contain > 3 percent w/w DMSO extract
+- 833: Hydrocarbons, C 17-30, hydrotreated distillates, distn. Lights, if they contain > 3 percent w/w DMSO extract
+- 834: Hydrocarbons, C 27-45, naphthenic vacuum distn., if they contain > 3 percent w/w DMSO extract
+- 835: Hydrocarbons, C 27-45, dearomatised, if they contain > 3 percent w/w DMSO extract
+- 836: Hydrocarbons, C 20-58, hydrotreated, if they contain > 3 percent w/w DMSO extract
+- 837: Hydrocarbons, C 27-42, naphthenic, if they contain > 3 percent w/w DMSO extract
+- 838: Extracts (petroleum), light paraffinic distillate solvent, carbon-treated, if they contain > 3 percent w/w DMSO extract
+- 839: Extracts (petroleum), light paraffinic distillate solvent, clay-treated, if they contain > 3 percent w/w DMSO extract
+- 840: Extracts (petroleum), light vacuum, gas oil solvent, carbon-treated, if they contain > 3 percent w/w DMSO extract
+- 841: Extracts (petroleum), light vacuum gas oil solvent, clay-treated, if they contain > 3 percent w/w DMSO extract
+- 842: Residual oils (petroleum), carbon-treated solvent-dewaxed, if they contain > 3 percent w/w DMSO extract
+- 843: Residual oils (petroleum), clay-treated solvent-dewaxed, if they contain > 3 percent w/w DMSO extract
+- 844: Lubricating oils (petroleum), C >25, solvent-extd., deasphalted, dewaxed, hydrogenated, if they contain > 3 percent w/w DMSO extract
+- 845: Lubricating oils (petroleum), C 17-32, solvent-extd., dewaxed, hydrogenated, if they contain > 3 percent w/w DMSO extract
+- 846: Lubricating oils (petroleum), C 20-35, solvent-extd., dewaxed, hydrogenated, if they contain > 3 percent w/w DMSO extract
+- 847: Lubricating oils (petroleum), C 24-50, solvent-extd., dewaxed, hydrogenated, if they contain > 3 percent w/w DMSO extract
+- 848: Distillates (petroleum), sweetened middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 849: Gas oils (petroleum), solvent-refined, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 850: Distillates (petroleum), solvent-refined middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 851: Gas oils (petroleum), acid-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 852: Distillates (petroleum), acid-treated middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 853: Distillates (petroleum), acid-treated light, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 854: Gas oils (petroleum), chemically neutralised, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 855: Distillates (petroleum), chemically neutralised middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 856: Distillates (petroleum), clay-treated middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 857: Distillates (petroleum), hydrotreated middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 858: Gas oils (petroleum), hydrodesulfurised, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 859: Distillates (petroleum), hydrodesulfurised middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 860: Distillates (petroleum), catalytic reformer fractionator residue, high-boiling, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 861: Distillates (petroleum), catalytic reformer fractionator residue, intermediate-boiling, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 862: Distillates (petroleum), catalytic reformer fractionator residue, low-boiling, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 863: Alkanes, C 12-26 -branched and linear, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 864: Distillates (petroleum), highly refined middle, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 865: Distillates (petroleum), catalytic reformer, heavy arom. conc., except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 866: Gas oils, paraffinic, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 867: Naphtha (petroleum), solvent-refined hydrodesulfurised heavy, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 868: Hydrocarbons, C 16-20, hydrotreated middle distillate, distn. Lights, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 869: Hydrocarbons, C 12-20, hydrotreated paraffinic, distn. Lights, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 870: Hydrocarbons, C 11-17, solvent-extd. light naphthenic, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 871: Gas oils, hydrotreated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 872: Distillates (petroleum), carbon-treated light paraffinic, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 873: Distillates (petroleum), intermediate paraffinic, carbon-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 874: Distillates (petroleum), intermediate paraffinic, clay-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 875: Lubricating greases, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 876: Slack wax (petroleum), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 877: Slack wax (petroleum), acid-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 878: Slack wax (petroleum), clay-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 879: Slack wax (petroleum), hydrotreated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 880: Slack wax (petroleum), low-melting, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 881: Slack wax (petroleum), low-melting, hydrotreated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 882: Slack wax (petroleum), low-melting, carbon-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 883: Slack wax (petroleum), low-melting, clay-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 884: Slack wax (petroleum), low-melting, silicic acid-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 885: Slack wax (petroleum), carbon-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 886: Petrolatum, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 887: Petrolatum (petroleum), oxidised, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 888: Petrolatum (petroleum), alumina-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 889: Petrolatum (petroleum), hydrotreated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 890: Petrolatum (petroleum), carbon-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 891: Petrolatum (petroleum), silicic acid-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 892: Petrolatum (petroleum), clay-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 1066: Fuels, diesel, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen
+- 1102: Pitch, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1106: Mineral wool, with the exception of those specified elsewhere in this Annex; [Man-made vitreous (silicate) fibres with random orientation with alkaline oxide and alkali earth oxide (Na 2 O + K 2 O + CaO + MgO + BaO) content greater than 18 percent by weight]
+- 1110: Costus root oil (Saussurea lappa clarke), when used as a fragrance ingredient
+- 1111: 7-Ethoxy-4-methylcoumarin, when used as a fragrance ingredient
+- 1112: Hexahydrocoumarin, when used as a fragrance ingredient
+- 1113: Exudation of Myroxylon pereirae (royle) Klotzsch (peru balsam, crude) when used as fragrance ingredient
+- 1178: Residues (coal tar), creosote oil distn., if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1179: Creosote oil, acenaphthene fraction, wash oil, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1180: Creosote oil, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1181: Creosote, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1182: Creosote oil, high-boiling distillate, wash oil, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1183: Extract residues (coal), creosote oil acid, wash oil extract residue, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1184: Creosote oil, low-boiling distillate, wash oil, if it contains > 0.005 percent w/w benzo[a]pyrene
+- 1185: 6-Methoxy-2,3-Pyridinediamine and its HCl salt, when used as a substance in hair dye products
+- 1186: 2,3-Naphthalenediol, when used as a substance in hair dye products
+- 1187: 2,4-Diaminodiphenylamine, when used as a substance in hair dye products
+- 1188: 2,6-Bis(2-Hydroxyethoxy)-3,5-pyridinediamine and its HCl salt, when used as a substance in hair dye products
+- 1189: 2-Methoxymethyl-p-aminophenol and its HCl salt, when used as a substance in hair dye products
+- 1190: 4,5-Diamino-1-methylpyrazole and its HCl salt, when used as a substance in hair dye products
+- 1191: 4,5-Diamino-1-((4-Chlorophenyl)Methyl)-1H-Pyrazole Sulfate, when used as a substance in hair dye products
+- 1192: 4-Chloro-2-aminophenol, when used as a substance in hair dye products
+- 1193: 4-Hydroxyindole, when used as a substance in hair dye products
+- 1194: 4-Methoxytoluene-2,5-diamine and its HCl salt, when used as a substance in hair dye products
+- 1195: 5-Amino-4-fluoro-2-methylphenol sulfate, when used as a substance in hair dye products
+- 1196: N,N-Diethyl-m-Aminophenol, when used as a substance in hair dye products
+- 1197: N,N-Dimethyl-2,6-Pyridinediamine and its HCl salt, when used as a substance in hair dye products
+- 1198: N-Cyclopentyl-m-Aminophenol, when used as a substance in hair dye products
+- 1199: N-(2-Methoxyethyl)-p-phenylenediamine and its HCl salt, when used as a substance in hair dye products
+- 1200: 2,4-Diamino-5-methylphenetol and its HCl salt, when used as a substance in hair dye Products
+- 1201: 1,7-Naphthalenediol, when used as a substance in hair dye products
+- 1202: 3,4-Diaminobenzoic acid, when used as a substance in hair dye products
+- 1203: 2-Aminomethyl-p-aminophenol and its HCl salt, when used as a substance in hair dye products
+- 1204: Solvent red 1 (CI 12150), when used as a substance in hair dye products
+- 1205: Acid orange 24 (CI 20170), when used as a substance in hair dye products
+- 1206: Acid red 73 (CI 27290), when used as a substance in hair dye products
+- 1214: Disperse red 15, except as impurity in Disperse Violet 1
+- 1217: 1-Methyl-2,4,5-trihydroxybenzene and its salts, when used as a substance in hair dye products
+- 1218: 2,6-Dihydroxy-4-methylpyridine and its salts, when used as a substance in hair dye products
+- 1219: 5-Hydroxy 1,4-benzodioxane and its salts, when used as a substance in hair dye products
+- 1220: 3,4-Methylenedioxyphenol and its salts, when used as a substance in hair dye products
+- 1221: 3,4-Methylenedioxyaniline and its salts, when used as a substance in hair dye products
+- 1222: Hydroxypyridinone and its salts, when used as a substance in hair dye products
+- 1223: 3-Nitro-4-aminophenoxyethanol and its salts, when used as a substance in hair dye products
+- 1224: 2-methoxy-4-nitrophenol (4-Nitroguaiacol) and its salts, when used as a substance in hair dye products
+- 1225: CI acid black 131 and its salts, when used as a substance in hair dye products
+- 1226: 1,3,5-Trihydroxybenzene (phloroglucinol) and its salts, when used as a substance in hair dye products
+- 1227: 1,2,4-Benzenetriacetate and its salts, when used as a substance in hair dye products
+- 1228: Ethanol, 2,2'-iminobis-, reaction products with epichlorohydrin and 2-nitro-1,4-benzenediamine (HC blue No. 5) and its salts, when used as a substance in hair dye products
+- 1229: N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine (HC Blue No 4) and its salts, when used as a substance in hair dye products
+- 1230: 4-Aminobenzenesulfonic acid (Sulfanilic acid) and its salts, when used as a substance in hair dye products
+- 1231: 3,3’-(Sulfonylbis(2-nitro-4,1-phenylene)imino)bis(6-(phenylamino))benzenesulfonic acid and its salts, when used as a substance in hair dye products
+- 1232: 3(or5)-((4-(Benzylmethylamino)phenyl)azo)-1,2-(or1,4)- dimethyl-1H-1,2,4-triazolium and its salts, when used as a substance in hair dye products
+- 1233: 2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl)azo)phenyl)imino)bisethanol (disperse brown 1) and its salts, when used as a substance in hair dye products
+- 1234: Benzothiazolium, 2-[[4-[ethyl(2-hydroxyethyl)amino]phenyl]azo]-6-methoxy-3-methyl-, and its salts, when used as a substance in hair dye products
+- 1235: 2-[(4-Chloro-2-nitrophenyl)azo)]-N-(2-methoxyphenyl)-3-oxobutanamide (Pigment Yellow 73) and its salts, when used as a substance in hair dye products
+- 1236: 2,2'-[(3,3'-Dichloro[1,1'-biphenyl]-4,4'- diyl)bis(azo)]bis[3-oxo-N-phenylbutanamide] (pigment yellow 12) and its salts, when used as a substance in hair dye products
+- 1237: 2,2’-(1,2-Ethenediyl)bis[5-((4-ethoxyphenyl)azo]benzenesulfonic acid) and its salts, when used as a substance in hair dye products
+- 1238: 2,3-Dihydro-2,2-dimethyl-6[(4-(phenylazo)-1-naphthalenyl)azo-1H-pyrimidine (Solvent Black 3) and its salts, when used as a substance in hair dye products
+- 1239: 3(or5)-[[4-[(7-amino-1-hydroxy-3-sulphonato-2-naphthyl)azo]-1-naphthyl]azo]salicylic acid and its salts, when used as a substance in hair dye products
+- 1240: 2-Naphthalenesulfonic acid,7-(benzoylamino)-4-hydroxy-3[[4-[(4-sulfophenyl)azo]phenyl]azo]- and its salts, when used as a substance in hair dye products
+- 1241: (μ-((7,7'-Iminobis(4-hydroxy-3-((2-hydroxy-5-(N-methylsulphamoyl)phenyl)azo)naphthalene-2-sulphonato))(6-)))dicuprate(2-) and its salts, when used as a substance in hair dye products
+- 1242: 3-[(4-(Acetylamino)phenyl)azo]-4-hydroxy-7-[[[[5-hydroxy-6-(phenylazo)-7-sulfo-2-naphthalenyl]amino]carbonyl]amino]-2-naphthalenesulfonic acid and its salts, when used as a substance in hair dye products
+- 1243: 2-Naphthalenesulfonic acid, 7,7'-(carbonyldiimino)bis(4- hydroxy-3-[[2-sulfo-4-[(4-sulfophenyl)azo]phenyl]azo]-, and its salts, when used as a substance in hair dye products
+- 1244: Ethanaminium,N-(4-[bis[4-(diethylamino)phenyl]methylene]-2,5-cyclohexadien-1-ylidene)-N-ethyl-and its salts, when used as a substance in hair dye products
+- 1245: 3H-Indolium,2-[[(4-methoxyphenyl)methylhydrazono]methyl]-1,3,3-trimethyl- and its salts, when used as a substance in hair dye products
+- 1246: 3H-Indolium, 2-(2-((2,4-dimethoxyphenyl)amino)ethenyl)-1,3,3-trimethyl]- and its salts, when used as a substance in hair dye products
+- 1247: Nigrosine spirit soluble (Solvent Black 5), when used as a substance in hair dye products
+- 1248: Phenoxazin-5-ium, 3,7-bis(diethylamino)-, and its salts, when used as a substance in hair dye products
+- 1249: Benzo[a]phenoxazin-7-ium, 9-(dimethylamino)- and its salts, when used as a substance in hair dye products
+- 1250: 6-amino-2-(2,4-dimethylphenyl)-1H-benz[de]isoquinoline-1,3(2H)-dione (solvent yellow 44) and its salts,when used as a substance in hair dye products
+- 1251: 1-Amino-4-[[4-[(dimethylamino)methyl]phenyl]amino]anthraquinone and its salts, when used as a substance in hair dye products
+- 1252: Laccaic acid (CI natural red 25) and its salts, when used as a substance in hair dye products
+- 1253: Benzenesulfonic acid, 5-[(2,4-dinitrophenyl)amino]-2- (phenylamino)-, and its salts, when used as a substance in hair dye products
+- 1254: 4-[(4-Nitrophenyl)azo]aniline (disperse orange 3) and its salts, when used as a substance in hair dye products
+- 1255: 4-Nitro-m-phenylenediamine and its salts, when used as a substance in hair dye products
+- 1256: 1-Amino-4-(methylamino)-9,10-anthracenedione (disperse violet 4) and its salts, when used as a substance in hair dye products
+- 1257: N-Methyl-3-nitro-p-phenylenediamine and its salts, when used as a substance in hair dye products
+- 1258: N1-(2-Hydroxyethyl)-4-nitro-o-phenylenediamine (HC yellow No. 5) and its salts, when used as a substance in hair dye products
+- 1259: N1-(Tris(hydroxymethyl)) methyl-4-nitro-1,2-phenylenediamine (HC yellow No. 3) and its salts, when used as a substance in hair dye products
+- 1260: 2-Nitro-N-hydroxyethyl-p-anisidine and its salts, when used as a substance in hair dye products
+- 1261: N,N’-Dimethyl-N-Hydroxyethyl-3-nitro-p-phenylenediamine and its salts,when used as a substance in hair dye products
+- 1262: 3-(N-Methyl-N-(4-methylamino-3-nitrophenyl)amino)propane-1,2-diol and its salts, when used as a substance in hair dye products
+- 1263: 4-Ethylamino-3-nitrobenzoic acid (N-Ethyl-3-Nitro PABA) and its salts, when used as a substance in hair dye products
+- 1264: (8-[(4-Amino-2-nitrophenyl)azo]-7-hydroxy-2-naphthyl)trimethylammonium and its salts, except basic red 118 (CAS 71134-97-9) as impurity in basic brown 17, when used as a substance in hair dye products
+- 1265: 5-((4-(Dimethylamino)phenyl)azo)-1,4-dimethyl-1H-1,2,4-triazolium and its salts, when used as a substance in hair dye products
+- 1266: m-Phenylenediamine, 4-(phenylazo)-, and its salts, when used as a substance in hair dye products
+- 1267: 1,3-Benzenediamine, 4-methyl-6-(phenylazo)- and its salts, when used as a substance in hair dye products
+- 1268: 2,7-Naphthalenedisulfonic acid, 5-(acetylamino)-4- hydroxy-3-((2-methylphenyl)azo)-, and its salts, when used as a substance in hair dye products
+- 1269: 4,4’-[(4-Methyl-1,3-phenylene)bis(azo)]bis[6-methyl-1,3-benzenediamine] (basic brown 4) and its salts, when used as a substance in hair dye products
+- 1270: Benzenaminium, 3-[[4-[[diamino(phenylazo)phenyl]azo]-2-methylphenyl]azo]-N,N,N-trimethyl- and its salts, when used as a substance in hair dye products
+- 1271: Benzenaminium, 3-[[4-[[diamino(phenylazo)phenyl]azo]-1-naphthalenyl]azo]-N,N,N-trimethyl-, and its salts, when used as a substance in hair dye products
+- 1272: Ethanaminium, N-[4-[(4-(diethylamino)phenyl)phenylmethylene]-2,5-cyclohexadien-1-ylidene]-N-ethyl- and its salts, when used as a substance in hair dye products
+- 1273: 9,10-Anthracenedione, 1-[(2-hydroxyethyl)amino]-4- (methylamino)-, and its derivatives and salts, when used as a substance in hair dye products
+- 1274: 1,4-Diamino-2-methoxy-9,10-anthracenedione (disperse red 11) and its salts, when used as a substance in hair dye products
+- 1275: 1,4-Dihydroxy-5,8-bis[(2-hydroxyethyl)amino]anthraquinone (Disperse Blue 7) and its salts, when used as a substance in hair dye products
+- 1276: 1-[(3-Aminopropyl)amino]-4-(methylamino)anthraquinone and its salts, when used as a substance in hair dye products
+- 1277: N-[6-[(2-Chloro-4-hydroxyphenyl)imino]-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl]acetamide (HC Yellow No 8) and its salts, when used as a substance in hair dye products
+- 1278: [6-[[3-Chloro-4-(methylamino)phenyl]imino]-4-methyl-3-oxocyclohexa-1,4-dien-1-yl]urea (HC Red No. 9) and its salts, when used as a substance in hair dye products
+- 1279: Phenothiazin-5-ium, 3,7-bis(dimethylamino)- and its salts, when used as a substance in hair dye products
+- 1280: 4,6-Bis(2-Hydroxyethoxy)-m-Phenylenediamine and its salts, when used as a substance in hair dye products
+- 1281: 5-Amino-2,6-Dimethoxy-3-hydroxypyridine and its salts, when used as a substance in hair dye products
+- 1282: 4,4'-Diaminodiphenylamine and its salts, when used as a substance in hair dye products
+- 1283: 4-Diethylamino-o-toluidine and its salts, when used as a substance in hair dye products
+- 1284: N,N-Diethyl-p-phenylenediamine and its salts, when used as a substance in hair dye products
+- 1285: N,N-Dimethyl-p-phenylenediamine and its salts, when used as a substance in hair dye products
+- 1286: Toluene-3,4-Diamine and its salts, when used as a substance in hair dye products
+- 1287: 2,4-Diamino-5-methylphenoxyethanol and its salts, when used as a substance in hair dye products
+- 1288: 6-Amino-o-cresol and its salts, when used as a substance in hair dye products
+- 1289: Hydroxyethylaminomethyl-p-aminophenol and its salts, when used as a substance in hair dye products
+- 1290: 2-Amino-3-nitrophenol and its salts, when used as a substance in hair dye products
+- 1291: 2-Chloro-5-nitro-N-hydroxyethyl-p-phenylenediamine and its salts, when used as a substance in hair dye products
+- 1292: 2-Nitro-p-phenylenediamine and its salts, when used as a substance in hair dye products
+- 1293: Hydroxyethyl-2,6-dinitro-p-anisidine and its salts, when used as a substance in hair dye products
+- 1294: 6-Nitro-2,5-pyridinediamine and its salts, when used as a substance in hair dye products
+- 1295: Phenazinium, 3,7-diamino-2,8-dimethyl-5-phenyl-, and its salts, when used as a substance in hair dye products
+- 1296: 3-Hydroxy-4-[(2-hydroxynaphthyl)azo]-7-nitronaphthalene-1-sulphonic acid and its salts, when used as a substance in hair dye products
+- 1297: 3-[(2-nitro-4-(trifluoromethyl)phenyl)amino]propane-1,2-diol (HC yellow no 6) and its salts, when used as a substance in hair dye products
+- 1298: 2-[(4-chloro-2-nitrophenyl)amino]ethanol (HC Yellow No 12) and its salts, when used as a substance in hair dye products
+- 1299: 3-[[4-[(2-Hydroxyethyl)methylamino]-2-Nitrophenyl]amino]-1,2-Propanediol and its salts, when used as a substance in hair dye products
+- 1300: 3-[[4-[Ethyl(2-Hydroxyethyl)amino]-2-Nitrophenyl]amino]-1,2-Propanediol and its salts, when used as a substance in hair dye products
+- 1301: Ethanaminium, N-[4-[[4-(diethylamino)phenyl][4-(ethylamino)-1-naphthalenyl]methylene]-2,5-cyclohexadien- 1-ylidene]-N-ethyl-, and its salts, when used as a substance in hair dye products
+- 1302: 4-[(4-Aminophenyl)(4-iminocyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine and its hydrochloride salt (Basic Violet 14; CI 42510) when used as a substance in hair dye products
+- 1303: 4-(2,4-Dihydroxyphenylazo)benzenesulphonic acid and its sodium salt (acid orange 6; CI 14270) when used as a substance in hair dye products
+- 1304: 3-Hydroxy-4-(phenylazo)-2-naphthoic acid and its calcium salt (pigment red 64:1; CI 15800), when used as a substance in hair dye products
+- 1305: 2-(6-Hydroxy-3-oxo-(3H)-xanthen-9-yl)benzoic acid; Fluorescein and its disodium salt (Acid yellow 73 sodium salt; CI 45350), when used as a substance in hair dye products
+- 1306: 4’,5’-Dibromo-3’,6’-dihydroxyspiro[isobenzofuran-1(3H),9’-[9H]xanthene]-3-one; 4’,5’- Dibromofluorescein; (solvent red 72) and its disodium salt (CI 45370) when used as a substance in hair dye products
+- 1307: 2-(3,6-Dihydroxy-2,4,5,7-tetrabromoxanthen-9-yl)-benzoic acid; Fluorescein, 2’,4’,5’,7’-tetrabromo-; (solvent red 43), its disodium salt (acid red 87; CI 45380) and its aluminium salt (pigment red 90 : 1 aluminium lake) when used as a substance in hair dye products
+- 1308: Xanthylium, 9-(2-carboxyphenyl)-3-((2-methylphenyl)amino)-6-((2-methyl-4-sulfophenyl)amino)-, inner salt ; and its sodium salt (acid violet 9; CI 45190) when used as a substance in hair dye products
+- 1309: 3’,6’-Dihydroxy-4’,5’-diiodospiro(isobenzofuran-1(3H),9’-[9H]xanthene)-3-one; (solvent red 73) and its sodium salt (acid red 95; CI 45425) when used as a substance in hair dye products
+- 1310: 2’,4’,5’,7’-Tetraiodofluorescein, its disodium salt (Acid Red 51; CI 45430) and its aluminium salt (pigment red 172 aluminium lake) when used as a substance in hair dye products
+- 1311: 1-Hydroxy-2,4-diaminobenzene (2,4-Diaminophenol) and its dihydrochloride salts (2,4-Diaminophenol HCl) when used as a substance in hair dye products
+- 1312: 1,4-Dihydroxybenzene (Hydroquinone) with the exception of entry No. 16 in Annex B
+- 1313: [4-[[4-anilino-1-naphthyl][4-(dimethylamino)phenyl]methylene]cyclohexa-2,5-dien-1 ylidene]dimethylammonium chloride (basic blue 26; CI 44045) when used as a substance in hair dye products
+- 1314: Disodium 3-[(2,4-dimethyl-5-sulphonatophenyl)azo]-4-hydroxynaphthalene-1-sulphonate (ponceau SX; CI 14700) when used as a substance in hair dye products
+- 1315: Trisodium tris[5,6-dihydro-5-(hydroxyimino)-6-oxonaphthalene-2-sulphonato(2-)-N 5,O 6 ]ferrate(3-) (acid green 1; CI 10020) when used as a substance in hair dye products
+- 1316: 4-(Phenylazo)resorcinol (solvent orange 1; CI 11920) and its salts, when used as a substance in hair dye products
+- 1317: 4-[(4-Ethoxyphenyl)azo]naphthol (Solvent Red 3; CI 12010) and its salts, when used as a substance in hair dye products
+- 1318: 1-[(2-Chloro-4-nitrophenyl)azo]-2-naphthol (pigment red 4; CI 12085) and its salts when used as a substance in hair dye products
+- 1319: 3-Hydroxy-N-(o-tolyl)-4-[(2,4,5-trichlorophenyl)azo]naphthalene-2-carboxamide (pigment red 112; CI 12370) and its salts when used as a substance in hair dye Products
+- 1320: N-(5-Chloro-2,4-dimethoxyphenyl)-4-[[5-[(diethylamino)sulphonyl]-2-methoxyphenyl]azo]-3-hydroxynaphthalene-2-carboxamide (pigment red 5; CI 12490) and its salts when used as a substance in hair dye products
+- 1321: Disodium 4-[(5-chloro-4-methyl-2-sulphonatophenyl)azo]-3-hydroxy-2-naphthoate (pigment red 48; CI 15865) when used as a substance in hair dye products
+- 1322: Calcium 3-hydroxy-4-[(1-sulphonato-2-naphthyl)azo]-2-naphthoate (pigment red 63:1; CI 15880) when used as a substance in hair dye products
+- 1323: Trisodium 3-hydroxy-4-(4′-sulphonatonaphthylazo)naphthalene-2,7-disulphonate (acid red 27; CI 16185) when used as a substance in hair dye products
+- 1324: 2,2’-[(3,3’-Dichloro[1,1’-biphenyl]-4,4’-diyl)bis(azo)]bis[N-(2,4-dimethylphenyl)-3-oxobutyramide] (pigment yellow 13; CI 21100) when used as a substance in hair dye products
+- 1325: 2,2’-[Cyclohexylidenebis[(2-methyl-4,1-phenylene)azo]]bis[4-cyclohexylphenol] (Solvent Yellow 29; CI 21230) when used as a substance in hair dye products
+- 1326: 1-((4-Phenylazo)phenylazo)-2-naphthol (solvent red 23; CI 26100) when used as a substance in hair dye products
+- 1327: Tetrasodium 6-amino-4-hydroxy-3-[[7-sulphonato-4-[(4- sulphonatophenyl)azo]-1-naphthyl]azo]naphthalene-2,7- disulphonate (food black 2; CI 27755) when used as a substance in hair dye products
+- 1328: Ethanaminium, N-(4-((4-diethylamino)phenyl)(2,4- disulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)- N-ethyl-, hydroxide, inner salt, sodium salt (acid blue 1; CI 42045) when used as a substance in hair dye products
+- 1329: Ethanaminium, N-(4-((4-diethylamino)phenyl)(5- hydroxy-2,4-disulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl-, hydroxide, inner salt, calcium salt (2 : 1) (acid blue 3; CI 42051) when used as a substance in hair dye products
+- 1330: Benzenemethanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)phenyl)(4-hydroxy-2-sulfophenyl) methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt (fast green FCF; CI 42053) when used as a substance in hair dye Products
+- 1331: 1,3-Isobenzofurandione, reaction products with methylquinoline and quinoline (solvent yellow 33; CI 47000) when used as a substance in hair dye products
+- 1332: Nigrosine (CI 50420) when used as a substance in hair dye products
+- 1333: 8,18-Dichloro-5,15-diethyl-5,15-dihydrodiindolo[3,2-b:3’,2’-m]triphenodioxazine (pigment violet 23; CI 51319) when used as a substance in hair dye products
+- 1334: 1,2-Dihydroxyanthraquinone (pigment red 83; CI 58000) when used as a substance in hair dye products
+- 1335: Trisodium 8-hydroxypyrene-1,3,6-trisulphonate (solvent green 7; CI 59040) when used as a substance in hair dye products
+- 1336: 1-Hydroxy-4-(p-toluidino) anthraquinone (solvent violet 13; CI 60725) when used as a substance in hair dye products
+- 1337: 1,4-bis(p-tolylamino)anthraquinone (solvent green 3; CI 61565) when used as a substance in hair dye products
+- 1338: 6-Chloro-2-(6-chloro-4-methyl-3-oxobenzo[b]thien-2(3H)-ylidene)-4-methylbenzo[b]thiophene-3(2H)- one (VAT red 1; CI 73360) when used as a substance in hair dye products
+- 1339: 5,12-Dihydroquino[2,3-b]acridine-7,14-dione (pigment violet 19; CI 73900) when used as a substance in hair dye products
+- 1340: (29H,31H-Phthalocyaninato(2-)-N 29,N 30,N 31,N 32 )copper (pigment blue 15; CI 74160) when used as a substance in hair dye products
+- 1341: Disodium [29H,31H-phthalocyaninedisulphonato(4-)-N 29,N 30,N 31,N 32 ]cuprate(2-) (Direct Blue 86;CI 74180) when used as a substance in hair dye products
+- 1342: Polychloro copper phthalocyanine (pigment green 7; CI 74260) when used as a substance in hair dye products
+- 1343: Diethylene glycol (DEG); 2,2′-oxydiethanol for traces level, see Annex B
+- 1358: 2-chlorobenzene-1,4-diamine (2-Chloro-p-Phenylenediamine), its sulfate and dihydrochloride salts (*) [CAS No. 615-66-7, 61702-44-1 (sulfate), 615-46-3 (dihydrochloride)] when used as a substance in hair dye products, including eyebrow dye products, and eyelash dye products
+- 1542: Petroleum, coal, tar and natural gas and their derivatives generated using distillation and/or other processing methods if they contain ≥ 0,1 percent w/w benzene
+- 1543: Petroleum, coal, tar and natural gas and their derivatives generated using distillation and/or other processing methods if they contain ≥ 0,005 percent w/w benzo[a]pyrene
+- 1544: Petroleum, coal, tar and natural gas and their derivatives generated using distillation and/or other processing methods if they contain ≥ 0,1 percent w/w benzene or if they contain ≥ 0,005 percent w/w benzo[a]pyrene
+- 1545: Petroleum, coal, tar and natural gas and their derivatives generated using distillation and/or other processing methods if they contain ≥ 0,1 percent w/w 1,3-butadiene
+- 1608: N,N′-Methylenedimorpholine; N,N′-methylenebismorpholine; [formaldehyde released from N,N′- Methylenebismorpholine]; [MBM] if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is ≥ 0,1 percent w/w
+- 1609: Reaction products of paraformaldehyde with 2-hydroxypropylamine (3 : 2); [formaldehyde released from 3,3′-methylenebis[5–methyloxazolidine]; [formaldehyde released from oxazolidin]; [MBO] if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is ≥ 0,1 percent w/w
+- 1610: Reaction products of paraformaldehyde with 2-hydroxypropylamine (1 : 1)); [formaldehyde released from α,α,α-trimethyl-1,3,5-triazine-1,3,5(2H,4H,6H)-triethanol]; [HPT] if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is ≥ 0,1 percent w/w

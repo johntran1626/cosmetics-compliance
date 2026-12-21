@@ -1,0 +1,909 @@
+[
+  {
+    "id": "in-is4707-p4-i",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Camphor Benzalkonium Methosulfate",
+    "aliases": [
+      "N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulphate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/i",
+    "text": "Camphor Benzalkonium Methosulfate (CAS 52793-97-2) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 6%. (India IS 4707 Part 4/i)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium",
+      "(CAS No. 52793-97-2)",
+      "Camphor Benzalkonium Methosulfate",
+      "6 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-ii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Homosalate",
+    "aliases": [
+      "Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/ii",
+    "text": "Homosalate (CAS 118-56-9) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/ii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl",
+      "(CAS No. 118-56-9)",
+      "Homosalate",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-iii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzophenone-3",
+    "aliases": [
+      "2-Hydroxy-4-methoxybenzophenone",
+      "Oxybenzone"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/iii",
+    "text": "Benzophenone-3 (CAS 131-57-7) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 6%. Other limitations: Not more than 0.5 percent to protect product formulation. Label warnings: Contains Benzophenone-3. Note 1: Not required if concentration is 0.5 percent or less and when it is used only for product protection purposes. (India IS 4707 Part 4/iii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-Hydroxy-4-methoxybenzophenone/",
+      "(CAS No. 131-57-7)",
+      "Benzophenone-3",
+      "Not more than 0.5 percent to",
+      "Contains Benzophenone-3(1)",
+      "6 Not more than 0.5 percent to",
+      "Not required if concentration is 0.5 percent or less and when it is used only for product protection purposes."
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-iv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenylbenzimidazole Sulfonic Acid",
+    "aliases": [
+      "2-phenylbenzimidazole-5-sulphonic acid",
+      "Ensulizole"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/iv",
+    "text": "Phenylbenzimidazole Sulfonic Acid (CAS 27503-81-7) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 8% (as acid). (India IS 4707 Part 4/iv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-phenylbenzimidazole-5-sulphonic acid and its potassium,",
+      "(CAS No. 27503-81-7)",
+      "Phenylbenzimidazole Sulfonic Acid",
+      "8 (as acid)"
+    ],
+    "limits": [
+      {
+        "maxPct": 8.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-v",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Terephthalylidene Dicamphor Sulfonic Acid",
+    "aliases": [
+      "3,3’-(1,4-Phenylenedimethylene) bis (7,7-dimethyl-2-oxobicyclo-[2,2,1] hept-1-yl-methanesulfonic acid)",
+      "Ecamsule"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/v",
+    "text": "Terephthalylidene Dicamphor Sulfonic Acid (CAS 92761-26-7, 90457-82-2) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10% (as acid). (India IS 4707 Part 4/v)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "3,3’-(1,4-Phenylenedimethylene) bis (7,7-dimethyl-2-",
+      "(CAS No. 92761-26-7/90457-82-2)",
+      "Terephthalylidene Dicamphor Sulfonic Acid",
+      "10 (as acid) — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-vi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Butyl Methoxydibenzoylmethane",
+    "aliases": [
+      "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl) propane-1,3-dione",
+      "Avobenzone"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/vi",
+    "text": "Butyl Methoxydibenzoylmethane (CAS 70356-09-1) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 5%. (India IS 4707 Part 4/vi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl) propane-1,3-",
+      "(CAS No. 70356-09-1)",
+      "Butyl Methoxydibenzoylmethane",
+      "5 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-vii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzylidene Camphor Sulfonic Acid",
+    "aliases": [
+      "alpha-(2-Oxoborn-3-ylidene)-toluene-4-sulphonic acid"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/vii",
+    "text": "Benzylidene Camphor Sulfonic Acid (CAS 56039-58-8) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 6% (as acid). (India IS 4707 Part 4/vii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "alpha-(2-Oxoborn-3-ylidene)-toluene-4-sulphonic acid and",
+      "(CAS No. 56039-58-8)",
+      "Benzylidene Camphor Sulfonic Acid",
+      "6 (as acid) — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-viii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Octocrylene",
+    "aliases": [
+      "2-cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/viii",
+    "text": "Octocrylene (CAS 6197-30-4) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10% (as acid). (India IS 4707 Part 4/viii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl",
+      "(CAS No. 6197-30-4)",
+      "Octocrylene",
+      "10 (as acid) — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-ix",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Polyacrylamidomethyl Benzylidene Camphor",
+    "aliases": [
+      "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl} acrylamide"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/ix",
+    "text": "Polyacrylamidomethyl Benzylidene Camphor (CAS 113783-61-2) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 6%. (India IS 4707 Part 4/ix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Polymer of N-{(2 and 4)-[(2-oxoborn-3-",
+      "(CAS No. 113783-61-2)",
+      "Polyacrylamidomethyl Benzylidene Camphor",
+      "6 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 6.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-x",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ethylhexyl Methoxycinnamate",
+    "aliases": [
+      "2-Ethylhexyl 4-methoxycinnamate",
+      "Octinoxate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/x",
+    "text": "Ethylhexyl Methoxycinnamate (CAS 5466-77-3) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/x)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-Ethylhexyl 4-methoxycinnamate/Octinoxate",
+      "(CAS No. 5466-77-3)",
+      "Ethylhexyl Methoxycinnamate",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "PEG-25 PABA",
+    "aliases": [
+      "Ethoxylated Ethyl-4-Aminobenzoate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xi",
+    "text": "PEG-25 PABA (CAS 116242-27-4) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/xi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Ethoxylated Ethyl-4-Aminobenzoate",
+      "(CAS No. 116242-27-4)",
+      "PEG-25 PABA",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Isoamyl p-Methoxycinnamate",
+    "aliases": [
+      "Amiloxate",
+      "Isopentyl-4-methoxycinnamate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xii",
+    "text": "Isoamyl p-Methoxycinnamate (CAS 71617-10-2) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/xii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Isopentyl-4-methoxycinnamate /Amiloxate",
+      "(CAS No. 71617-10-2)",
+      "Isoamyl p-Methoxycinnamate",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xiii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ethylhexyl Triazone",
+    "aliases": [
+      "2,4,6-Trianilino-(p-carbo-2'-ethylhexyl-1'-oxy)-1,3,5-triazine"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xiii",
+    "text": "Ethylhexyl Triazone (CAS 88122-99-0) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 5%. (India IS 4707 Part 4/xiii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2,4,6-Trianilino-(p-carbo-2'-ethylhexyl-1'-oxy)-1,3,5-triazine",
+      "(CAS No. 88122-99-0)",
+      "Ethylhexyl Triazone",
+      "5 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xiv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Drometrizole Trisiloxane",
+    "aliases": [
+      "Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xiv",
+    "text": "Drometrizole Trisiloxane (CAS 155633-54-8) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 15%. (India IS 4707 Part 4/xiv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Phenol,2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-",
+      "(CAS No. 155633-54-8)",
+      "Drometrizole Trisiloxane",
+      "15 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 15.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Diethylhexyl Butamido Triazone",
+    "aliases": [
+      "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl) amino) carbonyl) phenyl) amino)-1,3,5-triazine-2,4-diyl)diimino)bis-, bis (2-ethylhexyl) ester",
+      "Iscotrizinol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xv",
+    "text": "Diethylhexyl Butamido Triazone (CAS 154702-15-5) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/xv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Benzoic acid, 4,4-((6-((4-(((1,1-dimethylethyl) amino)",
+      "(CAS No. 154702-15-5)",
+      "Diethylhexyl Butamido Triazone",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xvi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "4-Methylbenzylidene Camphor",
+    "aliases": [
+      "3-(4-Methylbenzylidene)-d1 camphor",
+      "Enzacamene"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xvi",
+    "text": "4-Methylbenzylidene Camphor (CAS 38102-62-4, 36861-47-9) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 4%. (India IS 4707 Part 4/xvi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "3-(4-Methylbenzylidene)-d1 camphor/Enzacamene",
+      "(CAS No. 38102-62-4/36861-47-9)",
+      "4-Methylbenzylidene Camphor",
+      "4 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 4.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xvii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ethylhexyl Salicylate",
+    "aliases": [
+      "2-Ethylhexyl salicylate",
+      "Octisalate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xvii",
+    "text": "Ethylhexyl Salicylate (CAS 118-60-5) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 5%. (India IS 4707 Part 4/xvii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-Ethylhexyl salicylate (Octisalate)",
+      "(CAS No. 118-60-5)",
+      "Ethylhexyl Salicylate",
+      "5 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xviii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Ethylhexyl Dimethyl PABA",
+    "aliases": [
+      "2-Ethylhexyl 4-(dimethylamino)benzoate",
+      "Padimate O"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xviii",
+    "text": "Ethylhexyl Dimethyl PABA (CAS 21245-02-3) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 8%. (India IS 4707 Part 4/xviii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-Ethylhexyl 4-(dimethylamino)benzoate/",
+      "(CAS No. 21245-02-3)",
+      "Ethylhexyl Dimethyl PABA",
+      "8 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 8.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xix",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzophenone-4",
+    "aliases": [
+      "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid",
+      "Sulisobenzone"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xix",
+    "text": "Benzophenone-4 (CAS 4065-45-6, 6628-37-1) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 5% (as acid). (India IS 4707 Part 4/xix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its",
+      "(CAS No. 4065-45-6/6628-37-1)",
+      "Benzophenone-4, Benzophenone-5",
+      "5 (as acid) — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xix-salts",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Benzophenone-5",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xix",
+    "text": "Benzophenone-5 (CAS 4065-45-6, 6628-37-1) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 5% (as acid). The cap is counted as the free acid, so a salt's % is not checked against it. (India IS 4707 Part 4/xix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its",
+      "(CAS No. 4065-45-6/6628-37-1)",
+      "Benzophenone-4, Benzophenone-5",
+      "5 (as acid) — —"
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xx",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol",
+    "aliases": [
+      "2,2'-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethyl-butyl)phenol)",
+      "Bisoctrizole"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xx",
+    "text": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (CAS 103597-45-1) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. Note 3: In case of combined use of methylene bis — Benzotriazolyltetramethylbutylphenol and methylene bis —benzotriazolyltetramethylbutylphenol (nano), the sum shall not exceed the limit given. (India IS 4707 Part 4/xx)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2,2'-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-",
+      "(CAS No. 103597-45-1)",
+      "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol",
+      "10 3) — —",
+      "In case of combined use of methylene bis — Benzotriazolyltetramethylbutylphenol and methylene bis —benzotriazolyltetramethylbutylphenol (nano), the sum shall not exceed the limit given."
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Disodium Phenyl Dibenzimidazole Tetrasulfonate",
+    "aliases": [
+      "Bisdisulizole disodium",
+      "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulphonic acid)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxi",
+    "text": "Disodium Phenyl Dibenzimidazole Tetrasulfonate (CAS 180898-37-7) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10% (as acid). The cap is counted as the free acid, so a salt's % is not checked against it. (India IS 4707 Part 4/xxi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-",
+      "(CAS No. 180898-37-7)",
+      "Disodium Phenyl Dibenzimidazole Tetrasulfonate",
+      "10 (as acid) — —"
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+    "aliases": [
+      "2,2’-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5- (2-ethylhexyl)oxy)phenol)",
+      "Bemotrizinol"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxii",
+    "text": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine (CAS 187393-00-6) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/xxii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2,2’-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5- (2-",
+      "(CAS No. 187393-00-6)",
+      "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxiii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Polysilicone-15",
+    "aliases": [
+      "Dimethicodiethylbenzalmalonate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxiii",
+    "text": "Polysilicone-15 (CAS 207574-74-1) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/xxiii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Dimethicodiethylbenzalmalonate",
+      "(CAS No. 207574-74-1)",
+      "Polysilicone-15",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxiv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Titanium dioxide",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxiv",
+    "text": "Titanium dioxide (CAS 13463-67-7, 1317-70-0, 1317-80-2) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 25%. Note 2: For use as a colorant, see IS 4707 (Part 1 : Colorants), No 144. This cap is checked in sunscreens; in other products (e.g. as a colourant) it is shown as a condition to check. (India IS 4707 Part 4/xxiv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Titanium dioxide2)",
+      "(CAS No. 13463-67-7/1317-70-0/1317-80-2)",
+      "25 — —",
+      "For use as a colorant, see IS 4707 (Part 1 : Colorants), No 144."
+    ],
+    "limits": [
+      {
+        "maxPct": 25.0,
+        "whenCategory": "SUNSCREEN"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxv",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+    "aliases": [
+      "Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-, hexylester"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxv",
+    "text": "Diethylamino Hydroxybenzoyl Hexyl Benzoate (CAS 302776-68-7) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. (India IS 4707 Part 4/xxv)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Benzoic acid, 2-[-4-(diethylamino)-2-hydroxybenzoyl]-,",
+      "(CAS No. 302776-68-7)",
+      "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+      "10 — —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxvi",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Zinc Oxide",
+    "aliases": [],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxvi",
+    "text": "Zinc Oxide (CAS 1314-13-2) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 25%. Other limitations: Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation. This cap is checked in sunscreens; in other products (e.g. as a colourant) it is shown as a condition to check. (India IS 4707 Part 4/xxvi)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "Zinc Oxide",
+      "(CAS No. 1314-13-2)",
+      "Not to be used in applications that",
+      "25 Not to be used in applications that"
+    ],
+    "limits": [
+      {
+        "maxPct": 25.0,
+        "whenCategory": "SUNSCREEN"
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxvii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Tris-biphenyl triazine",
+    "aliases": [
+      "1,3,5-Triazine, 2,4,6- tris[1,1'-biphenyl]-4-yl-"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxvii",
+    "text": "Tris-biphenyl triazine (CAS 31274-51-8) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 10%. Other limitations: Not to be used in sprays. (India IS 4707 Part 4/xxvii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "1,3,5-Triazine, 2,4,6- tris[1,1'-biphenyl]-4-yl-",
+      "(CAS No. 31274-51-8)",
+      "Tris-biphenyl triazine",
+      "Not to be used in sprays.",
+      "10 Not to be used in sprays. —"
+    ],
+    "limits": [
+      {
+        "maxPct": 10.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxviii",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Phenylene Bis-Diphenyltriazine",
+    "aliases": [
+      "3,3′-(1,4-Phenylene)bis(5,6-diphenyl1,2,4-triazine)"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxviii",
+    "text": "Phenylene Bis-Diphenyltriazine (CAS 55514-22-2) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 5%. Other limitations: Not to be used in applications that may lead to exposure of the end user's lungs by inhalation. (India IS 4707 Part 4/xxviii)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "3,3′-(1,4-Phenylene)bis(5,6-diphenyl1,2,4-triazine)",
+      "(CAS No. 55514-22-2)",
+      "(Phenylene Bis-Diphenyltriazine)",
+      "Not to be used in applications that",
+      "5 Not to be used in applications that"
+    ],
+    "limits": [
+      {
+        "maxPct": 5.0
+      }
+    ]
+  },
+  {
+    "id": "in-is4707-p4-xxix",
+    "markets": [
+      "IN_CDSCO"
+    ],
+    "kind": "INGREDIENT",
+    "target": "Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate",
+    "aliases": [
+      "2-ethoxyethyl (2Z)-2-cyano2-[3-(3-methoxypropylamino) cyclohex-2-en-1- ylidene]acetate"
+    ],
+    "ruleStatus": "RESTRICTED",
+    "citation": "India IS 4707 Part 4/xxix",
+    "text": "Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate (CAS 1419401-88-9) is a UV filter allowed with restriction in cosmetics in India (IS 4707 Part 4, Table 1). Maximum authorized concentration: 3%. Other limitations: Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation — Do not use with nitrosating agents – Maximum nitrosamine content : 50 μg/kg — Keep in nitrite-free containers. (India IS 4707 Part 4/xxix)",
+    "sourceUrl": "https://standardsbis.bsbedge.com/BIS_SearchStandard.aspx?Standard_Number=IS+4707&id=0",
+    "effectiveDate": "2022-12-01",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "LIST OF PERMITTED U.V. FILTERS WHICH COSMETIC PRODUCTS MAY CONTAIN",
+      "Maximum Authorized Concentration, Percent",
+      "2-ethoxyethyl (2Z)-2-cyano2-[3-(3-methoxypropylamino)",
+      "Ethoxyethylcyanoacetate (CAS No. 1419401-88-9)",
+      "Methoxypropylamino Cyclohexenylidene",
+      "Not to be used in applications that",
+      "3 Not to be used in applications that"
+    ],
+    "limits": [
+      {
+        "maxPct": 3.0
+      }
+    ]
+  }
+]

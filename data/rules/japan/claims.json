@@ -1,0 +1,303 @@
+[
+  {
+    "id": "jp-claim-qd-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "しみ・そばかす",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "^(?!.*(日や?焼?けによる|sunburn|sun-induced)).*(メラニン|しみ|シミ|そばかす|ソバカス|美白|\\bwhiten(ing|s)?\\b|\\bdark spots?\\b|\\bmelanin\\b)"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: しみ・そばかす",
+    "text": "'しみ・そばかす' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "日やけによるしみ・そばかすを防ぐ。（注１）",
+      "「メラニンの生成を抑え、しみ、そばかすを防ぐ。」も認められ"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "にきび",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "^(?!.*(洗浄|洗顔|洗い|wash|cleans)).*(にきび|ニキビ|面皰|\\bacne\\b|\\bblemish(es)?\\b|\\bbreakouts?\\b)"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: にきび",
+    "text": "'にきび' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "あせも・しもやけ・ひび・あかぎれ・にきびを防ぐ。",
+      "体臭・汗臭及びにきびを防ぐ。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "しもやけ・ひび・あかぎれ・かみそりまけ・ほてり",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "しもやけ|あかぎれ|ひび.{0,2}(を防|割れ)|かみそり ?まけ|カミソリ ?負け|剃刀負け|ほてり|\\brazor (burn|bumps)\\b|\\bchilblains?\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: しもやけ・ひび・あかぎれ・かみそりまけ・ほてり",
+    "text": "'しもやけ・ひび・あかぎれ・かみそりまけ・ほてり' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "あせも・しもやけ・ひび・あかぎれ・にきびを防ぐ。",
+      "かみそりまけを防ぐ。",
+      "日やけ・雪やけ後のほてりを防ぐ。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "ふけ・かゆみを防ぐ",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "(ふけ|フケ|かゆみ|カユミ|痒み)(、|・|や|と)?(ふけ|フケ|かゆみ|カユミ|痒み)?を?(防ぐ|予防)|\\b(prevents?|anti)[- ]?dandruff\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: ふけ・かゆみを防ぐ",
+    "text": "'ふけ・かゆみを防ぐ' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "ふけ、かゆみを防ぐ。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-5",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "腋臭防止剤",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "制汗|わきが|腋臭|(体臭|汗臭|汗のにおい).{0,4}(を?防|予防)|\\bantiperspirant\\b|\\b(prevents?|stops?) (body|sweat|underarm) odou?r\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: 腋臭防止剤",
+    "text": "'腋臭防止剤' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "わきが（腋臭）、皮膚汗",
+      "臭、制汗。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-6",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "殺菌・消毒",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "殺菌|消毒|除菌|\\bantibacterial\\b|\\bdisinfect|\\bsteriliz|\\bkills? (germs|bacteria)\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: 殺菌・消毒",
+    "text": "'殺菌・消毒' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "皮膚の清浄・殺菌・消毒。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-7",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "育毛剤",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "育毛|薄毛|発毛|養毛|毛生|脱毛の?(予防|防止)|抜け毛.{0,4}(防|予防|減)|\\bhair ?(re)?growth\\b|\\bhair ?loss\\b|\\bthinning hair\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: 育毛剤",
+    "text": "'育毛剤' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "育毛、薄毛、かゆみ、",
+      "脱毛の予防、毛生促進、",
+      "発毛促進、ふけ、病後・",
+      "産後の脱毛、養毛。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-8",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "除毛剤",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "^(?!.*(剃|シェービング|shav|wax)).*(除毛|\\bdepilat|\\bhair remov)"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: 除毛剤",
+    "text": "'除毛剤' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "５．除毛剤",
+      "除毛。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-qd-9",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "てんか粉類",
+    "ruleStatus": "RECLASSIFIES",
+    "reclassifiesAs": "quasi-drug (医薬部外品) approved by MHLW for that efficacy (PMD Act Art.14)",
+    "claimPatterns": [
+      "おむつかぶれ|おしめかぶれ|ただれ|股ずれ|\\bdiaper rash\\b|\\bnappy rash\\b|\\bchafing\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards Notes quasi-drug range: てんか粉類",
+    "text": "'てんか粉類' is a quasi-drug (医薬部外品) efficacy in Japan, not one of the 56 cosmetic efficacies (MHLW Proper Advertising Standards notes, 2017: 薬用化粧品 and new-designated quasi-drug ranges; efficacy range notice 2011).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "あせも、おしめ（おむ",
+      "つ）かぶれ、ただれ、",
+      "股ずれ、かみそりまけ。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-ad-1",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "Efficacy beyond the cosmetic range (pharmacological or medical effect)",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "^(?!.*(乾燥による小ジワ|乾燥による小じわ|目立たなく見せる|fine lines (caused by|due to|from) dry)).*((しわ|シワ|皺|wrinkles?).{0,6}(改善|減ら|消|なくす|取る|伸ば|reduc|eliminat|eras|remov|improv|smooth)|(改善|reduc|eliminat).{0,6}(しわ|シワ|皺|wrinkles?)|\\banti[- ]?wrinkle\\b)|治る|治す|治療|治癒|根治|全快|完治|\\bcures?\\b|\\bheals?\\b|\\btreats? (acne|eczema|psoriasis|dermatitis)\\b|アトピー|湿疹|皮膚炎|乾癬|\\beczema\\b|\\bpsoriasis\\b|\\bdermatitis\\b|抗炎症|炎症を(抑え|鎮め)|\\banti[- ]?inflammatory\\b|細胞.{0,4}(再生|活性|活性化|修復)|肌の?再生|\\b(cell|skin) (regeneration|renewal|repair)\\b|若返|\\brejuvenat|脂肪.{0,4}(燃焼|分解)|痩せ|やせる|\\bfat[- ]?burn|\\bslimming\\b|血行(促進|を良く)|\\bblood circulation\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards 4-3(2): outside the 56 efficacies",
+    "text": "Efficacy beyond the cosmetic range (pharmacological or medical effect): not allowed in cosmetic labeling or advertising in Japan (MHLW Proper Advertising Standards 2017, 4-3(2); PMD Act Art.66).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "承認を要しない化粧品の効能効果についての表現は、平成23年",
+      "７月21日薬食発第0721第１号医薬食品局長通知「化粧品の効能の範囲の",
+      "改正について」に定める範囲をこえてはならない。",
+      "よる効能効果の表現はできない。"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-ad-2",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "Guarantee of efficacy or safety",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "副作用.{0,6}(ない|なし|心配はない|少ない)|安全性は確認済み|絶対(に)?安全|100 ?% ?安全|必ず効|効果を保証|\\bno side effects\\b|\\b(100 ?%|completely|totally|absolutely) safe\\b|\\bguaranteed (results|effect)\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards 4-3(5): guarantee of efficacy or safety",
+    "text": "Guarantee of efficacy or safety: not allowed in cosmetic labeling or advertising in Japan (MHLW Proper Advertising Standards 2017, 4-3(5); PMD Act Art.66).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "「全快する」等又は「安全性は確認済み」、「副作用の心配はない」等の表"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-ad-3",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "Superlative about efficacy or safety",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "最高の(きき|効)|無類の|世界一|比類なき|最強|強力な|\\bmost effective\\b|\\bbest results\\b|\\bunrivall?ed\\b|\\bworld'?s best\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards 4-3(6): superlative",
+    "text": "Superlative about efficacy or safety: not allowed in cosmetic labeling or advertising in Japan (MHLW Proper Advertising Standards 2017, 4-3(6); PMD Act Art.66).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "「最高のききめ」、「無類のききめ」、",
+      "「世界一を誇る○○ＫＫの○○」、「売上げＮｏ．１（注）」等の表現は認め",
+      "（注）新指定医薬部外品以外の医薬部外品及び化粧品を除く。",
+      "「比類なき安全性」、「絶対安全」等のような最大級の表現は認められな",
+      "効能効果の表現で「強力な・・・」、 「強い・・・」の表現は、原則とし"
+    ],
+    "noSoftening": true
+  },
+  {
+    "id": "jp-claim-ad-4",
+    "markets": [
+      "JP_MHLW"
+    ],
+    "kind": "CLAIM",
+    "target": "Endorsement by medical professionals, hospitals, pharmacies or other bodies; patents",
+    "ruleStatus": "BANNED",
+    "claimPatterns": [
+      "(医師|皮膚科医?|歯科医|薬剤師|病院|クリニック|薬局|美容師|学会).{0,6}(推薦|推奨|おすすめ|お勧め|公認|監修|指導|愛用|選用)|特許|\\bpatent(ed)?\\b|\\b(dermatologist|doctor|physician|pharmacist)[- ](recommended|approved|endorsed)\\b|\\brecommended by (dermatologists|doctors)\\b"
+    ],
+    "citation": "Japan MHLW Ad Standards 4-10: endorsement",
+    "text": "Endorsement by medical professionals, hospitals, pharmacies or other bodies; patents: not allowed in cosmetic labeling or advertising in Japan (MHLW Proper Advertising Standards 2017, 4-10; PMD Act Art.66).",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "effectiveDate": "2017-09-29",
+    "lastVerified": "2026-12-18",
+    "sourceQuotes": [
+      "医薬関係者、理容師、美容師、病院、診療所、薬局、その他医薬品等の効能",
+      "特許に関する表現は、事実であっても本項に抵触し、事実でない場合は"
+    ],
+    "noSoftening": true
+  }
+]

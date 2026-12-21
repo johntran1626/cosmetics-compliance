@@ -1,40 +1,138 @@
 {
   "_about": "INCI label names for ASEAN entries whose official text uses a chemical or older name. Names only: these never change a card's status, limits or citation. Applied by src/lib/rag/ingest.ts; an unknown card id fails the tests. Approved by the user 2026-12-18.",
-  "asean-iii-54": ["Phenoxyisopropanol"],
-  "asean-vi-1": ["Sodium Benzoate"],
-  "asean-vi-14": ["Sodium Formate"],
-  "asean-vi-20": ["5-Bromo-5-Nitro-1,3-Dioxane"],
-  "asean-vi-22": ["Dichlorobenzyl Alcohol"],
-  "asean-vi-24": ["p-Chloro-m-Cresol", "Chlorocresol"],
-  "asean-vi-26": ["Chloroxylenol"],
-  "asean-vi-27": ["Imidazolidinyl Urea"],
-  "asean-vi-29": ["Phenoxyethanol"],
-  "asean-vi-33": ["DMDM Hydantoin"],
-  "asean-vi-35": ["Piroctone Olamine"],
-  "asean-vi-37": ["Bromochlorophene"],
-  "asean-vi-38": ["o-Cymen-5-ol"],
-  "asean-vi-43": ["Phenoxyisopropanol"],
-  "asean-vi-45": ["Dimethyl Oxazolidine"],
-  "asean-vi-46": ["Diazolidinyl Urea"],
-  "asean-vi-49": ["7-Ethylbicyclooxazolidine"],
-  "asean-vii-2": ["Camphor Benzalkonium Methosulfate"],
-  "asean-vii-6": ["Phenylbenzimidazole Sulfonic Acid"],
-  "asean-vii-7": ["Terephthalylidene Dicamphor Sulfonic Acid"],
-  "asean-vii-8": ["Butyl Methoxydibenzoylmethane"],
-  "asean-vii-9": ["Benzylidene Camphor Sulfonic Acid"],
-  "asean-vii-11": ["Polyacrylamidomethyl Benzylidene Camphor"],
-  "asean-vii-12": ["Ethylhexyl Methoxycinnamate"],
-  "asean-vii-15": ["Ethylhexyl Triazone"],
-  "asean-vii-17": ["Diethylhexyl Butamido Triazone"],
-  "asean-vii-20": ["Ethylhexyl Salicylate"],
-  "asean-vii-21": ["Ethylhexyl Dimethyl PABA"],
-  "asean-vii-24": ["Disodium Phenyl Dibenzimidazole Tetrasulfonate"],
-  "asean-vii-25": ["Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine"],
-  "asean-vii-26": ["Polysilicone-15"],
-  "asean-vii-30": ["Phenylene Bis-Diphenyltriazine"],
-  "asean-vii-31": ["Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate"],
+  "asean-iii-54": [
+    "Phenoxyisopropanol"
+  ],
+  "asean-vi-1": [
+    "Sodium Benzoate"
+  ],
+  "asean-vi-14": [
+    "Sodium Formate"
+  ],
+  "asean-vi-20": [
+    "5-Bromo-5-Nitro-1,3-Dioxane"
+  ],
+  "asean-vi-22": [
+    "Dichlorobenzyl Alcohol"
+  ],
+  "asean-vi-24": [
+    "p-Chloro-m-Cresol",
+    "Chlorocresol"
+  ],
+  "asean-vi-26": [
+    "Chloroxylenol"
+  ],
+  "asean-vi-27": [
+    "Imidazolidinyl Urea"
+  ],
+  "asean-vi-29": [
+    "Phenoxyethanol"
+  ],
+  "asean-vi-33": [
+    "DMDM Hydantoin"
+  ],
+  "asean-vi-35": [
+    "Piroctone Olamine"
+  ],
+  "asean-vi-37": [
+    "Bromochlorophene"
+  ],
+  "asean-vi-38": [
+    "o-Cymen-5-ol"
+  ],
+  "asean-vi-43": [
+    "Phenoxyisopropanol"
+  ],
+  "asean-vi-45": [
+    "Dimethyl Oxazolidine"
+  ],
+  "asean-vi-46": [
+    "Diazolidinyl Urea"
+  ],
+  "asean-vi-49": [
+    "7-Ethylbicyclooxazolidine"
+  ],
+  "asean-vii-2": [
+    "Camphor Benzalkonium Methosulfate"
+  ],
+  "asean-vii-6": [
+    "Phenylbenzimidazole Sulfonic Acid"
+  ],
+  "asean-vii-7": [
+    "Terephthalylidene Dicamphor Sulfonic Acid"
+  ],
+  "asean-vii-8": [
+    "Butyl Methoxydibenzoylmethane"
+  ],
+  "asean-vii-9": [
+    "Benzylidene Camphor Sulfonic Acid"
+  ],
+  "asean-vii-11": [
+    "Polyacrylamidomethyl Benzylidene Camphor"
+  ],
+  "asean-vii-12": [
+    "Ethylhexyl Methoxycinnamate"
+  ],
+  "asean-vii-15": [
+    "Ethylhexyl Triazone"
+  ],
+  "asean-vii-17": [
+    "Diethylhexyl Butamido Triazone"
+  ],
+  "asean-vii-20": [
+    "Ethylhexyl Salicylate"
+  ],
+  "asean-vii-21": [
+    "Ethylhexyl Dimethyl PABA"
+  ],
+  "asean-vii-24": [
+    "Disodium Phenyl Dibenzimidazole Tetrasulfonate"
+  ],
+  "asean-vii-25": [
+    "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine"
+  ],
+  "asean-vii-26": [
+    "Polysilicone-15"
+  ],
+  "asean-vii-30": [
+    "Phenylene Bis-Diphenyltriazine"
+  ],
+  "asean-vii-31": [
+    "Methoxypropylamino Cyclohexenylidene Ethoxyethylcyanoacetate"
+  ],
   "_about_annex_ii": "Annex II entries whose parenthesis lists synonyms separated by commas; split by hand because chemical index names also use commas (e.g. 'Citric acid, nickel salt'). Added 2026-12-18.",
-  "asean-ii-143": ["Amydricaine", "Alypine"],
-  "asean-ii-1371": ["Phytonadione", "Phytomenadione"],
-  "asean-ii-1657": ["Deoxyarbutin", "Tetrahydropyranyloxy Phenol"]
+  "asean-ii-143": [
+    "Amydricaine",
+    "Alypine"
+  ],
+  "asean-ii-1371": [
+    "Phytonadione",
+    "Phytomenadione"
+  ],
+  "asean-ii-1657": [
+    "Deoxyarbutin",
+    "Tetrahydropyranyloxy Phenol"
+  ],
+  "_about_asean-iv-aluminium-zinc-magnesium-and-calcium-stearates": "Annex IV prints 'Aluminium, zinc, magnesium and calcium stearates' (no CAS). The single-salt INCI names were moved here from the card on 2026-12-18 (rule contract: names not printed in the source) and verified by scripts/verify_asean_curated.py: each is an exact INCI name in EU CosIng (ALUMINUM STEARATE 7047-84-9, ZINC STEARATE 557-05-1, MAGNESIUM STEARATE 557-04-0; the CAS numbers match the EU Annex IV entry for the same stearates). 'Aluminium stearate' (British spelling) is not a CosIng INCI name and was dropped.",
+  "asean-iv-aluminium-zinc-magnesium-and-calcium-stearates": [
+    "Aluminum Stearate",
+    "Zinc Stearate",
+    "Magnesium Stearate"
+  ],
+  "asean-ii-a1144": [
+    "Diethyl Toluamide",
+    "Diethyltoluamide",
+    "N,N-diethyl-m-toluamide"
+  ],
+  "_about_asean-ii-a1144": "CosIng INCI DIETHYL TOLUAMIDE, CAS 134-62-3 (same as the ASEAN entry), chemical name N,N-Diethyl-m-toluamide; checked 2026-12-18 by scripts/verify_asean_curated.py. The other two are the names the annex prints either side of '/'.",
+  "_about_asean-iii-12": "Annex III/12 prints 'Hydrogen peroxide, and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, ...' and the card had no label names, so a plain 'Hydrogen Peroxide' matched nothing. The three substances it names, split by hand (2026-12-18). Hydrogen peroxide (7722-84-1) and Zinc peroxide (1314-22-3) are exact EU CosIng INCI names, checked by scripts/verify_asean_curated.py; 'Carbamide peroxide' is not in CosIng under that name and is kept because the entry prints it.",
+  "asean-iii-12": [
+    "Hydrogen peroxide",
+    "Carbamide peroxide",
+    "Zinc peroxide"
+  ],
+  "_about_asean-ii-1386": "Annex II/1386 prints '... (cis-CTAC), quaternium-15'; the card had no label names. EU CosIng INCI QUATERNIUM-15 lists CAS 51229-78-8 (the cis-CTAC CAS); checked 2026-12-18 by scripts/verify_asean_curated.py.",
+  "asean-ii-1386": [
+    "Quaternium-15"
+  ]
 }

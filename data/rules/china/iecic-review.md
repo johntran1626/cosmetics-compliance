@@ -7,3 +7,4 @@
 - Category names (*): 9; unclear names (**): 2
 - Remarks: 775 entries, e.g. 《化妆品安全技术规范》禁用组分; 拟调整为《化妆品安全技术规范》禁用成分; 按照《化妆品安全技术规范》要求使用
 - Skipped rows: 0
+- Quotes: each card quotes the spreadsheet cells of its target name and its standard Chinese name, as the cells hold them.

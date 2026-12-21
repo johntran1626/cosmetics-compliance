@@ -1,0 +1,173 @@
+[
+ {
+  "id": "th-char-2562-2-microbeads",
+  "markets": [
+   "TH_FDA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Plastic microbeads",
+  "aliases": [
+   "Microbeads"
+  ],
+  "ruleStatus": "BANNED",
+  "condition": "Plastic microbeads (synthetic plastic particles smaller than 5 mm, solid, insoluble in water, not naturally degradable, used to scrub or cleanse) in rinse-off cosmetics",
+  "citation": "Thailand MoPH Notification on Prohibited Cosmetic Characteristics (No. 2) B.E. 2562 Clause/1",
+  "text": "Rinse-off cosmetics that contain plastic microbeads (synthetic plastic particles smaller than 5 mm, solid, insoluble in water and not naturally degradable, used to scrub or cleanse) must not be manufactured, imported or sold in Thailand (in force since 1 January 2020). Leave-on products are not covered by this rule. Thailand MoPH Notification on Prohibited Cosmetic Characteristics (No. 2) B.E. 2562 Clause/1.",
+  "sourceQuotes": [
+   "(plastic microbeads)"
+  ],
+  "sourceUrl": "https://cosmetic.fda.moph.go.th/media.php?id=497818172720816128",
+  "effectiveDate": "2020-01-01",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "th-restricted-2561-154",
+  "markets": [
+   "TH_FDA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Glycolic and lactic acid, their common salts and simple esters",
+  "aliases": [
+   "Glycolic Acid",
+   "Lactic Acid"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "limits": [
+   {
+    "whenCategory": "SKIN_CARE",
+    "maxPct": 30
+   }
+  ],
+  "overrides": [
+   "asean-iii-a6"
+  ],
+  "citation": "Thailand MoPH Notification on Restricted Substances B.E. 2561 Annex/154",
+  "text": "Glycolic and lactic acid, their common salts and simple esters are restricted in Thailand. Skin products that consumers use themselves at home: at most 10% (calculated as the acids), pH of the ready-to-use product not below 3.5. Skin products used only by physicians: at most 30% (calculated as the acids), pH not below 3. Other products: no limit. Thailand has no 10-20% professional-use tier and allows nothing above 30% in skin products (ASEAN Annex III/A6, 'For Thailand only'). Other limitations: above 10% only in skin products used by physicians; pH not below 3.5 (home use) or 3 (physician use). Thailand MoPH Notification on Restricted Substances B.E. 2561 Annex/154.",
+  "sourceQuotes": [
+   "Glycolic and lactic acid, their common salts and simple esters",
+   "ผลิตภัณฑ์สำหรับผิวหนังที่ผู้บริโภคสามารถนำไปใช้เองที่บ้าน 10% คำนวณในรูปกรด",
+   "ผลิตภัณฑ์สำหรับผิวหนังที่ใช้โดยแพทย์เท่านั้น 30% คำนวณในรูปกรด"
+  ],
+  "sourceUrl": "https://cosmetic.fda.moph.go.th/media.php?id=497798276532281344",
+  "effectiveDate": "2018-06-09",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "th-restricted-2561-10",
+  "markets": [
+   "TH_FDA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide",
+  "aliases": [
+   "Hydrogen Peroxide",
+   "Carbamide Peroxide",
+   "Zinc Peroxide"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "limits": [
+   {
+    "whenCategory": "HAIR_CARE",
+    "maxPct": 12
+   },
+   {
+    "whenCategory": "HAIR_DYE_OXIDATIVE",
+    "maxPct": 12
+   },
+   {
+    "whenCategory": "HAIR_DYE_NON_OXIDATIVE",
+    "maxPct": 12
+   },
+   {
+    "whenCategory": "HAIR_WAVING_STRAIGHTENING",
+    "maxPct": 12
+   },
+   {
+    "whenCategory": "SKIN_CARE",
+    "maxPct": 4
+   },
+   {
+    "whenCategory": "NAIL_PRODUCT",
+    "maxPct": 2
+   },
+   {
+    "whenCategory": "ORAL_HYGIENE",
+    "maxPct": 6
+   }
+  ],
+  "overrides": [
+   "asean-iii-12"
+  ],
+  "citation": "Thailand MoPH Notification on Restricted Substances B.E. 2561 Annex/10",
+  "text": "Hydrogen peroxide and compounds that release it (including carbamide peroxide and zinc peroxide) are restricted in Thailand, calculated as H2O2 present or released: hair, eyebrow, moustache and beard products (not eyelashes) at most 12%; skin products 4%; nail hardening products 2%; oral products 0.1%; tooth-whitening products that dentists dispense for use at home 6%. Thailand has no cosmetic tooth-whitening tier above 6% (ASEAN Annex III/12: in Thailand such products are regulated as medical devices). Entry restated without change of fields or limits by No. 9 B.E. 2568 (in force 25 December 2025). Other limitations: the 6% tooth-whitening products may be sold only to dentists, never to consumers for home use; state the hydrogen peroxide concentration on the label. In toothpaste and mouthwash the cap is 0.1%. Thailand MoPH Notification on Restricted Substances B.E. 2561 Annex/10.",
+  "sourceQuotes": [
+   "Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide",
+   "ผลิตภัณฑ์สำหรับเส้นผม คิ้ว หนวด เครา ยกเว้น ขนตา 12% คำนวณในรูป H2O2 present or released",
+   "ผลิตภัณฑ์สำหรับผิวหนัง 4% คำนวณในรูป H2O2 present or released",
+   "(Nail hardening products) 2% คำนวณในรูป H2O2 present or released",
+   "ผลิตภัณฑ์ที่ใช้ในช่องปาก 0.1% คำนวณในรูป H2O2 present or released",
+   "ผลิตภัณฑ์ฟอกสีฟันสำหรับทันตแพทย์จ่ายให้ผู้บริโภคนำไปใช้เองที่บ้าน 6% คำนวณในรูป H2O2 present or released",
+   "ต้องขายให้เฉพาะกับทันตแพทย์เท่านั้น ห้ามขายให้ผู้บริโภคนำไปใช้เองที่บ้าน",
+   "present or released Thailand Only: Tooth whitening products with >6% H"
+  ],
+  "sourceUrl": "https://cosmetic.fda.moph.go.th/media.php?id=846560041950650368",
+  "effectiveDate": "2025-12-25",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "th-sunscreen-2562-16",
+  "markets": [
+   "TH_FDA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "4-Methylbenzylidene camphor",
+  "aliases": [
+   "Enzacamene"
+  ],
+  "ruleStatus": "RESTRICTED",
+  "limits": [
+   {
+    "maxPct": 4
+   }
+  ],
+  "overrides": [
+   "asean-ii-1723"
+  ],
+  "citation": "Thailand MoPH Notification on Sunscreen Agents B.E. 2562 Annex/16",
+  "text": "4-Methylbenzylidene camphor is on Thailand's list of sunscreen agents allowed in cosmetics, at most 4% in the ready-to-use product. The ASEAN annexes of 22 June 2026 list it as banned (ASEAN Annex II/1723), but Thailand has not yet removed it from its national list. Other limitations: expected to be banned in Thailand once it adopts ASEAN Annex II/1723; check before launch. Thailand MoPH Notification on Sunscreen Agents B.E. 2562 Annex/16.",
+  "sourceQuotes": [
+   "4-Methylbenzylidene camphor 36861-47-9/ 38102-62-4 4%",
+   "4-Methylbenzylidene Camphor; 3-(4'-methylbenzylidene)-camphor"
+  ],
+  "sourceUrl": "https://cosmetic.fda.moph.go.th/media.php?id=497810183423139840",
+  "effectiveDate": "2019-03-30",
+  "lastVerified": "2026-12-18"
+ },
+ {
+  "id": "th-sunscreen-2562-2",
+  "markets": [
+   "TH_FDA"
+  ],
+  "kind": "INGREDIENT",
+  "target": "Homosalate",
+  "aliases": [],
+  "ruleStatus": "RESTRICTED",
+  "limits": [
+   {
+    "maxPct": 10
+   }
+  ],
+  "overrides": [
+   "asean-vii-3"
+  ],
+  "citation": "Thailand MoPH Notification on Sunscreen Agents B.E. 2562 Annex/2",
+  "text": "Homosalate is on Thailand's list of sunscreen agents allowed in cosmetics, at most 10% in the ready-to-use product, in any type of product. The ASEAN annexes now allow it only in face products (not propellant sprays) at most 7.34% (ASEAN Annex VII/3); Thailand has not yet adopted that change. Other limitations: expected to become 7.34%, face products only (not propellant sprays), once Thailand adopts ASEAN Annex VII/3. Thailand MoPH Notification on Sunscreen Agents B.E. 2562 Annex/2.",
+  "sourceQuotes": [
+   "Homosalate 118-56-9 10%",
+   "7.34% Face products with the exception"
+  ],
+  "sourceUrl": "https://cosmetic.fda.moph.go.th/media.php?id=497810183423139840",
+  "effectiveDate": "2019-03-30",
+  "lastVerified": "2026-12-18"
+ }
+]

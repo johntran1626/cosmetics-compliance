@@ -80,6 +80,32 @@ ENTRY_NOTES = {
 }
 
 
+
+# Words that start a qualifier, not a name ("..., its salts and derivatives").
+_QUALIFIER = re.compile(r"^(its|their|and its|and their|and salts|salts|with|except|or)\b", re.I)
+
+
+def short_english_names(quotes):
+    """English names printed in a card's own quote, for cards whose name is otherwise Chinese only
+    (user decision 2026-12-21). The quote prints each name followed by "（CAS No. ...）", "（INN）",
+    "（ISO）" or "（EC No. ...）"; the plain text between those markers is a name. Names containing
+    full-width brackets (long systematic names no label prints that way) and mixture descriptions
+    are skipped."""
+    names = set()
+    for q in quotes:
+        if not re.search(r"[A-Za-z]{4}", q) or q.startswith("A mixture") or q.startswith("A 2:1"):
+            continue
+        pieces = re.split(r"（[^（）]*(?:CAS|INN|ISO|EC No)[^（）]*）", q)
+        # Names printed back to back with only a comma ("...phthalate,di-n-Pentyl phthalate").
+        for piece in [x for p in pieces for x in re.split(r",(?=[A-Za-z]{2})", p)]:
+            name = re.sub(r"^[\s,]+|[\s,]+$", "", piece)
+            name = re.sub(r"^and\s+", "", name)
+            name = re.split(r",\s*(?:its|their)\b", name)[0].strip()
+            if (4 <= len(name) <= 50 and re.search(r"[A-Za-z]{4}", name) and "（" not in name and "）" not in name
+                    and not _QUALIFIER.match(name)):
+                names.add(name)
+    return names
+
 def nfkc(s):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", s)).strip()
 
@@ -166,7 +192,17 @@ def cn_aliases(cn):
     return sorted(n.strip() for n in names if len(n.strip()) > 1)
 
 
-def build_card(n, cn, en, extra=None):
+def squash(s):
+    """Matching form for checking a name against its source text (as the rule contract does):
+    NFKC, lower case, no hyphens or whitespace."""
+    s = unicodedata.normalize("NFKC", s).lower().replace("’", "'")
+    return re.sub(r"[\s\-‐-―−]+", "", s)
+
+
+DROPPED = []  # (n, name): derived names whose wording is not in the entry's source text
+
+
+def build_card(n, cn, en, extra=None, source_text=None, quotes=None):
     extra = extra or {}
     aliases_en, group_head = en_aliases(en) if en else ([], None)
     _, cond_en = split_condition(strip_cas(en)) if en else (None, False)
@@ -174,6 +210,17 @@ def build_card(n, cn, en, extra=None):
     names = aliases_en + cn_aliases(cn)
     if n in NO_MATCH:
         names = [strip_cas(en).split(":")[0].split("(")[0].strip()]
+    if source_text is not None:
+        # Names are label names only if the entry prints them. Removing a CAS or (INN) tag from
+        # the middle of an entry can join words into a phrase the source never prints
+        # ("Atropine, its salts and derivatives"); such phrases are dropped, not kept.
+        src = squash(source_text)
+        kept = [x for x in names if squash(x) in src]
+        DROPPED.extend((n, x) for x in names if x not in kept)
+        if names and names[0] not in kept and cn in kept:
+            kept.remove(cn)
+            kept.insert(0, cn)  # the entry's own Chinese name replaces a dropped first name
+        names = kept
     target = names[0] if names else cn
     label = en or cn
     parts = [f"{label} must not be used in cosmetics in China (STSC 2015 Table 1 #{n}; Chinese name: {cn})."]
@@ -204,8 +251,9 @@ def build_card(n, cn, en, extra=None):
     if extra.get("effective"):
         card["effectiveDate"] = extra["effective"]
     if extra.get("quote"):
-        card["sourceQuotes"] = [extra["quote"]]
         card["text"] += f" Source file: data/sources/china/{extra['file']}."
+    if quotes:
+        card["sourceQuotes"] = list(dict.fromkeys(quotes))
     return card
 
 
@@ -218,20 +266,29 @@ def main(src_dir, out_path, review_path):
             problems.append(f"{r['n']}: could not split Chinese/English")
         rev = REVISIONS.get(r["n"])
         if rev:
-            if rev["quote"] not in (src / rev["file"]).read_text(encoding="utf-8"):
+            text = (src / rev["file"]).read_text(encoding="utf-8")
+            if rev["quote"] not in text:
                 raise SystemExit(f"quote for revision {r['n']} not found in {rev['file']}")
-            cards.append(build_card(r["n"], rev["cn"], nfkc(rev["en"]), rev))
+            cards.append(build_card(r["n"], rev["cn"], nfkc(rev["en"]), rev, text,
+                                    [rev["quote"]] + [x for x in [rev["cn"]] if x in text]))
         else:
-            cards.append(build_card(r["n"], r["cn"], r["en"]))
+            # Quotes: the entry's own lines (Chinese name, English name with CAS) as printed.
+            cards.append(build_card(r["n"], r["cn"], r["en"], None, "\n".join(r["lines"]),
+                                    [x for x in r["lines"] if x]))
     for a in AMENDMENTS:
-        if a["quote"] not in (src / a["file"]).read_text(encoding="utf-8"):
+        text = (src / a["file"]).read_text(encoding="utf-8")
+        if a["quote"] not in text:
             raise SystemExit(f"quote for {a['n']} not found in {a['file']}")
-        cards.append(build_card(a["n"], a["cn"], nfkc(a["en"]), a))
+        cards.append(build_card(a["n"], a["cn"], nfkc(a["en"]), a, text,
+                                [a["quote"]] + [x for x in [a["cn"]] if x in text]))
 
     ns = [c["citation"].rsplit("/", 1)[1] for c in cards]
     assert ns == [str(i) for i in range(1, len(cards) + 1)], "serials must run 1..N without gaps"
     conditional = [c for c in cards if "condition" in c]
     groups = [c for c in cards if "including but not limited to" in c["text"] or "named examples" in c["text"]]
+    for c in cards:
+        if not re.search(r"[A-Za-z]{3}", c["target"] + " ".join(c["aliases"])):
+            c["aliases"] = sorted(set(c["aliases"]) | short_english_names(c["sourceQuotes"]), key=lambda x: (x.lower(), x))
     no_en = [c["citation"] for c in cards if not re.search(r"[A-Za-z]", c["target"] + "".join(c["aliases"]))]
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(cards, f, ensure_ascii=False, indent=1)
@@ -243,7 +300,9 @@ def main(src_dir, out_path, review_path):
                 f"{', '.join(c['citation'] + ' from ' + c['effectiveDate'] for c in cards if c.get('effectiveDate', '') > date.today().isoformat())}\n")
         f.write(f"- Group entries (named examples are aliases): {len(groups)}\n")
         f.write(f"- Entries with Chinese names only (no English label name to match): {', '.join(no_en) or 'none'}\n")
-        f.write(f"- Parse problems: {'; '.join(problems) or 'none'}\n\n")
+        f.write(f"- Parse problems: {'; '.join(problems) or 'none'}\n")
+        f.write(f"- Derived names dropped because the entry does not print them ({len(DROPPED)}): "
+                f"{'; '.join(f'#{k} {v}' for k, v in DROPPED) or 'none'}\n\n")
         f.write(f"## Conditional entries ({len(conditional)}): WARN with the full entry\n\n")
         f.writelines(f"- {c['citation']}: {c['condition'][:200]}\n" for c in conditional)
     print(f"{len(cards)} cards, {len(conditional)} conditional, {len(groups)} groups, {len(problems)} problems")
